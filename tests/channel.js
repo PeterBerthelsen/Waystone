@@ -1,3 +1,4 @@
+import { chromeOptions, actionTimeout } from './chrome.js'
 import { channel } from '../tools/channel.js'
 import { readFileSync, writeFileSync, mkdtempSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
@@ -24,10 +25,10 @@ const server = createServer((req, res) => {
   res.end(readFileSync(join(dir, file)))
 })
 await new Promise((ok) => server.listen(0, '127.0.0.1', ok))
-const b = await chromium.launch({ channel: 'chrome' })
+const b = await chromium.launch(chromeOptions)
 try {
   const p = await b.newPage()
-  p.setDefaultTimeout(8500)
+  p.setDefaultTimeout(actionTimeout(8500))
   const a = await channel('stage', 'content/showcase/quiz.json', dir)
   const second = await channel('stage', 'content/showcase/story.json', dir)
   await channel('promote', a.id, dir)

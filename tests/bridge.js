@@ -1,3 +1,4 @@
+import { chromeOptions, actionTimeout } from './chrome.js'
 // Isolated same-origin browser harness. No cloud credentials or real accounts.
 import { createServer } from 'node:http'
 import { readFileSync, readdirSync } from 'node:fs'
@@ -16,7 +17,7 @@ const server = createServer((req, res) => {
   )
 })
 await new Promise((ok) => server.listen(0, '127.0.0.1', ok))
-const browser = await chromium.launch({ channel: 'chrome' })
+const browser = await chromium.launch(chromeOptions)
 try {
   const clients = [],
     errors = [],
@@ -58,7 +59,7 @@ try {
   for (let i = 0; i < 2; i++) {
     const p = await browser.newPage()
     p.on('pageerror', (e) => errors.push(e.message))
-    p.setDefaultTimeout(8000)
+    p.setDefaultTimeout(actionTimeout(8000))
     clients.push(p)
     await p.exposeFunction('fromChild', async (b) => {
       try {

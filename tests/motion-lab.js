@@ -1,3 +1,4 @@
+import { chromeOptions, actionTimeout } from './chrome.js'
 import { start } from '../server/http.js'
 import { chromium } from 'playwright'
 import { pathToFileURL } from 'node:url'
@@ -5,7 +6,7 @@ import { mkdirSync, readFileSync } from 'node:fs'
 import assert from 'node:assert/strict'
 import { NodeIO } from '@gltf-transform/core'
 const app = await start({ port: 0, dbPath: ':memory:' })
-const browser = await chromium.launch({ channel: 'chrome' })
+const browser = await chromium.launch(chromeOptions)
 const out = process.env.SHOTS || 'dist/checks'
 mkdirSync(out, { recursive: true })
 try {
@@ -14,7 +15,7 @@ try {
     viewport: { width: 1220, height: 878 },
     reducedMotion: 'reduce',
   })
-  p.setDefaultTimeout(9000)
+  p.setDefaultTimeout(actionTimeout(9000))
   p.on('pageerror', (e) => {
     errors.push(e.message)
     console.error(e.message)

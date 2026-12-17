@@ -1,3 +1,4 @@
+import { chromeOptions, actionTimeout } from './chrome.js'
 import { chromium } from 'playwright'
 import { start } from '../server/http.js'
 import { readFileSync, mkdirSync } from 'node:fs'
@@ -6,12 +7,12 @@ import assert from 'node:assert/strict'
 const shots = process.env.SHOTS || 'dist/checks'
 mkdirSync(shots, { recursive: true })
 const app = await start({ port: 0, dbPath: ':memory:' })
-const b = await chromium.launch({ channel: 'chrome' })
+const b = await chromium.launch(chromeOptions)
 const problems = []
 try {
   const p = await b.newPage({ viewport: { width: 1390, height: 920 } })
   p.on('pageerror', (e) => problems.push(e.message))
-  p.setDefaultTimeout(9000)
+  p.setDefaultTimeout(actionTimeout(9000))
   const shot = async (name) => {
     await p.waitForTimeout(180)
     await p.screenshot({ path: shots + '/' + name + '.png' })

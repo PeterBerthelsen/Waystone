@@ -1,3 +1,4 @@
+import { chromeOptions, actionTimeout } from './chrome.js'
 import { chromium } from 'playwright'
 import assert from 'node:assert/strict'
 import { compileHTML } from '../tools/bundle.js'
@@ -7,13 +8,13 @@ import { mkdirSync, writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 const out = process.env.SHOTS || 'dist/checks'
 mkdirSync(out, { recursive: true })
-const browser = await chromium.launch({ channel: 'chrome' })
+const browser = await chromium.launch(chromeOptions)
 try {
   const p = await browser.newPage({
     offline: true,
     viewport: { width: 1060, height: 780 },
   })
-  p.setDefaultTimeout(6000)
+  p.setDefaultTimeout(actionTimeout(6000))
   const errors = []
   p.on('pageerror', (error) => errors.push(error.message))
   async function open(g) {

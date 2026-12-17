@@ -1,3 +1,4 @@
+import { chromeOptions, actionTimeout } from './chrome.js'
 import { chromium } from 'playwright'
 import { start } from '../server/http.js'
 import { mkdirSync } from 'node:fs'
@@ -6,12 +7,12 @@ import assert from 'node:assert/strict'
 const shots = process.env.SHOTS || 'dist/checks'
 mkdirSync(shots, { recursive: true })
 const server = await start({ port: 0, dbPath: ':memory:' })
-const b = await chromium.launch({ channel: 'chrome' })
+const b = await chromium.launch(chromeOptions)
 try {
   const p = await b.newPage({ viewport: { width: 1250, height: 850 } })
   const errors = []
   p.on('pageerror', (e) => errors.push(String(e)))
-  p.setDefaultTimeout(8000)
+  p.setDefaultTimeout(actionTimeout(8000))
   await p.goto(server.url)
   await p.click('#booth')
   for (const [id, clip] of [

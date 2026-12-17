@@ -1,3 +1,4 @@
+import { chromeOptions, actionTimeout } from './chrome.js'
 import assert from 'node:assert/strict'
 import { chromium } from 'playwright'
 import { readFileSync } from 'node:fs'
@@ -5,7 +6,7 @@ import { createHash } from 'node:crypto'
 import { pathToFileURL } from 'node:url'
 import { packs } from '../core/catalog.js'
 import { manifest } from '../core/contract.js'
-const browser = await chromium.launch({ channel: 'chrome' })
+const browser = await chromium.launch(chromeOptions)
 try {
   const files = JSON.parse(readFileSync('dist/gallery/catalog.json'))
   assert.deepEqual(
@@ -17,7 +18,7 @@ try {
     viewport: { width: 1060, height: 750 },
   })
   const errors = []
-  p.setDefaultTimeout(6500)
+  p.setDefaultTimeout(actionTimeout(6500))
   p.on('pageerror', (e) => errors.push(String(e)))
   p.on('request', (r) => {
     if (/^https?:/.test(r.url())) errors.push(r.url())

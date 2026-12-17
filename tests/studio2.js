@@ -1,3 +1,4 @@
+import { chromeOptions, actionTimeout } from './chrome.js'
 import { chromium } from 'playwright'
 import { start } from '../server/http.js'
 import { packs, template } from '../core/catalog.js'
@@ -10,11 +11,11 @@ import { legal } from '../packs/table.js'
 const out = process.env.SHOTS || 'dist/checks'
 mkdirSync(out, { recursive: true })
 const server = await start({ port: 0, dbPath: ':memory:' })
-const browser = await chromium.launch({ channel: 'chrome' })
+const browser = await chromium.launch(chromeOptions)
 const errors = []
 async function page(url = server.url) {
   const p = await browser.newPage({ viewport: { width: 1350, height: 850 } })
-  p.setDefaultTimeout(10000)
+  p.setDefaultTimeout(actionTimeout(10000))
   p.on('pageerror', (e) => {
     errors.push(e.message)
     console.error(e.message)
