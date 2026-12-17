@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "explore@1",
+  "title": "Lepidoptera: Wings Unbound",
+  "seed": 47281,
+  "view": "3d",
+  "theme": "lagoon",
+  "profile": "solo",
+  "players": 1,
+  "settings": {},
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "The Wing Shrine",
+      "tier": 0,
+      "talent": "first",
+      "seed": 47281,
+      "settings": {},
+      "brief": "Moonlight pools in a drowned chapel where silk-veined moths once rested, and something luminous still hums beneath the still water.",
+      "theme": "lagoon"
+    },
+    {
+      "id": "level-2",
+      "name": "Hollow Bridge",
+      "tier": 1,
+      "talent": "second",
+      "seed": 55200,
+      "settings": {},
+      "brief": "A fractured causeway arcs over amber orchards, its planks long rotted away, the wind carrying the scent of split fruit and old resin.",
+      "theme": "orchard"
+    },
+    {
+      "id": "level-3",
+      "name": "Upper Sanctuary",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 63119,
+      "settings": {},
+      "brief": "Cold wind threads through shattered stained glass at the summit, and the air tastes of iron and frost where the final wings await.",
+      "theme": "alpine"
+    }
+  ]
+}

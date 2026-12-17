@@ -1,0 +1,29 @@
+{
+  "task": "power_sport",
+  "base": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "device": "mps",
+  "rank": 8,
+  "parameters": 46080,
+  "seed": 17,
+  "learning_rate": 0.004,
+  "epoch": 27,
+  "train": 70,
+  "validation": 2,
+  "baseline": {
+    "correct": 5,
+    "total": 6,
+    "accuracy": 0.8333,
+    "loss": 0.38594
+  },
+  "trained": {
+    "correct": 6,
+    "total": 6,
+    "accuracy": 1.0,
+    "loss": 0.05711
+  },
+  "cached_vs_reload": 6,
+  "seconds": 0.7,
+  "training_data_sha256": "d936ad9e71fc25db5186189dda77db9a35bec84e4a85e462850964df30619133",
+  "weights_sha256": "2ae291d59955b13462daf36c430722d7ab4d5da83c96946afb36bc1357beece0"
+}

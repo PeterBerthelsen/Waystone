@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Prism — Select a gem then clear its entire colour.",
+  "second": "Crosswind — Select a gem then sweep its row and column."
+ },
+ "rows": [
+  {
+   "text": "prism",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want prism.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to prism",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my match3 game use prism.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is prism",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need prism please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for prism.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "select a gem then clear its entire colour.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want select a gem then clear its entire colour..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to select a gem then clear its entire colour.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my match3 game use select a gem then clear its entire colour..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is select a gem then clear its entire colour.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need select a gem then clear its entire colour. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for select a gem then clear its entire colour..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "clear one color",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want clear one color.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to clear one color",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my match3 game use clear one color.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is clear one color",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need clear one color please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for clear one color.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "matching colour",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want matching colour.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to matching colour",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my match3 game use matching colour.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is matching colour",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need matching colour please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for matching colour.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "all red gems",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want all red gems.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to all red gems",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my match3 game use all red gems.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is all red gems",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need all red gems please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for all red gems.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "one hue",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Get rid of every blue tile.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Clear gems of the same shade.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Remove a color across the board.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "crosswind",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want crosswind.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to crosswind",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my match3 game use crosswind.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is crosswind",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need crosswind please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for crosswind.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "select a gem then sweep its row and column.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want select a gem then sweep its row and column..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to select a gem then sweep its row and column.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my match3 game use select a gem then sweep its row and column..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is select a gem then sweep its row and column.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need select a gem then sweep its row and column. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for select a gem then sweep its row and column..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "cross shape",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want cross shape.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to cross shape",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my match3 game use cross shape.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is cross shape",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need cross shape please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for cross shape.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "row and column",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want row and column.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to row and column",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my match3 game use row and column.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is row and column",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need row and column please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for row and column.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "sweep lines",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want sweep lines.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to sweep lines",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my match3 game use sweep lines.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is sweep lines",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need sweep lines please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for sweep lines.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "clear a row",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Wipe the vertical and horizontal lines.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Make a plus shaped blast.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Clear two intersecting lines.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

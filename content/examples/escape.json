@@ -1,0 +1,37 @@
+{
+  "format": 2,
+  "pack": "escape@1",
+  "title": "Observatory",
+  "seed": 42,
+  "view": "2d",
+  "theme": "alpine",
+  "profile": "solo",
+  "players": 1,
+  "settings": {},
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Star chart",
+      "tier": 0,
+      "talent": "first",
+      "seed": 42,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "The eclipse",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7961,
+      "settings": {}
+    },
+    {
+      "id": "level-3",
+      "name": "Hidden meridian",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15880,
+      "settings": {}
+    }
+  ]
+}

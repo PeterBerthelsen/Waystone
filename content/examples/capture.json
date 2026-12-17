@@ -1,0 +1,37 @@
+{
+  "format": 2,
+  "pack": "capture@1",
+  "title": "Prism Relay",
+  "seed": 42,
+  "view": "2d",
+  "theme": "lagoon",
+  "profile": "solo",
+  "players": 1,
+  "settings": {},
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Lowland relay",
+      "tier": 0,
+      "talent": "first",
+      "seed": 42,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "The ridge",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7961,
+      "settings": {}
+    },
+    {
+      "id": "level-3",
+      "name": "Signal peak",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15880,
+      "settings": {}
+    }
+  ]
+}

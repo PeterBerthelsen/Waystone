@@ -1,0 +1,242 @@
+[
+  {
+    "text": "Implement this brief for the next scene, north columns, south columns, brick.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"northColumns\": [\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \"",
+    "tuned": "{\"north\":[10,18,26,13,21,29],\"south\":[34,42,50,37,45,53],\"tile\":1}"
+  },
+  {
+    "text": "Implement this brief for the next scene, north columns, south staircase, stone.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"north\": [\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \",",
+    "tuned": "{\"north\":[10,18,26,13,21,29],\"south\":[34,42,50,37,45,53],\"tile\":4}"
+  },
+  {
+    "text": "Implement this brief for the next scene, north columns, south pillars, pine.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"north\": [\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n   ",
+    "tuned": "{\"north\":[10,18,26,13,21,29],\"south\":[34,42,50,37,45,53],\"tile\":2}"
+  },
+  {
+    "text": "Implement this brief for the next scene, north staircase, south staircase, brick.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"north_staircase\": [\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \"",
+    "tuned": "{\"north\":[9,10,19,20,29,30],\"south\":[34,42,50,37,45,53],\"tile\":1}"
+  },
+  {
+    "text": "Implement this brief for the next scene, north staircase, south bar, stone.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"north\": [\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \",",
+    "tuned": "{\"north\":[9,10,19,20,29,30],\"south\":[34,42,50,37,45,53],\"tile\":4}"
+  },
+  {
+    "text": "Implement this brief for the next scene, north bar, south columns, ruin.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"north\": [\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \",",
+    "tuned": "{\"north\":[17,18,19,20,21,22],\"south\":[34,42,50,37,45,53],\"tile\":3}"
+  },
+  {
+    "text": "Implement this brief for the next scene, north bar, south bar, brick.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"north\": [\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \",",
+    "tuned": "{\"north\":[17,18,19,20,21,22],\"south\":[34,42,50,37,45,53],\"tile\":1}"
+  },
+  {
+    "text": "Implement this brief for the next scene, north bar, south pillars, stone.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"north\": [\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \", \" \", \" \", \" \"],\n    [\" \", \" \", \" \", \" \",",
+    "tuned": "{\"north\":[17,18,19,20,21,22],\"south\":[34,42,50,37,45,53],\"tile\":4}"
+  },
+  {
+    "text": "Implement this brief for the next scene, north pillars, south staircase, ruin.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"north_pillars\": [\n    [\"pillar1\", \"pillar2\", \"pillar3\"],\n    [\"pillar4\", \"pillar5\", \"pillar6\"],\n    [\"pillar7\", \"pillar8\", \"pillar9\"]\n  ],\n  \"south_staircase\": [\n    [\"staircase1\", \"staircase2\", \"staircase3\"],\n    [\"",
+    "tuned": "{\"north\":[9,13,26,30],\"south\":[34,42,50,37,45,53],\"tile\":3}"
+  },
+  {
+    "text": "Implement this brief for the next scene, north pillars, south pillars, brick.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"north_pillars\": [\n    [\"pillar1\", \"pillar2\", \"pillar3\"],\n    [\"pillar4\", \"pillar5\", \"pillar6\"],\n    [\"pillar7\", \"pillar8\", \"pillar9\"]\n  ],\n  \"south_pillars\": [\n    [\"pillar1\", \"pillar2\", \"pillar3\"],\n    [\"pillar4\", \"pillar5",
+    "tuned": "{\"north\":[9,13,26,30],\"south\":[34,42,50,37,45,53],\"tile\":1}"
+  }
+]

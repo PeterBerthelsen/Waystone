@@ -1,0 +1,309 @@
+[
+  {
+    "action": "Idle",
+    "style": "neutral",
+    "text": "For the next scene, the Idle animation should feel neutral.",
+    "split": "test",
+    "target": {
+      "seconds": 2.4,
+      "energy": 0.6,
+      "weight": 0.45,
+      "follow": 0.65,
+      "accents": []
+    },
+    "baseline": "```json\n{\n  \"seconds\": 10,\n  \"energy\": 0,\n  \"weight\": 0,\n  \"follow\": \"neutral\",\n  \"height\": \"medium\"\n}\n```",
+    "trained": "{\"seconds\":2.76,\"energy\":0.6,\"weight\":0.45,\"follow\":0.65,\"accents\":[]}"
+  },
+  {
+    "action": "Idle",
+    "style": "nervous",
+    "text": "For the next scene, the Idle animation should feel nervous.",
+    "split": "test",
+    "target": {
+      "seconds": 2.04,
+      "energy": 0.75,
+      "weight": 0.4,
+      "follow": 0.8,
+      "accents": [
+        [
+          0.3,
+          -22,
+          5,
+          6
+        ],
+        [
+          0.6,
+          20,
+          3,
+          8
+        ]
+      ]
+    },
+    "baseline": "```json\n{\n  \"seconds\": 10,\n  \"energy\": 50,\n  \"weight\": 75,\n  \"follow\": \"Idle\",\n  \"height\": \"Medium\"\n}\n```",
+    "trained": "{\"seconds\":0.88,\"energy\":0.75,\"weight\":0.4,\"follow\":0.8,\"accents\":[[0.3,-22,5,6],[0.6,20,3,8]]}"
+  },
+  {
+    "action": "Walk",
+    "style": "joyful",
+    "text": "For the next scene, the Walk animation should feel joyful.",
+    "split": "test",
+    "target": {
+      "seconds": 0.94,
+      "energy": 0.95,
+      "weight": 0.25,
+      "follow": 0.92,
+      "accents": [
+        [
+          0.4,
+          8,
+          -9,
+          18
+        ]
+      ]
+    },
+    "baseline": "```json\n{\n  \"seconds\": 10,\n  \"energy\": 80,\n  \"weight\": 60,\n  \"follow\": \"Jump\",\n  \"height\": \"Medium\"\n}\n```",
+    "trained": "{\"seconds\":0.9,\"energy\":0.95,\"weight\":0.25,\"follow\":0.92,\"accents\":[[0.4,8,-9,18]]}"
+  },
+  {
+    "action": "Walk",
+    "style": "gentle",
+    "text": "For the next scene, the Walk animation should feel gentle.",
+    "split": "test",
+    "target": {
+      "seconds": 1.25,
+      "energy": 0.4,
+      "weight": 0.3,
+      "follow": 0.55,
+      "accents": [
+        [
+          0.6,
+          7,
+          6,
+          2
+        ]
+      ]
+    },
+    "baseline": "```json\n{\n  \"seconds\": 10,\n  \"energy\": 5,\n  \"weight\": 3,\n  \"follow\": \"left\",\n  \"height\": \"medium\"\n}\n```",
+    "trained": "{\"seconds\":1.2,\"energy\":0.4,\"weight\":0.3,\"follow\":0.55,\"accents\":[[0.6,7,6,2]]}"
+  },
+  {
+    "action": "Run",
+    "style": "tired",
+    "text": "For the next scene, the Run animation should feel tired.",
+    "split": "test",
+    "target": {
+      "seconds": 0.83,
+      "energy": 0.32,
+      "weight": 0.85,
+      "follow": 0.38,
+      "accents": [
+        [
+          0.5,
+          0,
+          15,
+          0
+        ]
+      ]
+    },
+    "baseline": "```json\n{\n  \"seconds\": 10,\n  \"energy\": 50,\n  \"weight\": 75,\n  \"follow\": \"Jump\",\n  \"height\": \"medium\"\n}\n```",
+    "trained": "{\"seconds\":0.94,\"energy\":0.32,\"weight\":0.85,\"follow\":0.38,\"accents\":[[0.5,0,15,0]]}"
+  },
+  {
+    "action": "Run",
+    "style": "majestic",
+    "text": "For the next scene, the Run animation should feel majestic.",
+    "split": "test",
+    "target": {
+      "seconds": 0.74,
+      "energy": 0.68,
+      "weight": 0.7,
+      "follow": 0.52,
+      "accents": [
+        [
+          0.5,
+          0,
+          -12,
+          12
+        ]
+      ]
+    },
+    "baseline": "```json\n{\n  \"seconds\": 10,\n  \"energy\": 80,\n  \"weight\": 100,\n  \"follow\": \"Jump\",\n  \"height\": \"medium\"\n}\n```",
+    "trained": "{\"seconds\":0.88,\"energy\":0.68,\"weight\":0.7,\"follow\":0.52,\"accents\":[[0.5,0,-12,12]]}"
+  },
+  {
+    "action": "Jump",
+    "style": "neutral",
+    "text": "For the next scene, the Jump animation should feel neutral.",
+    "split": "test",
+    "target": {
+      "seconds": 1.0,
+      "energy": 0.6,
+      "weight": 0.45,
+      "follow": 0.65,
+      "height": 0.45,
+      "accents": []
+    },
+    "baseline": "```json\n{\n  \"seconds\": 10,\n  \"energy\": 5,\n  \"weight\": 3,\n  \"follow\": \"neutral\",\n  \"height\": \"medium\"\n}\n```",
+    "trained": "{\"seconds\":1.04,\"energy\":0.6,\"weight\":0.45,\"follow\":0.65,\"height\":0.34,\"accents\":[[0.6,7,6,2]]}"
+  },
+  {
+    "action": "Jump",
+    "style": "nervous",
+    "text": "For the next scene, the Jump animation should feel nervous.",
+    "split": "test",
+    "target": {
+      "seconds": 0.85,
+      "energy": 0.75,
+      "weight": 0.4,
+      "follow": 0.8,
+      "height": 0.38,
+      "accents": [
+        [
+          0.3,
+          -22,
+          5,
+          6
+        ],
+        [
+          0.6,
+          20,
+          3,
+          8
+        ]
+      ]
+    },
+    "baseline": "```json\n{\n  \"seconds\": 10,\n  \"energy\": 0.5,\n  \"weight\": 0.75,\n  \"follow\": \"Jump\",\n  \"height\": \"medium\"\n}\n```",
+    "trained": "{\"seconds\":0.88,\"energy\":0.75,\"weight\":0.4,\"follow\":0.8,\"accents\":[[0.3,-22,5,6],[0.6,20,3,8]]}"
+  },
+  {
+    "action": "React",
+    "style": "joyful",
+    "text": "For the next scene, the React animation should feel joyful.",
+    "split": "test",
+    "target": {
+      "seconds": 0.65,
+      "energy": 0.95,
+      "weight": 0.25,
+      "follow": 0.92,
+      "accents": [
+        [
+          0.4,
+          8,
+          -9,
+          18
+        ]
+      ]
+    },
+    "baseline": "```json\n{\n  \"seconds\": 10,\n  \"energy\": 0.8,\n  \"weight\": 0.7,\n  \"follow\": \"jump\",\n  \"height\": \"medium\"\n}\n```",
+    "trained": "{\"seconds\":0.98,\"energy\":0.95,\"weight\":0.25,\"follow\":0.92,\"accents\":[[0.4,8,-9,18]]}"
+  },
+  {
+    "action": "React",
+    "style": "gentle",
+    "text": "For the next scene, the React animation should feel gentle.",
+    "split": "test",
+    "target": {
+      "seconds": 0.86,
+      "energy": 0.4,
+      "weight": 0.3,
+      "follow": 0.55,
+      "accents": [
+        [
+          0.6,
+          7,
+          6,
+          2
+        ]
+      ]
+    },
+    "baseline": "```json\n{\n  \"seconds\": 10,\n  \"energy\": 0.5,\n  \"weight\": 0.2,\n  \"follow\": \"jump\",\n  \"height\": \"medium\"\n}\n```",
+    "trained": "{\"seconds\":0.72,\"energy\":0.4,\"weight\":0.3,\"follow\":0.55,\"accents\":[[0.6,7,6,2]]}"
+  },
+  {
+    "action": "Wave",
+    "style": "tired",
+    "text": "For the next scene, the Wave animation should feel tired.",
+    "split": "test",
+    "target": {
+      "seconds": 2.08,
+      "energy": 0.32,
+      "weight": 0.85,
+      "follow": 0.38,
+      "accents": [
+        [
+          0.5,
+          0,
+          15,
+          0
+        ]
+      ]
+    },
+    "baseline": "```json\n{\n  \"seconds\": 10,\n  \"energy\": 50,\n  \"weight\": 10,\n  \"follow\": \"Wave\",\n  \"height\": \"medium\"\n}\n```",
+    "trained": "{\"seconds\":1.35,\"energy\":0.32,\"weight\":0.85,\"follow\":0.38,\"accents\":[[0.5,0,15,0]]}"
+  },
+  {
+    "action": "Wave",
+    "style": "majestic",
+    "text": "For the next scene, the Wave animation should feel majestic.",
+    "split": "test",
+    "target": {
+      "seconds": 1.84,
+      "energy": 0.68,
+      "weight": 0.7,
+      "follow": 0.52,
+      "accents": [
+        [
+          0.5,
+          0,
+          -12,
+          12
+        ]
+      ]
+    },
+    "baseline": "```json\n{\n  \"seconds\": 10,\n  \"energy\": 80,\n  \"weight\": 100,\n  \"follow\": \"Wave\",\n  \"height\": \"100\"\n}\n```",
+    "trained": "{\"seconds\":2.76,\"energy\":0.68,\"weight\":0.7,\"follow\":0.52,\"accents\":[[0.5,0,-12,12]]}"
+  },
+  {
+    "action": "Bow",
+    "style": "neutral",
+    "text": "For the next scene, the Bow animation should feel neutral.",
+    "split": "test",
+    "target": {
+      "seconds": 1.8,
+      "energy": 0.6,
+      "weight": 0.45,
+      "follow": 0.65,
+      "accents": []
+    },
+    "baseline": "```json\n{\n  \"seconds\": 10,\n  \"energy\": 5,\n  \"weight\": 3,\n  \"follow\": \"jump\",\n  \"height\": \"medium\"\n}\n```",
+    "trained": "{\"seconds\":2.76,\"energy\":0.6,\"weight\":0.45,\"follow\":0.65,\"accents\":[]}"
+  },
+  {
+    "action": "Bow",
+    "style": "nervous",
+    "text": "For the next scene, the Bow animation should feel nervous.",
+    "split": "test",
+    "target": {
+      "seconds": 1.53,
+      "energy": 0.75,
+      "weight": 0.4,
+      "follow": 0.8,
+      "accents": [
+        [
+          0.3,
+          -22,
+          5,
+          6
+        ],
+        [
+          0.6,
+          20,
+          3,
+          8
+        ]
+      ]
+    },
+    "baseline": "```json\n{\n  \"seconds\": 10,\n  \"energy\": 5,\n  \"weight\": 3,\n  \"follow\": \"jump\",\n  \"height\": \"medium\"\n}\n```",
+    "trained": "{\"seconds\":2.16,\"energy\":0.75,\"weight\":0.4,\"follow\":0.8,\"accents\":[[0.3,-22,5,6],[0.6,20,3,8]]}"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "format": 2,
+  "pack": "moba@1",
+  "title": "Three Crossings",
+  "seed": 42,
+  "view": "2d",
+  "theme": "lagoon",
+  "profile": "couch",
+  "players": 2,
+  "settings": {
+    "waves": 5
+  }
+}

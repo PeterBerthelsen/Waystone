@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "dungeon@1",
+  "title": "Depths of the Drowned Sanctum",
+  "seed": 7318,
+  "view": "3d",
+  "theme": "lagoon",
+  "profile": "solo",
+  "players": 1,
+  "settings": {},
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "The Threshold Below",
+      "tier": 0,
+      "talent": "first",
+      "seed": 7318,
+      "settings": {},
+      "brief": "Bioluminescent algae clings to cracked pillars as your footsteps stir silt from a forgotten antechamber.",
+      "theme": "lagoon"
+    },
+    {
+      "id": "level-2",
+      "name": "The Flooded Lock",
+      "tier": 1,
+      "talent": "second",
+      "seed": 15237,
+      "settings": {},
+      "brief": "Water presses cold against moss-eaten sluice gates where ghostly wisps drift through drowned corridors.",
+      "theme": "lagoon"
+    },
+    {
+      "id": "level-3",
+      "name": "Sunken Gateway",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 23156,
+      "settings": {},
+      "brief": "A colossal archway splits the dark sea floor, its carved seals waiting for light to wake the ancient stone.",
+      "theme": "lagoon"
+    }
+  ]
+}

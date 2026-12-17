@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Treaty — Trade four coins for a turn without rival expansion.",
+  "second": "Guild — Collect two coins per technology."
+ },
+ "rows": [
+  {
+   "text": "treaty",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want treaty.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to treaty",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my empire game use treaty.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is treaty",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need treaty please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for treaty.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "trade four coins for a turn without rival expansion.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want trade four coins for a turn without rival expansion..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to trade four coins for a turn without rival expansion.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my empire game use trade four coins for a turn without rival expansion..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is trade four coins for a turn without rival expansion.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need trade four coins for a turn without rival expansion. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for trade four coins for a turn without rival expansion..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "stop expansion",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want stop expansion.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to stop expansion",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my empire game use stop expansion.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is stop expansion",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need stop expansion please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for stop expansion.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "peace",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want peace.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to peace",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my empire game use peace.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is peace",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need peace please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for peace.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "prevent growth",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want prevent growth.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to prevent growth",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my empire game use prevent growth.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is prevent growth",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need prevent growth please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for prevent growth.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "pause rivals",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Keep my neighbour from taking land.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Pay to halt their advance.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Stop rival borders growing.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "guild",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want guild.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to guild",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my empire game use guild.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is guild",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need guild please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for guild.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "collect two coins per technology.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want collect two coins per technology..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to collect two coins per technology.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my empire game use collect two coins per technology..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is collect two coins per technology.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need collect two coins per technology. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for collect two coins per technology..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "earn coins",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want earn coins.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to earn coins",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my empire game use earn coins.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is earn coins",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need earn coins please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for earn coins.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "research bonus",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want research bonus.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to research bonus",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my empire game use research bonus.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is research bonus",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need research bonus please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for research bonus.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "technology income",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want technology income.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to technology income",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my empire game use technology income.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is technology income",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need technology income please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for technology income.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "funds from tech",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Reward inventions with cash.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Give me gold for discoveries.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Make research pay.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

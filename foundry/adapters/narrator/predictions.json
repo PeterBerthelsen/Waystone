@@ -1,0 +1,92 @@
+[
+  {
+    "text": "A captain looking for land.",
+    "target": "tide",
+    "baseline": "time",
+    "trained": "tide"
+  },
+  {
+    "text": "Wind fills the sails.",
+    "target": "tide",
+    "baseline": "time",
+    "trained": "tide"
+  },
+  {
+    "text": "Find the way home across the waves.",
+    "target": "tide",
+    "baseline": "time",
+    "trained": "tide"
+  },
+  {
+    "text": "Stuck repeating yesterday.",
+    "target": "time",
+    "baseline": "post",
+    "trained": "time"
+  },
+  {
+    "text": "Everything freezes at midnight.",
+    "target": "time",
+    "baseline": "time",
+    "trained": "time"
+  },
+  {
+    "text": "Fix the past before the next tick.",
+    "target": "time",
+    "baseline": "post",
+    "trained": "time"
+  },
+  {
+    "text": "A battle for the throne.",
+    "target": "court",
+    "baseline": "time",
+    "trained": "tide"
+  },
+  {
+    "text": "The missing princess.",
+    "target": "court",
+    "baseline": "time",
+    "trained": "court"
+  },
+  {
+    "text": "Find the heir to a kingdom.",
+    "target": "court",
+    "baseline": "time",
+    "trained": "post"
+  },
+  {
+    "text": "Find a forgotten tune.",
+    "target": "music",
+    "baseline": "post",
+    "trained": "music"
+  },
+  {
+    "text": "The silent violin.",
+    "target": "music",
+    "baseline": "time",
+    "trained": "music"
+  },
+  {
+    "text": "A bard on tour.",
+    "target": "music",
+    "baseline": "time",
+    "trained": "tide"
+  },
+  {
+    "text": "A message without an address.",
+    "target": "post",
+    "baseline": "tide",
+    "trained": "time"
+  },
+  {
+    "text": "The courier lost a package.",
+    "target": "post",
+    "baseline": "time",
+    "trained": "post"
+  },
+  {
+    "text": "Mystery of the missing stamp.",
+    "target": "post",
+    "baseline": "time",
+    "trained": "post"
+  }
+]

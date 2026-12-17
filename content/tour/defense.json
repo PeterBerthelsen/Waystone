@@ -1,0 +1,49 @@
+{
+  "format": 2,
+  "pack": "defense@1",
+  "title": "Vesper Bell Ridge",
+  "seed": 7318,
+  "view": "2d",
+  "theme": "ember",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "waves": 4
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Bridge Watch",
+      "tier": 0,
+      "talent": "first",
+      "seed": 7318,
+      "settings": {},
+      "brief": "The old stone bridge creaks under fading light while the bell tower hums a warning across the lagoon below.",
+      "theme": "lagoon"
+    },
+    {
+      "id": "level-2",
+      "name": "Two Bends",
+      "tier": 1,
+      "talent": "second",
+      "seed": 15237,
+      "settings": {
+        "waves": 5
+      },
+      "brief": "Orchard branches brush the winding path as dusk deepens and the second toll echoes through the valley.",
+      "theme": "orchard"
+    },
+    {
+      "id": "level-3",
+      "name": "Final Convoy",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 23156,
+      "settings": {
+        "waves": 6
+      },
+      "brief": "Ember light crowns the ridge as the last convoy approaches and the bell tower stands silent, waiting.",
+      "theme": "ember"
+    }
+  ]
+}

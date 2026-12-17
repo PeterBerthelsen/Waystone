@@ -1,0 +1,610 @@
+{
+ "instruction": "Select the scope of a solo game.",
+ "options": {
+  "short": "single round",
+  "medium": "three stages",
+  "long": "six stages"
+ },
+ "rows": [
+  {
+   "text": "single level",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with single level.",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "I want single level please.",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, single level.",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use single level",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "one stage",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with one stage.",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "I want one stage please.",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, one stage.",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use one stage",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "quick round",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with quick round.",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "I want quick round please.",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, quick round.",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use quick round",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "short",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with short.",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "I want short please.",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, short.",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use short",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "one off",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with one off.",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "I want one off please.",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, one off.",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use one off",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "fast session",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with fast session.",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "I want fast session please.",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, fast session.",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use fast session",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "tiny",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with tiny.",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "I want tiny please.",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, tiny.",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use tiny",
+   "label": "short",
+   "split": "train"
+  },
+  {
+   "text": "snack sized",
+   "label": "short",
+   "split": "val"
+  },
+  {
+   "text": "single challenge",
+   "label": "short",
+   "split": "val"
+  },
+  {
+   "text": "A minute on my break.",
+   "label": "short",
+   "split": "test"
+  },
+  {
+   "text": "I only have time for one round.",
+   "label": "short",
+   "split": "test"
+  },
+  {
+   "text": "One little scene please.",
+   "label": "short",
+   "split": "test"
+  },
+  {
+   "text": "three stages",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with three stages.",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "I want three stages please.",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, three stages.",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use three stages",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "3 levels",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with 3 levels.",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "I want 3 levels please.",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, 3 levels.",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use 3 levels",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "trilogy",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with trilogy.",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "I want trilogy please.",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, trilogy.",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use trilogy",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "medium length",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with medium length.",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "I want medium length please.",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, medium length.",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use medium length",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "small campaign",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with small campaign.",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "I want small campaign please.",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, small campaign.",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use small campaign",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "three chapters",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with three chapters.",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "I want three chapters please.",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, three chapters.",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use three chapters",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "standard campaign",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with standard campaign.",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "I want standard campaign please.",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, standard campaign.",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use standard campaign",
+   "label": "medium",
+   "split": "train"
+  },
+  {
+   "text": "three acts",
+   "label": "medium",
+   "split": "val"
+  },
+  {
+   "text": "mini campaign",
+   "label": "medium",
+   "split": "val"
+  },
+  {
+   "text": "Beginning middle and end.",
+   "label": "medium",
+   "split": "test"
+  },
+  {
+   "text": "A trio of challenges.",
+   "label": "medium",
+   "split": "test"
+  },
+  {
+   "text": "Give me a few levels.",
+   "label": "medium",
+   "split": "test"
+  },
+  {
+   "text": "six stages",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with six stages.",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "I want six stages please.",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, six stages.",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use six stages",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "6 levels",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with 6 levels.",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "I want 6 levels please.",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, 6 levels.",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use 6 levels",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "long campaign",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with long campaign.",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "I want long campaign please.",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, long campaign.",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use long campaign",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "epic",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with epic.",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "I want epic please.",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, epic.",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use epic",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "many chapters",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with many chapters.",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "I want many chapters please.",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, many chapters.",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use many chapters",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "marathon",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with marathon.",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "I want marathon please.",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, marathon.",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use marathon",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "lengthy",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with lengthy.",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "I want lengthy please.",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, lengthy.",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use lengthy",
+   "label": "long",
+   "split": "train"
+  },
+  {
+   "text": "big saga",
+   "label": "long",
+   "split": "val"
+  },
+  {
+   "text": "extended play",
+   "label": "long",
+   "split": "val"
+  },
+  {
+   "text": "Enough for a whole evening.",
+   "label": "long",
+   "split": "test"
+  },
+  {
+   "text": "A half dozen challenges.",
+   "label": "long",
+   "split": "test"
+  },
+  {
+   "text": "Plenty of stages to master.",
+   "label": "long",
+   "split": "test"
+  }
+ ]
+}

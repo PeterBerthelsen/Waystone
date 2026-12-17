@@ -1,0 +1,49 @@
+{
+  "format": 2,
+  "pack": "tactics@1",
+  "title": "The Last Light",
+  "seed": 17,
+  "view": "2d",
+  "theme": "lagoon",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "hold": 3
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "First Watch",
+      "tier": 0,
+      "talent": "first",
+      "seed": 17,
+      "settings": {},
+      "brief": "Salt wind peels the paint from the tower as fog swallows the shore path and a rival squad emerges from the mist.",
+      "theme": "lagoon"
+    },
+    {
+      "id": "level-2",
+      "name": "Hold the Ford",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7936,
+      "settings": {
+        "hold": 4
+      },
+      "brief": "Rain turns the crossing to mud; lantern light fractures on black water where the enemy column approaches from the orchard hills.",
+      "theme": "orchard"
+    },
+    {
+      "id": "level-3",
+      "name": "High Citadel",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15855,
+      "settings": {
+        "hold": 5
+      },
+      "brief": "The beacon room smells of oil and iron; through cracked glass you see torches climbing the alpine stair to claim the last light.",
+      "theme": "alpine"
+    }
+  ]
+}

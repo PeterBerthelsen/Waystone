@@ -1,0 +1,1245 @@
+{
+  "id": "runner",
+  "prompt": "Build me a 3D endless runner about a raccoon crossing snowy peaks with three stages and 65 metres.",
+  "model": "Qwen4-35B-A3B-oQ3e-mtp",
+  "notes": "The direct game treats the three stages as zones along a single 65 m course. Waystone makes each stage a separate 65 m run.",
+  "sha256": {
+    "direct": "e65a12ffc27652e73bddf64856b08fab7ab9954c7e4a85c8f27f66cf8f439e44",
+    "waystone": "3df20f184e7862bce1387df1bc5ef56e6764591dcd94430c0d2594a553a51e1c"
+  },
+  "direct": {
+    "config": {
+      "model": "Qwen4-35B-A3B-oQ3e-mtp",
+      "temperature": 0,
+      "max_tokens": 6144,
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are an expert web game developer. Build the complete playable game requested by the user as one self-contained offline HTML file. Use inline HTML, CSS and JavaScript, no remote files, dependencies or APIs. Use browser-native rendering of your choice. Make it attractive and fun with polished art, clear controls, a restart option, keyboard or mouse and touch support. Fit the viewport, including phone screens. Return the complete HTML document only. Keep it compact enough to finish in 6000 tokens."
+        },
+        {
+          "role": "user",
+          "content": "Build me a 3D endless runner about a raccoon crossing snowy peaks with three stages and 65 metres."
+        }
+      ]
+    },
+    "finish_reason": "length",
+    "usage": {
+      "prompt_tokens": 153,
+      "completion_tokens": 6144,
+      "total_tokens": 6297,
+      "input_tokens": 153,
+      "output_tokens": 6144,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "model_load_duration": 9.46,
+      "time_to_first_token": 0.41,
+      "total_time": 76.68,
+      "prompt_eval_duration": 0.41,
+      "generation_duration": 76.27,
+      "prompt_tokens_per_second": 372.87,
+      "generation_tokens_per_second": 80.56
+    },
+    "continuation": {
+      "prompt": "Your response was truncated mid-file. Continue from exactly the final character through </html>. Return ONLY the missing text that should be appended to complete the playable game. No markdown fences or explanations, no repeated code.",
+      "limit": 8192,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 6348,
+        "completion_tokens": 1748,
+        "total_tokens": 8096,
+        "input_tokens": 6348,
+        "output_tokens": 1748,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "time_to_first_token": 7.97,
+        "total_time": 44.8,
+        "prompt_eval_duration": 7.97,
+        "generation_duration": 36.83,
+        "prompt_tokens_per_second": 796.11,
+        "generation_tokens_per_second": 47.47
+      },
+      "offset": 15162
+    }
+  },
+  "waystone": {
+    "design": {
+      "format": 2,
+      "pack": "runner@1",
+      "title": "Raccoon Summit",
+      "seed": 89899,
+      "view": "3d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "distance": 65
+      },
+      "avatar": "raccoon",
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Spruce Pass",
+          "tier": 0,
+          "talent": "second",
+          "seed": 89899,
+          "settings": {},
+          "brief": "Press Space or tap to jump before each crate. Milestones record your splits. Race the translucent ghost of your best clear."
+        },
+        {
+          "id": "level-2",
+          "name": "Cloud Bridge",
+          "tier": 1,
+          "talent": "draft",
+          "seed": 97818,
+          "settings": {},
+          "brief": "Press Space or tap to jump before each crate. Milestones record your splits. Race the translucent ghost of your best clear."
+        },
+        {
+          "id": "level-3",
+          "name": "Summit Run",
+          "tier": 2,
+          "talent": "first",
+          "seed": 5737,
+          "settings": {},
+          "brief": "Press Space or tap to jump before each crate. Milestones record your splits. Race the translucent ghost of your best clear."
+        }
+      ]
+    },
+    "direction": {
+      "via": "Qwen4-35B-A3B-oQ3e-mtp",
+      "fields": {
+        "title": "Raccoon Summit"
+      },
+      "attempts": 2,
+      "warnings": [
+        "Expected ',' or ']' after array element in JSON at position 364 (line 1 column 365)"
+      ]
+    },
+    "checks": {
+      "genre": true,
+      "view": true,
+      "stages": true,
+      "solo": true,
+      "theme": true,
+      "avatar": true,
+      "distance": true
+    },
+    "stages": [
+      {
+        "level": 1,
+        "original": 89899,
+        "seed": 89899,
+        "attempts": 1,
+        "won": true,
+        "actions": 20,
+        "ticks": 1049,
+        "checksum": "5fb3382d",
+        "content": "f2d3acb0",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 97818,
+        "seed": 97818,
+        "attempts": 1,
+        "won": true,
+        "actions": 34,
+        "ticks": 1184,
+        "checksum": "0152459c",
+        "content": "6cce22be",
+        "stars": 2
+      },
+      {
+        "level": 3,
+        "original": 5737,
+        "seed": 5737,
+        "attempts": 1,
+        "won": true,
+        "actions": 28,
+        "ticks": 1117,
+        "checksum": "0d82c9c1",
+        "content": "d63d6cfd",
+        "stars": 2
+      }
+    ],
+    "replays": [
+      {
+        "v": 1,
+        "game": {
+          "format": 2,
+          "pack": "runner@1",
+          "title": "Raccoon Summit",
+          "seed": 89899,
+          "view": "3d",
+          "theme": "alpine",
+          "profile": "solo",
+          "players": 1,
+          "settings": {
+            "distance": 65
+          },
+          "avatar": "raccoon",
+          "tier": 0,
+          "talent": "second"
+        },
+        "tick": 1049,
+        "log": [
+          [
+            64,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            67,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            161,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            164,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            258,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            261,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            355,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            358,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            451,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            455,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            548,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            551,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            645,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            648,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            742,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            745,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            838,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            842,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            935,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            938,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ]
+        ],
+        "checksum": "5fb3382d"
+      },
+      {
+        "v": 1,
+        "game": {
+          "format": 2,
+          "pack": "runner@1",
+          "title": "Raccoon Summit",
+          "seed": 97818,
+          "view": "3d",
+          "theme": "alpine",
+          "profile": "solo",
+          "players": 1,
+          "settings": {
+            "distance": 65
+          },
+          "avatar": "raccoon",
+          "tier": 1,
+          "talent": "draft"
+        },
+        "tick": 1184,
+        "log": [
+          [
+            64,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            67,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            87,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            90,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            190,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            193,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            285,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            288,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            366,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            369,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            477,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            480,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            500,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            503,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            575,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            579,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            598,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            601,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            700,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            703,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            723,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            726,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            829,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            832,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            901,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            905,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            980,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            984,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            1003,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            1006,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            1108,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            1111,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            1131,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            1134,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ]
+        ],
+        "checksum": "0152459c"
+      },
+      {
+        "v": 1,
+        "game": {
+          "format": 2,
+          "pack": "runner@1",
+          "title": "Raccoon Summit",
+          "seed": 5737,
+          "view": "3d",
+          "theme": "alpine",
+          "profile": "solo",
+          "players": 1,
+          "settings": {
+            "distance": 65
+          },
+          "avatar": "raccoon",
+          "tier": 2,
+          "talent": "first"
+        },
+        "tick": 1117,
+        "log": [
+          [
+            64,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            67,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            164,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            167,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            237,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            240,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            319,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            322,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            342,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            345,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            440,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            443,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            463,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            466,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            542,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            545,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            635,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            638,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            727,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            730,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            821,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            824,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            914,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            917,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            990,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            993,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ],
+          [
+            1013,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": true,
+                "b": false
+              }
+            }
+          ],
+          [
+            1016,
+            0,
+            {
+              "axis": {
+                "x": 0,
+                "y": 0,
+                "a": false,
+                "b": false
+              }
+            }
+          ]
+        ],
+        "checksum": "0d82c9c1"
+      }
+    ],
+    "instructionsFromBuilder": [
+      {
+        "system": "Return one JSON object only. You are naming a runner game. Invent a short original title and choose a palette and a power slot. Example {\"title\":\"Night Orchard\",\"theme\":\"orchard\",\"talent\":\"second\"}. Valid theme values are orchard, alpine, lagoon, ember. Talent values are first, second, draft. Powers [[\"Phase\",\"Pass through crates for five seconds.\"],[\"Stride\",\"Leap forward six metres.\"]]",
+        "max_tokens": 100,
+        "temperature": 0
+      },
+      {
+        "system": "Give a two-word game title as plain text only.",
+        "max_tokens": 36,
+        "temperature": 0
+      }
+    ]
+  }
+}

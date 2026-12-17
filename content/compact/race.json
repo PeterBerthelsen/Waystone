@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "race@1",
+  "title": "Sunset Canyon Grand Prix",
+  "seed": 63948,
+  "view": "2d",
+  "theme": "alpine",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "laps": 2
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Sundown",
+      "tier": 0,
+      "talent": "first",
+      "seed": 63948,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Hairpin loop",
+      "tier": 1,
+      "talent": "second",
+      "seed": 71867,
+      "settings": {
+        "laps": 3
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "Midnight cup",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 79786,
+      "settings": {
+        "laps": 4
+      }
+    }
+  ]
+}

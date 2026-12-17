@@ -1,0 +1,67 @@
+{
+  "model": "Qwen2.5-0.5B-Instruct",
+  "brief": "Make a 3D endless runner about a raccoon crossing snowy peaks. Give me three stages, 65 metres, and first skill.",
+  "steps": [
+    {
+      "task": "Install required dependencies",
+      "choice": "waystone_setup",
+      "used": "waystone_setup",
+      "correct": true,
+      "ms": 697,
+      "ok": true
+    },
+    {
+      "task": "Build and export the requested game",
+      "choice": "waystone_build",
+      "used": "waystone_build",
+      "correct": true,
+      "ms": 1333,
+      "ok": true
+    },
+    {
+      "task": "Verify stage replays",
+      "choice": "waystone_verify",
+      "used": "waystone_verify",
+      "correct": true,
+      "ms": 14,
+      "ok": true
+    },
+    {
+      "task": "Resume saved game",
+      "choice": "waystone_resume",
+      "used": "waystone_resume",
+      "correct": true,
+      "ms": 1,
+      "ok": true
+    }
+  ],
+  "manualInterventions": 0,
+  "build": {
+    "project": "acceptance",
+    "title": "Raccoon Runner: Peak Crossing",
+    "genre": "runner",
+    "model": "Qwen2.5-0.5B-Instruct",
+    "fields": {
+      "title": "Raccoon Runner: Peak Crossing"
+    },
+    "warnings": [
+      "Unexpected end of JSON input"
+    ],
+    "checks": {
+      "genre": true,
+      "view": true,
+      "stages": true,
+      "solo": true,
+      "theme": true,
+      "avatar": true,
+      "talent": true,
+      "distance": true
+    },
+    "stages": 3,
+    "repairs": [],
+    "cached": false,
+    "html": "projects/acceptance/index.html"
+  },
+  "durationMs": 2812,
+  "runnerCorrections": 0
+}

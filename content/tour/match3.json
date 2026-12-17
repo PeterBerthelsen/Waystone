@@ -1,0 +1,53 @@
+{
+  "format": 2,
+  "pack": "match3@1",
+  "title": "Cherry Soda Bottling Contest",
+  "seed": 17,
+  "view": "2d",
+  "theme": "orchard",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "colors": 5,
+    "moves": 24,
+    "target": 900
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "First Harvest",
+      "tier": 0,
+      "talent": "first",
+      "seed": 17,
+      "settings": {},
+      "brief": "Sun-warmed cherry fields drip with ripe fruit as the bottling season opens under a pale summer sky.",
+      "theme": "orchard"
+    },
+    {
+      "id": "level-2",
+      "name": "Glass Orchard",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7936,
+      "settings": {
+        "target": 1050,
+        "moves": 28
+      },
+      "brief": "Rows of hand-blown bottles catch amber light inside a greenhouse workshop still smelling of syrup and wax.",
+      "theme": "alpine"
+    },
+    {
+      "id": "level-3",
+      "name": "Festival Lights",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15855,
+      "settings": {
+        "target": 1200,
+        "moves": 32
+      },
+      "brief": "Lanterns strung above the bottling hall cast ruby and gold reflections on polished glass ready for the contest.",
+      "theme": "ember"
+    }
+  ]
+}

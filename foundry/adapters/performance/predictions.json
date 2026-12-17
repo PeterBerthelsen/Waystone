@@ -1,0 +1,110 @@
+[
+  {
+    "text": "Nothing special for the movement.",
+    "target": "neutral",
+    "baseline": "nervous",
+    "trained": "neutral"
+  },
+  {
+    "text": "Use the stock animation.",
+    "target": "neutral",
+    "baseline": "nervous",
+    "trained": "neutral"
+  },
+  {
+    "text": "A fox crosses the bridge.",
+    "target": "neutral",
+    "baseline": "nervous",
+    "trained": "neutral"
+  },
+  {
+    "text": "The panda can barely stay awake.",
+    "target": "tired",
+    "baseline": "nervous",
+    "trained": "tired"
+  },
+  {
+    "text": "Each step is a struggle.",
+    "target": "tired",
+    "baseline": "nervous",
+    "trained": "neutral"
+  },
+  {
+    "text": "Move as if carrying a huge sack.",
+    "target": "tired",
+    "baseline": "nervous",
+    "trained": "tired"
+  },
+  {
+    "text": "Give her a spring in her step.",
+    "target": "joyful",
+    "baseline": "nervous",
+    "trained": "joyful"
+  },
+  {
+    "text": "He just won the festival prize!",
+    "target": "joyful",
+    "baseline": "nervous",
+    "trained": "joyful"
+  },
+  {
+    "text": "The jubilant bunny skips down the path.",
+    "target": "joyful",
+    "baseline": "nervous",
+    "trained": "majestic"
+  },
+  {
+    "text": "My fox is on edge.",
+    "target": "nervous",
+    "baseline": "nervous",
+    "trained": "nervous"
+  },
+  {
+    "text": "He glances around in panic.",
+    "target": "nervous",
+    "baseline": "nervous",
+    "trained": "tired"
+  },
+  {
+    "text": "A jittery little greeting.",
+    "target": "nervous",
+    "baseline": "nervous",
+    "trained": "nervous"
+  },
+  {
+    "text": "She walks like a queen.",
+    "target": "majestic",
+    "baseline": "nervous",
+    "trained": "gentle"
+  },
+  {
+    "text": "A grand entrance for the king.",
+    "target": "majestic",
+    "baseline": "nervous",
+    "trained": "majestic"
+  },
+  {
+    "text": "Have him hold his head high.",
+    "target": "majestic",
+    "baseline": "nervous",
+    "trained": "neutral"
+  },
+  {
+    "text": "Move with the lightness of a feather.",
+    "target": "gentle",
+    "baseline": "nervous",
+    "trained": "gentle"
+  },
+  {
+    "text": "Let the motion feel tender.",
+    "target": "gentle",
+    "baseline": "nervous",
+    "trained": "gentle"
+  },
+  {
+    "text": "Her steps are quiet and smooth.",
+    "target": "gentle",
+    "baseline": "nervous",
+    "trained": "gentle"
+  }
+]

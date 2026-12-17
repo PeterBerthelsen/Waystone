@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "push@1",
+  "title": "Lantern Freight",
+  "seed": 42,
+  "view": "2d",
+  "theme": "alpine",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "crates": 2
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "At the quay",
+      "tier": 0,
+      "talent": "first",
+      "seed": 42,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Twin cranes",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7961,
+      "settings": {
+        "crates": 3
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "Last shipment",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15880,
+      "settings": {
+        "crates": 3
+      }
+    }
+  ]
+}

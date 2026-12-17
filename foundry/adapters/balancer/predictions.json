@@ -1,0 +1,56 @@
+[
+  {
+    "text": "Let my youngest win.",
+    "target": "easy",
+    "baseline": "hard",
+    "trained": "hard"
+  },
+  {
+    "text": "Keep it accessible to newcomers.",
+    "target": "easy",
+    "baseline": "easy",
+    "trained": "easy"
+  },
+  {
+    "text": "No stress at all please.",
+    "target": "easy",
+    "baseline": "hard",
+    "trained": "standard"
+  },
+  {
+    "text": "Somewhere in the middle.",
+    "target": "standard",
+    "baseline": "easy",
+    "trained": "easy"
+  },
+  {
+    "text": "Use the usual rules.",
+    "target": "standard",
+    "baseline": "hard",
+    "trained": "standard"
+  },
+  {
+    "text": "Let me race a car.",
+    "target": "standard",
+    "baseline": "hard",
+    "trained": "standard"
+  },
+  {
+    "text": "Give experienced players a real test.",
+    "target": "hard",
+    "baseline": "hard",
+    "trained": "hard"
+  },
+  {
+    "text": "I want to struggle to win.",
+    "target": "hard",
+    "baseline": "hard",
+    "trained": "hard"
+  },
+  {
+    "text": "Make it brutal.",
+    "target": "hard",
+    "baseline": "hard",
+    "trained": "hard"
+  }
+]

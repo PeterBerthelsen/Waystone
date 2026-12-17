@@ -1,0 +1,140 @@
+{
+  "prompt": "A 3D endless runner called \"Tangerine Rush\" with a hare, snowy mountain palette, 3 stages, joyful Jump animation, power to run through the wooden boxes.",
+  "applied": {
+    "art": "alpine",
+    "motion": {
+      "action": "Jump",
+      "style": "joyful",
+      "seconds": 1
+    }
+  },
+  "models": {
+    "art": {
+      "input": "snowy mountain palette",
+      "choice": "alpine",
+      "selected": "alpine",
+      "scores": {
+        "alpine": 0.9993,
+        "orchard": 0.0007,
+        "lagoon": 0,
+        "ember": 0
+      }
+    },
+    "renderer": {
+      "input": "A 3D endless runner called \"Tangerine Rush\" with a hare, snowy mountain palette, 3 stages, joyful Jump animation, power to run through the wooden boxes.",
+      "choice": "3d",
+      "selected": "3d",
+      "scores": {
+        "2d": 0.0017,
+        "3d": 0.9983
+      }
+    },
+    "balancer": {
+      "input": "A 3D endless runner called \"Tangerine Rush\" with a hare, snowy mountain palette, 3 stages, joyful Jump animation, power to run through the wooden boxes.",
+      "choice": "hard",
+      "selected": "hard",
+      "scores": {
+        "easy": 0.0013,
+        "standard": 0.1402,
+        "hard": 0.8586
+      }
+    },
+    "pace": {
+      "input": "A 3D endless runner called \"Tangerine Rush\" with a hare, snowy mountain palette, 3 stages, joyful Jump animation, power to run through the wooden boxes.",
+      "choice": "long",
+      "selected": null,
+      "scores": {
+        "short": 0.0958,
+        "medium": 0.2952,
+        "long": 0.609
+      }
+    },
+    "mechanic": {
+      "input": "power to run through the wooden boxes",
+      "choice": "second",
+      "selected": null,
+      "scores": {
+        "first": 0.2168,
+        "second": 0.531,
+        "draft": 0.0973,
+        "rotate": 0.1549
+      }
+    },
+    "sculptor": {
+      "input": "A 3D endless runner called \"Tangerine Rush\" with a hare, snowy mountain palette, 3 stages, joyful Jump animation, power to run through the wooden boxes.",
+      "choice": "hare",
+      "selected": "hare",
+      "scores": {
+        "fox": 0.0378,
+        "hare": 0.8957,
+        "panda": 0.0161,
+        "bramble": 0.0504
+      }
+    },
+    "power_runner": {
+      "input": "run through the wooden boxes",
+      "choice": "first",
+      "selected": null,
+      "scores": {
+        "first": 0.737,
+        "second": 0.263
+      }
+    },
+    "performance": {
+      "input": "joyful Jump animation",
+      "choice": "joyful",
+      "selected": "joyful",
+      "scores": {
+        "neutral": 0.008,
+        "tired": 0.0002,
+        "joyful": 0.8277,
+        "nervous": 0.0045,
+        "majestic": 0.1166,
+        "gentle": 0.043
+      }
+    },
+    "motion": {
+      "input": "Make a joyful Jump.",
+      "raw": "{\"seconds\":0.9,\"energy\":0.95,\"weight\":0.25,\"follow\":0.92,\"height\":0.7,\"accents\":[[0.4,8,-9,18]]}",
+      "style": "joyful"
+    }
+  },
+  "reports": [
+    {
+      "level": 1,
+      "original": 21109,
+      "seed": 21109,
+      "attempts": 1,
+      "won": true,
+      "actions": 20,
+      "ticks": 1049,
+      "checksum": "251eefb1",
+      "content": "6e4fdb30",
+      "stars": 3
+    },
+    {
+      "level": 2,
+      "original": 29028,
+      "seed": 29028,
+      "attempts": 1,
+      "won": true,
+      "actions": 32,
+      "ticks": 1394,
+      "checksum": "fa4c4da6",
+      "content": "40dd8ee7",
+      "stars": 3
+    },
+    {
+      "level": 3,
+      "original": 36947,
+      "seed": 36947,
+      "attempts": 1,
+      "won": true,
+      "actions": 48,
+      "ticks": 1852,
+      "checksum": "5de41e45",
+      "content": "230150a7",
+      "stars": 2
+    }
+  ]
+}

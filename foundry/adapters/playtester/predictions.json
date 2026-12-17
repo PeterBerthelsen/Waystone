@@ -1,0 +1,92 @@
+[
+  {
+    "text": "The level count exceeds the allowed maximum.",
+    "target": "schema",
+    "baseline": "schema",
+    "trained": "schema"
+  },
+  {
+    "text": "Required title is absent.",
+    "target": "schema",
+    "baseline": "schema",
+    "trained": "schema"
+  },
+  {
+    "text": "Avatar is incompatible with view.",
+    "target": "schema",
+    "baseline": "schema",
+    "trained": "render"
+  },
+  {
+    "text": "Cannot reach the last gem before time runs out.",
+    "target": "solver",
+    "baseline": "solver",
+    "trained": "solver"
+  },
+  {
+    "text": "The door sits behind a wall.",
+    "target": "solver",
+    "baseline": "schema",
+    "trained": "render"
+  },
+  {
+    "text": "Nobody has been able to finish stage five.",
+    "target": "solver",
+    "baseline": "schema",
+    "trained": "schema"
+  },
+  {
+    "text": "Playback picked another winner.",
+    "target": "replay",
+    "baseline": "schema",
+    "trained": "input"
+  },
+  {
+    "text": "Running identical commands twice gives different scores.",
+    "target": "replay",
+    "baseline": "schema",
+    "trained": "replay"
+  },
+  {
+    "text": "Restored simulation disagrees with the recording.",
+    "target": "replay",
+    "baseline": "schema",
+    "trained": "replay"
+  },
+  {
+    "text": "Everything runs at five frames a second.",
+    "target": "render",
+    "baseline": "schema",
+    "trained": "render"
+  },
+  {
+    "text": "The GLB failed to load.",
+    "target": "render",
+    "baseline": "schema",
+    "trained": "render"
+  },
+  {
+    "text": "I hear sounds but see nothing.",
+    "target": "render",
+    "baseline": "solver",
+    "trained": "input"
+  },
+  {
+    "text": "My character keeps moving after I let go.",
+    "target": "input",
+    "baseline": "schema",
+    "trained": "input"
+  },
+  {
+    "text": "Nothing happens when I press space.",
+    "target": "input",
+    "baseline": "schema",
+    "trained": "input"
+  },
+  {
+    "text": "The joystick doesn't respond.",
+    "target": "input",
+    "baseline": "schema",
+    "trained": "input"
+  }
+]

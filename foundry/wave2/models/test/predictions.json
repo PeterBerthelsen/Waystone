@@ -1,0 +1,203 @@
+[
+  {
+    "text": "Implement this brief for the next scene, wall collision, direct clear, replay.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"scene\": \"wall_collision\",\n  \"playtest\": {\n    \"input_probes\": [\n      {\n        \"type\": \"wall_collision\",\n        \"input\": {\n          \"scene\": \"wall_collision\",\n          \"wall\": \"wall1\",\n          \"player\": \"player1\"\n        },\n        \"expected_output\": \"player1 should be able to clear the wall1",
+    "tuned": "{\"probe\":[\"wall\"],\"route\":[\"key\",\"gate\"],\"checks\":[\"restore\"]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, wall collision, snack first, all replay checks.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"scene\": \"wall_collision\",\n  \"playtest\": {\n    \"input_probes\": [\n      {\n        \"type\": \"wall_collision\",\n        \"input\": {\n          \"scene\": \"wall_collision\",\n          \"wall\": \"wall1\",\n          \"player\": \"player1\"\n        },\n        \"expected_output\": \"player1 eats a snack\"\n      }\n    ],\n",
+    "tuned": "{\"probe\":[\"wall\"],\"route\":[\"fruit\",\"key\",\"gate\"],\"checks\":[\"restore\",\"corrupt\",\"repeat\"]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, wall collision, locked door first, tamper test.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"scene\": \"wall_collision\",\n  \"test\": \"locked_door\",\n  \"tamper_test\": \"tamper\",\n  \"input_probes\": [\n    {\n      \"type\": \"input\",\n      \"text\": \"Enter the room and find the locked door.\"\n    },\n    {\n      \"type\": \"input\",\n      \"text\": \"Press the door to open it",
+    "tuned": "{\"probe\":[\"wall\"],\"route\":[\"locked\",\"key\",\"gate\"],\"checks\":[\"restore\",\"corrupt\"]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, invalid click, snack first, replay.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"scene\": \"invalid_click_snack_first\",\n  \"playtest\": {\n    \"input_probes\": [\n      {\n        \"type\": \"click\",\n        \"expected\": \"click\",\n        \"actual\": \"invalid_click\"\n      },\n      {\n        \"type\": \"snack\",\n        \"expected\": \"snack\",\n        \"actual\": \"snack_first\"\n     ",
+    "tuned": "{\"probe\":[\"range\"],\"route\":[\"fruit\",\"key\",\"gate\"],\"checks\":[\"restore\"]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, invalid click, return home, all replay checks.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"scene\": \"invalid_click\",\n  \"playtest\": {\n    \"input_probes\": [\n      {\n        \"type\": \"click\",\n        \"expected\": \"return home\",\n        \"actual\": \"invalid click\"\n      }\n    ],\n    \"navigation_steps\": [\n      {\n        \"type\": \"click\",\n        \"expected\": \"return home\",\n        \"actual\": \"",
+    "tuned": "{\"probe\":[\"range\"],\"route\":[\"key\",\"start\",\"gate\"],\"checks\":[\"restore\",\"corrupt\",\"repeat\"]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, jump rejection, direct clear, repeat run.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"scene\": \"jump_rejection\",\n  \"playtest\": {\n    \"input_probes\": [\n      {\n        \"type\": \"jump_rejection\",\n        \"input\": \"jump\",\n        \"expected\": \"rejection\"\n      },\n      {\n        \"type\": \"repeat_run\",\n        \"input\": \"repeat\",\n        \"expected\": \"rejection\"\n      }\n   ",
+    "tuned": "{\"probe\":[\"skip\"],\"route\":[\"key\",\"gate\"],\"checks\":[\"restore\",\"repeat\"]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, jump rejection, return home, replay.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"scene\": \"jump_rejection\",\n  \"playtest\": {\n    \"input_probes\": [\n      {\n        \"type\": \"jump\",\n        \"input\": \"jump_rejection\"\n      },\n      {\n        \"type\": \"return_home\",\n        \"input\": \"return_home\"\n      }\n    ],\n    \"navigation_steps\": [\n      {\n        \"type\": \"jump",
+    "tuned": "{\"probe\":[\"skip\"],\"route\":[\"key\",\"start\",\"gate\"],\"checks\":[\"restore\"]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, jump rejection, locked door first, all replay checks.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"scene\": \"jump_rejection\",\n  \"playtest\": {\n    \"input_probes\": [\n      {\n        \"type\": \"jump\",\n        \"target\": \"locked_door\"\n      }\n    ],\n    \"navigation_steps\": [\n      {\n        \"type\": \"jump\",\n        \"target\": \"locked_door\"\n      }\n    ],\n    \"replay_checks\": [\n     ",
+    "tuned": "{\"probe\":[\"skip\"],\"route\":[\"locked\",\"key\",\"gate\"],\"checks\":[\"restore\",\"corrupt\",\"repeat\"]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, full input audit, snack first, repeat run.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"scene\": \"next_scene\",\n  \"playtest\": {\n    \"input_probes\": [\n      {\n        \"type\": \"input_probe\",\n        \"name\": \"input_probe_1\",\n        \"description\": \"Enter the next scene\",\n        \"expected_response\": \"You enter the next scene.\"\n      },\n      {\n        \"type\": \"input_probe\",\n",
+    "tuned": "{\"probe\":[\"wall\",\"range\",\"skip\"],\"route\":[\"fruit\",\"key\",\"gate\"],\"checks\":[\"restore\",\"repeat\"]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, full input audit, locked door first, replay.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"scene\": \"locked_door\",\n  \"input_probes\": [\n    {\n      \"type\": \"input_probe\",\n      \"name\": \"open_lock\",\n      \"description\": \"Open the locked door.\",\n      \"expected_result\": \"The door opens.\"\n    },\n    {\n      \"type\": \"input_probe\",\n      \"name\": \"unlock_lock\",\n      \"description",
+    "tuned": "{\"probe\":[\"wall\",\"range\",\"skip\"],\"route\":[\"locked\",\"key\",\"gate\"],\"checks\":[\"restore\"]}"
+  }
+]

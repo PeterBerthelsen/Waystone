@@ -1,0 +1,4370 @@
+[
+  {
+    "text": "Implement this brief for the next scene, quick, flutter, look left.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "quick, flutter, look right",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, quick, flutter, look right.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use quick, flutter, look right.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need quick, flutter, look right for this game.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "quick, flutter, scan",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, quick, flutter, scan.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use quick, flutter, scan.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need quick, flutter, scan for this game.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "quick, flutter, face forward",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, quick, flutter, face forward.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use quick, flutter, face forward.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need quick, flutter, face forward for this game.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "quick, stretch, look left",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, quick, stretch, look left.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use quick, stretch, look left.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need quick, stretch, look left for this game.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "quick, stretch, look right",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, quick, stretch, look right.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use quick, stretch, look right.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need quick, stretch, look right for this game.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "quick, stretch, scan",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, quick, stretch, scan.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use quick, stretch, scan.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need quick, stretch, scan for this game.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, quick, stretch, face forward.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "quick, swoop, look left",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, quick, swoop, look left.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use quick, swoop, look left.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need quick, swoop, look left for this game.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "quick, swoop, look right",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, quick, swoop, look right.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use quick, swoop, look right.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need quick, swoop, look right for this game.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with quick, swoop, scan.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "val"
+  },
+  {
+    "text": "quick, swoop, face forward",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, quick, swoop, face forward.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use quick, swoop, face forward.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need quick, swoop, face forward for this game.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "quick, twitch, look left",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, quick, twitch, look left.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use quick, twitch, look left.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need quick, twitch, look left for this game.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, quick, twitch, look right.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "quick, twitch, scan",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, quick, twitch, scan.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use quick, twitch, scan.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need quick, twitch, scan for this game.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "quick, twitch, face forward",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, quick, twitch, face forward.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use quick, twitch, face forward.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need quick, twitch, face forward for this game.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "brisk, flutter, look left",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, brisk, flutter, look left.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use brisk, flutter, look left.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need brisk, flutter, look left for this game.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with brisk, flutter, look right.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "val"
+  },
+  {
+    "text": "brisk, flutter, scan",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, brisk, flutter, scan.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use brisk, flutter, scan.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need brisk, flutter, scan for this game.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "brisk, flutter, face forward",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, brisk, flutter, face forward.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use brisk, flutter, face forward.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need brisk, flutter, face forward for this game.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, brisk, stretch, look left.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "brisk, stretch, look right",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, brisk, stretch, look right.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use brisk, stretch, look right.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need brisk, stretch, look right for this game.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "brisk, stretch, scan",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, brisk, stretch, scan.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use brisk, stretch, scan.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need brisk, stretch, scan for this game.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "brisk, stretch, face forward",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, brisk, stretch, face forward.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use brisk, stretch, face forward.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need brisk, stretch, face forward for this game.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "brisk, swoop, look left",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, brisk, swoop, look left.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use brisk, swoop, look left.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need brisk, swoop, look left for this game.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "brisk, swoop, look right",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, brisk, swoop, look right.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use brisk, swoop, look right.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need brisk, swoop, look right for this game.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "brisk, swoop, scan",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, brisk, swoop, scan.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use brisk, swoop, scan.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need brisk, swoop, scan for this game.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, brisk, swoop, face forward.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "brisk, twitch, look left",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, brisk, twitch, look left.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use brisk, twitch, look left.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need brisk, twitch, look left for this game.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "brisk, twitch, look right",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, brisk, twitch, look right.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use brisk, twitch, look right.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need brisk, twitch, look right for this game.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with brisk, twitch, scan.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "val"
+  },
+  {
+    "text": "brisk, twitch, face forward",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, brisk, twitch, face forward.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use brisk, twitch, face forward.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need brisk, twitch, face forward for this game.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "steady, flutter, look left",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, steady, flutter, look left.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use steady, flutter, look left.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need steady, flutter, look left for this game.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "steady, flutter, look right",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, steady, flutter, look right.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use steady, flutter, look right.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need steady, flutter, look right for this game.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, steady, flutter, scan.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "steady, flutter, face forward",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, steady, flutter, face forward.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use steady, flutter, face forward.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need steady, flutter, face forward for this game.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "steady, stretch, look left",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, steady, stretch, look left.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use steady, stretch, look left.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need steady, stretch, look left for this game.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with steady, stretch, look right.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "val"
+  },
+  {
+    "text": "steady, stretch, scan",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, steady, stretch, scan.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use steady, stretch, scan.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need steady, stretch, scan for this game.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "steady, stretch, face forward",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, steady, stretch, face forward.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use steady, stretch, face forward.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need steady, stretch, face forward for this game.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, steady, swoop, look left.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "steady, swoop, look right",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, steady, swoop, look right.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use steady, swoop, look right.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need steady, swoop, look right for this game.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "steady, swoop, scan",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, steady, swoop, scan.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use steady, swoop, scan.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need steady, swoop, scan for this game.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "steady, swoop, face forward",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, steady, swoop, face forward.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use steady, swoop, face forward.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need steady, swoop, face forward for this game.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "steady, twitch, look left",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, steady, twitch, look left.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use steady, twitch, look left.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need steady, twitch, look left for this game.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "steady, twitch, look right",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, steady, twitch, look right.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use steady, twitch, look right.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need steady, twitch, look right for this game.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "steady, twitch, scan",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, steady, twitch, scan.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use steady, twitch, scan.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need steady, twitch, scan for this game.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, steady, twitch, face forward.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "slow, flutter, look left",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, slow, flutter, look left.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use slow, flutter, look left.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need slow, flutter, look left for this game.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "slow, flutter, look right",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, slow, flutter, look right.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use slow, flutter, look right.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need slow, flutter, look right for this game.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "slow, flutter, scan",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, slow, flutter, scan.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use slow, flutter, scan.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need slow, flutter, scan for this game.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with slow, flutter, face forward.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "val"
+  },
+  {
+    "text": "slow, stretch, look left",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, slow, stretch, look left.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use slow, stretch, look left.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need slow, stretch, look left for this game.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "slow, stretch, look right",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, slow, stretch, look right.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use slow, stretch, look right.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need slow, stretch, look right for this game.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, slow, stretch, scan.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "slow, stretch, face forward",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, slow, stretch, face forward.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use slow, stretch, face forward.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need slow, stretch, face forward for this game.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "slow, swoop, look left",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, slow, swoop, look left.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use slow, swoop, look left.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need slow, swoop, look left for this game.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with slow, swoop, look right.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "val"
+  },
+  {
+    "text": "slow, swoop, scan",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, slow, swoop, scan.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use slow, swoop, scan.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need slow, swoop, scan for this game.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "slow, swoop, face forward",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, slow, swoop, face forward.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use slow, swoop, face forward.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need slow, swoop, face forward for this game.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, slow, twitch, look left.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "slow, twitch, look right",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, slow, twitch, look right.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use slow, twitch, look right.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need slow, twitch, look right for this game.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "slow, twitch, scan",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, slow, twitch, scan.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use slow, twitch, scan.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need slow, twitch, scan for this game.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "slow, twitch, face forward",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, slow, twitch, face forward.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use slow, twitch, face forward.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need slow, twitch, face forward for this game.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "train"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "moba@1",
+  "title": "Moonrise",
+  "seed": 51038,
+  "view": "2d",
+  "theme": "alpine",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "waves": 5
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "First tide",
+      "tier": 0,
+      "talent": "second",
+      "seed": 51038,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Countercurrent",
+      "tier": 1,
+      "talent": "first",
+      "seed": 58957,
+      "settings": {
+        "waves": 6
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "Last crossing",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 66876,
+      "settings": {
+        "waves": 7
+      }
+    }
+  ]
+}

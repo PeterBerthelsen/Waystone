@@ -1,0 +1,37 @@
+{
+  "format": 2,
+  "pack": "story@1",
+  "title": "The Last Ferry",
+  "seed": 42,
+  "view": "2d",
+  "theme": "orchard",
+  "profile": "solo",
+  "players": 1,
+  "settings": {},
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "First crossing",
+      "tier": 0,
+      "talent": "first",
+      "seed": 42,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Road less taken",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7961,
+      "settings": {}
+    },
+    {
+      "id": "level-3",
+      "name": "A different fate",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15880,
+      "settings": {}
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "text": "A minute on my break.",
+    "target": "short",
+    "baseline": "long",
+    "trained": "long"
+  },
+  {
+    "text": "I only have time for one round.",
+    "target": "short",
+    "baseline": "short",
+    "trained": "short"
+  },
+  {
+    "text": "One little scene please.",
+    "target": "short",
+    "baseline": "short",
+    "trained": "short"
+  },
+  {
+    "text": "Beginning middle and end.",
+    "target": "medium",
+    "baseline": "long",
+    "trained": "medium"
+  },
+  {
+    "text": "A trio of challenges.",
+    "target": "medium",
+    "baseline": "long",
+    "trained": "medium"
+  },
+  {
+    "text": "Give me a few levels.",
+    "target": "medium",
+    "baseline": "short",
+    "trained": "short"
+  },
+  {
+    "text": "Enough for a whole evening.",
+    "target": "long",
+    "baseline": "long",
+    "trained": "long"
+  },
+  {
+    "text": "A half dozen challenges.",
+    "target": "long",
+    "baseline": "long",
+    "trained": "long"
+  },
+  {
+    "text": "Plenty of stages to master.",
+    "target": "long",
+    "baseline": "long",
+    "trained": "long"
+  }
+]

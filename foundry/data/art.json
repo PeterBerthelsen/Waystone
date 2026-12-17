@@ -1,0 +1,811 @@
+{
+ "instruction": "Choose a visual palette for this game.",
+ "options": {
+  "alpine": "ice and snow",
+  "orchard": "green and gold",
+  "lagoon": "tropical blues",
+  "ember": "fire and lava"
+ },
+ "rows": [
+  {
+   "text": "alpine",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with alpine.",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "I want alpine please.",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, alpine.",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use alpine",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "snow",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with snow.",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "I want snow please.",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, snow.",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use snow",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "icy mountain",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with icy mountain.",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "I want icy mountain please.",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, icy mountain.",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use icy mountain",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "frost",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with frost.",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "I want frost please.",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, frost.",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use frost",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "winter",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with winter.",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "I want winter please.",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, winter.",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use winter",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "glacier",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with glacier.",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "I want glacier please.",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, glacier.",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use glacier",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "white peaks",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with white peaks.",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "I want white peaks please.",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, white peaks.",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use white peaks",
+   "label": "alpine",
+   "split": "train"
+  },
+  {
+   "text": "snowy cliffs",
+   "label": "alpine",
+   "split": "val"
+  },
+  {
+   "text": "ice cave",
+   "label": "alpine",
+   "split": "val"
+  },
+  {
+   "text": "Use chilly blue peaks.",
+   "label": "alpine",
+   "split": "test"
+  },
+  {
+   "text": "A ski lodge in a blizzard.",
+   "label": "alpine",
+   "split": "test"
+  },
+  {
+   "text": "Frosted summits at dawn.",
+   "label": "alpine",
+   "split": "test"
+  },
+  {
+   "text": "orchard",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with orchard.",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "I want orchard please.",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, orchard.",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use orchard",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "green forest",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with green forest.",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "I want green forest please.",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, green forest.",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use green forest",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "harvest",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with harvest.",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "I want harvest please.",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, harvest.",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use harvest",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "apple grove",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with apple grove.",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "I want apple grove please.",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, apple grove.",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use apple grove",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "lush garden",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with lush garden.",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "I want lush garden please.",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, lush garden.",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use lush garden",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "meadow",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with meadow.",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "I want meadow please.",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, meadow.",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use meadow",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "autumn",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with autumn.",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "I want autumn please.",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, autumn.",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use autumn",
+   "label": "orchard",
+   "split": "train"
+  },
+  {
+   "text": "gold fields",
+   "label": "orchard",
+   "split": "val"
+  },
+  {
+   "text": "green trees",
+   "label": "orchard",
+   "split": "val"
+  },
+  {
+   "text": "The woods are turning yellow.",
+   "label": "orchard",
+   "split": "test"
+  },
+  {
+   "text": "Pear trees in a sunny field.",
+   "label": "orchard",
+   "split": "test"
+  },
+  {
+   "text": "Give it leafy shades of green.",
+   "label": "orchard",
+   "split": "test"
+  },
+  {
+   "text": "lagoon",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with lagoon.",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "I want lagoon please.",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, lagoon.",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use lagoon",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "beach",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with beach.",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "I want beach please.",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, beach.",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use beach",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "turquoise sea",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with turquoise sea.",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "I want turquoise sea please.",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, turquoise sea.",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use turquoise sea",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "ocean",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with ocean.",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "I want ocean please.",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, ocean.",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use ocean",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "tropical island",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with tropical island.",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "I want tropical island please.",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, tropical island.",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use tropical island",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "coral",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with coral.",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "I want coral please.",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, coral.",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use coral",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "underwater",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with underwater.",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "I want underwater please.",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, underwater.",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use underwater",
+   "label": "lagoon",
+   "split": "train"
+  },
+  {
+   "text": "blue coast",
+   "label": "lagoon",
+   "split": "val"
+  },
+  {
+   "text": "seaside",
+   "label": "lagoon",
+   "split": "val"
+  },
+  {
+   "text": "Set it on a sandy shore.",
+   "label": "lagoon",
+   "split": "test"
+  },
+  {
+   "text": "A dolphin in azure waters.",
+   "label": "lagoon",
+   "split": "test"
+  },
+  {
+   "text": "Palm trees on a reef.",
+   "label": "lagoon",
+   "split": "test"
+  },
+  {
+   "text": "ember",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with ember.",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "I want ember please.",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, ember.",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use ember",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "lava",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with lava.",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "I want lava please.",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, lava.",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use lava",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "volcano",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with volcano.",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "I want volcano please.",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, volcano.",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use volcano",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "fiery",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with fiery.",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "I want fiery please.",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, fiery.",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use fiery",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "flames",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with flames.",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "I want flames please.",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, flames.",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use flames",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "red hot",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with red hot.",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "I want red hot please.",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, red hot.",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use red hot",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "fire",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with fire.",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "I want fire please.",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, fire.",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use fire",
+   "label": "ember",
+   "split": "train"
+  },
+  {
+   "text": "molten rock",
+   "label": "ember",
+   "split": "val"
+  },
+  {
+   "text": "red sparks",
+   "label": "ember",
+   "split": "val"
+  },
+  {
+   "text": "Orange light from a furnace.",
+   "label": "ember",
+   "split": "test"
+  },
+  {
+   "text": "A blazing inferno.",
+   "label": "ember",
+   "split": "test"
+  },
+  {
+   "text": "The mountain erupts with glowing magma.",
+   "label": "ember",
+   "split": "test"
+  }
+ ]
+}

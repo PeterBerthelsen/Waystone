@@ -1,0 +1,286 @@
+[
+  {
+    "text": "For the next scene use defense, hard, first skill, primary goal, double.",
+    "target": {
+      "pack": "defense",
+      "tier": 2,
+      "talent": "first",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "waves": 5
+      }
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"pack_id\": \"DEFENSE_HARD\",\n  \"tier\": \"FIRST\",\n  \"talent\": \"DEFENSE\",\n  \"medal_index\": \"PRIMARY_GOAL\",\n  \"crystal_reward\": \"DOUBLE\",\n  \"native_settings\": {\n    \"difficulty\": \"HARD\",\n    \"skill_level\": \"DEFENSE\"\n  }\n}\n```",
+    "tuned": "{\"pack\":\"defense\",\"tier\":2,\"talent\":\"first\",\"medal\":0,\"reward\":2,\"settings\":{\"waves\":5}}"
+  },
+  {
+    "text": "For the next scene use defense, easy, first skill, primary goal, double.",
+    "target": {
+      "pack": "defense",
+      "tier": 0,
+      "talent": "first",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "waves": 3
+      }
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"pack_id\": \"easy\",\n  \"tier\": \"defense\",\n  \"talent\": \"easy\",\n  \"medal_index\": \"1\",\n  \"crystal_reward\": \"200\",\n  \"native_settings\": {\n    \"difficulty\": \"Easy\"\n  }\n}\n```",
+    "tuned": "{\"pack\":\"defense\",\"tier\":0,\"talent\":\"first\",\"medal\":0,\"reward\":2,\"settings\":{\"waves\":3}}"
+  },
+  {
+    "text": "For the next scene use rts, hard, second skill, primary goal, triple.",
+    "target": {
+      "pack": "rts",
+      "tier": 2,
+      "talent": "second",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "income": 3
+      }
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"pack_id\": \"rts\",\n  \"tier\": \"hard\",\n  \"talent\": \"second skill\",\n  \"medal_index\": \"primary goal\",\n  \"crystal_reward\": \"triple\",\n  \"native_settings\": {\n    \"difficulty\": \"medium\",\n    \"skill_level\": \"advanced\"\n  }\n}\n```",
+    "tuned": "{\"pack\":\"rts\",\"tier\":2,\"talent\":\"second\",\"medal\":0,\"reward\":3,\"settings\":{\"income\":3}}"
+  },
+  {
+    "text": "For the next scene use rts, standard, first skill, primary goal, triple.",
+    "target": {
+      "pack": "rts",
+      "tier": 1,
+      "talent": "first",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "income": 2
+      }
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"pack_id\": \"rts\",\n  \"tier\": \"standard\",\n  \"talent\": \"first skill\",\n  \"medal_index\": \"1\",\n  \"crystal_reward\": \"300\",\n  \"native_settings\": {\n    \"difficulty\": \"medium\",\n    \"skill_level\": \"advanced\"\n  }\n}\n```",
+    "tuned": "{\"pack\":\"rts\",\"tier\":1,\"talent\":\"first\",\"medal\":0,\"reward\":3,\"settings\":{\"income\":2}}"
+  },
+  {
+    "text": "For the next scene use moba, hard, second skill, primary goal, triple.",
+    "target": {
+      "pack": "moba",
+      "tier": 2,
+      "talent": "second",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "waves": 6
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a Waystone arcade challenge that meets your criteria:\n\n### Challenge Name: \"Waystone's Ultimate Challenge\"\n\n#### **Pack ID:** 1234567890\n\n#### **Tier:** Hard\n\n#### **Talent:** Second Skill\n\n#### **Medal Index:** Triple\n\n#### **Crystal Reward:** 1000 Crystal Points\n\n#### **",
+    "tuned": "{\"pack\":\"moba\",\"tier\":2,\"talent\":\"second\",\"medal\":0,\"reward\":3,\"settings\":{\"waves\":6}}"
+  },
+  {
+    "text": "For the next scene use moba, standard, second skill, primary goal, triple.",
+    "target": {
+      "pack": "moba",
+      "tier": 1,
+      "talent": "second",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "waves": 5
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a Waystone arcade challenge that fits your criteria:\n\n### Challenge Name: \"The Crystal Quest\"\n\n#### **Pack ID:** 1234567890\n\n**Tier:** Standard\n\n**Talent:** Second Skill\n\n**Medal Index:** Triple\n\n**Crystal Reward:** 1000 Crystal Points\n\n**Native Settings:**\n\n- **Objective",
+    "tuned": "{\"pack\":\"moba\",\"tier\":1,\"talent\":\"second\",\"medal\":0,\"reward\":3,\"settings\":{\"waves\":5}}"
+  },
+  {
+    "text": "For the next scene use arena, hard, second skill, secondary goal, double.",
+    "target": {
+      "pack": "arena",
+      "tier": 2,
+      "talent": "second",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "target": 13
+      }
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"pack_id\": \"WORLD_OF_HEROES\",\n  \"tier\": \"Hard\",\n  \"talent\": \"Second Skill\",\n  \"medal_index\": \"Secondary Goal\",\n  \"crystal_reward\": \"Double\",\n  \"native_settings\": {\n    \"difficulty\": \"Medium\",\n    \"level_up_cost\": \"1000\",\n    \"max_level\":",
+    "tuned": "{\"pack\":\"arena\",\"tier\":2,\"talent\":\"second\",\"medal\":1,\"reward\":2,\"settings\":{\"target\":13}}"
+  },
+  {
+    "text": "For the next scene use arena, easy, draft, secondary goal, triple.",
+    "target": {
+      "pack": "arena",
+      "tier": 0,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "target": 11
+      }
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"pack_id\": \"WORLD_OF_DARKS\",\n  \"tier\": \"Easy\",\n  \"talent\": \"Draft\",\n  \"medal_index\": 3,\n  \"crystal_reward\": {\n    \"type\": \"Crystal\",\n    \"value\": 100\n  },\n  \"native_settings\": {\n    \"difficulty\": \"Medium\",\n    \"speed",
+    "tuned": "{\"pack\":\"arena\",\"tier\":0,\"talent\":\"draft\",\"medal\":1,\"reward\":3,\"settings\":{\"target\":11}}"
+  },
+  {
+    "text": "For the next scene use dungeon, standard, draft, primary goal, double.",
+    "target": {
+      "pack": "dungeon",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 2,
+      "settings": {}
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a Waystone arcade challenge with the requested scenes:\n\n### Scene: Dungeon Challenge\n\n#### **Scene Name:** The Hidden Treasure Room\n\n---\n\n**Objective:** Discover the hidden treasure room in the dungeon.\n\n**Tier:** Primary Goal\n\n**Talent:** Expert\n\n**Medal Index:** 10\n\n**Crystal Reward:** 500 Crystal Points\n\n**Native Settings:",
+    "tuned": "{\"pack\":\"dungeon\",\"tier\":1,\"talent\":\"draft\",\"medal\":0,\"reward\":2,\"settings\":{}}"
+  },
+  {
+    "text": "For the next scene use dungeon, easy, first skill, secondary goal, triple.",
+    "target": {
+      "pack": "dungeon",
+      "tier": 0,
+      "talent": "first",
+      "medal": 1,
+      "reward": 3,
+      "settings": {}
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"pack_id\": \"easy\",\n  \"tier\": \"first\",\n  \"talent\": \"second\",\n  \"medal_index\": \"triple\",\n  \"crystal_reward\": \"dungeon\",\n  \"native_settings\": {\n    \"difficulty\": \"easy\",\n    \"level\": \"1\",\n    \"skill_level\": \"first\",\n    \"goal\": \"secondary\"\n",
+    "tuned": "{\"pack\":\"dungeon\",\"tier\":0,\"talent\":\"first\",\"medal\":1,\"reward\":3,\"settings\":{}}"
+  },
+  {
+    "text": "For the next scene use expedition, standard, first skill, primary goal, triple.",
+    "target": {
+      "pack": "expedition",
+      "tier": 1,
+      "talent": "first",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "target": 8
+      }
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"pack_id\": \"expedition\",\n  \"tier\": \"standard\",\n  \"talent\": \"first skill\",\n  \"medal_index\": \"primary goal\",\n  \"crystal_reward\": \"triple\",\n  \"native_settings\": {\n    \"difficulty\": \"medium\",\n    \"time_limit\": \"120 minutes\"\n  }\n}\n```",
+    "tuned": "{\"pack\":\"expedition\",\"tier\":1,\"talent\":\"first\",\"medal\":0,\"reward\":3,\"settings\":{\"target\":8}}"
+  },
+  {
+    "text": "For the next scene use expedition, easy, first skill, secondary goal, double.",
+    "target": {
+      "pack": "expedition",
+      "tier": 0,
+      "talent": "first",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "target": 7
+      }
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"pack_id\": \"expedition\",\n  \"tier\": \"easy\",\n  \"talent\": \"first skill\",\n  \"medal_index\": \"secondary goal\",\n  \"crystal_reward\": \"double\",\n  \"native_settings\": {\n    \"difficulty\": \"medium\",\n    \"level_up_cost\": \"1000 experience points\"\n  }\n}\n```",
+    "tuned": "{\"pack\":\"expedition\",\"tier\":0,\"talent\":\"first\",\"medal\":1,\"reward\":2,\"settings\":{\"target\":7}}"
+  },
+  {
+    "text": "For the next scene use loot, easy, draft, secondary goal, double.",
+    "target": {
+      "pack": "loot",
+      "tier": 0,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "target": 6
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a Waystone arcade challenge with the requested parameters:\n\n### Design: Waystone Arcade Challenge\n\n#### **Scene:** \"The Crystal Quest\"\n\n---\n\n**Objective:** Unlock the legendary Crystal of the Ancients by completing various challenges.\n\n---\n\n**Tier:** Easy\n\n---\n\n**Talent:** Craftsmanship\n\n---\n\n**Medal Index:** 100\n\n---\n\n**Crystal Reward:**",
+    "tuned": "{\"pack\":\"loot\",\"tier\":0,\"talent\":\"draft\",\"medal\":1,\"reward\":2,\"settings\":{\"target\":6}}"
+  },
+  {
+    "text": "For the next scene use loot, hard, first skill, secondary goal, triple.",
+    "target": {
+      "pack": "loot",
+      "tier": 2,
+      "talent": "first",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "target": 8
+      }
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"pack_id\": \"12345\",\n  \"tier\": \"hard\",\n  \"talent\": \"first skill\",\n  \"medal_index\": \"third\",\n  \"crystal_reward\": \"gold coin\",\n  \"native_settings\": {\n    \"difficulty\": \"medium\",\n    \"level_up_cost\": \"0.5 gold coin\"\n  }\n}\n```",
+    "tuned": "{\"pack\":\"loot\",\"tier\":2,\"talent\":\"first\",\"medal\":1,\"reward\":3,\"settings\":{\"target\":8}}"
+  },
+  {
+    "text": "For the next scene use duel, easy, first skill, secondary goal, double.",
+    "target": {
+      "pack": "duel",
+      "tier": 0,
+      "talent": "first",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "health": 5
+      }
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"pack_id\": \"easy\",\n  \"tier\": \"duel\",\n  \"talent\": \"first skill\",\n  \"medal_index\": \"double\",\n  \"crystal_reward\": \"100\",\n  \"native_settings\": {\n    \"difficulty\": \"medium\"\n  }\n}\n```",
+    "tuned": "{\"pack\":\"duel\",\"tier\":0,\"talent\":\"first\",\"medal\":1,\"reward\":2,\"settings\":{\"health\":5}}"
+  },
+  {
+    "text": "For the next scene use duel, easy, draft, primary goal, double.",
+    "target": {
+      "pack": "duel",
+      "tier": 0,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "health": 5
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a Waystone arcade challenge with the requested parameters:\n\n---\n\n### Challenge Name: **Waystone Duel**\n\n**Objective:** To defeat your opponent in a series of challenges designed to test your skills and strategy.\n\n**Tier:** Easy\n\n**Talent:** Draft\n\n**Medal Index:** 1\n\n**Crystal Reward:** 50 Crystal Points\n\n**Native Settings:**\n-",
+    "tuned": "{\"pack\":\"duel\",\"tier\":0,\"talent\":\"draft\",\"medal\":0,\"reward\":2,\"settings\":{\"health\":5}}"
+  },
+  {
+    "text": "For the next scene use stealth, standard, draft, primary goal, triple.",
+    "target": {
+      "pack": "stealth",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "guards": 3
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a Waystone arcade challenge with the requested parameters:\n\n### Scene: Stealth Challenge\n\n#### **Scene Title:** \"The Hidden Gem\"\n\n---\n\n**Objective:** \n- Find and collect the hidden gem within the maze.\n\n---\n\n**Tier:** \n- **Stealth**\n  - **Talent:** Stealth\n  - **Medal Index:** 100\n  - **",
+    "tuned": "{\"pack\":\"stealth\",\"tier\":1,\"talent\":\"draft\",\"medal\":0,\"reward\":3,\"settings\":{\"guards\":3}}"
+  },
+  {
+    "text": "For the next scene use stealth, easy, draft, secondary goal, triple.",
+    "target": {
+      "pack": "stealth",
+      "tier": 0,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "guards": 2
+      }
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"pack_id\": \"12345\",\n  \"tier\": \"Easy\",\n  \"talent\": \"Stealth\",\n  \"medal_index\": \"Secondary Goal\",\n  \"crystal_reward\": \"Triple\",\n  \"native_settings\": {\n    \"difficulty\": \"Medium\",\n    \"time_limit\": \"60 seconds\"\n  }\n}\n```",
+    "tuned": "{\"pack\":\"stealth\",\"tier\":0,\"talent\":\"draft\",\"medal\":1,\"reward\":3,\"settings\":{\"guards\":2}}"
+  }
+]

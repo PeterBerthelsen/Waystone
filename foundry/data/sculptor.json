@@ -1,0 +1,711 @@
+{
+ "instruction": "Select an existing character mesh for the hero.",
+ "options": {
+  "fox": "fox",
+  "hare": "rabbit",
+  "panda": "panda bear",
+  "bramble": "deer"
+ },
+ "rows": [
+  {
+   "text": "fox",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with fox.",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "I want fox please.",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, fox.",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use fox",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "vixen",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with vixen.",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "I want vixen please.",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, vixen.",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use vixen",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "red fox",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with red fox.",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "I want red fox please.",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, red fox.",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use red fox",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "fox cub",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with fox cub.",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "I want fox cub please.",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, fox cub.",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use fox cub",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "orange canine",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with orange canine.",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "I want orange canine please.",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, orange canine.",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use orange canine",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "bushy tailed fox",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with bushy tailed fox.",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "I want bushy tailed fox please.",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, bushy tailed fox.",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use bushy tailed fox",
+   "label": "fox",
+   "split": "train"
+  },
+  {
+   "text": "arctic fox",
+   "label": "fox",
+   "split": "val"
+  },
+  {
+   "text": "foxy hero",
+   "label": "fox",
+   "split": "val"
+  },
+  {
+   "text": "A little red kit with a fluffy tail.",
+   "label": "fox",
+   "split": "test"
+  },
+  {
+   "text": "Play as a clever fox.",
+   "label": "fox",
+   "split": "test"
+  },
+  {
+   "text": "A white snow fox.",
+   "label": "fox",
+   "split": "test"
+  },
+  {
+   "text": "hare",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with hare.",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "I want hare please.",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, hare.",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use hare",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "rabbit",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with rabbit.",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "I want rabbit please.",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, rabbit.",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use rabbit",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "bunny",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with bunny.",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "I want bunny please.",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, bunny.",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use bunny",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "long ears",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with long ears.",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "I want long ears please.",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, long ears.",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use long ears",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "cottontail",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with cottontail.",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "I want cottontail please.",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, cottontail.",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use cottontail",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "jackrabbit",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with jackrabbit.",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "I want jackrabbit please.",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, jackrabbit.",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use jackrabbit",
+   "label": "hare",
+   "split": "train"
+  },
+  {
+   "text": "snowshoe hare",
+   "label": "hare",
+   "split": "val"
+  },
+  {
+   "text": "bunny rabbit",
+   "label": "hare",
+   "split": "val"
+  },
+  {
+   "text": "An Easter bunny.",
+   "label": "hare",
+   "split": "test"
+  },
+  {
+   "text": "Give the runner long floppy ears.",
+   "label": "hare",
+   "split": "test"
+  },
+  {
+   "text": "A carrot loving rabbit.",
+   "label": "hare",
+   "split": "test"
+  },
+  {
+   "text": "panda",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with panda.",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "I want panda please.",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, panda.",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use panda",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "panda bear",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with panda bear.",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "I want panda bear please.",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, panda bear.",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use panda bear",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "bamboo bear",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with bamboo bear.",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "I want bamboo bear please.",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, bamboo bear.",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use bamboo bear",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "giant panda",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with giant panda.",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "I want giant panda please.",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, giant panda.",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use giant panda",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "black and white bear",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with black and white bear.",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "I want black and white bear please.",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, black and white bear.",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use black and white bear",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "bear",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with bear.",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "I want bear please.",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, bear.",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use bear",
+   "label": "panda",
+   "split": "train"
+  },
+  {
+   "text": "panda cub",
+   "label": "panda",
+   "split": "val"
+  },
+  {
+   "text": "black bear",
+   "label": "panda",
+   "split": "val"
+  },
+  {
+   "text": "A round bear eating bamboo.",
+   "label": "panda",
+   "split": "test"
+  },
+  {
+   "text": "A tiny baby panda.",
+   "label": "panda",
+   "split": "test"
+  },
+  {
+   "text": "A bear with black eye patches.",
+   "label": "panda",
+   "split": "test"
+  },
+  {
+   "text": "stag",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with stag.",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "I want stag please.",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, stag.",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use stag",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "deer",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with deer.",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "I want deer please.",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, deer.",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use deer",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "antlers",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with antlers.",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "I want antlers please.",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, antlers.",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use antlers",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "bramble",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with bramble.",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "I want bramble please.",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, bramble.",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use bramble",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "reindeer",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with reindeer.",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "I want reindeer please.",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, reindeer.",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use reindeer",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "elk",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with elk.",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "I want elk please.",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, elk.",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use elk",
+   "label": "bramble",
+   "split": "train"
+  },
+  {
+   "text": "fawn",
+   "label": "bramble",
+   "split": "val"
+  },
+  {
+   "text": "antlered hero",
+   "label": "bramble",
+   "split": "val"
+  },
+  {
+   "text": "A majestic buck.",
+   "label": "bramble",
+   "split": "test"
+  },
+  {
+   "text": "A woodland deer.",
+   "label": "bramble",
+   "split": "test"
+  },
+  {
+   "text": "A little moose with huge antlers.",
+   "label": "bramble",
+   "split": "test"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "instruction": "Lay out an 8 by 8 Waystone vault in row-major order from 0. Emit JSON with north and south wall cell lists and terrain value.",
+  "epochs": 6,
+  "batch": 6
+}

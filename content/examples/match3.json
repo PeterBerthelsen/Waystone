@@ -1,0 +1,47 @@
+{
+  "format": 2,
+  "pack": "match3@1",
+  "title": "Orchard Rush",
+  "seed": 42,
+  "view": "2d",
+  "theme": "orchard",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "colors": 5,
+    "moves": 24,
+    "target": 900
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "First harvest",
+      "tier": 0,
+      "talent": "first",
+      "seed": 42,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Glass orchard",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7961,
+      "settings": {
+        "target": 1050,
+        "moves": 28
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "Festival lights",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15880,
+      "settings": {
+        "target": 1200,
+        "moves": 32
+      }
+    }
+  ]
+}

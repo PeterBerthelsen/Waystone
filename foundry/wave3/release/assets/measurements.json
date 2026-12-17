@@ -1,0 +1,414 @@
+{
+  "fox": {
+    "triangles": 6104,
+    "span": [
+      0.7593000531196594,
+      1.746658205986023,
+      1.19100022315979
+    ],
+    "bytes": 278400,
+    "bones": 14,
+    "clips": {
+      "hop": {
+        "frames": 24,
+        "slideMM": 0,
+        "clearanceCM": 21.92,
+        "minHeightMM": 0,
+        "planted": 22
+      },
+      "idle": {
+        "frames": 48,
+        "slideMM": 0.104,
+        "clearanceCM": 0.01,
+        "minHeightMM": -0.099,
+        "planted": 94
+      },
+      "march": {
+        "frames": 32,
+        "slideMM": 0.082,
+        "clearanceCM": 17.99,
+        "minHeightMM": -0.004,
+        "planted": 35
+      },
+      "run": {
+        "frames": 16,
+        "slideMM": 0,
+        "clearanceCM": 19,
+        "minHeightMM": 0,
+        "planted": 10
+      },
+      "sneak": {
+        "frames": 40,
+        "slideMM": 0.097,
+        "clearanceCM": 4.95,
+        "minHeightMM": -0.011,
+        "planted": 53
+      },
+      "walk": {
+        "frames": 32,
+        "slideMM": 0.028,
+        "clearanceCM": 6.97,
+        "minHeightMM": -0.016,
+        "planted": 37
+      }
+    }
+  },
+  "rabbit": {
+    "triangles": 5984,
+    "span": [
+      0.722000241279602,
+      2.2141168117523193,
+      0.8595000803470612
+    ],
+    "bytes": 283292,
+    "bones": 14,
+    "clips": {
+      "hop": {
+        "frames": 24,
+        "slideMM": 0,
+        "clearanceCM": 21.92,
+        "minHeightMM": 0,
+        "planted": 22
+      },
+      "idle": {
+        "frames": 48,
+        "slideMM": 0.107,
+        "clearanceCM": 0.01,
+        "minHeightMM": -0.099,
+        "planted": 94
+      },
+      "march": {
+        "frames": 32,
+        "slideMM": 0.115,
+        "clearanceCM": 17.99,
+        "minHeightMM": -0.005,
+        "planted": 35
+      },
+      "run": {
+        "frames": 16,
+        "slideMM": 0,
+        "clearanceCM": 19,
+        "minHeightMM": 0,
+        "planted": 10
+      },
+      "sneak": {
+        "frames": 40,
+        "slideMM": 0.099,
+        "clearanceCM": 4.95,
+        "minHeightMM": -0.01,
+        "planted": 53
+      },
+      "walk": {
+        "frames": 32,
+        "slideMM": 0.002,
+        "clearanceCM": 6.97,
+        "minHeightMM": -0.001,
+        "planted": 37
+      }
+    }
+  },
+  "bear": {
+    "triangles": 5660,
+    "span": [
+      0.7820002138614655,
+      1.674132227897644,
+      0.7640001475811005
+    ],
+    "bytes": 295764,
+    "bones": 14,
+    "clips": {
+      "hop": {
+        "frames": 24,
+        "slideMM": 0,
+        "clearanceCM": 21.92,
+        "minHeightMM": 0,
+        "planted": 22
+      },
+      "idle": {
+        "frames": 48,
+        "slideMM": 0.104,
+        "clearanceCM": 0.01,
+        "minHeightMM": -0.099,
+        "planted": 94
+      },
+      "march": {
+        "frames": 32,
+        "slideMM": 0.082,
+        "clearanceCM": 17.99,
+        "minHeightMM": -0.004,
+        "planted": 35
+      },
+      "run": {
+        "frames": 16,
+        "slideMM": 0,
+        "clearanceCM": 19,
+        "minHeightMM": 0,
+        "planted": 10
+      },
+      "sneak": {
+        "frames": 40,
+        "slideMM": 0.097,
+        "clearanceCM": 4.95,
+        "minHeightMM": -0.011,
+        "planted": 53
+      },
+      "walk": {
+        "frames": 32,
+        "slideMM": 0.028,
+        "clearanceCM": 6.97,
+        "minHeightMM": -0.016,
+        "planted": 37
+      }
+    }
+  },
+  "mouse": {
+    "triangles": 6360,
+    "span": [
+      0.8918604850769043,
+      1.6319302916526794,
+      0.9988951981067657
+    ],
+    "bytes": 320468,
+    "bones": 14,
+    "clips": {
+      "hop": {
+        "frames": 24,
+        "slideMM": 0,
+        "clearanceCM": 21.92,
+        "minHeightMM": 0,
+        "planted": 22
+      },
+      "idle": {
+        "frames": 48,
+        "slideMM": 0.101,
+        "clearanceCM": 0.01,
+        "minHeightMM": -0.099,
+        "planted": 94
+      },
+      "march": {
+        "frames": 32,
+        "slideMM": 0.047,
+        "clearanceCM": 17.99,
+        "minHeightMM": -0.002,
+        "planted": 35
+      },
+      "run": {
+        "frames": 16,
+        "slideMM": 0.049,
+        "clearanceCM": 19,
+        "minHeightMM": 0,
+        "planted": 10
+      },
+      "sneak": {
+        "frames": 40,
+        "slideMM": 0.093,
+        "clearanceCM": 4.95,
+        "minHeightMM": -0.012,
+        "planted": 53
+      },
+      "walk": {
+        "frames": 32,
+        "slideMM": 0,
+        "clearanceCM": 6.97,
+        "minHeightMM": 0,
+        "planted": 37
+      }
+    }
+  },
+  "raccoon": {
+    "triangles": 6236,
+    "span": [
+      0.7820002138614655,
+      1.746658205986023,
+      1.19100022315979
+    ],
+    "bytes": 337080,
+    "bones": 14,
+    "clips": {
+      "hop": {
+        "frames": 24,
+        "slideMM": 0,
+        "clearanceCM": 21.92,
+        "minHeightMM": 0,
+        "planted": 22
+      },
+      "idle": {
+        "frames": 48,
+        "slideMM": 0.104,
+        "clearanceCM": 0.01,
+        "minHeightMM": -0.099,
+        "planted": 94
+      },
+      "march": {
+        "frames": 32,
+        "slideMM": 0.082,
+        "clearanceCM": 17.99,
+        "minHeightMM": -0.004,
+        "planted": 35
+      },
+      "run": {
+        "frames": 16,
+        "slideMM": 0,
+        "clearanceCM": 19,
+        "minHeightMM": 0,
+        "planted": 10
+      },
+      "sneak": {
+        "frames": 40,
+        "slideMM": 0.097,
+        "clearanceCM": 4.95,
+        "minHeightMM": -0.011,
+        "planted": 53
+      },
+      "walk": {
+        "frames": 32,
+        "slideMM": 0.028,
+        "clearanceCM": 6.97,
+        "minHeightMM": -0.016,
+        "planted": 37
+      }
+    }
+  },
+  "lynx": {
+    "triangles": 5840,
+    "span": [
+      0.8358936905860901,
+      1.9411768913269043,
+      0.7640000581741333
+    ],
+    "bytes": 327288,
+    "bones": 14,
+    "clips": {
+      "hop": {
+        "frames": 24,
+        "slideMM": 0,
+        "clearanceCM": 21.92,
+        "minHeightMM": 0,
+        "planted": 22
+      },
+      "idle": {
+        "frames": 48,
+        "slideMM": 0.107,
+        "clearanceCM": 0.01,
+        "minHeightMM": -0.099,
+        "planted": 94
+      },
+      "march": {
+        "frames": 32,
+        "slideMM": 0.115,
+        "clearanceCM": 17.99,
+        "minHeightMM": -0.005,
+        "planted": 35
+      },
+      "run": {
+        "frames": 16,
+        "slideMM": 0,
+        "clearanceCM": 19,
+        "minHeightMM": 0,
+        "planted": 10
+      },
+      "sneak": {
+        "frames": 40,
+        "slideMM": 0.099,
+        "clearanceCM": 4.95,
+        "minHeightMM": -0.01,
+        "planted": 53
+      },
+      "walk": {
+        "frames": 32,
+        "slideMM": 0.002,
+        "clearanceCM": 6.97,
+        "minHeightMM": -0.001,
+        "planted": 37
+      }
+    }
+  },
+  "fir": {
+    "triangles": 188,
+    "span": [
+      1.731685996055603,
+      2.799999952316284,
+      1.7053778171539307
+    ],
+    "bytes": 11544,
+    "bones": 0,
+    "clips": {}
+  },
+  "maple": {
+    "triangles": 324,
+    "span": [
+      1.9814074635505676,
+      2.799999952316284,
+      2.024921178817749
+    ],
+    "bytes": 10080,
+    "bones": 0,
+    "clips": {}
+  },
+  "crystal": {
+    "triangles": 200,
+    "span": [
+      0.8842668235301971,
+      1.75,
+      1.268184781074524
+    ],
+    "bytes": 12324,
+    "bones": 0,
+    "clips": {}
+  },
+  "mushroom": {
+    "triangles": 468,
+    "span": [
+      0.9060752987861633,
+      0.9000000357627869,
+      0.9026036858558655
+    ],
+    "bytes": 11388,
+    "bones": 0,
+    "clips": {}
+  },
+  "arch": {
+    "triangles": 252,
+    "span": [
+      2.9268208742141724,
+      2.799999972322256,
+      0.859250009059906
+    ],
+    "bytes": 15972,
+    "bones": 0,
+    "clips": {}
+  },
+  "cabin": {
+    "triangles": 300,
+    "span": [
+      3.1842525005340576,
+      2.8000001907348633,
+      2.5158650875091553
+    ],
+    "bytes": 20396,
+    "bones": 0,
+    "clips": {}
+  },
+  "lantern": {
+    "triangles": 432,
+    "span": [
+      0.48014333844184875,
+      1.75,
+      0.5544217824935913
+    ],
+    "bytes": 20540,
+    "bones": 0,
+    "clips": {}
+  },
+  "rock": {
+    "triangles": 60,
+    "span": [
+      0.6536334455013275,
+      0.8999999761581421,
+      0.7862767577171326
+    ],
+    "bytes": 6484,
+    "bones": 0,
+    "clips": {}
+  }
+}

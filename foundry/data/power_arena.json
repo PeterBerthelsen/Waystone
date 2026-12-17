@@ -1,0 +1,364 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Magnet — Attract nearby stars for five seconds.",
+  "second": "Nova — Push every wisp to the far side of the field."
+ },
+ "rows": [
+  {
+   "text": "magnet",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want magnet.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to magnet",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my arena game use magnet.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is magnet",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need magnet please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for magnet.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "attract nearby stars for five seconds.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want attract nearby stars for five seconds..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to attract nearby stars for five seconds.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my arena game use attract nearby stars for five seconds..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is attract nearby stars for five seconds.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need attract nearby stars for five seconds. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for attract nearby stars for five seconds..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "pull stars",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want pull stars.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to pull stars",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my arena game use pull stars.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is pull stars",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need pull stars please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for pull stars.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "attract collectibles",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want attract collectibles.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to attract collectibles",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my arena game use attract collectibles.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is attract collectibles",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need attract collectibles please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for attract collectibles.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "draw pickups",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Bring nearby stars to me.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Collect stars from a distance.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Make rewards fly towards me.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "nova",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want nova.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to nova",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my arena game use nova.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is nova",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need nova please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for nova.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "push every wisp to the far side of the field.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want push every wisp to the far side of the field..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to push every wisp to the far side of the field.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my arena game use push every wisp to the far side of the field..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is push every wisp to the far side of the field.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need push every wisp to the far side of the field. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for push every wisp to the far side of the field..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "repel wisps",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want repel wisps.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to repel wisps",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my arena game use repel wisps.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is repel wisps",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need repel wisps please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for repel wisps.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "push away",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want push away.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to push away",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my arena game use push away.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is push away",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need push away please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for push away.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "clear area",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want clear area.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to clear area",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my arena game use clear area.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is clear area",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need clear area please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for clear area.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "scatter enemies",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Move the wisps across the map.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Send danger far away.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Drive everyone back.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

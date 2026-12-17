@@ -1,0 +1,74 @@
+[
+  {
+    "text": "A little red kit with a fluffy tail.",
+    "target": "fox",
+    "baseline": "hare",
+    "trained": "hare"
+  },
+  {
+    "text": "Play as a clever fox.",
+    "target": "fox",
+    "baseline": "fox",
+    "trained": "fox"
+  },
+  {
+    "text": "A white snow fox.",
+    "target": "fox",
+    "baseline": "fox",
+    "trained": "fox"
+  },
+  {
+    "text": "An Easter bunny.",
+    "target": "hare",
+    "baseline": "fox",
+    "trained": "hare"
+  },
+  {
+    "text": "Give the runner long floppy ears.",
+    "target": "hare",
+    "baseline": "fox",
+    "trained": "hare"
+  },
+  {
+    "text": "A carrot loving rabbit.",
+    "target": "hare",
+    "baseline": "hare",
+    "trained": "hare"
+  },
+  {
+    "text": "A round bear eating bamboo.",
+    "target": "panda",
+    "baseline": "hare",
+    "trained": "hare"
+  },
+  {
+    "text": "A tiny baby panda.",
+    "target": "panda",
+    "baseline": "fox",
+    "trained": "hare"
+  },
+  {
+    "text": "A bear with black eye patches.",
+    "target": "panda",
+    "baseline": "hare",
+    "trained": "panda"
+  },
+  {
+    "text": "A majestic buck.",
+    "target": "bramble",
+    "baseline": "hare",
+    "trained": "bramble"
+  },
+  {
+    "text": "A woodland deer.",
+    "target": "bramble",
+    "baseline": "fox",
+    "trained": "bramble"
+  },
+  {
+    "text": "A little moose with huge antlers.",
+    "target": "bramble",
+    "baseline": "hare",
+    "trained": "hare"
+  }
+]

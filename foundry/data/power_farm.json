@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Sunburst — Ripen all watered crops now.",
+  "second": "Bees — Plant empty neighbours around growing crops."
+ },
+ "rows": [
+  {
+   "text": "sunburst",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want sunburst.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to sunburst",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my farm game use sunburst.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is sunburst",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need sunburst please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for sunburst.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "ripen all watered crops now.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want ripen all watered crops now..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to ripen all watered crops now.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my farm game use ripen all watered crops now..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is ripen all watered crops now.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need ripen all watered crops now. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for ripen all watered crops now..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "ripen",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want ripen.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to ripen",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my farm game use ripen.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is ripen",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need ripen please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for ripen.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "instant harvest",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want instant harvest.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to instant harvest",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my farm game use instant harvest.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is instant harvest",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need instant harvest please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for instant harvest.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "finish growing",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want finish growing.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to finish growing",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my farm game use finish growing.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is finish growing",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need finish growing please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for finish growing.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "mature plants",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Make watered fields ready right away.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Speed up my crops.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Let me harvest now.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "bees",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want bees.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to bees",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my farm game use bees.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is bees",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need bees please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for bees.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "plant empty neighbours around growing crops.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want plant empty neighbours around growing crops..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to plant empty neighbours around growing crops.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my farm game use plant empty neighbours around growing crops..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is plant empty neighbours around growing crops.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need plant empty neighbours around growing crops. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for plant empty neighbours around growing crops..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "plant nearby",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want plant nearby.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to plant nearby",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my farm game use plant nearby.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is plant nearby",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need plant nearby please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for plant nearby.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "spread seeds",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want spread seeds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to spread seeds",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my farm game use spread seeds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is spread seeds",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need spread seeds please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for spread seeds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "fill empty plots",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want fill empty plots.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to fill empty plots",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my farm game use fill empty plots.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is fill empty plots",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need fill empty plots please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for fill empty plots.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "more seedlings",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Grow plants next to existing ones.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Sow adjacent ground.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Expand my garden automatically.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

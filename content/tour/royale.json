@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "royale@1",
+  "title": "Tidefall Ridge",
+  "seed": 7318,
+  "view": "2d",
+  "theme": "lagoon",
+  "profile": "solo",
+  "players": 1,
+  "settings": {},
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "The Clearing",
+      "tier": 0,
+      "talent": "first",
+      "seed": 7318,
+      "settings": {},
+      "brief": "Salt wind carries through pale grass as the first ring of runners scatters across a tidal shelf still glistening with retreat.",
+      "theme": "lagoon"
+    },
+    {
+      "id": "level-2",
+      "name": "Closing Circle",
+      "tier": 1,
+      "talent": "second",
+      "seed": 15237,
+      "settings": {},
+      "brief": "Warm orchard smoke drifts upward while the ring contracts through rows of wind-bent fruit trees, forcing rivals toward the center.",
+      "theme": "orchard"
+    },
+    {
+      "id": "level-3",
+      "name": "Last Light",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 23156,
+      "settings": {},
+      "brief": "Thin ember haze clings to alpine stone as the final runner stands alone above the drowned world, the ring barely wider than breath.",
+      "theme": "ember"
+    }
+  ]
+}

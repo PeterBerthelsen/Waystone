@@ -1,0 +1,49 @@
+{
+  "format": 2,
+  "pack": "loot@1",
+  "title": "Dunes of Amber",
+  "seed": 7391,
+  "view": "2d",
+  "theme": "ember",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "target": 7
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Trail of Amber",
+      "tier": 0,
+      "talent": "first",
+      "seed": 7391,
+      "settings": {},
+      "brief": "Sun-baked dunes ripple with buried light as wisps drift between ridges and the first charms glint beneath loose sand.",
+      "theme": "lagoon"
+    },
+    {
+      "id": "level-2",
+      "name": "Sun Fragments",
+      "tier": 1,
+      "talent": "second",
+      "seed": 15310,
+      "settings": {
+        "target": 10
+      },
+      "brief": "Deeper drifts swallow the path and the air hums with heat, shards of trapped daylight scattered across the hollows.",
+      "theme": "ember"
+    },
+    {
+      "id": "level-3",
+      "name": "The Old Shrine",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 23229,
+      "settings": {
+        "target": 13
+      },
+      "brief": "A half-buried shrine rises from the final ridge, its stone face warm to the touch, waiting for the collector to arrive.",
+      "theme": "orchard"
+    }
+  ]
+}

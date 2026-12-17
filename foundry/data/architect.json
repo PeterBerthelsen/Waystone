@@ -1,0 +1,887 @@
+{
+ "instruction": "Choose grid terrain cover.",
+ "options": {
+  "open": "open ground",
+  "pines": "few trees",
+  "forest": "dense forest",
+  "ruins": "ancient ruins",
+  "rocky": "boulders"
+ },
+ "rows": [
+  {
+   "text": "open field",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with open field.",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "I want open field please.",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, open field.",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use open field",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "no obstacles",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with no obstacles.",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "I want no obstacles please.",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, no obstacles.",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use no obstacles",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "empty map",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with empty map.",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "I want empty map please.",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, empty map.",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use empty map",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "flat space",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with flat space.",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "I want flat space please.",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, flat space.",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use flat space",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "unobstructed",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with unobstructed.",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "I want unobstructed please.",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, unobstructed.",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use unobstructed",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "bare land",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with bare land.",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "I want bare land please.",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, bare land.",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use bare land",
+   "label": "open",
+   "split": "train"
+  },
+  {
+   "text": "open terrain",
+   "label": "open",
+   "split": "val"
+  },
+  {
+   "text": "wide clearing",
+   "label": "open",
+   "split": "val"
+  },
+  {
+   "text": "Leave lots of room to move.",
+   "label": "open",
+   "split": "test"
+  },
+  {
+   "text": "A featureless plain.",
+   "label": "open",
+   "split": "test"
+  },
+  {
+   "text": "No cover anywhere.",
+   "label": "open",
+   "split": "test"
+  },
+  {
+   "text": "sparse pines",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with sparse pines.",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "I want sparse pines please.",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, sparse pines.",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use sparse pines",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "scattered trees",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with scattered trees.",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "I want scattered trees please.",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, scattered trees.",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use scattered trees",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "small grove",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with small grove.",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "I want small grove please.",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, small grove.",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use small grove",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "few trees",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with few trees.",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "I want few trees please.",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, few trees.",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use few trees",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "light woodland",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with light woodland.",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "I want light woodland please.",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, light woodland.",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use light woodland",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "thin forest",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with thin forest.",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "I want thin forest please.",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, thin forest.",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use thin forest",
+   "label": "pines",
+   "split": "train"
+  },
+  {
+   "text": "isolated trees",
+   "label": "pines",
+   "split": "val"
+  },
+  {
+   "text": "little copse",
+   "label": "pines",
+   "split": "val"
+  },
+  {
+   "text": "A handful of firs.",
+   "label": "pines",
+   "split": "test"
+  },
+  {
+   "text": "Space trees far apart.",
+   "label": "pines",
+   "split": "test"
+  },
+  {
+   "text": "Just two or three oaks.",
+   "label": "pines",
+   "split": "test"
+  },
+  {
+   "text": "thick woods",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with thick woods.",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "I want thick woods please.",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, thick woods.",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use thick woods",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "dense forest",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with dense forest.",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "I want dense forest please.",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, dense forest.",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use dense forest",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "many trees",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with many trees.",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "I want many trees please.",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, many trees.",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use many trees",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "overgrown",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with overgrown.",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "I want overgrown please.",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, overgrown.",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use overgrown",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "lush jungle",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with lush jungle.",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "I want lush jungle please.",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, lush jungle.",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use lush jungle",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "lots of pines",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with lots of pines.",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "I want lots of pines please.",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, lots of pines.",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use lots of pines",
+   "label": "forest",
+   "split": "train"
+  },
+  {
+   "text": "packed woodland",
+   "label": "forest",
+   "split": "val"
+  },
+  {
+   "text": "tree canopy",
+   "label": "forest",
+   "split": "val"
+  },
+  {
+   "text": "Fill every corner with trees.",
+   "label": "forest",
+   "split": "test"
+  },
+  {
+   "text": "An impenetrable rainforest.",
+   "label": "forest",
+   "split": "test"
+  },
+  {
+   "text": "Crowd the map with evergreens.",
+   "label": "forest",
+   "split": "test"
+  },
+  {
+   "text": "ruins",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with ruins.",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "I want ruins please.",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, ruins.",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use ruins",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "old towers",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with old towers.",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "I want old towers please.",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, old towers.",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use old towers",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "crumbling walls",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with crumbling walls.",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "I want crumbling walls please.",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, crumbling walls.",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use crumbling walls",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "ancient temple",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with ancient temple.",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "I want ancient temple please.",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, ancient temple.",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use ancient temple",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "broken castle",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with broken castle.",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "I want broken castle please.",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, broken castle.",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use broken castle",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "ruined city",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with ruined city.",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "I want ruined city please.",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, ruined city.",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use ruined city",
+   "label": "ruins",
+   "split": "train"
+  },
+  {
+   "text": "fallen columns",
+   "label": "ruins",
+   "split": "val"
+  },
+  {
+   "text": "ancient stones",
+   "label": "ruins",
+   "split": "val"
+  },
+  {
+   "text": "Cover from collapsed buildings.",
+   "label": "ruins",
+   "split": "test"
+  },
+  {
+   "text": "A medieval fortress in pieces.",
+   "label": "ruins",
+   "split": "test"
+  },
+  {
+   "text": "Lost remnants of a palace.",
+   "label": "ruins",
+   "split": "test"
+  },
+  {
+   "text": "rocky",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with rocky.",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "I want rocky please.",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, rocky.",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use rocky",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "boulders",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with boulders.",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "I want boulders please.",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, boulders.",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use boulders",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "cliffs",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with cliffs.",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "I want cliffs please.",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, cliffs.",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use cliffs",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "rocks",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with rocks.",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "I want rocks please.",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, rocks.",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use rocks",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "large stones",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with large stones.",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "I want large stones please.",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, large stones.",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use large stones",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "stony terrain",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with stony terrain.",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "I want stony terrain please.",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, stony terrain.",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use stony terrain",
+   "label": "rocky",
+   "split": "train"
+  },
+  {
+   "text": "granite formations",
+   "label": "rocky",
+   "split": "val"
+  },
+  {
+   "text": "rock piles",
+   "label": "rocky",
+   "split": "val"
+  },
+  {
+   "text": "Huge slabs of granite.",
+   "label": "rocky",
+   "split": "test"
+  },
+  {
+   "text": "Big rocks cover the board.",
+   "label": "rocky",
+   "split": "test"
+  },
+  {
+   "text": "Rugged stone outcrops.",
+   "label": "rocky",
+   "split": "test"
+  }
+ ]
+}

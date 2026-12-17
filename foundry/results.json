@@ -1,0 +1,1510 @@
+{
+  "all": {
+    "tasks": 50,
+    "train": 5126,
+    "validation": 213,
+    "tests": 449,
+    "base": 177,
+    "tuned": 309,
+    "improved": 37,
+    "tied": 10,
+    "regressed": [
+      "power_platform",
+      "power_race",
+      "power_scroll"
+    ],
+    "eligible": 34,
+    "parameters": 2442240
+  },
+  "powers": {
+    "tasks": 37,
+    "train": 2583,
+    "validation": 74,
+    "tests": 222,
+    "base": 131,
+    "tuned": 181,
+    "improved": 24,
+    "tied": 10,
+    "regressed": [
+      "power_platform",
+      "power_race",
+      "power_scroll"
+    ],
+    "eligible": 23,
+    "parameters": 1704960
+  },
+  "motion": {
+    "baseline": {
+      "total": 14,
+      "parseable": 0,
+      "valid": 0,
+      "exact": 0,
+      "styleControls": 0,
+      "within10pctDuration": 0
+    },
+    "trained": {
+      "total": 14,
+      "parseable": 14,
+      "valid": 13,
+      "exact": 0,
+      "styleControls": 13,
+      "within10pctDuration": 4
+    }
+  },
+  "demos": {
+    "pearl": 3,
+    "tangerine": 3
+  },
+  "reports": [
+    {
+      "task": "animator",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 20,
+      "train": 210,
+      "validation": 14,
+      "baseline": {
+        "correct": 4,
+        "total": 21,
+        "accuracy": 0.1905,
+        "loss": 2.26162
+      },
+      "trained": {
+        "correct": 11,
+        "total": 21,
+        "accuracy": 0.5238,
+        "loss": 1.19962
+      },
+      "cached_vs_reload": 21,
+      "seconds": 2.32,
+      "training_data_sha256": "4e434369615cb9793265d588b9f568e8d8b80a7f36481f3bfac860b7662a859d",
+      "weights_sha256": "bd4562848acbc1f52d407ae29728ee96be7e7086a3787127fe7c306e61cc5c69"
+    },
+    {
+      "task": "architect",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 45,
+      "train": 150,
+      "validation": 10,
+      "baseline": {
+        "correct": 5,
+        "total": 15,
+        "accuracy": 0.3333,
+        "loss": 1.80417
+      },
+      "trained": {
+        "correct": 12,
+        "total": 15,
+        "accuracy": 0.8,
+        "loss": 0.54923
+      },
+      "cached_vs_reload": 15,
+      "seconds": 1.36,
+      "training_data_sha256": "f78a92ca73fc7eb246c4d63afe49a7a727c192cf064329d9aafa8de22e843363",
+      "weights_sha256": "5e170290aa1f03ead364937f8acec881c0bbbf48499a7a27577a366d199f0503"
+    },
+    {
+      "task": "art",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 16,
+      "train": 140,
+      "validation": 8,
+      "baseline": {
+        "correct": 4,
+        "total": 12,
+        "accuracy": 0.3333,
+        "loss": 1.81791
+      },
+      "trained": {
+        "correct": 11,
+        "total": 12,
+        "accuracy": 0.9167,
+        "loss": 0.4051
+      },
+      "cached_vs_reload": 12,
+      "seconds": 1.34,
+      "training_data_sha256": "018cce0e58813fe8bac6032d4047a4a3e70f79c9079b9c6a419bcfea36756ee7",
+      "weights_sha256": "6ac1d29aaf9aae0997e085df8b77b681c0f49655a3dfc8719e6574136e7405f4"
+    },
+    {
+      "task": "balancer",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 14,
+      "train": 105,
+      "validation": 6,
+      "baseline": {
+        "correct": 4,
+        "total": 9,
+        "accuracy": 0.4444,
+        "loss": 1.79102
+      },
+      "trained": {
+        "correct": 6,
+        "total": 9,
+        "accuracy": 0.6667,
+        "loss": 1.03003
+      },
+      "cached_vs_reload": 9,
+      "seconds": 0.84,
+      "training_data_sha256": "1a1ffe52d3fc479b849d6b4b757780b37738e9095d1acffb26546044c44ade9f",
+      "weights_sha256": "ae97067210c5efcdf0d2f9141b607aeaa52b36867deb7956ad99b0a7163d3fb8"
+    },
+    {
+      "task": "director",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 32,
+      "parameters": 184320,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 22,
+      "train": 828,
+      "validation": 37,
+      "baseline": {
+        "correct": 2,
+        "total": 74,
+        "accuracy": 0.027,
+        "loss": 4.85214
+      },
+      "trained": {
+        "correct": 19,
+        "total": 74,
+        "accuracy": 0.2568,
+        "loss": 2.70728
+      },
+      "cached_vs_reload": 74,
+      "seconds": 25.58,
+      "training_data_sha256": "9ce6ba2282ba326772762a3b2aaf907840557c4aee6995592c44e472265c8e1f",
+      "weights_sha256": "1a72a2c6044f5f580e9be7172ab53dadb4d80c553d27db42629887775fcf7411"
+    },
+    {
+      "task": "mechanic",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 17,
+      "train": 140,
+      "validation": 8,
+      "baseline": {
+        "correct": 4,
+        "total": 12,
+        "accuracy": 0.3333,
+        "loss": 2.35052
+      },
+      "trained": {
+        "correct": 8,
+        "total": 12,
+        "accuracy": 0.6667,
+        "loss": 0.99062
+      },
+      "cached_vs_reload": 12,
+      "seconds": 1.1,
+      "training_data_sha256": "002aa097608b67a3b5b9071e86e8056bba21de20357c42f99fe6e769d067c1ee",
+      "weights_sha256": "21949895984ae7db9baeb5b1f744ef90be8453feb8b732dcd3348d8b39dab64b"
+    },
+    {
+      "task": "narrator",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 15,
+      "train": 175,
+      "validation": 10,
+      "baseline": {
+        "correct": 1,
+        "total": 15,
+        "accuracy": 0.0667,
+        "loss": 2.08964
+      },
+      "trained": {
+        "correct": 11,
+        "total": 15,
+        "accuracy": 0.7333,
+        "loss": 0.68354
+      },
+      "cached_vs_reload": 15,
+      "seconds": 1.66,
+      "training_data_sha256": "ca8c471bbefbf064068c694fa31b224b30904f60b135becac896d2aedc26e6cb",
+      "weights_sha256": "4eccaa289602fffc21393fd15793f05b9670257468bee6cec4cc49aefefcd6e8"
+    },
+    {
+      "task": "pace",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 12,
+      "train": 105,
+      "validation": 6,
+      "baseline": {
+        "correct": 5,
+        "total": 9,
+        "accuracy": 0.5556,
+        "loss": 1.24216
+      },
+      "trained": {
+        "correct": 7,
+        "total": 9,
+        "accuracy": 0.7778,
+        "loss": 1.09774
+      },
+      "cached_vs_reload": 9,
+      "seconds": 0.83,
+      "training_data_sha256": "e2f21b6f28bffb78f4f482dcfaee28c1686a33f85c67a58cd2f4ffcac5e5698f",
+      "weights_sha256": "03f6faeb13f5be1742060401c915469671647e053eee45676044d39bf433dfe1"
+    },
+    {
+      "task": "performance",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 31,
+      "train": 210,
+      "validation": 12,
+      "baseline": {
+        "correct": 3,
+        "total": 18,
+        "accuracy": 0.1667,
+        "loss": 2.97502
+      },
+      "trained": {
+        "correct": 13,
+        "total": 18,
+        "accuracy": 0.7222,
+        "loss": 0.58545
+      },
+      "cached_vs_reload": 18,
+      "seconds": 2.14,
+      "training_data_sha256": "57e94f29eb0452b8cff350074a90420129de717aa88b818409f46f1cfdacf7ee",
+      "weights_sha256": "569d25df513a1544246bc70994ced21457734c40aadfbae4a3da58529f351e46"
+    },
+    {
+      "task": "playtester",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 22,
+      "train": 175,
+      "validation": 10,
+      "baseline": {
+        "correct": 4,
+        "total": 15,
+        "accuracy": 0.2667,
+        "loss": 1.72928
+      },
+      "trained": {
+        "correct": 10,
+        "total": 15,
+        "accuracy": 0.6667,
+        "loss": 0.74711
+      },
+      "cached_vs_reload": 15,
+      "seconds": 1.69,
+      "training_data_sha256": "db4a97472a57364de6362ea50499e8fb489904f7d83745dc57c6bff363d57a44",
+      "weights_sha256": "65b115e6854883b0af990e7a32c049a0f5caea7316e7dcc6e72e00408893ac5b"
+    },
+    {
+      "task": "power_arena",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 26,
+      "train": 63,
+      "validation": 2,
+      "baseline": {
+        "correct": 5,
+        "total": 6,
+        "accuracy": 0.8333,
+        "loss": 0.43291
+      },
+      "trained": {
+        "correct": 6,
+        "total": 6,
+        "accuracy": 1,
+        "loss": 0.04262
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.71,
+      "training_data_sha256": "2dc8db3bd753425bc7e35e8e1f959d8b5cafcb475095145b384cbf804f596aeb",
+      "weights_sha256": "3e55a1cdeb4cf73ca5600fcfbaf05459e7b7bc50891843aba0f201b68465b3e2"
+    },
+    {
+      "task": "power_builder",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 27,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 3,
+        "total": 6,
+        "accuracy": 0.5,
+        "loss": 0.75853
+      },
+      "trained": {
+        "correct": 4,
+        "total": 6,
+        "accuracy": 0.6667,
+        "loss": 0.38251
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.72,
+      "training_data_sha256": "ed1162133788c3c787695347a12a0224ca3e8c21ac107797c7ecf9359f7a63ef",
+      "weights_sha256": "ebebc6e335a95f4a350d9b9b083238112a9a3873fab6d8b9256f5768eeb49a1a"
+    },
+    {
+      "task": "power_capture",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 10,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 5,
+        "total": 6,
+        "accuracy": 0.8333,
+        "loss": 0.38396
+      },
+      "trained": {
+        "correct": 5,
+        "total": 6,
+        "accuracy": 0.8333,
+        "loss": 0.52707
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.66,
+      "training_data_sha256": "d5044ca1d7122eb907c8c6495ece91d717f98106fc69384b532930f23fad2ad1",
+      "weights_sha256": "e3e23ca86dff1eb452f994733585fb2a8dd666f1fb3b8bbba2c9b2766d903bf5"
+    },
+    {
+      "task": "power_cards",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 10,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 3,
+        "total": 6,
+        "accuracy": 0.5,
+        "loss": 0.63302
+      },
+      "trained": {
+        "correct": 3,
+        "total": 6,
+        "accuracy": 0.5,
+        "loss": 0.63239
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.74,
+      "training_data_sha256": "75613396cab8cad92684a36874c031ac2f10c161ff2765cfb3074995a65fb908",
+      "weights_sha256": "de9a8e06a3cb0ae9d8618d4f68b054cee01885969ea51bb41136eced33d1cd08"
+    },
+    {
+      "task": "power_defense",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 48,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 4,
+        "total": 6,
+        "accuracy": 0.6667,
+        "loss": 0.39298
+      },
+      "trained": {
+        "correct": 6,
+        "total": 6,
+        "accuracy": 1,
+        "loss": 0.17386
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.67,
+      "training_data_sha256": "6b8fed2442a79f7e31a16dd111eebeedaa1dfceceaf3a28e4171a5d3f5da5d9f",
+      "weights_sha256": "f6f5627cf4d2562763585327648c0c884606f04fcbceedb91f4f8dbffacca4a1"
+    },
+    {
+      "task": "power_duel",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 9,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 2,
+        "total": 6,
+        "accuracy": 0.3333,
+        "loss": 0.93227
+      },
+      "trained": {
+        "correct": 5,
+        "total": 6,
+        "accuracy": 0.8333,
+        "loss": 1.04791
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.69,
+      "training_data_sha256": "4ed10cac8c57c299f412a5a186a9b2ab1a847eb1c37b1cf3959c6ee12daab6f5",
+      "weights_sha256": "d4b46646c3399d99d30e6e904b49140e5f865fbe57184526107009265b83e5b1"
+    },
+    {
+      "task": "power_dungeon",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 14,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 5,
+        "total": 6,
+        "accuracy": 0.8333,
+        "loss": 0.49701
+      },
+      "trained": {
+        "correct": 5,
+        "total": 6,
+        "accuracy": 0.8333,
+        "loss": 0.38845
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.7,
+      "training_data_sha256": "65d2a79104fdf57cc42ccb06ebfc79213f5e4057105c251c7fe9df3010f13a08",
+      "weights_sha256": "05e4e61f543c8203462ee8e51ba3ddee8e6582da312d0141eab2105908cf0e49"
+    },
+    {
+      "task": "power_empire",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 12,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 4,
+        "total": 6,
+        "accuracy": 0.6667,
+        "loss": 0.85061
+      },
+      "trained": {
+        "correct": 5,
+        "total": 6,
+        "accuracy": 0.8333,
+        "loss": 0.17498
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.67,
+      "training_data_sha256": "8b2559600519a5f6ef3400d4a6e609fca7d9e0319eed756344dfd859f5043899",
+      "weights_sha256": "2a23a0c62dbf1b0f1106300091be16fc2d8a6a105a1b1cafaf6bcf8fc6b22a95"
+    },
+    {
+      "task": "power_escape",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 35,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 3,
+        "total": 6,
+        "accuracy": 0.5,
+        "loss": 0.63
+      },
+      "trained": {
+        "correct": 6,
+        "total": 6,
+        "accuracy": 1,
+        "loss": 0.07314
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.92,
+      "training_data_sha256": "2526a865737d6a0058c05ce4bf4db9b35a06327d8ad1117a515b267255ffe4b8",
+      "weights_sha256": "316418cc20d08d5369b7bb4847ec88256de012b78bf2a3bcb440809d6240b8e6"
+    },
+    {
+      "task": "power_expedition",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 9,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 3,
+        "total": 6,
+        "accuracy": 0.5,
+        "loss": 1.05718
+      },
+      "trained": {
+        "correct": 5,
+        "total": 6,
+        "accuracy": 0.8333,
+        "loss": 0.4088
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.65,
+      "training_data_sha256": "ee8c437cd5f669ad6888ff9886e7685f8f94664528321fe7b03cf90f4c93f229",
+      "weights_sha256": "a030c206bbdcb4a02e83acb7d462b3831695c772af6ee3e61b80888b644e3965"
+    },
+    {
+      "task": "power_explore",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 14,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 5,
+        "total": 6,
+        "accuracy": 0.8333,
+        "loss": 0.32321
+      },
+      "trained": {
+        "correct": 5,
+        "total": 6,
+        "accuracy": 0.8333,
+        "loss": 0.33677
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.67,
+      "training_data_sha256": "893a81834f9c837e4e3b5260b6a07b2313599de2a22052301da25e35e4e8aeea",
+      "weights_sha256": "7593d3a731a815b32b5fb5b32ccde7b55f1efe4eb4d947f32d75bee17f0c3ea8"
+    },
+    {
+      "task": "power_factory",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 21,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 2,
+        "total": 6,
+        "accuracy": 0.3333,
+        "loss": 0.92739
+      },
+      "trained": {
+        "correct": 5,
+        "total": 6,
+        "accuracy": 0.8333,
+        "loss": 0.7071
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.69,
+      "training_data_sha256": "c75871200e5fa1bb319051046cc7aa7c8814ad5164fb1bba8ffe68a707c2cba7",
+      "weights_sha256": "51aea6d635ce120ba98c722119712b0f1a7bb452a3f8d2bf3bf8a38ab0dea3f7"
+    },
+    {
+      "task": "power_farm",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 11,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 2,
+        "total": 6,
+        "accuracy": 0.3333,
+        "loss": 0.92926
+      },
+      "trained": {
+        "correct": 6,
+        "total": 6,
+        "accuracy": 1,
+        "loss": 0.11751
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.65,
+      "training_data_sha256": "5069b49e4e5a5cb105495fea3f0038f1a493d6c353f9660772fd38d84af282f5",
+      "weights_sha256": "1871b96ceeab6cfde2616ba6e2eb33acd8bc1ddde39a566534e795055bb24e2e"
+    },
+    {
+      "task": "power_flight",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 9,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 2,
+        "total": 6,
+        "accuracy": 0.3333,
+        "loss": 0.92835
+      },
+      "trained": {
+        "correct": 2,
+        "total": 6,
+        "accuracy": 0.3333,
+        "loss": 1.63597
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.67,
+      "training_data_sha256": "b0cc5a7945b51c3bbbe6768311b8a663b7ec24664cacedb3b570e370c959901d",
+      "weights_sha256": "00afd7382e9e39de27797b175c674341317e67a1e92d1859121c89b66d13a7f9"
+    },
+    {
+      "task": "power_lines",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 22,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 3,
+        "total": 6,
+        "accuracy": 0.5,
+        "loss": 0.53789
+      },
+      "trained": {
+        "correct": 4,
+        "total": 6,
+        "accuracy": 0.6667,
+        "loss": 0.40278
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.66,
+      "training_data_sha256": "4f8f7fb3dced1a100129e7fb651cd314fbd5d69ed435c03d2d16ed650b17c670",
+      "weights_sha256": "e18e1ec69350670adfe9feda81c5967a80f474df9977c3f3261d8a72e0c6ffe7"
+    },
+    {
+      "task": "power_loot",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 9,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 6,
+        "total": 6,
+        "accuracy": 1,
+        "loss": 0.29388
+      },
+      "trained": {
+        "correct": 6,
+        "total": 6,
+        "accuracy": 1,
+        "loss": 0.05287
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.63,
+      "training_data_sha256": "35a990388d8fa323a82894af7ecdbf8a7800a03c92c2b9eca4f5fcdb252d112e",
+      "weights_sha256": "82d984f0693a474191100f93cd92df5c67fb1db7fd7b8e94b53c07cc43031fc3"
+    },
+    {
+      "task": "power_match3",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 11,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 1,
+        "total": 6,
+        "accuracy": 0.1667,
+        "loss": 0.72459
+      },
+      "trained": {
+        "correct": 6,
+        "total": 6,
+        "accuracy": 1,
+        "loss": 0.13355
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.72,
+      "training_data_sha256": "ddab3a3e2a2349151db98eefd845a82b970ceeab24972029d7bd36921f874283",
+      "weights_sha256": "648974dbafcee3f9f4f893245ef8ecc4ec73b320a01aebe17419c64811a87307"
+    },
+    {
+      "task": "power_moba",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 7,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 4,
+        "total": 6,
+        "accuracy": 0.6667,
+        "loss": 0.53805
+      },
+      "trained": {
+        "correct": 5,
+        "total": 6,
+        "accuracy": 0.8333,
+        "loss": 0.20178
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.67,
+      "training_data_sha256": "7a6a132f2c30b9ebe62e309b19165d246ed3e0ae87bcb6eac1bcdf0f8bb60d4f",
+      "weights_sha256": "4c56960a89f9a42c82ff5e24c7cb13512e1de2e77f2ac804eaf390e4389f6c4b"
+    },
+    {
+      "task": "power_party",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 12,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 4,
+        "total": 6,
+        "accuracy": 0.6667,
+        "loss": 1.10661
+      },
+      "trained": {
+        "correct": 6,
+        "total": 6,
+        "accuracy": 1,
+        "loss": 0.13921
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.68,
+      "training_data_sha256": "e6633a596fa092226538b208026e2b8ad6d670938394f7c8f4aa7520488b1c9a",
+      "weights_sha256": "0f92b56e8018a362ebea469d7337412e904cdf4168c71a5d10adc6aabb5fd6da"
+    },
+    {
+      "task": "power_platform",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 39,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 6,
+        "total": 6,
+        "accuracy": 1,
+        "loss": 0.45244
+      },
+      "trained": {
+        "correct": 5,
+        "total": 6,
+        "accuracy": 0.8333,
+        "loss": 0.32931
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.71,
+      "training_data_sha256": "79d4fae5505a7e85a7d5a974ed477d43aa545f7711e4e76deed67010be6a8b24",
+      "weights_sha256": "e86cf29bbd3e992783a7cbf7870e6303606063b5ce54f45c4bf50a5c4dad6904"
+    },
+    {
+      "task": "power_push",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 13,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 4,
+        "total": 6,
+        "accuracy": 0.6667,
+        "loss": 0.69312
+      },
+      "trained": {
+        "correct": 6,
+        "total": 6,
+        "accuracy": 1,
+        "loss": 0.10498
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.73,
+      "training_data_sha256": "6a097adcff4f77ec54b53682bc2d594e431d5cdc477c969a08c22b0a3a0f7b3d",
+      "weights_sha256": "906af7722a6a613ebf0bebc02b23d8d34032d41ad9d474bc3c1302ca35780eb2"
+    },
+    {
+      "task": "power_quiz",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 6,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 4,
+        "total": 6,
+        "accuracy": 0.6667,
+        "loss": 0.82759
+      },
+      "trained": {
+        "correct": 5,
+        "total": 6,
+        "accuracy": 0.8333,
+        "loss": 0.38933
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.67,
+      "training_data_sha256": "65cebfd9809ce77f18b673db049fdb15b64adbcf9e2640fd0c7f3d3d8bb43bcd",
+      "weights_sha256": "eabdf0d251254b2ffbf0bea34aabb97d786eaa0c245da36b4c7803497903913f"
+    },
+    {
+      "task": "power_race",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 13,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 5,
+        "total": 6,
+        "accuracy": 0.8333,
+        "loss": 0.64266
+      },
+      "trained": {
+        "correct": 4,
+        "total": 6,
+        "accuracy": 0.6667,
+        "loss": 1.23046
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.7,
+      "training_data_sha256": "0f025a5b0df68b586fb380b5ad6092d372a3865427babea1b9d35d10cb5dfce1",
+      "weights_sha256": "87bfb70772735fcbb82fe4bd528a124d09fea1263a32eda2c01fe0ae05f3cd7b"
+    },
+    {
+      "task": "power_rhythm",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 11,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 3,
+        "total": 6,
+        "accuracy": 0.5,
+        "loss": 0.75833
+      },
+      "trained": {
+        "correct": 6,
+        "total": 6,
+        "accuracy": 1,
+        "loss": 0.09773
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.68,
+      "training_data_sha256": "553a3d28efa5228a929a3ce4a942fd6a18e3616a7c7425b88a88c86f9de49ade",
+      "weights_sha256": "d39357305f35288392ebf9f6efc0ec6912865fd363a29a617a919c55e7493228"
+    },
+    {
+      "task": "power_rogue",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 10,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 2,
+        "total": 6,
+        "accuracy": 0.3333,
+        "loss": 0.77283
+      },
+      "trained": {
+        "correct": 3,
+        "total": 6,
+        "accuracy": 0.5,
+        "loss": 0.83938
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.65,
+      "training_data_sha256": "2150f1282a723416006598a56560356c8b8a8b4fb48ebc0c8df4e5420ea4163e",
+      "weights_sha256": "24588f02f5cab0fd94405ee08a9f3cf5443875d3d571cd6f1864a6a3750f6fca"
+    },
+    {
+      "task": "power_royale",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 31,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 4,
+        "total": 6,
+        "accuracy": 0.6667,
+        "loss": 0.38046
+      },
+      "trained": {
+        "correct": 4,
+        "total": 6,
+        "accuracy": 0.6667,
+        "loss": 0.61054
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.7,
+      "training_data_sha256": "17b00b0a5403a118306f560d665af2983a2b48ff47fc695394cf31e2629e01cb",
+      "weights_sha256": "d0354dcded85d2465b08114067540c54dbce441435a13015fff18a349656bd0d"
+    },
+    {
+      "task": "power_rpg",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 9,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 2,
+        "total": 6,
+        "accuracy": 0.3333,
+        "loss": 0.79438
+      },
+      "trained": {
+        "correct": 4,
+        "total": 6,
+        "accuracy": 0.6667,
+        "loss": 1.19382
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.66,
+      "training_data_sha256": "f9bb2bda23d69f38864d943b3180c67686d4f34394809a779fb85376b76eea77",
+      "weights_sha256": "5f0e0c6ce2746a60d264827d910d1f28d40115e285dae5058365d426554881c6"
+    },
+    {
+      "task": "power_rts",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 12,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 4,
+        "total": 6,
+        "accuracy": 0.6667,
+        "loss": 0.799
+      },
+      "trained": {
+        "correct": 4,
+        "total": 6,
+        "accuracy": 0.6667,
+        "loss": 0.87031
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.66,
+      "training_data_sha256": "f92128d5546c384d016cd1d3e3d6db8e2634bbdad2f780af02b89770861e198e",
+      "weights_sha256": "332fbe0fb3549269e6ae266de0fb8dd28aa2e36fb2d15deb4c8d2f9c284a4586"
+    },
+    {
+      "task": "power_runner",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 12,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 4,
+        "total": 6,
+        "accuracy": 0.6667,
+        "loss": 0.59069
+      },
+      "trained": {
+        "correct": 4,
+        "total": 6,
+        "accuracy": 0.6667,
+        "loss": 0.63661
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.67,
+      "training_data_sha256": "97b27d68115f40cc8db4891dd16f2bbbcdc07db73e5070bc299ef33265241682",
+      "weights_sha256": "7e1a45fc58dce33a3814a556f96543e05039b395bc542df3c6ba50a09d097bd5"
+    },
+    {
+      "task": "power_sandbox",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 45,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 2,
+        "total": 6,
+        "accuracy": 0.3333,
+        "loss": 0.96611
+      },
+      "trained": {
+        "correct": 5,
+        "total": 6,
+        "accuracy": 0.8333,
+        "loss": 0.26039
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.73,
+      "training_data_sha256": "5424c5664252ead9ca6ff8c4f1637d4eb857df4b279a669f9ca83936b5304707",
+      "weights_sha256": "ce15601dc0192ea314f9e539cada9501ce8ed8594be1e03be9edcaf76ca26720"
+    },
+    {
+      "task": "power_scroll",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 4,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 5,
+        "total": 6,
+        "accuracy": 0.8333,
+        "loss": 0.54999
+      },
+      "trained": {
+        "correct": 4,
+        "total": 6,
+        "accuracy": 0.6667,
+        "loss": 0.60242
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.72,
+      "training_data_sha256": "889fde2ee78ad5b675d21718619de7f9d15345473971dd348cd930fba0215fe9",
+      "weights_sha256": "52c914c623440c4f2978eb0ae6b577718e2cb6c0e385941182ebf3b6c4ec8bb7"
+    },
+    {
+      "task": "power_sport",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 27,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 5,
+        "total": 6,
+        "accuracy": 0.8333,
+        "loss": 0.38594
+      },
+      "trained": {
+        "correct": 6,
+        "total": 6,
+        "accuracy": 1,
+        "loss": 0.05711
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.7,
+      "training_data_sha256": "d936ad9e71fc25db5186189dda77db9a35bec84e4a85e462850964df30619133",
+      "weights_sha256": "2ae291d59955b13462daf36c430722d7ab4d5da83c96946afb36bc1357beece0"
+    },
+    {
+      "task": "power_stealth",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 17,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 4,
+        "total": 6,
+        "accuracy": 0.6667,
+        "loss": 0.73317
+      },
+      "trained": {
+        "correct": 5,
+        "total": 6,
+        "accuracy": 0.8333,
+        "loss": 0.36659
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.69,
+      "training_data_sha256": "7cdd825a61cf3c048fb74f5a9a9be577fb9a10f0708921c997c5f694f60958ab",
+      "weights_sha256": "c4b446e49a8eb3236e03d9a102f2da360e6ee3efd5b452c867dec0be516fe6e5"
+    },
+    {
+      "task": "power_story",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 9,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 4,
+        "total": 6,
+        "accuracy": 0.6667,
+        "loss": 0.6813
+      },
+      "trained": {
+        "correct": 4,
+        "total": 6,
+        "accuracy": 0.6667,
+        "loss": 0.72707
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.64,
+      "training_data_sha256": "ecc016a673818c54feecf61750b70c47357dfbf2cde6ec013458d5b3264a459d",
+      "weights_sha256": "f0317c65f997bc9433f26a6e18baedcbe8948bf492ee63968d552057689c2639"
+    },
+    {
+      "task": "power_survival",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 4,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 3,
+        "total": 6,
+        "accuracy": 0.5,
+        "loss": 0.64514
+      },
+      "trained": {
+        "correct": 5,
+        "total": 6,
+        "accuracy": 0.8333,
+        "loss": 0.79349
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.65,
+      "training_data_sha256": "4655b94690a5dfc28998fed7828ae5b9520bb1f59aed0cd41cad39b957d264d4",
+      "weights_sha256": "1fadf358119a24635824539d857575a692688bff8dd47013940dc5ce4085191f"
+    },
+    {
+      "task": "power_tactics",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 25,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 3,
+        "total": 6,
+        "accuracy": 0.5,
+        "loss": 0.61945
+      },
+      "trained": {
+        "correct": 6,
+        "total": 6,
+        "accuracy": 1,
+        "loss": 0.0564
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.72,
+      "training_data_sha256": "02e6ebf6727c306587a1f7e2317b4bbe54896c5b3c09a310df1bc8fc07f83e9b",
+      "weights_sha256": "2d2f3266fbdd564cb0cbbe1f1c8f6df1ddb227d087ea547d3cba9aaa1fd18bc9"
+    },
+    {
+      "task": "power_world",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 42,
+      "train": 70,
+      "validation": 2,
+      "baseline": {
+        "correct": 1,
+        "total": 6,
+        "accuracy": 0.1667,
+        "loss": 1.2197
+      },
+      "trained": {
+        "correct": 6,
+        "total": 6,
+        "accuracy": 1,
+        "loss": 0.20912
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.71,
+      "training_data_sha256": "1f7781705b04559bd01746651a75e832f49069ab3aeb9dc0815be974f1ecdfeb",
+      "weights_sha256": "dbea3f67f3ce6e3c74c8b7be420af8131a5c2ddf117030e83a70f7beb016f4e5"
+    },
+    {
+      "task": "renderer",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 11,
+      "train": 80,
+      "validation": 4,
+      "baseline": {
+        "correct": 4,
+        "total": 6,
+        "accuracy": 0.6667,
+        "loss": 0.8535
+      },
+      "trained": {
+        "correct": 5,
+        "total": 6,
+        "accuracy": 0.8333,
+        "loss": 0.19862
+      },
+      "cached_vs_reload": 6,
+      "seconds": 0.66,
+      "training_data_sha256": "7c57be162623ba62d1a13c52c451cb61b1231c5e8e26945cf8222d818da6706c",
+      "weights_sha256": "1763ca0648eecc310ffe536b4e75af2b21f52681399e95b6e84a4ea74cac2aa0"
+    },
+    {
+      "task": "sculptor",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 21,
+      "train": 120,
+      "validation": 8,
+      "baseline": {
+        "correct": 3,
+        "total": 12,
+        "accuracy": 0.25,
+        "loss": 1.34514
+      },
+      "trained": {
+        "correct": 8,
+        "total": 12,
+        "accuracy": 0.6667,
+        "loss": 0.60104
+      },
+      "cached_vs_reload": 12,
+      "seconds": 0.97,
+      "training_data_sha256": "fb8924137cb8c536fe18744153574fb33bbe7e75fbaeaf06761981cb9fc6a86b",
+      "weights_sha256": "c00f6cef9d012801ce9b313ccc98bb12cb4b12e55e4b44d1fe1d016ae93edcea"
+    },
+    {
+      "task": "session",
+      "base": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "device": "mps",
+      "rank": 8,
+      "parameters": 46080,
+      "seed": 17,
+      "learning_rate": 0.004,
+      "epoch": 16,
+      "train": 105,
+      "validation": 6,
+      "baseline": {
+        "correct": 3,
+        "total": 9,
+        "accuracy": 0.3333,
+        "loss": 1.03561
+      },
+      "trained": {
+        "correct": 7,
+        "total": 9,
+        "accuracy": 0.7778,
+        "loss": 0.69813
+      },
+      "cached_vs_reload": 9,
+      "seconds": 0.81,
+      "training_data_sha256": "930324fdbb29120ca24386e94d815e292bd6a2c9a55a6ebf5400f2ea0df66987",
+      "weights_sha256": "da03f7c29951e4ce6db2a9c1aa6c4e30f0b2db847ba56fda2117b0ba718f2e26"
+    }
+  ]
+}

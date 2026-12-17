@@ -1,0 +1,22 @@
+{
+  "title": "Last Ember",
+  "ability": "gust",
+  "hero": "panda",
+  "scarf": "gold",
+  "world": "autumn",
+  "mode": "escape",
+  "difficulty": "hard",
+  "seed": 154,
+  "course": [
+    "left",
+    "right",
+    "boost",
+    "patrol",
+    "weave",
+    "left",
+    "gap",
+    "hurdle",
+    "boost",
+    "patrol"
+  ]
+}

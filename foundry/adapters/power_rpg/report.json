@@ -1,0 +1,29 @@
+{
+  "task": "power_rpg",
+  "base": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "device": "mps",
+  "rank": 8,
+  "parameters": 46080,
+  "seed": 17,
+  "learning_rate": 0.004,
+  "epoch": 9,
+  "train": 70,
+  "validation": 2,
+  "baseline": {
+    "correct": 2,
+    "total": 6,
+    "accuracy": 0.3333,
+    "loss": 0.79438
+  },
+  "trained": {
+    "correct": 4,
+    "total": 6,
+    "accuracy": 0.6667,
+    "loss": 1.19382
+  },
+  "cached_vs_reload": 6,
+  "seconds": 0.66,
+  "training_data_sha256": "f9bb2bda23d69f38864d943b3180c67686d4f34394809a779fb85376b76eea77",
+  "weights_sha256": "5f0e0c6ce2746a60d264827d910d1f28d40115e285dae5058365d426554881c6"
+}

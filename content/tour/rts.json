@@ -1,0 +1,45 @@
+{
+  "format": 2,
+  "pack": "rts@1",
+  "title": "Copper Vein Run",
+  "seed": 7731,
+  "view": "3d",
+  "theme": "ember",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "income": 2
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Outpost",
+      "tier": 0,
+      "talent": "first",
+      "seed": 7731,
+      "settings": {},
+      "brief": "Raw timber shacks huddle beside a turquoise creek where prospectors stake claims and rival crews already dig test shafts.",
+      "theme": "lagoon"
+    },
+    {
+      "id": "level-2",
+      "name": "Supply Lanes",
+      "tier": 1,
+      "talent": "second",
+      "seed": 15650,
+      "settings": {},
+      "brief": "Wagon ruts cut through apple groves and copper haze, each convoy a lifeline between the outpost and the ridge ahead.",
+      "theme": "orchard"
+    },
+    {
+      "id": "level-3",
+      "name": "Citadel",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 23569,
+      "settings": {},
+      "brief": "Smoke curls from forge chimneys atop a basalt shelf where the richest vein is exposed and three crews race to hold it.",
+      "theme": "ember"
+    }
+  ]
+}

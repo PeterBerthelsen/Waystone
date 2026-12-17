@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Echo — Keep the turn after your next stone.",
+  "second": "Erode — Lift the last rival stone."
+ },
+ "rows": [
+  {
+   "text": "echo",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want echo.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to echo",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my lines game use echo.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is echo",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need echo please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for echo.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "keep the turn after your next stone.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want keep the turn after your next stone..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to keep the turn after your next stone.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my lines game use keep the turn after your next stone..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is keep the turn after your next stone.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need keep the turn after your next stone. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for keep the turn after your next stone..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "extra turn",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want extra turn.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to extra turn",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my lines game use extra turn.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is extra turn",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need extra turn please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for extra turn.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "play again",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want play again.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to play again",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my lines game use play again.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is play again",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need play again please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for play again.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "place twice",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want place twice.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to place twice",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my lines game use place twice.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is place twice",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need place twice please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for place twice.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "another go",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Let me move twice in a row.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Give me two placements.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Skip their turn.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "erode",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want erode.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to erode",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my lines game use erode.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is erode",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need erode please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for erode.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "lift the last rival stone.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want lift the last rival stone..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to lift the last rival stone.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my lines game use lift the last rival stone..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is lift the last rival stone.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need lift the last rival stone. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for lift the last rival stone..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "remove rival stone",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want remove rival stone.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to remove rival stone",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my lines game use remove rival stone.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is remove rival stone",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need remove rival stone please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for remove rival stone.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "undo opponent",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want undo opponent.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to undo opponent",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my lines game use undo opponent.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is undo opponent",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need undo opponent please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for undo opponent.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "lift stone",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want lift stone.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to lift stone",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my lines game use lift stone.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is lift stone",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need lift stone please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for lift stone.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "erase a piece",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Delete their last move.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Make an enemy token disappear.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Take away their newest piece.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

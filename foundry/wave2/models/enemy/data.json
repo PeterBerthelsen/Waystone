@@ -1,0 +1,3226 @@
+[
+  {
+    "text": "Implement this brief for the next scene, close, stand still, pursue.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "close, stand still, hesitate",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, close, stand still, hesitate.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use close, stand still, hesitate.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need close, stand still, hesitate for this game.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "close, stand still, shy",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, close, stand still, shy.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use close, stand still, shy.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need close, stand still, shy for this game.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "close, stand still, feint",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, close, stand still, feint.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use close, stand still, feint.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need close, stand still, feint for this game.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "close, pace sideways, pursue",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, close, pace sideways, pursue.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use close, pace sideways, pursue.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need close, pace sideways, pursue for this game.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "close, pace sideways, hesitate",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, close, pace sideways, hesitate.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use close, pace sideways, hesitate.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need close, pace sideways, hesitate for this game.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "close, pace sideways, shy",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, close, pace sideways, shy.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use close, pace sideways, shy.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need close, pace sideways, shy for this game.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, close, pace sideways, feint.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "close, pace vertically, pursue",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, close, pace vertically, pursue.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use close, pace vertically, pursue.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need close, pace vertically, pursue for this game.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "close, pace vertically, hesitate",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, close, pace vertically, hesitate.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use close, pace vertically, hesitate.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need close, pace vertically, hesitate for this game.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with close, pace vertically, shy.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "val"
+  },
+  {
+    "text": "close, pace vertically, feint",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, close, pace vertically, feint.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use close, pace vertically, feint.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need close, pace vertically, feint for this game.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "close, circle, pursue",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, close, circle, pursue.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use close, circle, pursue.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need close, circle, pursue for this game.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, close, circle, hesitate.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "close, circle, shy",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, close, circle, shy.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use close, circle, shy.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need close, circle, shy for this game.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "close, circle, feint",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, close, circle, feint.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use close, circle, feint.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need close, circle, feint for this game.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "nearby, stand still, pursue",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, nearby, stand still, pursue.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use nearby, stand still, pursue.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need nearby, stand still, pursue for this game.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with nearby, stand still, hesitate.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "val"
+  },
+  {
+    "text": "nearby, stand still, shy",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, nearby, stand still, shy.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use nearby, stand still, shy.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need nearby, stand still, shy for this game.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "nearby, stand still, feint",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, nearby, stand still, feint.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use nearby, stand still, feint.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need nearby, stand still, feint for this game.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, nearby, pace sideways, pursue.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "nearby, pace sideways, hesitate",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, nearby, pace sideways, hesitate.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use nearby, pace sideways, hesitate.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need nearby, pace sideways, hesitate for this game.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "nearby, pace sideways, shy",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, nearby, pace sideways, shy.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use nearby, pace sideways, shy.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need nearby, pace sideways, shy for this game.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "nearby, pace sideways, feint",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, nearby, pace sideways, feint.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use nearby, pace sideways, feint.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need nearby, pace sideways, feint for this game.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "nearby, pace vertically, pursue",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, nearby, pace vertically, pursue.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use nearby, pace vertically, pursue.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need nearby, pace vertically, pursue for this game.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "nearby, pace vertically, hesitate",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, nearby, pace vertically, hesitate.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use nearby, pace vertically, hesitate.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need nearby, pace vertically, hesitate for this game.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "nearby, pace vertically, shy",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, nearby, pace vertically, shy.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use nearby, pace vertically, shy.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need nearby, pace vertically, shy for this game.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, nearby, pace vertically, feint.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "nearby, circle, pursue",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, nearby, circle, pursue.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use nearby, circle, pursue.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need nearby, circle, pursue for this game.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "nearby, circle, hesitate",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, nearby, circle, hesitate.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use nearby, circle, hesitate.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need nearby, circle, hesitate for this game.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with nearby, circle, shy.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "val"
+  },
+  {
+    "text": "nearby, circle, feint",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, nearby, circle, feint.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use nearby, circle, feint.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need nearby, circle, feint for this game.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "watchful, stand still, pursue",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, watchful, stand still, pursue.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use watchful, stand still, pursue.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need watchful, stand still, pursue for this game.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "watchful, stand still, hesitate",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, watchful, stand still, hesitate.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use watchful, stand still, hesitate.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need watchful, stand still, hesitate for this game.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, watchful, stand still, shy.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "watchful, stand still, feint",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, watchful, stand still, feint.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use watchful, stand still, feint.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need watchful, stand still, feint for this game.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "watchful, pace sideways, pursue",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, watchful, pace sideways, pursue.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use watchful, pace sideways, pursue.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need watchful, pace sideways, pursue for this game.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with watchful, pace sideways, hesitate.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "val"
+  },
+  {
+    "text": "watchful, pace sideways, shy",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, watchful, pace sideways, shy.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use watchful, pace sideways, shy.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need watchful, pace sideways, shy for this game.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "watchful, pace sideways, feint",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, watchful, pace sideways, feint.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use watchful, pace sideways, feint.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need watchful, pace sideways, feint for this game.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, watchful, pace vertically, pursue.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "watchful, pace vertically, hesitate",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, watchful, pace vertically, hesitate.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use watchful, pace vertically, hesitate.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need watchful, pace vertically, hesitate for this game.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "watchful, pace vertically, shy",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, watchful, pace vertically, shy.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use watchful, pace vertically, shy.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need watchful, pace vertically, shy for this game.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "watchful, pace vertically, feint",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, watchful, pace vertically, feint.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use watchful, pace vertically, feint.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need watchful, pace vertically, feint for this game.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "watchful, circle, pursue",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, watchful, circle, pursue.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use watchful, circle, pursue.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need watchful, circle, pursue for this game.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "watchful, circle, hesitate",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, watchful, circle, hesitate.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use watchful, circle, hesitate.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need watchful, circle, hesitate for this game.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "watchful, circle, shy",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, watchful, circle, shy.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use watchful, circle, shy.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need watchful, circle, shy for this game.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, watchful, circle, feint.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "far sighted, stand still, pursue",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, far sighted, stand still, pursue.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use far sighted, stand still, pursue.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need far sighted, stand still, pursue for this game.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "far sighted, stand still, hesitate",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, far sighted, stand still, hesitate.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use far sighted, stand still, hesitate.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need far sighted, stand still, hesitate for this game.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "far sighted, stand still, shy",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, far sighted, stand still, shy.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use far sighted, stand still, shy.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need far sighted, stand still, shy for this game.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with far sighted, stand still, feint.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "val"
+  },
+  {
+    "text": "far sighted, pace sideways, pursue",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, far sighted, pace sideways, pursue.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use far sighted, pace sideways, pursue.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need far sighted, pace sideways, pursue for this game.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "far sighted, pace sideways, hesitate",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, far sighted, pace sideways, hesitate.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use far sighted, pace sideways, hesitate.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need far sighted, pace sideways, hesitate for this game.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, far sighted, pace sideways, shy.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "far sighted, pace sideways, feint",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, far sighted, pace sideways, feint.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use far sighted, pace sideways, feint.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need far sighted, pace sideways, feint for this game.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "far sighted, pace vertically, pursue",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, far sighted, pace vertically, pursue.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use far sighted, pace vertically, pursue.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need far sighted, pace vertically, pursue for this game.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with far sighted, pace vertically, hesitate.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "val"
+  },
+  {
+    "text": "far sighted, pace vertically, shy",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, far sighted, pace vertically, shy.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use far sighted, pace vertically, shy.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need far sighted, pace vertically, shy for this game.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "far sighted, pace vertically, feint",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, far sighted, pace vertically, feint.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use far sighted, pace vertically, feint.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need far sighted, pace vertically, feint for this game.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, far sighted, circle, pursue.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "far sighted, circle, hesitate",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, far sighted, circle, hesitate.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use far sighted, circle, hesitate.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need far sighted, circle, hesitate for this game.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "far sighted, circle, shy",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, far sighted, circle, shy.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use far sighted, circle, shy.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need far sighted, circle, shy for this game.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "far sighted, circle, feint",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, far sighted, circle, feint.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use far sighted, circle, feint.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need far sighted, circle, feint for this game.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "train"
+  }
+]

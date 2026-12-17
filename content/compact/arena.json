@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "arena@1",
+  "title": "Starfall",
+  "seed": 49621,
+  "view": "2d",
+  "theme": "alpine",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "target": 12
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Firefly meadow",
+      "tier": 0,
+      "talent": "first",
+      "seed": 49621,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Whirling lights",
+      "tier": 1,
+      "talent": "second",
+      "seed": 57540,
+      "settings": {
+        "target": 17
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "Moonfall",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 65459,
+      "settings": {
+        "target": 22
+      }
+    }
+  ]
+}

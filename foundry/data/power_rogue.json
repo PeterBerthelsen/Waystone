@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Veil — Freeze nearby creatures for six steps.",
+  "second": "Lantern — Clear all creatures within two tiles."
+ },
+ "rows": [
+  {
+   "text": "veil",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want veil.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to veil",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my rogue game use veil.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is veil",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need veil please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for veil.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "freeze nearby creatures for six steps.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want freeze nearby creatures for six steps..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to freeze nearby creatures for six steps.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my rogue game use freeze nearby creatures for six steps..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is freeze nearby creatures for six steps.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need freeze nearby creatures for six steps. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for freeze nearby creatures for six steps..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "freeze",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want freeze.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to freeze",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my rogue game use freeze.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is freeze",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need freeze please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for freeze.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "pause creatures",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want pause creatures.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to pause creatures",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my rogue game use pause creatures.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is pause creatures",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need pause creatures please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for pause creatures.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "stop movement",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want stop movement.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to stop movement",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my rogue game use stop movement.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is stop movement",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need stop movement please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for stop movement.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "hold enemies still",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Make them unable to move.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Stall nearby monsters for a while.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Paralyze the creatures.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "lantern",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want lantern.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to lantern",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my rogue game use lantern.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is lantern",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need lantern please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for lantern.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "clear all creatures within two tiles.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want clear all creatures within two tiles..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to clear all creatures within two tiles.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my rogue game use clear all creatures within two tiles..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is clear all creatures within two tiles.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need clear all creatures within two tiles. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for clear all creatures within two tiles..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "clear area",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want clear area.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to clear area",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my rogue game use clear area.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is clear area",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need clear area please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for clear area.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "remove creatures",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want remove creatures.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to remove creatures",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my rogue game use remove creatures.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is remove creatures",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need remove creatures please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for remove creatures.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "banish",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want banish.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to banish",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my rogue game use banish.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is banish",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need banish please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for banish.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "empty nearby tiles",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Make the monsters disappear.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Get rid of everything close to me.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Clear threats within two spaces.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

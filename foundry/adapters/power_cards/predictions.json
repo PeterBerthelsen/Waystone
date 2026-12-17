@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Let my next play decide the winning suit.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Move the crown to my cards.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Change which suit beats the others.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Show me what they will play.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Look at the other hand.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Know their next card.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  }
+]

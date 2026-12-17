@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Protect me while I recover.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Restore lost health.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Give me temporary protection.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Bring the visible crystals to me.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Collect gems from across the cave.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Draw in loot.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "first"
+  }
+]

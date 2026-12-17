@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Reveal the neighbouring zone.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Find somewhere else to search.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Show another region on the map.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Bring nearby artifacts to me.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Attract all treasures in this zone.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Grab every local relic.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  }
+]

@@ -1,0 +1,107 @@
+{
+  "format": 2,
+  "pack": "quiz@1",
+  "title": "Cosmic Classroom",
+  "seed": 73,
+  "view": "2d",
+  "theme": "lagoon",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "rounds": 6
+  },
+  "questions": [
+    {
+      "prompt": "Which planet is known as the Red Planet?",
+      "answers": [
+        "Mars",
+        "Jupiter",
+        "Venus",
+        "Saturn"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "What is the largest planet in our solar system?",
+      "answers": [
+        "Jupiter",
+        "Neptune",
+        "Uranus",
+        "Saturn"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "Which planet orbits closest to the Sun?",
+      "answers": [
+        "Mercury",
+        "Venus",
+        "Earth",
+        "Mars"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "What is the only planet with confirmed life?",
+      "answers": [
+        "Earth",
+        "Mars",
+        "Europa",
+        "Titan"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "Which planet has the most famous rings?",
+      "answers": [
+        "Saturn",
+        "Jupiter",
+        "Neptune",
+        "Uranus"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "How many planets are in our solar system?",
+      "answers": [
+        "Eight",
+        "Seven",
+        "Nine",
+        "Ten"
+      ],
+      "correct": 0
+    }
+  ],
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Boarding at Launch Bay",
+      "tier": 0,
+      "talent": "first",
+      "seed": 73,
+      "settings": {},
+      "brief": "Sunlight glints off polished hulls as students gather beneath the gantry, engines humming a low pre-flight hymn.",
+      "theme": "ember"
+    },
+    {
+      "id": "level-2",
+      "name": "Orbital Garden Station",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7992,
+      "settings": {},
+      "brief": "Hydroponic domes glow amber overhead; the air smells of wet soil and recycled oxygen as Earth shrinks behind.",
+      "theme": "orchard"
+    },
+    {
+      "id": "level-3",
+      "name": "Descent into the Lagoon Nebula",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15911,
+      "settings": {},
+      "brief": "Turbulent teal clouds part to reveal a shimmering sea of ionized gas, the final exam venue wrapped in cosmic mist.",
+      "theme": "lagoon"
+    }
+  ]
+}

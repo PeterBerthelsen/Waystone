@@ -1,0 +1,20 @@
+{
+  "title": "Suncrest Run",
+  "ability": "standard",
+  "hero": "fox",
+  "scarf": "teal",
+  "world": "meadow",
+  "mode": "collect",
+  "difficulty": "normal",
+  "seed": 42,
+  "course": [
+    "trail",
+    "right",
+    "hurdle",
+    "left",
+    "patrol",
+    "boost",
+    "gap",
+    "trail"
+  ]
+}

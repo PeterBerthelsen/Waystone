@@ -1,0 +1,610 @@
+{
+ "instruction": "Choose how players connect to play.",
+ "options": {
+  "solo": "solo",
+  "local": "shared device",
+  "room": "online room"
+ },
+ "rows": [
+  {
+   "text": "solo",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with solo.",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "I want solo please.",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, solo.",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use solo",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "one player",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with one player.",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "I want one player please.",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, one player.",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use one player",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "single player",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with single player.",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "I want single player please.",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, single player.",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use single player",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "on my own",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with on my own.",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "I want on my own please.",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, on my own.",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use on my own",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "alone",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with alone.",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "I want alone please.",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, alone.",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use alone",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "just me",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with just me.",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "I want just me please.",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, just me.",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use just me",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "by myself",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with by myself.",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "I want by myself please.",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, by myself.",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use by myself",
+   "label": "solo",
+   "split": "train"
+  },
+  {
+   "text": "one person",
+   "label": "solo",
+   "split": "val"
+  },
+  {
+   "text": "only me",
+   "label": "solo",
+   "split": "val"
+  },
+  {
+   "text": "I play without anyone else.",
+   "label": "solo",
+   "split": "test"
+  },
+  {
+   "text": "An adventure for one.",
+   "label": "solo",
+   "split": "test"
+  },
+  {
+   "text": "Singleplayer offline.",
+   "label": "solo",
+   "split": "test"
+  },
+  {
+   "text": "couch",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with couch.",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "I want couch please.",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, couch.",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use couch",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "pass the phone",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with pass the phone.",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "I want pass the phone please.",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, pass the phone.",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use pass the phone",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "local multiplayer",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with local multiplayer.",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "I want local multiplayer please.",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, local multiplayer.",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use local multiplayer",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "hotseat",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with hotseat.",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "I want hotseat please.",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, hotseat.",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use hotseat",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "shared screen",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with shared screen.",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "I want shared screen please.",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, shared screen.",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use shared screen",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "one keyboard",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with one keyboard.",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "I want one keyboard please.",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, one keyboard.",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use one keyboard",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "same device",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with same device.",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "I want same device please.",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, same device.",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use same device",
+   "label": "local",
+   "split": "train"
+  },
+  {
+   "text": "split keyboard",
+   "label": "local",
+   "split": "val"
+  },
+  {
+   "text": "pass and play",
+   "label": "local",
+   "split": "val"
+  },
+  {
+   "text": "We take turns with the tablet.",
+   "label": "local",
+   "split": "test"
+  },
+  {
+   "text": "Two of us on one laptop.",
+   "label": "local",
+   "split": "test"
+  },
+  {
+   "text": "I sit beside my brother and share the controls.",
+   "label": "local",
+   "split": "test"
+  },
+  {
+   "text": "online",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with online.",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "I want online please.",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, online.",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use online",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "remote",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with remote.",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "I want remote please.",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, remote.",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use remote",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "network multiplayer",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with network multiplayer.",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "I want network multiplayer please.",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, network multiplayer.",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use network multiplayer",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "private room",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with private room.",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "I want private room please.",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, private room.",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use private room",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "join code",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with join code.",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "I want join code please.",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, join code.",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use join code",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "over the internet",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with over the internet.",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "I want over the internet please.",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, over the internet.",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use over the internet",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "separate devices",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with separate devices.",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "I want separate devices please.",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, separate devices.",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use separate devices",
+   "label": "room",
+   "split": "train"
+  },
+  {
+   "text": "across the internet",
+   "label": "room",
+   "split": "val"
+  },
+  {
+   "text": "invite link",
+   "label": "room",
+   "split": "val"
+  },
+  {
+   "text": "My friend is in another country.",
+   "label": "room",
+   "split": "test"
+  },
+  {
+   "text": "Play over wifi from two phones.",
+   "label": "room",
+   "split": "test"
+  },
+  {
+   "text": "Connect our computers.",
+   "label": "room",
+   "split": "test"
+  }
+ ]
+}

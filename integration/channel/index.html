@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><title>Waystone player</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" /><style>
+    body {
+      margin: 0;
+      background: #11171c;
+      color: white;
+      font: 16px system-ui;
+    }
+    iframe {
+      width: 100vw;
+      height: 100dvh;
+      display: block;
+      border: 0;
+    }
+    p {
+      margin: 1em;
+    }
+    p[hidden],
+    iframe[hidden] {
+      display: none;
+    }
+  </style>
+  <p role="status">Checking game files…</p>
+  <iframe hidden allowfullscreen title="Game"></iframe>
+  <script>
+    const statusEl = document.querySelector('p'),
+      frame = document.querySelector('iframe')
+    async function launch() {
+      if (!window.isSecureContext || !('serviceWorker' in navigator))
+        throw Error(
+          'Open on localhost or an HTTPS host with service workers enabled.',
+        )
+      await navigator.serviceWorker.register('./sw.js')
+      await navigator.serviceWorker.ready
+      if (!navigator.serviceWorker.controller)
+        await new Promise((ok) =>
+          navigator.serviceWorker.addEventListener('controllerchange', ok, {
+            once: true,
+          }),
+        )
+      const response = await fetch('./play', { cache: 'no-store' })
+      if (!response.ok)
+        throw Error('No verified game is available. Reconnect and try again.')
+      const html = await response.text()
+      frame.srcdoc = html
+      frame.hidden = false
+      statusEl.hidden = true
+    }
+    launch().catch((e) => (statusEl.textContent = e.message))
+  </script>
+</html>

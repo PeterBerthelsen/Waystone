@@ -1,0 +1,194 @@
+{
+  "tasks": {
+    "model": {
+      "train": 384,
+      "validation": 32,
+      "parameters": 823296,
+      "base": {
+        "n": 32,
+        "parsed": 0,
+        "valid": 0,
+        "exact": 0,
+        "fields": 0,
+        "possible": 128
+      },
+      "tuned": {
+        "n": 32,
+        "parsed": 32,
+        "valid": 32,
+        "exact": 32,
+        "fields": 128,
+        "possible": 128
+      },
+      "freeform": {
+        "exact": 3,
+        "n": 4
+      }
+    },
+    "rig": {
+      "train": 192,
+      "validation": 6,
+      "parameters": 823296,
+      "base": {
+        "n": 10,
+        "parsed": 0,
+        "valid": 0,
+        "exact": 0,
+        "fields": 0,
+        "possible": 30
+      },
+      "tuned": {
+        "n": 10,
+        "parsed": 10,
+        "valid": 10,
+        "exact": 10,
+        "fields": 30,
+        "possible": 30
+      },
+      "freeform": {
+        "exact": 2,
+        "n": 4
+      }
+    },
+    "level": {
+      "train": 384,
+      "validation": 6,
+      "parameters": 823296,
+      "base": {
+        "n": 10,
+        "parsed": 0,
+        "valid": 0,
+        "exact": 0,
+        "fields": 0,
+        "possible": 30
+      },
+      "tuned": {
+        "n": 10,
+        "parsed": 10,
+        "valid": 10,
+        "exact": 9,
+        "fields": 29,
+        "possible": 30
+      },
+      "freeform": {
+        "exact": 2,
+        "n": 4
+      }
+    },
+    "enemy": {
+      "train": 192,
+      "validation": 6,
+      "parameters": 823296,
+      "base": {
+        "n": 10,
+        "parsed": 0,
+        "valid": 0,
+        "exact": 0,
+        "fields": 0,
+        "possible": 30
+      },
+      "tuned": {
+        "n": 10,
+        "parsed": 10,
+        "valid": 10,
+        "exact": 10,
+        "fields": 30,
+        "possible": 30
+      },
+      "freeform": {
+        "exact": 3,
+        "n": 4
+      }
+    },
+    "test": {
+      "train": 192,
+      "validation": 6,
+      "parameters": 823296,
+      "base": {
+        "n": 10,
+        "parsed": 0,
+        "valid": 0,
+        "exact": 0,
+        "fields": 0,
+        "possible": 30
+      },
+      "tuned": {
+        "n": 10,
+        "parsed": 10,
+        "valid": 10,
+        "exact": 10,
+        "fields": 30,
+        "possible": 30
+      },
+      "freeform": {
+        "exact": 3,
+        "n": 4
+      }
+    }
+  },
+  "matrix": {
+    "attempts": 1000,
+    "wins": 1000,
+    "failures": [],
+    "byTest": {
+      "key gate": {
+        "wins": 200,
+        "total": 200
+      },
+      "fruit key gate": {
+        "wins": 300,
+        "total": 300
+      },
+      "locked key gate": {
+        "wins": 300,
+        "total": 300
+      },
+      "key start gate": {
+        "wins": 200,
+        "total": 200
+      }
+    }
+  },
+  "character": {
+    "bones": [
+      "Body",
+      "Head",
+      "WingL",
+      "WingR"
+    ],
+    "vertices": 22764,
+    "skins": 8,
+    "span": [
+      1.5513464701336197,
+      1.2545340359210968,
+      0.8541277385121457
+    ],
+    "angles": [
+      {
+        "frame": 0,
+        "left": 0,
+        "right": 0,
+        "head": 0
+      },
+      {
+        "frame": 9,
+        "left": 34.999983772405976,
+        "right": 34.999983772405976,
+        "head": 14.000000667965942
+      },
+      {
+        "frame": 18,
+        "left": 65.00000406944423,
+        "right": 65.00000406944423,
+        "head": 33.99999732347031
+      },
+      {
+        "frame": 27,
+        "left": 34.999983772405976,
+        "right": 34.999983772405976,
+        "head": 18.000027543774145
+      }
+    ],
+    "seconds": 1.5
+  }
+}

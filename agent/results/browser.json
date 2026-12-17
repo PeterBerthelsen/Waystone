@@ -1,0 +1,527 @@
+[
+  {
+    "suite": "acceptance",
+    "pack": "runner@1",
+    "view": "3d",
+    "playMs": 340,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "match3@1",
+    "view": "2d",
+    "playMs": 65,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "lines@1",
+    "view": "2d",
+    "playMs": 47,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "cards@1",
+    "view": "2d",
+    "playMs": 72,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "quiz@1",
+    "view": "2d",
+    "playMs": 52,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "push@1",
+    "view": "2d",
+    "playMs": 46,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "party@1",
+    "view": "2d",
+    "playMs": 61,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "story@1",
+    "view": "2d",
+    "playMs": 64,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "escape@1",
+    "view": "2d",
+    "playMs": 60,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "rhythm@1",
+    "view": "2d",
+    "playMs": 59,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "tactics@1",
+    "view": "2d",
+    "playMs": 64,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "rpg@1",
+    "view": "2d",
+    "playMs": 61,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "rogue@1",
+    "view": "2d",
+    "playMs": 61,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "survival@1",
+    "view": "2d",
+    "playMs": 61,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "builder@1",
+    "view": "2d",
+    "playMs": 63,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "factory@1",
+    "view": "2d",
+    "playMs": 62,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "farm@1",
+    "view": "2d",
+    "playMs": 62,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "sandbox@1",
+    "view": "2d",
+    "playMs": 65,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "empire@1",
+    "view": "2d",
+    "playMs": 59,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "defense@1",
+    "view": "3d",
+    "playMs": 95,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "rts@1",
+    "view": "3d",
+    "playMs": 115,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "moba@1",
+    "view": "3d",
+    "playMs": 101,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "platform@1",
+    "view": "3d",
+    "playMs": 119,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "explore@1",
+    "view": "3d",
+    "playMs": 119,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "runner@1",
+    "view": "3d",
+    "playMs": 355,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "arena@1",
+    "view": "3d",
+    "playMs": 120,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "dungeon@1",
+    "view": "3d",
+    "playMs": 139,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "expedition@1",
+    "view": "3d",
+    "playMs": 135,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "loot@1",
+    "view": "3d",
+    "playMs": 136,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "duel@1",
+    "view": "3d",
+    "playMs": 117,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "stealth@1",
+    "view": "3d",
+    "playMs": 137,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "scroll@1",
+    "view": "3d",
+    "playMs": 117,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "capture@1",
+    "view": "3d",
+    "playMs": 119,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "race@1",
+    "view": "3d",
+    "playMs": 118,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "flight@1",
+    "view": "3d",
+    "playMs": 120,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "sport@1",
+    "view": "3d",
+    "playMs": 105,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "royale@1",
+    "view": "3d",
+    "playMs": 103,
+    "errors": []
+  },
+  {
+    "suite": "qwen05",
+    "pack": "world@1",
+    "view": "3d",
+    "playMs": 119,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "match3@1",
+    "view": "2d",
+    "playMs": 66,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "lines@1",
+    "view": "2d",
+    "playMs": 47,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "cards@1",
+    "view": "2d",
+    "playMs": 65,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "quiz@1",
+    "view": "2d",
+    "playMs": 61,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "push@1",
+    "view": "2d",
+    "playMs": 61,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "party@1",
+    "view": "2d",
+    "playMs": 64,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "story@1",
+    "view": "2d",
+    "playMs": 62,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "escape@1",
+    "view": "2d",
+    "playMs": 62,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "rhythm@1",
+    "view": "2d",
+    "playMs": 47,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "tactics@1",
+    "view": "2d",
+    "playMs": 62,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "rpg@1",
+    "view": "2d",
+    "playMs": 64,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "rogue@1",
+    "view": "2d",
+    "playMs": 59,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "survival@1",
+    "view": "2d",
+    "playMs": 59,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "builder@1",
+    "view": "2d",
+    "playMs": 62,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "factory@1",
+    "view": "2d",
+    "playMs": 61,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "farm@1",
+    "view": "2d",
+    "playMs": 64,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "sandbox@1",
+    "view": "2d",
+    "playMs": 63,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "empire@1",
+    "view": "2d",
+    "playMs": 59,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "defense@1",
+    "view": "3d",
+    "playMs": 94,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "rts@1",
+    "view": "3d",
+    "playMs": 103,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "moba@1",
+    "view": "3d",
+    "playMs": 102,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "platform@1",
+    "view": "3d",
+    "playMs": 118,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "explore@1",
+    "view": "3d",
+    "playMs": 118,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "runner@1",
+    "view": "3d",
+    "playMs": 105,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "arena@1",
+    "view": "3d",
+    "playMs": 116,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "dungeon@1",
+    "view": "3d",
+    "playMs": 131,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "expedition@1",
+    "view": "3d",
+    "playMs": 119,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "loot@1",
+    "view": "3d",
+    "playMs": 136,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "duel@1",
+    "view": "3d",
+    "playMs": 100,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "stealth@1",
+    "view": "3d",
+    "playMs": 118,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "scroll@1",
+    "view": "3d",
+    "playMs": 116,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "capture@1",
+    "view": "3d",
+    "playMs": 121,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "race@1",
+    "view": "3d",
+    "playMs": 120,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "flight@1",
+    "view": "3d",
+    "playMs": 116,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "sport@1",
+    "view": "3d",
+    "playMs": 101,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "royale@1",
+    "view": "3d",
+    "playMs": 85,
+    "errors": []
+  },
+  {
+    "suite": "qwen4",
+    "pack": "world@1",
+    "view": "3d",
+    "playMs": 104,
+    "errors": []
+  }
+]

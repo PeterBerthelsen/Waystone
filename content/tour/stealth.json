@@ -1,0 +1,49 @@
+{
+  "format": 2,
+  "pack": "stealth@1",
+  "title": "Velvet Thief in the Snow",
+  "seed": 7318,
+  "view": "2d",
+  "theme": "alpine",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "guards": 3
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "The Courtyard",
+      "tier": 0,
+      "talent": "first",
+      "seed": 7318,
+      "settings": {},
+      "brief": "Snow settles on cobblestones where torchlight sweeps the frozen garden walls and a lone figure slips between shadowed hedges.",
+      "theme": "lagoon"
+    },
+    {
+      "id": "level-2",
+      "name": "Echo Hall",
+      "tier": 1,
+      "talent": "second",
+      "seed": 15237,
+      "settings": {
+        "guards": 4
+      },
+      "brief": "Marble corridors amplify every footstep and candlelight flickers across gilded portraits that seem to watch the thief pass.",
+      "theme": "orchard"
+    },
+    {
+      "id": "level-3",
+      "name": "The Silent Keep",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 23156,
+      "settings": {
+        "guards": 5
+      },
+      "brief": "A frozen tower looms over the village where no sound dares exist and five sentries patrol the silent halls above.",
+      "theme": "alpine"
+    }
+  ]
+}

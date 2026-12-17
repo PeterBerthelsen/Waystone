@@ -1,0 +1,68 @@
+{
+  "format": 2,
+  "pack": "story@1",
+  "title": "The Last Ferry",
+  "seed": 42,
+  "view": "2d",
+  "theme": "orchard",
+  "profile": "solo",
+  "players": 1,
+  "settings": {},
+  "story": [
+    {
+      "text": "You drift through flooded corridors of Velune, a city drowned decades ago. A faint bell tolls somewhere below. Bioluminescent algae pulse along cracked walls, guiding your descent.",
+      "choices": [
+        [
+          "Follow the bell deeper into the dark",
+          1
+        ],
+        [
+          "Swim toward a glowing archway ahead",
+          2
+        ]
+      ]
+    },
+    {
+      "text": "The bell hangs in a collapsed cathedral, its bronze surface green with age. The clapper is rimed with mineral crystal, motionless for a hundred years.",
+      "choices": [
+        [
+          "Touch the bell's frozen clapper",
+          3
+        ],
+        [
+          "Retreat and circle around the tower",
+          4
+        ]
+      ]
+    },
+    {
+      "text": "The archway frames a garden of coral towers. Inside, a ferryman's skeleton grips a rusted oar, facing the current as if ready to depart.",
+      "choices": [
+        [
+          "Step through the archway",
+          5
+        ],
+        [
+          "Dive beneath the archway's sill",
+          6
+        ]
+      ]
+    },
+    {
+      "text": "Your fingers crack the crystal shell. The bell rings once—a sound felt in bone. Velune's lights flicker awake across the city. You have woken it.",
+      "choices": []
+    },
+    {
+      "text": "You circle the tower and find a drowned stairwell leading up. Sunlight filters through. You surface knowing the bell still waits below, patient and unmoved.",
+      "choices": []
+    },
+    {
+      "text": "The ferryman's oar crumbles at your touch. A current seizes you, carrying you through a tunnel to a dry chamber where the bell rests, perfectly still.",
+      "choices": []
+    },
+    {
+      "text": "Beneath the sill you find an air pocket—ancient, sealed. Inside sits a smaller bell, warm to the touch. You take it, and the garden dims behind you.",
+      "choices": []
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Get more to eat.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Turn logs into meals.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Stock the pantry.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Light a fire to recover.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Trade timber for extra life.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Mend my injuries.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  }
+]

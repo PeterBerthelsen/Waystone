@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Give me my power choice now.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Skip the wait for an upgrade.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Pick a bonus immediately.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Let me move quicker.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Spend health on a burst of speed.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Race ahead for five seconds.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  }
+]

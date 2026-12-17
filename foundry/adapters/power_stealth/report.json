@@ -1,0 +1,29 @@
+{
+  "task": "power_stealth",
+  "base": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "device": "mps",
+  "rank": 8,
+  "parameters": 46080,
+  "seed": 17,
+  "learning_rate": 0.004,
+  "epoch": 17,
+  "train": 70,
+  "validation": 2,
+  "baseline": {
+    "correct": 4,
+    "total": 6,
+    "accuracy": 0.6667,
+    "loss": 0.73317
+  },
+  "trained": {
+    "correct": 5,
+    "total": 6,
+    "accuracy": 0.8333,
+    "loss": 0.36659
+  },
+  "cached_vs_reload": 6,
+  "seconds": 0.69,
+  "training_data_sha256": "7cdd825a61cf3c048fb74f5a9a9be577fb9a10f0708921c997c5f694f60958ab",
+  "weights_sha256": "c4b446e49a8eb3236e03d9a102f2da360e6ee3efd5b452c867dec0be516fe6e5"
+}

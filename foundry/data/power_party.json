@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Compass — Learn whether the answer lies on the vertical axis.",
+  "second": "Mirror — Reveal the opposite direction."
+ },
+ "rows": [
+  {
+   "text": "compass",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want compass.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to compass",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my party game use compass.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is compass",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need compass please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for compass.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "learn whether the answer lies on the vertical axis.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want learn whether the answer lies on the vertical axis..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to learn whether the answer lies on the vertical axis.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my party game use learn whether the answer lies on the vertical axis..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is learn whether the answer lies on the vertical axis.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need learn whether the answer lies on the vertical axis. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for learn whether the answer lies on the vertical axis..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "vertical hint",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want vertical hint.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to vertical hint",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my party game use vertical hint.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is vertical hint",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need vertical hint please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for vertical hint.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "axis clue",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want axis clue.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to axis clue",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my party game use axis clue.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is axis clue",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need axis clue please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for axis clue.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "north or south",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want north or south.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to north or south",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my party game use north or south.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is north or south",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need north or south please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for north or south.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "is it vertical",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Tell me which axis to use.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Does it point up or down?",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Help me tell vertical from horizontal.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "mirror",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want mirror.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to mirror",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my party game use mirror.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is mirror",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need mirror please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for mirror.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "reveal the opposite direction.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want reveal the opposite direction..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to reveal the opposite direction.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my party game use reveal the opposite direction..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is reveal the opposite direction.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need reveal the opposite direction. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for reveal the opposite direction..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "opposite direction",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want opposite direction.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to opposite direction",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my party game use opposite direction.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is opposite direction",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need opposite direction please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for opposite direction.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "inverse clue",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want inverse clue.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to inverse clue",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my party game use inverse clue.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is inverse clue",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need inverse clue please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for inverse clue.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "mirror hint",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want mirror hint.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to mirror hint",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my party game use mirror hint.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is mirror hint",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need mirror hint please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for mirror hint.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "reverse compass",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Show what faces the other way.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Reveal the direction across from the answer.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Give me a backwards hint.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

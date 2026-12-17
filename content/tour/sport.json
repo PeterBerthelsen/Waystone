@@ -1,0 +1,49 @@
+{
+  "format": 2,
+  "pack": "sport@1",
+  "title": "Seaside Showdown",
+  "seed": 17,
+  "view": "3d",
+  "theme": "lagoon",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "goals": 3
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Kickoff",
+      "tier": 0,
+      "talent": "first",
+      "seed": 17,
+      "settings": {},
+      "brief": "Salt wind sweeps across a sun-bleached pitch where the crowd hums with early-morning tension and the net waits at the far end.",
+      "theme": "lagoon"
+    },
+    {
+      "id": "level-2",
+      "name": "Rivals",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7936,
+      "settings": {
+        "goals": 4
+      },
+      "brief": "Afternoon heat presses down as rival colors fill the terraces and every touch draws a roar from the harbor-side stands.",
+      "theme": "orchard"
+    },
+    {
+      "id": "level-3",
+      "name": "Golden Goal",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15855,
+      "settings": {
+        "goals": 5
+      },
+      "brief": "Dusk gilds the waterfront stadium and the air tastes of sugar and adrenaline as the final whistle approaches.",
+      "theme": "ember"
+    }
+  ]
+}

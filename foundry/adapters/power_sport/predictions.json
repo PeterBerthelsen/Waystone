@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Get to the ball and halt it.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Prevent the ball from rolling.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Take possession defensively.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Let me kick again right away.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Sprint towards the goal.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Give me a running kick.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  }
+]

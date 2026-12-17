@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Bring nearby stars to me.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Collect stars from a distance.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Make rewards fly towards me.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Move the wisps across the map.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Send danger far away.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Drive everyone back.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  }
+]

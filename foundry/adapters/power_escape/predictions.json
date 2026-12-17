@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Tell me where to look.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Point to an undiscovered artifact.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Reveal the location of the last clue.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Complete part of the sequence.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Give me the next digit.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Help open the lock after collecting everything.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  }
+]

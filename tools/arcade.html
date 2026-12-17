@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Waystone · Offline arcade</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111317;color:#f7f5f2;font:15px/1.45 system-ui,sans-serif}
+body>header{border-bottom:1px solid #ffffff19;background:#15171c}header div,article{max-width:1450px;width:90vw;margin:auto}header div,header b,nav,footer,section,aside{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header div{height:70px}header b{letter-spacing:-.6px;font-size:22px}small{color:#adbac9;font-size:13px}header small::before{content:'●';color:#7ddbae;margin-right:9px}
+section{margin:46px 0 34px}h1{font-size:clamp(42px,5vw,75px);line-height:1.05;margin:0;letter-spacing:-.065em}p{color:#b6bdca;font-size:16px;max-width:650px;margin:14px 0 0}
+button,input,select{background:#20232b;border:1px solid #383d48;border-radius:10px;color:#e6e7ed;padding:12px 15px;font:inherit}button,select{cursor:pointer}
+button{font-size:14px;font-weight:650}button[aria-pressed=true]{background:#ffbb56;color:#131416;border-color:#ffbb56}button:hover,select:hover{border-color:#f6cf99}
+aside,nav{flex-wrap:wrap}nav{gap:6px}input{width:min(320px,87vw)}footer{margin:24px 0 15px}footer b{font-size:14px}main{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 20px;padding-bottom:80px}
+a{color:inherit;text-decoration:none;display:block;border-radius:16px;transition:transform .18s;background:#1b1e25;overflow:hidden;box-shadow:0 0 0 1px #fff1}a:hover,a:focus-visible{transform:translateY(-4px);box-shadow:0 0 0 2px #fcb95c}a img{width:100%;aspect-ratio:480/292;display:block;object-fit:cover}
+a div{padding:14px 16px 18px}a strong{display:block;font-size:clamp(17px,1.35vw,23px);letter-spacing:-.04em;line-height:1.22}a p{font-size:13px;margin-top:9px}a span{display:block;color:#ffbf64;font-size:11px;font-weight:700;letter-spacing:.08em;margin-bottom:8px;text-transform:uppercase}
+a[hidden]{display:none}#nothing{padding-bottom:100px}
+@media(max-width:1150px){main{grid-template-columns:repeat(3,minmax(0,1fr))}section{align-items:start;flex-direction:column}}
+@media(max-width:790px){main{grid-template-columns:repeat(2,minmax(0,1fr))}aside{justify-content:start}section{margin:28px 0 24px}a div{padding:12px}}
+@media(max-width:480px){main{grid-template-columns:1fr}header b{font-size:18px}p{font-size:14px}nav button{padding:10px 9px}nav{flex-wrap:wrap}footer small{display:none}input{width:100%}}
+@media(prefers-reduced-motion:reduce){a{transition:none}}
+</style></head><body>
+<header><div><b><svg viewBox="0 0 36 36" width="31" fill="#ffba51"><path d="M0 25 13 3h8L8 25zM11 25 23 5l12 20h-8l-4-7-4 7zM9 28h18l-9 6z"/></svg>Waystone</b><small>Offline arcade</small></div></header>
+<article><section><div><h1>Pick a game</h1><p id="caption"></p></div><nav><button id="stock">Originals</button><button id="model">Qwen4</button><button id="tiny">Qwen 0.5B</button></nav></section>
+<aside><nav id="filters"><button value="">All games</button><button value="table">Tabletop</button><button value="grid">Strategy &amp; worlds</button><button value="platform">Platform</button><button value="action">Action</button></nav><input type="search" placeholder="Search titles or genres" aria-label="Find a game or genre"></aside>
+<footer><b id="count" aria-live="polite"></b><small>Open a game to play · Use Back to return</small></footer>
+<main></main><p hidden id="nothing">No games match those filters. Try another genre or clear the search.</p></article>
+<script>
+const games=__DATA__,covers=__ART__
+const $=s=>document.querySelector(s)
+let category='',model=location.hash==='#qwen',tiny=location.hash==='#compact'
+function render(){
+ $('#stock').setAttribute('aria-pressed',!model&&!tiny)
+ $('#tiny').setAttribute('aria-pressed',tiny)
+ $('#model').setAttribute('aria-pressed',model)
+ $('#caption').textContent=tiny?'37 games built locally with Qwen2.5 0.5B. The model chooses a title, palette and starting ability. Waystone supplies the rules and stages.':model?'37 Qwen4 campaigns with original stories, stage themes and special moves. Each stage has a verified route to victory.':'37 games, each with three stages. Earn stars, unlock the next level and beat your best run.'
+ $('main').replaceChildren()
+ for(const g of games){
+ const edition=tiny?g.compact:model?g.alt:g
+ const a=document.createElement('a')
+ a.href=(tiny?'compact-':model?'qwen-':'')+g.id+'.html'
+ a.innerHTML='<img alt=""><div><span></span><strong></strong><p></p></div>'
+ a.querySelector('img').src=covers[g.id]
+ a.querySelector('strong').textContent=edition.name
+ a.querySelector('span').textContent=g.tag+' · '+edition.manifest.renderer
+ a.querySelector('p').textContent=edition.description
+ a.dataset.family=g.family;a.dataset.terms=g.aliases.join(' ')+' '+g.id
+ $('main').append(a)
+ }
+ filter()
+}
+function filter(){
+ let count=0
+ for(const b of document.querySelectorAll('#filters button'))b.setAttribute('aria-pressed',b.value===category)
+ for(const a of document.links){
+ a.hidden=!!(category&&category!==a.dataset.family)||!(a.textContent+' '+a.dataset.terms).toLowerCase().includes($('input').value.toLowerCase())
+ if(!a.hidden)count++
+ }
+ $('#count').textContent=count+(count===1?' game':' games')
+ $('#nothing').hidden=count>0
+}
+for(const b of document.querySelectorAll('#filters button'))b.onclick=()=>{category=b.value;filter()}
+$('input').oninput=filter
+$('#stock').onclick=()=>{location.hash='originals'}
+$('#model').onclick=()=>{location.hash='qwen'}
+$('#tiny').onclick=()=>{location.hash='compact'}
+window.onhashchange=()=>{tiny=location.hash==='#compact';model=location.hash==='#qwen';render()}
+render()
+</script></body></html>

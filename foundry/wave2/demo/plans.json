@@ -1,0 +1,154 @@
+{
+  "model": {
+    "body": [
+      37,
+      30,
+      38
+    ],
+    "crest": 18,
+    "feathers": 4,
+    "paint": "jade"
+  },
+  "rig": {
+    "frames": 36,
+    "wing": [
+      0,
+      35,
+      65,
+      35,
+      0
+    ],
+    "head": [
+      0,
+      -14,
+      -34,
+      -18,
+      0
+    ]
+  },
+  "level": [
+    {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    }
+  ],
+  "enemy": {
+    "radius": 4,
+    "idle": [
+      "east",
+      "west"
+    ],
+    "alert": [
+      "wait",
+      "seek"
+    ]
+  },
+  "test": [
+    {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    }
+  ]
+}

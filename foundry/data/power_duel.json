@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Feint — Swap places and stun the rival for one second.",
+  "second": "Resolve — Refill guard and shield for three seconds."
+ },
+ "rows": [
+  {
+   "text": "feint",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want feint.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to feint",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my duel game use feint.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is feint",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need feint please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for feint.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "swap places and stun the rival for one second.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want swap places and stun the rival for one second..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to swap places and stun the rival for one second.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my duel game use swap places and stun the rival for one second..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is swap places and stun the rival for one second.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need swap places and stun the rival for one second. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for swap places and stun the rival for one second..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "swap places",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want swap places.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to swap places",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my duel game use swap places.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is swap places",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need swap places please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for swap places.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "stun",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want stun.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to stun",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my duel game use stun.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is stun",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need stun please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for stun.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "switch positions",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want switch positions.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to switch positions",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my duel game use switch positions.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is switch positions",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need switch positions please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for switch positions.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "trade spots",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Put me where the rival stands.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Daze my opponent.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Change places with the other player.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "resolve",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want resolve.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to resolve",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my duel game use resolve.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is resolve",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need resolve please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for resolve.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "refill guard and shield for three seconds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want refill guard and shield for three seconds..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to refill guard and shield for three seconds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my duel game use refill guard and shield for three seconds..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is refill guard and shield for three seconds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need refill guard and shield for three seconds. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for refill guard and shield for three seconds..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "refill guard",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want refill guard.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to refill guard",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my duel game use refill guard.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is refill guard",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need refill guard please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for refill guard.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "shield",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want shield.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to shield",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my duel game use shield.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is shield",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need shield please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for shield.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "protect",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want protect.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to protect",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my duel game use protect.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is protect",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need protect please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for protect.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "recover defence",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Block incoming moves.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Give me protection for three seconds.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Restore my guard meter.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

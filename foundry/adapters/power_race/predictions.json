@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Give me a burst of acceleration.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "I need straight line speed.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Outpace the other cars.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Line me up with the next gate.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Slow down before bends.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Keep me on track in curves.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  }
+]

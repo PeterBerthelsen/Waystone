@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Get rid of every blue tile.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Clear gems of the same shade.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Remove a color across the board.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Wipe the vertical and horizontal lines.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Make a plus shaped blast.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Clear two intersecting lines.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  }
+]

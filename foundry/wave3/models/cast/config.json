@@ -1,0 +1,6 @@
+{
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "instruction": "Create an animal courier. JSON species, body length and width in cm, accessory and jacket color.",
+  "epochs": 6,
+  "batch": 8
+}

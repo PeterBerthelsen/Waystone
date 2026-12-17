@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.blend[0-9]
+.DS_Store
+
+.local/
+__pycache__/
+.asset-*/
+.env*
+/projects/
+foundry/wave3/models/*/data.json
+foundry/wave3/release/index.html
+foundry/wave3/release/assets/*.blend
+*.safetensors

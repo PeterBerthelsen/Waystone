@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "empire@1",
+  "title": "Island Council",
+  "seed": 24172,
+  "view": "2d",
+  "theme": "alpine",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "rounds": 15
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Home waters",
+      "tier": 0,
+      "talent": "first",
+      "seed": 24172,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "The archipelago",
+      "tier": 1,
+      "talent": "second",
+      "seed": 32091,
+      "settings": {
+        "rounds": 18
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "Open ocean",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 40010,
+      "settings": {
+        "rounds": 21
+      }
+    }
+  ]
+}

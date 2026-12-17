@@ -1,0 +1,49 @@
+{
+  "format": 2,
+  "pack": "party@1",
+  "title": "Whisper Needle",
+  "seed": 73,
+  "view": "2d",
+  "theme": "lagoon",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "rounds": 4
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "The Compass Rose Awakens",
+      "tier": 0,
+      "talent": "first",
+      "seed": 73,
+      "settings": {},
+      "brief": "Dawn breaks over a tidal lagoon where the needle hums, pointing not north but toward buried questions.",
+      "theme": "lagoon"
+    },
+    {
+      "id": "level-2",
+      "name": "After Sunset",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7992,
+      "settings": {
+        "rounds": 5
+      },
+      "brief": "Amber orchard lanterns flicker as the needle spins freely now, answering only in riddles spoken backward.",
+      "theme": "orchard"
+    },
+    {
+      "id": "level-3",
+      "name": "Beyond the Pole",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15911,
+      "settings": {
+        "rounds": 6
+      },
+      "brief": "Ember-lit ridges wind through frozen peaks where the needle finally chooses a direction you must guess.",
+      "theme": "ember"
+    }
+  ]
+}

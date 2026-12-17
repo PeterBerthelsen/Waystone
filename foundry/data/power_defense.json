@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Frost — Slow the lane for six seconds.",
+  "second": "Surge — Triple tower speed for five seconds."
+ },
+ "rows": [
+  {
+   "text": "frost",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want frost.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to frost",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my defense game use frost.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is frost",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need frost please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for frost.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "slow the lane for six seconds.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want slow the lane for six seconds..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to slow the lane for six seconds.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my defense game use slow the lane for six seconds..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is slow the lane for six seconds.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need slow the lane for six seconds. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for slow the lane for six seconds..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "slow lane",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want slow lane.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to slow lane",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my defense game use slow lane.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is slow lane",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need slow lane please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for slow lane.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "freeze",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want freeze.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to freeze",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my defense game use freeze.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is freeze",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need freeze please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for freeze.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "slow enemies",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want slow enemies.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to slow enemies",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my defense game use slow enemies.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is slow enemies",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need slow enemies please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for slow enemies.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "sluggish wave",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Reduce how fast they approach.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Delay the incoming crowd.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Make everyone on the path move slowly.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "surge",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want surge.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to surge",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my defense game use surge.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is surge",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need surge please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for surge.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "triple tower speed for five seconds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want triple tower speed for five seconds..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to triple tower speed for five seconds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my defense game use triple tower speed for five seconds..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is triple tower speed for five seconds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need triple tower speed for five seconds. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for triple tower speed for five seconds..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "speed up towers",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want speed up towers.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to speed up towers",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my defense game use speed up towers.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is speed up towers",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need speed up towers please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for speed up towers.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "triple rate",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want triple rate.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to triple rate",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my defense game use triple rate.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is triple rate",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need triple rate please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for triple rate.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "fast sentries",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want fast sentries.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to fast sentries",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my defense game use fast sentries.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is fast sentries",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need fast sentries please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for fast sentries.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "tower boost",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Let my guards act more often.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Make the towers much faster.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Triple the pace of my defenders.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

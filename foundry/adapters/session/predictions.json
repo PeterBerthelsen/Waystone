@@ -1,0 +1,56 @@
+[
+  {
+    "text": "I play without anyone else.",
+    "target": "solo",
+    "baseline": "room",
+    "trained": "solo"
+  },
+  {
+    "text": "An adventure for one.",
+    "target": "solo",
+    "baseline": "solo",
+    "trained": "solo"
+  },
+  {
+    "text": "Singleplayer offline.",
+    "target": "solo",
+    "baseline": "solo",
+    "trained": "solo"
+  },
+  {
+    "text": "We take turns with the tablet.",
+    "target": "local",
+    "baseline": "solo",
+    "trained": "local"
+  },
+  {
+    "text": "Two of us on one laptop.",
+    "target": "local",
+    "baseline": "solo",
+    "trained": "local"
+  },
+  {
+    "text": "I sit beside my brother and share the controls.",
+    "target": "local",
+    "baseline": "room",
+    "trained": "local"
+  },
+  {
+    "text": "My friend is in another country.",
+    "target": "room",
+    "baseline": "room",
+    "trained": "room"
+  },
+  {
+    "text": "Play over wifi from two phones.",
+    "target": "room",
+    "baseline": "solo",
+    "trained": "local"
+  },
+  {
+    "text": "Connect our computers.",
+    "target": "room",
+    "baseline": "solo",
+    "trained": "local"
+  }
+]

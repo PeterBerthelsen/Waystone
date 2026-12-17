@@ -1,0 +1,92 @@
+[
+  {
+    "text": "Leave lots of room to move.",
+    "target": "open",
+    "baseline": "ruins",
+    "trained": "open"
+  },
+  {
+    "text": "A featureless plain.",
+    "target": "open",
+    "baseline": "ruins",
+    "trained": "open"
+  },
+  {
+    "text": "No cover anywhere.",
+    "target": "open",
+    "baseline": "open",
+    "trained": "open"
+  },
+  {
+    "text": "A handful of firs.",
+    "target": "pines",
+    "baseline": "forest",
+    "trained": "pines"
+  },
+  {
+    "text": "Space trees far apart.",
+    "target": "pines",
+    "baseline": "forest",
+    "trained": "forest"
+  },
+  {
+    "text": "Just two or three oaks.",
+    "target": "pines",
+    "baseline": "forest",
+    "trained": "pines"
+  },
+  {
+    "text": "Fill every corner with trees.",
+    "target": "forest",
+    "baseline": "forest",
+    "trained": "forest"
+  },
+  {
+    "text": "An impenetrable rainforest.",
+    "target": "forest",
+    "baseline": "ruins",
+    "trained": "ruins"
+  },
+  {
+    "text": "Crowd the map with evergreens.",
+    "target": "forest",
+    "baseline": "open",
+    "trained": "forest"
+  },
+  {
+    "text": "Cover from collapsed buildings.",
+    "target": "ruins",
+    "baseline": "ruins",
+    "trained": "ruins"
+  },
+  {
+    "text": "A medieval fortress in pieces.",
+    "target": "ruins",
+    "baseline": "ruins",
+    "trained": "ruins"
+  },
+  {
+    "text": "Lost remnants of a palace.",
+    "target": "ruins",
+    "baseline": "ruins",
+    "trained": "ruins"
+  },
+  {
+    "text": "Huge slabs of granite.",
+    "target": "rocky",
+    "baseline": "ruins",
+    "trained": "rocky"
+  },
+  {
+    "text": "Big rocks cover the board.",
+    "target": "rocky",
+    "baseline": "ruins",
+    "trained": "rocky"
+  },
+  {
+    "text": "Rugged stone outcrops.",
+    "target": "rocky",
+    "baseline": "ruins",
+    "trained": "ruins"
+  }
+]

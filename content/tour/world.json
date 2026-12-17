@@ -1,0 +1,49 @@
+{
+  "format": 2,
+  "pack": "world@1",
+  "title": "The Cartographer's Tides",
+  "seed": 7318,
+  "view": "2d",
+  "theme": "lagoon",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "target": 10
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Old Port",
+      "tier": 0,
+      "talent": "first",
+      "seed": 7318,
+      "settings": {},
+      "brief": "Salt-worn docks where the first chart was drawn, barnacles claiming every mooring post, and relics half-buried in the tide-washed sand.",
+      "theme": "lagoon"
+    },
+    {
+      "id": "level-2",
+      "name": "Northern Passage",
+      "tier": 1,
+      "talent": "second",
+      "seed": 15237,
+      "settings": {
+        "target": 15
+      },
+      "brief": "Cold fog rolls between black rocks where the old cartographer lost her compass, and relics glint beneath green swells.",
+      "theme": "alpine"
+    },
+    {
+      "id": "level-3",
+      "name": "Home Voyage",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 23156,
+      "settings": {
+        "target": 20
+      },
+      "brief": "The final heading leads back through warm shallows where lantern-light dances on the harbour mouth and every relic finally comes home.",
+      "theme": "ember"
+    }
+  ]
+}

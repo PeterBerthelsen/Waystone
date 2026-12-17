@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Tell me which axis to use.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Does it point up or down?",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Help me tell vertical from horizontal.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Show what faces the other way.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Reveal the direction across from the answer.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Give me a backwards hint.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  }
+]

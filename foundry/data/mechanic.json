@@ -1,0 +1,811 @@
+{
+ "instruction": "Select how solo powers are assigned.",
+ "options": {
+  "first": "first talent",
+  "second": "second talent",
+  "draft": "player chooses",
+  "rotate": "rotate powers"
+ },
+ "rows": [
+  {
+   "text": "first talent",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with first talent.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want first talent please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, first talent.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use first talent",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "first power",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with first power.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want first power please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, first power.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use first power",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "ability one",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with ability one.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want ability one please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, ability one.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use ability one",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "power A",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with power A.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want power A please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, power A.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use power A",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "first ability",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with first ability.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want first ability please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, first ability.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use first ability",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "first option",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with first option.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want first option please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, first option.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use first option",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "skill 1",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with skill 1.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want skill 1 please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, skill 1.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use skill 1",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "talent one",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "pick first",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Give me the top skill.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "I want the former ability.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Lock in option number one.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "second talent",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with second talent.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want second talent please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, second talent.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use second talent",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "second power",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with second power.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want second power please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, second power.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use second power",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "ability two",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with ability two.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want ability two please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, ability two.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use ability two",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "power B",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with power B.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want power B please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, power B.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use power B",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "second ability",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with second ability.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want second ability please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, second ability.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use second ability",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "second option",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with second option.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want second option please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, second option.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use second option",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "skill 2",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with skill 2.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want skill 2 please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, skill 2.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use skill 2",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "talent two",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "pick second",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Select the latter skill.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Give me option number two.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Equip the second move.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "draft",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with draft.",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "I want draft please.",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, draft.",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use draft",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "choose at start",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with choose at start.",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "I want choose at start please.",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, choose at start.",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use choose at start",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "let me pick",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with let me pick.",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "I want let me pick please.",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, let me pick.",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use let me pick",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "choose a talent",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with choose a talent.",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "I want choose a talent please.",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, choose a talent.",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use choose a talent",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "player choice",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with player choice.",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "I want player choice please.",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, player choice.",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use player choice",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "pick a power",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with pick a power.",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "I want pick a power please.",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, pick a power.",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use pick a power",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "both available",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with both available.",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "I want both available please.",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, both available.",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use both available",
+   "label": "draft",
+   "split": "train"
+  },
+  {
+   "text": "offer a choice",
+   "label": "draft",
+   "split": "val"
+  },
+  {
+   "text": "select a skill",
+   "label": "draft",
+   "split": "val"
+  },
+  {
+   "text": "Don't decide my power for me.",
+   "label": "draft",
+   "split": "test"
+  },
+  {
+   "text": "Let players choose their perk.",
+   "label": "draft",
+   "split": "test"
+  },
+  {
+   "text": "Show both abilities before play.",
+   "label": "draft",
+   "split": "test"
+  },
+  {
+   "text": "alternate talents",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with alternate talents.",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "I want alternate talents please.",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, alternate talents.",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use alternate talents",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "rotate powers",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with rotate powers.",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "I want rotate powers please.",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, rotate powers.",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use rotate powers",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "cycle through skills",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with cycle through skills.",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "I want cycle through skills please.",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, cycle through skills.",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use cycle through skills",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "different power each level",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with different power each level.",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "I want different power each level please.",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, different power each level.",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use different power each level",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "vary abilities",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with vary abilities.",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "I want vary abilities please.",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, vary abilities.",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use vary abilities",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "mix up perks",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with mix up perks.",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "I want mix up perks please.",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, mix up perks.",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use mix up perks",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "switch skills",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with switch skills.",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "I want switch skills please.",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, switch skills.",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use switch skills",
+   "label": "rotate",
+   "split": "train"
+  },
+  {
+   "text": "alternate skills",
+   "label": "rotate",
+   "split": "val"
+  },
+  {
+   "text": "changing powers",
+   "label": "rotate",
+   "split": "val"
+  },
+  {
+   "text": "Swap the move after each chapter.",
+   "label": "rotate",
+   "split": "test"
+  },
+  {
+   "text": "Mix up the available talents.",
+   "label": "rotate",
+   "split": "test"
+  },
+  {
+   "text": "I want variety across stages.",
+   "label": "rotate",
+   "split": "test"
+  }
+ ]
+}

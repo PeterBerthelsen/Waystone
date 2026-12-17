@@ -1,0 +1,49 @@
+{
+  "format": 2,
+  "pack": "moba@1",
+  "title": "Three Crossings at Moonrise",
+  "seed": 77,
+  "view": "2d",
+  "theme": "lagoon",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "waves": 5
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "First Tide",
+      "tier": 0,
+      "talent": "first",
+      "seed": 77,
+      "settings": {},
+      "brief": "Silver brine pools beneath a swollen moon, and the shore hums with salt and the promise of what you have not yet lost.",
+      "theme": "lagoon"
+    },
+    {
+      "id": "level-2",
+      "name": "Countercurrent",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7996,
+      "settings": {
+        "waves": 6
+      },
+      "brief": "Dark water pulls backward through drowned orchards where petals drift against the current and something old stirs below.",
+      "theme": "orchard"
+    },
+    {
+      "id": "level-3",
+      "name": "Last Crossing",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15915,
+      "settings": {
+        "waves": 7
+      },
+      "brief": "Ember light cracks the alpine silence as snow meets fire at the summit gate and the final crossing begins.",
+      "theme": "alpine"
+    }
+  ]
+}

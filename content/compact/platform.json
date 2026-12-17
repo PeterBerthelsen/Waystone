@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "platform@1",
+  "title": "Wind Chime Climber",
+  "seed": 25047,
+  "view": "2d",
+  "theme": "alpine",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "stars": 4
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Orchard trail",
+      "tier": 0,
+      "talent": "first",
+      "seed": 25047,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Swaying boughs",
+      "tier": 1,
+      "talent": "second",
+      "seed": 32966,
+      "settings": {
+        "stars": 5
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "The canopy",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 40885,
+      "settings": {
+        "stars": 6
+      }
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Survey — Chart a neighbouring region with fresh relics.",
+  "second": "Caravan — Draw every local relic to your position."
+ },
+ "rows": [
+  {
+   "text": "survey",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want survey.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to survey",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my world game use survey.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is survey",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need survey please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for survey.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "chart a neighbouring region with fresh relics.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want chart a neighbouring region with fresh relics..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to chart a neighbouring region with fresh relics.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my world game use chart a neighbouring region with fresh relics..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is chart a neighbouring region with fresh relics.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need chart a neighbouring region with fresh relics. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for chart a neighbouring region with fresh relics..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "chart map",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want chart map.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to chart map",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my world game use chart map.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is chart map",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need chart map please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for chart map.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "new region",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want new region.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to new region",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my world game use new region.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is new region",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need new region please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for new region.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "explore",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want explore.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to explore",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my world game use explore.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is explore",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need explore please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for explore.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "discover area",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Reveal the neighbouring zone.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Find somewhere else to search.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Show another region on the map.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "caravan",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want caravan.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to caravan",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my world game use caravan.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is caravan",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need caravan please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for caravan.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "draw every local relic to your position.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want draw every local relic to your position..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to draw every local relic to your position.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my world game use draw every local relic to your position..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is draw every local relic to your position.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need draw every local relic to your position. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for draw every local relic to your position..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "pull relics",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want pull relics.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to pull relics",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my world game use pull relics.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is pull relics",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need pull relics please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for pull relics.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "gather objects",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want gather objects.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to gather objects",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my world game use gather objects.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is gather objects",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need gather objects please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for gather objects.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "magnet",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want magnet.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to magnet",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my world game use magnet.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is magnet",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need magnet please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for magnet.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "collect locally",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Bring nearby artifacts to me.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Attract all treasures in this zone.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Grab every local relic.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

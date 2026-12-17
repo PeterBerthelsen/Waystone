@@ -1,0 +1,45 @@
+{
+  "format": 2,
+  "pack": "rhythm@1",
+  "title": "Neon Pulse",
+  "seed": 42,
+  "view": "2d",
+  "theme": "orchard",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "bpm": 96,
+    "beats": 32,
+    "offset": 0
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Sound check",
+      "tier": 0,
+      "talent": "first",
+      "seed": 42,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Night session",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7961,
+      "settings": {
+        "bpm": 108
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "Encore",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15880,
+      "settings": {
+        "bpm": 120
+      }
+    }
+  ]
+}

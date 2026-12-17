@@ -1,0 +1,162 @@
+[
+  {
+    "text": "For the next scene use walk, fast, quiet arms, slight tilt.",
+    "target": {
+      "cycle": [
+        "walk",
+        42,
+        7
+      ],
+      "frames": 16,
+      "swing": 12,
+      "lean": 8
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"frames\": [\n    {\n      \"frame\": 0,\n      \"position\": [150, 300],\n      \"velocity\": [-10, -10]\n    },\n    {\n      \"frame\": 10,\n      \"position\": [160, 300],\n      \"velocity\": [0, 0]\n    },\n",
+    "tuned": "{\"cycle\":[\"walk\",42,7],\"frames\":16,\"swing\":12,\"lean\":8}"
+  },
+  {
+    "text": "For the next scene use walk, steady, relaxed arms, slight tilt.",
+    "target": {
+      "cycle": [
+        "walk",
+        42,
+        7
+      ],
+      "frames": 32,
+      "swing": 28,
+      "lean": 8
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"frames\": [\n    {\n      \"frame\": 0,\n      \"position\": [150, 150],\n      \"orientation\": [0, 0, 0]\n    },\n    {\n      \"frame\": 10,\n      \"position\": [300, 150],\n      \"orientation\": [-90, 0,",
+    "tuned": "{\"cycle\":[\"walk\",42,7],\"frames\":32,\"swing\":28,\"lean\":8}"
+  },
+  {
+    "text": "For the next scene use run, steady, relaxed arms, upright.",
+    "target": {
+      "cycle": [
+        "run",
+        78,
+        19
+      ],
+      "frames": 32,
+      "swing": 28,
+      "lean": 0
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"frames\": [\n    {\n      \"frame\": 0,\n      \"position\": [150, 30],\n      \"velocity\": [0, 0],\n      \"rotation\": [0, 0]\n    },\n    {\n      \"frame\": 10,\n      \"position\": [180, 30],\n      \"velocity\": [-1",
+    "tuned": "{\"cycle\":[\"run\",78,19],\"frames\":32,\"swing\":28,\"lean\":0}"
+  },
+  {
+    "text": "For the next scene use run, brisk, quiet arms, slight tilt.",
+    "target": {
+      "cycle": [
+        "run",
+        78,
+        19
+      ],
+      "frames": 24,
+      "swing": 12,
+      "lean": 8
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"frames\": [\n    {\n      \"frame\": 0,\n      \"position\": [150, 150],\n      \"velocity\": [-10, -10]\n    },\n    {\n      \"frame\": 10,\n      \"position\": [300, 150],\n      \"velocity\": [10, -10]\n",
+    "tuned": "{\"cycle\":[\"run\",78,19],\"frames\":24,\"swing\":12,\"lean\":8}"
+  },
+  {
+    "text": "For the next scene use sneak, steady, quiet arms, upright.",
+    "target": {
+      "cycle": [
+        "sneak",
+        32,
+        5
+      ],
+      "frames": 32,
+      "swing": 12,
+      "lean": 0
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"frames\": [\n    {\n      \"frame\": 0,\n      \"position\": [150, 300],\n      \"velocity\": [0, 0],\n      \"angle\": 0,\n      \"stride\": 100,\n      \"foot_clearance\": 100,\n      \"arm_arc\": 90,\n      \"torso",
+    "tuned": "{\"cycle\":[\"sneak\",32,5],\"frames\":32,\"swing\":12,\"lean\":0}"
+  },
+  {
+    "text": "For the next scene use sneak, slow, quiet arms, slight tilt.",
+    "target": {
+      "cycle": [
+        "sneak",
+        32,
+        5
+      ],
+      "frames": 40,
+      "swing": 12,
+      "lean": 8
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"frames\": [\n    {\n      \"frame\": 0,\n      \"position\": [150, 300],\n      \"velocity\": [-10, -10]\n    },\n    {\n      \"frame\": 10,\n      \"position\": [180, 300],\n      \"velocity\": [-10, -10]\n",
+    "tuned": "{\"cycle\":[\"sneak\",32,5],\"frames\":40,\"swing\":12,\"lean\":8}"
+  },
+  {
+    "text": "For the next scene use hop, brisk, strong arms, upright.",
+    "target": {
+      "cycle": [
+        "hop",
+        50,
+        22
+      ],
+      "frames": 24,
+      "swing": 46,
+      "lean": 0
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"frames\": [\n    {\n      \"frame\": 0,\n      \"position\": [150, 150],\n      \"velocity\": [30, 30]\n    },\n    {\n      \"frame\": 10,\n      \"position\": [180, 170],\n      \"velocity\": [-30, -30]\n",
+    "tuned": "{\"cycle\":[\"hop\",50,22],\"frames\":24,\"swing\":46,\"lean\":0}"
+  },
+  {
+    "text": "For the next scene use hop, fast, strong arms, forward lean.",
+    "target": {
+      "cycle": [
+        "hop",
+        50,
+        22
+      ],
+      "frames": 16,
+      "swing": 46,
+      "lean": 18
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"frames\": [\n    {\n      \"frame\": 0,\n      \"position\": [150, 150],\n      \"velocity\": [30, 30]\n    },\n    {\n      \"frame\": 10,\n      \"position\": [180, 170],\n      \"velocity\": [-30, -30]\n",
+    "tuned": "{\"cycle\":[\"hop\",50,22],\"frames\":16,\"swing\":46,\"lean\":18}"
+  },
+  {
+    "text": "For the next scene use march, brisk, relaxed arms, forward lean.",
+    "target": {
+      "cycle": [
+        "march",
+        48,
+        18
+      ],
+      "frames": 24,
+      "swing": 28,
+      "lean": 18
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"frames\": [\n    {\n      \"frame\": 0,\n      \"position\": [150, 150],\n      \"velocity\": [0, 0],\n      \"angle\": 0,\n      \"stride\": 300,\n      \"foot_clearance\": 60,\n      \"arm_arc\": 90,\n      \"torso_",
+    "tuned": "{\"cycle\":[\"march\",48,18],\"frames\":24,\"swing\":28,\"lean\":18}"
+  },
+  {
+    "text": "For the next scene use march, slow, strong arms, forward lean.",
+    "target": {
+      "cycle": [
+        "march",
+        48,
+        18
+      ],
+      "frames": 40,
+      "swing": 46,
+      "lean": 18
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"frames\": [\n    {\n      \"frame\": 0,\n      \"position\": [150, 150],\n      \"velocity\": [30, 0],\n      \"angle\": 0,\n      \"stride\": 100,\n      \"foot_clearance\": 100,\n      \"arm_arc\": 90,\n      \"tor",
+    "tuned": "{\"cycle\":[\"march\",48,18],\"frames\":40,\"swing\":46,\"lean\":18}"
+  }
+]

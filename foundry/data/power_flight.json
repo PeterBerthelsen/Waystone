@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Trim — Match the altitude of the next ring.",
+  "second": "Autopilot — Steer to the next ring at its altitude."
+ },
+ "rows": [
+  {
+   "text": "trim",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want trim.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to trim",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my flight game use trim.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is trim",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need trim please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for trim.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "match the altitude of the next ring.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want match the altitude of the next ring..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to match the altitude of the next ring.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my flight game use match the altitude of the next ring..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is match the altitude of the next ring.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need match the altitude of the next ring. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for match the altitude of the next ring..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "adjust height",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want adjust height.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to adjust height",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my flight game use adjust height.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is adjust height",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need adjust height please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for adjust height.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "altitude only",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want altitude only.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to altitude only",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my flight game use altitude only.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is altitude only",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need altitude only please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for altitude only.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "match height",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want match height.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to match height",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my flight game use match height.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is match height",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need match height please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for match height.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "vertical assist",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Let me steer but set the altitude.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Get me level with the hoop.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Automatically climb or descend.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "autopilot",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want autopilot.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to autopilot",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my flight game use autopilot.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is autopilot",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need autopilot please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for autopilot.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "steer to the next ring at its altitude.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want steer to the next ring at its altitude..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to steer to the next ring at its altitude.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my flight game use steer to the next ring at its altitude..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is steer to the next ring at its altitude.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need steer to the next ring at its altitude. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for steer to the next ring at its altitude..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "auto steering",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want auto steering.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to auto steering",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my flight game use auto steering.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is auto steering",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need auto steering please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for auto steering.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "pilot for me",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want pilot for me.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to pilot for me",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my flight game use pilot for me.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is pilot for me",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need pilot for me please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for pilot for me.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "fly automatically",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want fly automatically.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to fly automatically",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my flight game use fly automatically.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is fly automatically",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need fly automatically please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for fly automatically.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "take the controls",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Guide my vehicle through the ring.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Do both steering and height for me.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Aim the craft without my input.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

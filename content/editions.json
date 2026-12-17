@@ -1,0 +1,2111 @@
+[
+  {
+    "game": {
+      "format": 2,
+      "pack": "match3@1",
+      "title": "Cherry Soda Bottling Contest",
+      "seed": 17,
+      "view": "2d",
+      "theme": "orchard",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "colors": 5,
+        "moves": 24,
+        "target": 900
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "First Harvest",
+          "tier": 0,
+          "talent": "first",
+          "seed": 17,
+          "settings": {},
+          "brief": "Sun-warmed cherry fields drip with ripe fruit as the bottling season opens under a pale summer sky.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-2",
+          "name": "Glass Orchard",
+          "tier": 1,
+          "talent": "second",
+          "seed": 7936,
+          "settings": {
+            "target": 1050,
+            "moves": 28
+          },
+          "brief": "Rows of hand-blown bottles catch amber light inside a greenhouse workshop still smelling of syrup and wax.",
+          "theme": "alpine"
+        },
+        {
+          "id": "level-3",
+          "name": "Festival Lights",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 15855,
+          "settings": {
+            "target": 1200,
+            "moves": 32
+          },
+          "brief": "Lanterns strung above the bottling hall cast ruby and gold reflections on polished glass ready for the contest.",
+          "theme": "ember"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D match-three campaign. Three stages inspired by a cherry soda bottling contest. Give it a fresh title.",
+    "desc": "match3 · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "lines@1",
+      "title": "Reef at Low Tide",
+      "seed": 73,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "line": 4
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Sandbar",
+          "tier": 0,
+          "talent": "first",
+          "seed": 73,
+          "settings": {},
+          "brief": "Shallow water recedes over pale ridges of sand, exposing a grid of tide pools where something ancient waits to be connected.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "Pearl Beds",
+          "tier": 1,
+          "talent": "second",
+          "seed": 7992,
+          "settings": {
+            "line": 5
+          },
+          "brief": "Moonlight pools inside iridescent shells buried in wet gravel, and the deeper channel hums with a longer, stranger pattern.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-3",
+          "name": "Coral Crown",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 15911,
+          "settings": {
+            "line": 6
+          },
+          "brief": "The reef crest rises at dusk, branching into a vast lattice of living stone where the longest line has never been drawn.",
+          "theme": "ember"
+        }
+      ]
+    },
+    "prompt": "Design a solo 3D abstract board campaign. Three stages inspired by a coral reef at low tide. Give it a fresh title.",
+    "desc": "lines · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "cards@1",
+      "title": "Lantern Trick Bazaar",
+      "seed": 73,
+      "view": "2d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "rounds": 6
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Low Tide",
+          "tier": 0,
+          "talent": "first",
+          "seed": 73,
+          "settings": {},
+          "brief": "Salt mist curls through shuttered stalls where merchants trade secrets beneath paper lanterns gone dim.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "Trade Winds",
+          "tier": 1,
+          "talent": "second",
+          "seed": 7992,
+          "settings": {
+            "rounds": 7
+          },
+          "brief": "Spice smoke and silk banners twist in a warm gust as rival collectors raise their stakes at dusk.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-3",
+          "name": "Crown Regatta",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 15911,
+          "settings": {
+            "rounds": 8
+          },
+          "brief": "Firelight dances on black water while the final auctioneer parades the crown between bidding hands.",
+          "theme": "ember"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D trick taking card game campaign. Three stages inspired by the royal night market. Give it a fresh title.",
+    "desc": "cards · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "quiz@1",
+      "title": "Cosmic Classroom",
+      "seed": 73,
+      "view": "2d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "rounds": 6
+      },
+      "questions": [
+        {
+          "prompt": "Which planet is known as the Red Planet?",
+          "answers": [
+            "Mars",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "What is the largest planet in our solar system?",
+          "answers": [
+            "Jupiter",
+            "Neptune",
+            "Uranus",
+            "Saturn"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Which planet orbits closest to the Sun?",
+          "answers": [
+            "Mercury",
+            "Venus",
+            "Earth",
+            "Mars"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "What is the only planet with confirmed life?",
+          "answers": [
+            "Earth",
+            "Mars",
+            "Europa",
+            "Titan"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Which planet has the most famous rings?",
+          "answers": [
+            "Saturn",
+            "Jupiter",
+            "Neptune",
+            "Uranus"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "How many planets are in our solar system?",
+          "answers": [
+            "Eight",
+            "Seven",
+            "Nine",
+            "Ten"
+          ],
+          "correct": 0
+        }
+      ],
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Boarding at Launch Bay",
+          "tier": 0,
+          "talent": "first",
+          "seed": 73,
+          "settings": {},
+          "brief": "Sunlight glints off polished hulls as students gather beneath the gantry, engines humming a low pre-flight hymn.",
+          "theme": "ember"
+        },
+        {
+          "id": "level-2",
+          "name": "Orbital Garden Station",
+          "tier": 1,
+          "talent": "second",
+          "seed": 7992,
+          "settings": {},
+          "brief": "Hydroponic domes glow amber overhead; the air smells of wet soil and recycled oxygen as Earth shrinks behind.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-3",
+          "name": "Descent into the Lagoon Nebula",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 15911,
+          "settings": {},
+          "brief": "Turbulent teal clouds part to reveal a shimmering sea of ionized gas, the final exam venue wrapped in cosmic mist.",
+          "theme": "lagoon"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D trivia quiz on planets campaign. Three stages inspired by an interplanetary school trip. Give it a fresh title.",
+    "desc": "quiz · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "push@1",
+      "title": "Cargo Run at Altitude",
+      "seed": 73,
+      "view": "3d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "crates": 2
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "At the Quay",
+          "tier": 0,
+          "talent": "first",
+          "seed": 73,
+          "settings": {},
+          "brief": "Morning fog clings to the loading deck as two crates wait beside the dock rings, the harbor below barely visible through the haze.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "Twin Cranes",
+          "tier": 1,
+          "talent": "second",
+          "seed": 7992,
+          "settings": {
+            "crates": 3
+          },
+          "brief": "Overhead gantries creak in the wind; three crates line the narrow catwalk between dock rings, each one a step closer to the open sky.",
+          "theme": "alpine"
+        },
+        {
+          "id": "level-3",
+          "name": "Last Shipment",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 15911,
+          "settings": {
+            "crates": 3
+          },
+          "brief": "The cargo bay glows amber at dusk, three stubborn crates blocking the final dock rings before the airship can depart.",
+          "theme": "ember"
+        }
+      ]
+    },
+    "prompt": "Design a solo 3D crate puzzle campaign. Three stages inspired by sorting parcels on an airship. Give it a fresh title.",
+    "desc": "push · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "party@1",
+      "title": "Whisper Needle",
+      "seed": 73,
+      "view": "2d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "rounds": 4
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "The Compass Rose Awakens",
+          "tier": 0,
+          "talent": "first",
+          "seed": 73,
+          "settings": {},
+          "brief": "Dawn breaks over a tidal lagoon where the needle hums, pointing not north but toward buried questions.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "After Sunset",
+          "tier": 1,
+          "talent": "second",
+          "seed": 7992,
+          "settings": {
+            "rounds": 5
+          },
+          "brief": "Amber orchard lanterns flicker as the needle spins freely now, answering only in riddles spoken backward.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-3",
+          "name": "Beyond the Pole",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 15911,
+          "settings": {
+            "rounds": 6
+          },
+          "brief": "Ember-lit ridges wind through frozen peaks where the needle finally chooses a direction you must guess.",
+          "theme": "ember"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D party game campaign. Three stages inspired by a compass that tells riddles. Give it a fresh title.",
+    "desc": "party · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "story@1",
+      "title": "The Postmaster of Lost Things",
+      "seed": 42,
+      "view": "2d",
+      "theme": "orchard",
+      "profile": "solo",
+      "players": 1,
+      "settings": {},
+      "story": [
+        {
+          "text": "You find a tarnished brass key in a letter meant for a stranger. The lock it opens is unknown. A postmaster watches from the fog.",
+          "choices": [
+            [
+              "Follow the postmaster into the fog",
+              1
+            ],
+            [
+              "Try the key on the nearest locked door",
+              2
+            ]
+          ]
+        },
+        {
+          "text": "The postmaster leads you through streets of forgotten letters. He says memories weigh more than paper. He offers you his satchel.",
+          "choices": [
+            [
+              "Accept the satchel and carry his route",
+              3
+            ],
+            [
+              "Ask the postmaster what he lost himself",
+              4
+            ]
+          ]
+        },
+        {
+          "text": "The key fits a door in a ruined library. Inside, shelves hold unlived moments pressed like flowers between pages.",
+          "choices": [
+            [
+              "Read the pages and speak a memory aloud",
+              5
+            ],
+            [
+              "Close the door and pocket the key",
+              6
+            ]
+          ]
+        },
+        {
+          "text": "You become the new postmaster. The fog parts. Every lost letter finds its reader. The key now lives in your pocket, warm.",
+          "choices": []
+        },
+        {
+          "text": "He smiles. 'I lost the address of my own door.' The fog clears. You hand him the key. He walks home.",
+          "choices": []
+        },
+        {
+          "text": "The memory echoes. A stranger in the library looks up and remembers who they are. The shelves bloom with light.",
+          "choices": []
+        },
+        {
+          "text": "You keep the key. Some nights it hums against your thigh, patient as a letter unopened. The door waits.",
+          "choices": []
+        }
+      ],
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "First Crossing",
+          "tier": 0,
+          "talent": "first",
+          "seed": 42,
+          "settings": {},
+          "brief": "Salt wind carries the smell of sealed envelopes as the ferryman rows you past fog-wrapped islands where forgotten letters drift beneath the surface.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "Road Less Taken",
+          "tier": 1,
+          "talent": "second",
+          "seed": 7961,
+          "settings": {},
+          "brief": "A branch splits where apple blossoms fall on cobblestones and a postmaster pauses, holding two sealed memories that glow with different warmth.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-3",
+          "name": "A Different Fate",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 15880,
+          "settings": {},
+          "brief": "Snow dusts the ridge path where the postmaster once stood twice, and now you choose which version of the letter reaches its destination.",
+          "theme": "alpine"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D visual novel with a lost key campaign. Three stages inspired by a postmaster who delivers memories. Give it a fresh title.",
+    "desc": "story · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "escape@1",
+      "title": "The Horologist's Last Hour",
+      "seed": 47281,
+      "view": "3d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {},
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Star Chart",
+          "tier": 0,
+          "talent": "first",
+          "seed": 47281,
+          "settings": {},
+          "brief": "Moonlight pools across scattered brass astrolabes and torn parchment, each scratch a coordinate the clockmaker left behind before the dome sealed shut.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "The Eclipse",
+          "tier": 1,
+          "talent": "second",
+          "seed": 55200,
+          "settings": {},
+          "brief": "Amber light bleeds through cracked shutters as shadowed orrery gears turn without hands, and the gold door hums with a lock that answers only to sequence.",
+          "theme": "ember"
+        },
+        {
+          "id": "level-3",
+          "name": "Hidden Meridian",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 63119,
+          "settings": {},
+          "brief": "Cold alpine wind slips through the observatory slit while frost veins the telescope lens, and one final alignment waits in the journal pages you carried here.",
+          "theme": "alpine"
+        }
+      ]
+    },
+    "prompt": "Design a solo 3D escape room campaign. Three stages inspired by a clockmaker stranded in an observatory. Give it a fresh title.",
+    "desc": "escape · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "rhythm@1",
+      "title": "Lantern Wing Sonata",
+      "seed": 7731,
+      "view": "2d",
+      "theme": "orchard",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "bpm": 96,
+        "beats": 32,
+        "offset": 0
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Sound Check",
+          "tier": 0,
+          "talent": "first",
+          "seed": 7731,
+          "settings": {},
+          "brief": "A hollow reed bed hums with static as the first firefly flickers awake, testing its glow against the dark.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "Night Session",
+          "tier": 1,
+          "talent": "second",
+          "seed": 15650,
+          "settings": {
+            "bpm": 108
+          },
+          "brief": "Lanterns swarm the orchard canopy in loose spirals, their pulses syncing to a rhythm only they can hear.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-3",
+          "name": "Encore",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 23569,
+          "settings": {
+            "bpm": 120
+          },
+          "brief": "The grove erupts in blazing gold as every firefly rises at once, painting the alpine sky with living light.",
+          "theme": "alpine"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D rhythm game campaign. Three stages inspired by a firefly orchestra. Give it a fresh title.",
+    "desc": "rhythm · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "tactics@1",
+      "title": "The Last Light",
+      "seed": 17,
+      "view": "2d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "hold": 3
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "First Watch",
+          "tier": 0,
+          "talent": "first",
+          "seed": 17,
+          "settings": {},
+          "brief": "Salt wind peels the paint from the tower as fog swallows the shore path and a rival squad emerges from the mist.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "Hold the Ford",
+          "tier": 1,
+          "talent": "second",
+          "seed": 7936,
+          "settings": {
+            "hold": 4
+          },
+          "brief": "Rain turns the crossing to mud; lantern light fractures on black water where the enemy column approaches from the orchard hills.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-3",
+          "name": "High Citadel",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 15855,
+          "settings": {
+            "hold": 5
+          },
+          "brief": "The beacon room smells of oil and iron; through cracked glass you see torches climbing the alpine stair to claim the last light.",
+          "theme": "alpine"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D tactical RPG campaign. Three stages inspired by the last lighthouse. Give it a fresh title.",
+    "desc": "tactics · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "rpg@1",
+      "title": "Lantern March of Hollow Woods",
+      "seed": 7319,
+      "view": "3d",
+      "theme": "orchard",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "spirits": 3
+      },
+      "layout": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "The First Pact",
+          "tier": 0,
+          "talent": "first",
+          "seed": 7319,
+          "settings": {},
+          "brief": "A mossy clearing glows with the faint pulse of three shy spirits, their lantern-light flickering through hanging fog as the march begins.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "Lantern Woods",
+          "tier": 1,
+          "talent": "second",
+          "seed": 15238,
+          "settings": {
+            "spirits": 4
+          },
+          "brief": "Fireflies thread between gnarled trunks where four spirits drift past a stone bridge, their glow painting the creek in shifting amber and green.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-3",
+          "name": "Keeper Summit",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 23157,
+          "settings": {
+            "spirits": 5
+          },
+          "brief": "Wind carries the scent of pine and old smoke to a rocky peak where five spirits orbit a lantern crowned with frost and ember.",
+          "theme": "alpine"
+        }
+      ]
+    },
+    "prompt": "Design a solo 3D creature collection campaign. Three stages inspired by a lantern parade of forest spirits. Give it a fresh title.",
+    "desc": "rpg · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "rogue@1",
+      "title": "Brine Hollow",
+      "seed": 7316,
+      "view": "2d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "foes": 3
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Outer Court",
+          "tier": 0,
+          "talent": "first",
+          "seed": 7316,
+          "settings": {},
+          "brief": "Tide-worn arches drip with salt as pale light bleeds through flooded gates, and something glides just beneath the brine.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "Silent Galleries",
+          "tier": 1,
+          "talent": "second",
+          "seed": 15235,
+          "settings": {
+            "foes": 4
+          },
+          "brief": "Carved corridors of crystallized sea breathe a cold hush, where footprints echo and unseen shapes drift between pillars of rock salt.",
+          "theme": "alpine"
+        },
+        {
+          "id": "level-3",
+          "name": "The Vault",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 23154,
+          "settings": {
+            "foes": 5
+          },
+          "brief": "The deepest chamber hums with mineral heat, its walls veined with ember-red halite, and the air tastes of iron and old ruin.",
+          "theme": "ember"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D roguelike campaign. Three stages inspired by a salt mine lost beneath the waves. Give it a fresh title.",
+    "desc": "rogue · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "survival@1",
+      "title": "Frostpine Refuge",
+      "seed": 7381,
+      "view": "2d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "days": 3
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Kindling",
+          "tier": 0,
+          "talent": "first",
+          "seed": 7381,
+          "settings": {},
+          "brief": "Fresh-cut pine and damp lichen fill the air as you raise a shelter before the first frost seals the ground.",
+          "theme": "alpine"
+        },
+        {
+          "id": "level-2",
+          "name": "Rain Season",
+          "tier": 1,
+          "talent": "second",
+          "seed": 15300,
+          "settings": {
+            "days": 4
+          },
+          "brief": "Grey drizzle swells the streams and softens the timber, and the camp grows cold with every storm that passes.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-3",
+          "name": "Long Winter",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 23219,
+          "settings": {
+            "days": 5
+          },
+          "brief": "White silence blankets the valley; only emberlight and stored harvest stand between you and the frozen dark.",
+          "theme": "ember"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D survival crafting campaign. Three stages inspired by a winter camp in the north. Give it a fresh title.",
+    "desc": "survival · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "builder@1",
+      "title": "Cetacea Bay",
+      "seed": 73,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "months": 12
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Dockside",
+          "tier": 0,
+          "talent": "first",
+          "seed": 73,
+          "settings": {},
+          "brief": "Salt wind sweeps the timber piers as the first whales breach through the morning fog, and a lone planner stakes the first roads along the shore.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "Market Quarter",
+          "tier": 1,
+          "talent": "second",
+          "seed": 7992,
+          "settings": {
+            "months": 15
+          },
+          "brief": "Lantern light catches on canvas awnings and the harbour smells of roasted chestnuts while migrating pods echo beneath the boardwalks.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-3",
+          "name": "Winter Accounts",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 15911,
+          "settings": {
+            "months": 18
+          },
+          "brief": "Ice crystals fringe the mooring posts and the last whales sing low beneath the hulls as snow settles on quiet rooftops.",
+          "theme": "lagoon"
+        }
+      ]
+    },
+    "prompt": "Design a solo 3D city builder campaign. Three stages inspired by a harbour for migrating whales. Give it a fresh title.",
+    "desc": "builder · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "factory@1",
+      "title": "Pollen Engine",
+      "seed": 17,
+      "view": "2d",
+      "theme": "orchard",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "quota": 6
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "First Batch",
+          "tier": 0,
+          "talent": "first",
+          "seed": 17,
+          "settings": {},
+          "brief": "Dawn light gilds the apiary gates as young worker bees buzz from blossom mine to pollen mill, their wings still damp.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-2",
+          "name": "Freight Yard",
+          "tier": 1,
+          "talent": "second",
+          "seed": 7936,
+          "settings": {
+            "quota": 9
+          },
+          "brief": "Crates of compressed pollen stack under canvas awnings while the hive foreman watches every belt junction for slack.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-3",
+          "name": "Night Shift",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 15855,
+          "settings": {
+            "quota": 12
+          },
+          "brief": "Lantern glow reflects off brass gears as the colony works through darkness, chasing the last quota before the queen wakes.",
+          "theme": "ember"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D factory game campaign. Three stages inspired by clockwork bees delivering pollen. Give it a fresh title.",
+    "desc": "factory · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "farm@1",
+      "title": "Skyplot Harvest",
+      "seed": 73,
+      "view": "2d",
+      "theme": "orchard",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "days": 15,
+        "target": 6
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Spring Sowing",
+          "tier": 0,
+          "talent": "first",
+          "seed": 73,
+          "settings": {},
+          "brief": "Dawn light creeps across bare rooftop soil as city hums below; the first green shoots push through and the season begins.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-2",
+          "name": "Rain Garden",
+          "tier": 1,
+          "talent": "second",
+          "seed": 7992,
+          "settings": {
+            "target": 8
+          },
+          "brief": "Storm clouds gather above the terraces, rain drums on tin planters, and puddles pool between rows of thirsty seedlings.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-3",
+          "name": "Harvest Moon",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 15911,
+          "settings": {
+            "target": 10
+          },
+          "brief": "A fat amber moon hangs over the skyline as golden crops sway in the evening breeze and the final beds await their harvest.",
+          "theme": "ember"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D farming game campaign. Three stages inspired by a rooftop vegetable garden. Give it a fresh title.",
+    "desc": "farm · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "sandbox@1",
+      "title": "Floating Skyline Architect",
+      "seed": 7731,
+      "view": "3d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "towers": 6
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "First Stones Above the Mist",
+          "tier": 0,
+          "talent": "first",
+          "seed": 7731,
+          "settings": {},
+          "brief": "Dawn light catches raw stone platforms drifting over an endless fog sea, waiting for your first towers to rise.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "Lanterns Along the Bridge Row",
+          "tier": 1,
+          "talent": "second",
+          "seed": 15650,
+          "settings": {
+            "towers": 8
+          },
+          "brief": "Warm amber glow spills from narrow walkways strung between islands as old skyline silhouettes crumble into shadow.",
+          "theme": "ember"
+        },
+        {
+          "id": "level-3",
+          "name": "A Garden Piercing the Cloudline",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 23569,
+          "settings": {
+            "towers": 10
+          },
+          "brief": "Cool high-altitude wind carries the scent of orchard blossoms upward through scaffolding that vanishes into white vapor.",
+          "theme": "orchard"
+        }
+      ]
+    },
+    "prompt": "Design a solo 3D voxel sandbox campaign. Three stages inspired by skyline architects on floating islands. Give it a fresh title.",
+    "desc": "sandbox · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "empire@1",
+      "title": "Tidebound Compact",
+      "seed": 7318,
+      "view": "2d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "rounds": 15
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Home Waters",
+          "tier": 0,
+          "talent": "first",
+          "seed": 7318,
+          "settings": {},
+          "brief": "Salt wind off your harbor wall; the tide pulls supply ships close and rival flags still distant.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "The Archipelago",
+          "tier": 1,
+          "talent": "second",
+          "seed": 15237,
+          "settings": {
+            "rounds": 18
+          },
+          "brief": "Stepping stones of green islets, each one a bargaining chip between merchants who smell opportunity.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-3",
+          "name": "Open Ocean",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 23156,
+          "settings": {
+            "rounds": 21
+          },
+          "brief": "No shore in sight, only current lines and the cold promise of unclaimed horizons beyond every flag.",
+          "theme": "alpine"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D 4x campaign. Three stages inspired by a council of trading islands. Give it a fresh title.",
+    "desc": "empire · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "defense@1",
+      "title": "Vesper Bell Ridge",
+      "seed": 7318,
+      "view": "2d",
+      "theme": "ember",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "waves": 4
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Bridge Watch",
+          "tier": 0,
+          "talent": "first",
+          "seed": 7318,
+          "settings": {},
+          "brief": "The old stone bridge creaks under fading light while the bell tower hums a warning across the lagoon below.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "Two Bends",
+          "tier": 1,
+          "talent": "second",
+          "seed": 15237,
+          "settings": {
+            "waves": 5
+          },
+          "brief": "Orchard branches brush the winding path as dusk deepens and the second toll echoes through the valley.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-3",
+          "name": "Final Convoy",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 23156,
+          "settings": {
+            "waves": 6
+          },
+          "brief": "Ember light crowns the ridge as the last convoy approaches and the bell tower stands silent, waiting.",
+          "theme": "ember"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D tower defense campaign. Three stages inspired by a hilltop bell tower at dusk. Give it a fresh title.",
+    "desc": "defense · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "rts@1",
+      "title": "Copper Vein Run",
+      "seed": 7731,
+      "view": "3d",
+      "theme": "ember",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "income": 2
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Outpost",
+          "tier": 0,
+          "talent": "first",
+          "seed": 7731,
+          "settings": {},
+          "brief": "Raw timber shacks huddle beside a turquoise creek where prospectors stake claims and rival crews already dig test shafts.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "Supply Lanes",
+          "tier": 1,
+          "talent": "second",
+          "seed": 15650,
+          "settings": {},
+          "brief": "Wagon ruts cut through apple groves and copper haze, each convoy a lifeline between the outpost and the ridge ahead.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-3",
+          "name": "Citadel",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 23569,
+          "settings": {},
+          "brief": "Smoke curls from forge chimneys atop a basalt shelf where the richest vein is exposed and three crews race to hold it.",
+          "theme": "ember"
+        }
+      ]
+    },
+    "prompt": "Design a solo 3D real-time strategy campaign. Three stages inspired by a race to settle the copper frontier. Give it a fresh title.",
+    "desc": "rts · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "moba@1",
+      "title": "Three Crossings at Moonrise",
+      "seed": 77,
+      "view": "2d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "waves": 5
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "First Tide",
+          "tier": 0,
+          "talent": "first",
+          "seed": 77,
+          "settings": {},
+          "brief": "Silver brine pools beneath a swollen moon, and the shore hums with salt and the promise of what you have not yet lost.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "Countercurrent",
+          "tier": 1,
+          "talent": "second",
+          "seed": 7996,
+          "settings": {
+            "waves": 6
+          },
+          "brief": "Dark water pulls backward through drowned orchards where petals drift against the current and something old stirs below.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-3",
+          "name": "Last Crossing",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 15915,
+          "settings": {
+            "waves": 7
+          },
+          "brief": "Ember light cracks the alpine silence as snow meets fire at the summit gate and the final crossing begins.",
+          "theme": "alpine"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D MOBA campaign. Three stages inspired by the three crossings at moonrise. Give it a fresh title.",
+    "desc": "moba · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "platform@1",
+      "title": "Tinkle Ascent",
+      "seed": 7319,
+      "view": "2d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "stars": 4
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Roots of the First Chime",
+          "tier": 0,
+          "talent": "first",
+          "seed": 7319,
+          "settings": {},
+          "brief": "Sun-warmed orchard grass crunches underfoot as bronze tubes rise overhead, humming a low note only the wind can finish.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-2",
+          "name": "Between the Swaying Boughs",
+          "tier": 1,
+          "talent": "second",
+          "seed": 15238,
+          "settings": {
+            "stars": 5
+          },
+          "brief": "Pollen drifts through shafts of amber light where fruit-laden branches brace the chime rods, each impact ringing a different pitch.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-3",
+          "name": "The Canopy Crown",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 23157,
+          "settings": {
+            "stars": 6
+          },
+          "brief": "Above the last bough the air thins and turns silver; the tallest tube waits, straining to sing its single clear note.",
+          "theme": "alpine"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D precision platformer campaign. Three stages inspired by climbing a giant wind chime. Give it a fresh title.",
+    "desc": "platform · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "explore@1",
+      "title": "Lepidoptera: Wings Unbound",
+      "seed": 47281,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {},
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "The Wing Shrine",
+          "tier": 0,
+          "talent": "first",
+          "seed": 47281,
+          "settings": {},
+          "brief": "Moonlight pools in a drowned chapel where silk-veined moths once rested, and something luminous still hums beneath the still water.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "Hollow Bridge",
+          "tier": 1,
+          "talent": "second",
+          "seed": 55200,
+          "settings": {},
+          "brief": "A fractured causeway arcs over amber orchards, its planks long rotted away, the wind carrying the scent of split fruit and old resin.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-3",
+          "name": "Upper Sanctuary",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 63119,
+          "settings": {},
+          "brief": "Cold wind threads through shattered stained glass at the summit, and the air tastes of iron and frost where the final wings await.",
+          "theme": "alpine"
+        }
+      ]
+    },
+    "prompt": "Design a solo 3D metroidvania campaign. Three stages inspired by a moth recovering its wings. Give it a fresh title.",
+    "desc": "explore · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "runner@1",
+      "title": "Midnight Express",
+      "seed": 777,
+      "view": "2d",
+      "theme": "ember",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "distance": 65
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Quayside",
+          "tier": 0,
+          "talent": "first",
+          "seed": 777,
+          "settings": {},
+          "brief": "Salt wind off black water as the train pulls into a cargo platform lit only by rust and moonlight.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "Lantern Street",
+          "tier": 1,
+          "talent": "second",
+          "seed": 8696,
+          "settings": {
+            "distance": 85
+          },
+          "brief": "Amber paper lanterns flicker overhead while the rails hum through a narrow market district still awake past midnight.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-3",
+          "name": "Sky Parade",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 16615,
+          "settings": {
+            "distance": 105
+          },
+          "brief": "The train climbs above the rooftops into thin cold air where signal fires burn against a violet sky.",
+          "theme": "ember"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D endless runner campaign. Three stages inspired by a midnight train running late. Give it a fresh title.",
+    "desc": "runner · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "arena@1",
+      "title": "Emberfall Festival",
+      "seed": 7731,
+      "view": "2d",
+      "theme": "ember",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "target": 12
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "First Light on the Meadow",
+          "tier": 0,
+          "talent": "first",
+          "seed": 7731,
+          "settings": {},
+          "brief": "Grasses hum with warmth as the first ember of the festival drifts loose over the wildflowers.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-2",
+          "name": "The Spiral of Lanterns",
+          "tier": 1,
+          "talent": "second",
+          "seed": 15650,
+          "settings": {
+            "target": 17
+          },
+          "brief": "Old lantern-light swirls in a restless vortex, pulling stray sparks into a dizzying dance.",
+          "theme": "ember"
+        },
+        {
+          "id": "level-3",
+          "name": "Moonfall Over Still Water",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 23569,
+          "settings": {
+            "target": 22
+          },
+          "brief": "The sky cracks open one final time and silver shards sink slow into the dark lagoon below.",
+          "theme": "lagoon"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D 2D arena campaign. Three stages inspired by a falling star festival. Give it a fresh title.",
+    "desc": "arena · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "dungeon@1",
+      "title": "Depths of the Drowned Sanctum",
+      "seed": 7318,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {},
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "The Threshold Below",
+          "tier": 0,
+          "talent": "first",
+          "seed": 7318,
+          "settings": {},
+          "brief": "Bioluminescent algae clings to cracked pillars as your footsteps stir silt from a forgotten antechamber.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "The Flooded Lock",
+          "tier": 1,
+          "talent": "second",
+          "seed": 15237,
+          "settings": {},
+          "brief": "Water presses cold against moss-eaten sluice gates where ghostly wisps drift through drowned corridors.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-3",
+          "name": "Sunken Gateway",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 23156,
+          "settings": {},
+          "brief": "A colossal archway splits the dark sea floor, its carved seals waiting for light to wake the ancient stone.",
+          "theme": "lagoon"
+        }
+      ]
+    },
+    "prompt": "Design a solo 3D action adventure campaign. Three stages inspired by restoring a sunken temple. Give it a fresh title.",
+    "desc": "dungeon · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "expedition@1",
+      "title": "Shardlight Rescue",
+      "seed": 7314,
+      "view": "2d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "target": 8
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Crystal descent",
+          "tier": 0,
+          "talent": "first",
+          "seed": 7314,
+          "settings": {},
+          "brief": "You slip past the broken mine lift into a throat of blue crystal, where the walls hum with the echo of voices that once called for help.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "Lost passage",
+          "tier": 1,
+          "talent": "second",
+          "seed": 15233,
+          "settings": {
+            "target": 11
+          },
+          "brief": "A flooded gallery splits the rock, and amber light bleeds through cracks where your teammates scattered in the dark.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-3",
+          "name": "The ascent",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 23152,
+          "settings": {
+            "target": 14
+          },
+          "brief": "Ember veins glow along the final shaft upward, the last survivors huddled near a sealed gate that only opens when all are together.",
+          "theme": "ember"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D cave expedition campaign. Three stages inspired by a crystal cave rescue. Give it a fresh title.",
+    "desc": "expedition · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "loot@1",
+      "title": "Dunes of Amber",
+      "seed": 7391,
+      "view": "2d",
+      "theme": "ember",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "target": 7
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Trail of Amber",
+          "tier": 0,
+          "talent": "first",
+          "seed": 7391,
+          "settings": {},
+          "brief": "Sun-baked dunes ripple with buried light as wisps drift between ridges and the first charms glint beneath loose sand.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "Sun Fragments",
+          "tier": 1,
+          "talent": "second",
+          "seed": 15310,
+          "settings": {
+            "target": 10
+          },
+          "brief": "Deeper drifts swallow the path and the air hums with heat, shards of trapped daylight scattered across the hollows.",
+          "theme": "ember"
+        },
+        {
+          "id": "level-3",
+          "name": "The Old Shrine",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 23229,
+          "settings": {
+            "target": 13
+          },
+          "brief": "A half-buried shrine rises from the final ridge, its stone face warm to the touch, waiting for the collector to arrive.",
+          "theme": "orchard"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D action RPG campaign. Three stages inspired by an amber collector in the dunes. Give it a fresh title.",
+    "desc": "loot · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "duel@1",
+      "title": "Waltz of Thorned Crowns",
+      "seed": 7318,
+      "view": "3d",
+      "theme": "orchard",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "health": 6
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Garden Ring",
+          "tier": 0,
+          "talent": "first",
+          "seed": 7318,
+          "settings": {},
+          "brief": "Morning dew clings to stone petals as your first rival bows beneath a canopy of pale wisteria, waiting for the music to begin.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "Petal Flurry",
+          "tier": 1,
+          "talent": "second",
+          "seed": 15237,
+          "settings": {
+            "health": 7
+          },
+          "brief": "Wind carries torn blossoms across the dance floor where a second rival spins in silence, each step scattering luminous pollen.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-3",
+          "name": "Blossom Final",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 23156,
+          "settings": {
+            "health": 8
+          },
+          "brief": "The last rival stands beneath a shattered chandelier of crystal petals, crowned in thorns, as the final chord swells overhead.",
+          "theme": "alpine"
+        }
+      ]
+    },
+    "prompt": "Design a solo 3D brawler campaign. Three stages inspired by rivals at a spring dance. Give it a fresh title.",
+    "desc": "duel · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "stealth@1",
+      "title": "Velvet Thief in the Snow",
+      "seed": 7318,
+      "view": "2d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "guards": 3
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "The Courtyard",
+          "tier": 0,
+          "talent": "first",
+          "seed": 7318,
+          "settings": {},
+          "brief": "Snow settles on cobblestones where torchlight sweeps the frozen garden walls and a lone figure slips between shadowed hedges.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "Echo Hall",
+          "tier": 1,
+          "talent": "second",
+          "seed": 15237,
+          "settings": {
+            "guards": 4
+          },
+          "brief": "Marble corridors amplify every footstep and candlelight flickers across gilded portraits that seem to watch the thief pass.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-3",
+          "name": "The Silent Keep",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 23156,
+          "settings": {
+            "guards": 5
+          },
+          "brief": "A frozen tower looms over the village where no sound dares exist and five sentries patrol the silent halls above.",
+          "theme": "alpine"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D stealth campaign. Three stages inspired by a velvet thief in the snow. Give it a fresh title.",
+    "desc": "stealth · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "scroll@1",
+      "title": "Lantern Tide",
+      "seed": 7314,
+      "view": "2d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "target": 8
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Lantern Gate",
+          "tier": 0,
+          "talent": "first",
+          "seed": 7314,
+          "settings": {},
+          "brief": "Amber light bleeds through iron scaffolds as drifting lanterns clog the narrow channel between two sleeping towers.",
+          "theme": "ember"
+        },
+        {
+          "id": "level-2",
+          "name": "Orchard Current",
+          "tier": 1,
+          "talent": "second",
+          "seed": 15233,
+          "settings": {
+            "target": 12
+          },
+          "brief": "Warm mist carries the scent of burning blossoms through a wide basin where lanterns pile in slow, luminous drifts.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-3",
+          "name": "Aurora Storm",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 23152,
+          "settings": {
+            "target": 16
+          },
+          "brief": "Green fire splits the sky above open water as a swarm of lanterns surges toward the horizon in a blinding tide.",
+          "theme": "lagoon"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D scrolling arcade campaign. Three stages inspired by sailing through drifting lanterns. Give it a fresh title.",
+    "desc": "scroll · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "capture@1",
+      "title": "Salt Mirror Relay",
+      "seed": 7731,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {},
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Salt Mirror Relay",
+          "tier": 0,
+          "talent": "first",
+          "seed": 7731,
+          "settings": {},
+          "brief": "Cracked white crust stretches to a shimmering horizon where brine pools catch the last copper light of dusk.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "The Ridge",
+          "tier": 1,
+          "talent": "second",
+          "seed": 15650,
+          "settings": {},
+          "brief": "Wind-scoured stones rise above the flats, their edges rimed with mineral bloom that glows faintly underfoot.",
+          "theme": "ember"
+        },
+        {
+          "id": "level-3",
+          "name": "Signal Peak",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 23569,
+          "settings": {},
+          "brief": "Thin air bites at your lungs atop the highest salt spire, where three beacons wait against a violet sky.",
+          "theme": "alpine"
+        }
+      ]
+    },
+    "prompt": "Design a solo 3D capture points campaign. Three stages inspired by a relay through the salt flats. Give it a fresh title.",
+    "desc": "capture · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "race@1",
+      "title": "Canyon Ember Sprint",
+      "seed": 7731,
+      "view": "2d",
+      "theme": "ember",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "laps": 3
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Sundown",
+          "tier": 0,
+          "talent": "first",
+          "seed": 7731,
+          "settings": {},
+          "brief": "The canyon walls glow amber as the first lap begins, dust curling behind you under a sky melting into violet.",
+          "theme": "ember"
+        },
+        {
+          "id": "level-2",
+          "name": "Hairpin Loop",
+          "tier": 1,
+          "talent": "second",
+          "seed": 15650,
+          "settings": {
+            "laps": 4
+          },
+          "brief": "Tight switchbacks carve through rust-red rock where the sun catches only the upper ridges and shadows pool below.",
+          "theme": "ember"
+        },
+        {
+          "id": "level-3",
+          "name": "Midnight Cup",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 23569,
+          "settings": {
+            "laps": 5
+          },
+          "brief": "Stars emerge as the last lap unfolds, headlights cutting through cool canyon darkness scented with night-blooming cactus.",
+          "theme": "ember"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D car racing campaign. Three stages inspired by a sunset canyon grand prix. Give it a fresh title.",
+    "desc": "race · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "flight@1",
+      "title": "Summit Courier",
+      "seed": 17,
+      "view": "2d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "gates": 6
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "First Delivery",
+          "tier": 0,
+          "talent": "first",
+          "seed": 17,
+          "settings": {},
+          "brief": "The valley station hums awake and pine-scented air rushes through the launch gate as your first parcel awaits the alpine run.",
+          "theme": "alpine"
+        },
+        {
+          "id": "level-2",
+          "name": "Cloud Mail",
+          "tier": 1,
+          "talent": "second",
+          "seed": 7936,
+          "settings": {
+            "gates": 8
+          },
+          "brief": "Above the tree line, pale mist swallows the ridgeline and only the sound of wind against your wings confirms you are still climbing.",
+          "theme": "alpine"
+        },
+        {
+          "id": "level-3",
+          "name": "Polar Express",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 15855,
+          "settings": {
+            "gates": 10
+          },
+          "brief": "The summit station glows under aurora light, ice crystals drifting past the cockpit as the final route threads through frozen beacons.",
+          "theme": "alpine"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D flight simulator campaign. Three stages inspired by an alpine postal service. Give it a fresh title.",
+    "desc": "flight · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "sport@1",
+      "title": "Seaside Showdown",
+      "seed": 17,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "goals": 3
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Kickoff",
+          "tier": 0,
+          "talent": "first",
+          "seed": 17,
+          "settings": {},
+          "brief": "Salt wind sweeps across a sun-bleached pitch where the crowd hums with early-morning tension and the net waits at the far end.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "Rivals",
+          "tier": 1,
+          "talent": "second",
+          "seed": 7936,
+          "settings": {
+            "goals": 4
+          },
+          "brief": "Afternoon heat presses down as rival colors fill the terraces and every touch draws a roar from the harbor-side stands.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-3",
+          "name": "Golden Goal",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 15855,
+          "settings": {
+            "goals": 5
+          },
+          "brief": "Dusk gilds the waterfront stadium and the air tastes of sugar and adrenaline as the final whistle approaches.",
+          "theme": "ember"
+        }
+      ]
+    },
+    "prompt": "Design a solo 3D soccer campaign. Three stages inspired by a seaside cup final. Give it a fresh title.",
+    "desc": "sport · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "royale@1",
+      "title": "Tidefall Ridge",
+      "seed": 7318,
+      "view": "2d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {},
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "The Clearing",
+          "tier": 0,
+          "talent": "first",
+          "seed": 7318,
+          "settings": {},
+          "brief": "Salt wind carries through pale grass as the first ring of runners scatters across a tidal shelf still glistening with retreat.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "Closing Circle",
+          "tier": 1,
+          "talent": "second",
+          "seed": 15237,
+          "settings": {},
+          "brief": "Warm orchard smoke drifts upward while the ring contracts through rows of wind-bent fruit trees, forcing rivals toward the center.",
+          "theme": "orchard"
+        },
+        {
+          "id": "level-3",
+          "name": "Last Light",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 23156,
+          "settings": {},
+          "brief": "Thin ember haze clings to alpine stone as the final runner stands alone above the drowned world, the ring barely wider than breath.",
+          "theme": "ember"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D battle royale campaign. Three stages inspired by the last island above the tide. Give it a fresh title.",
+    "desc": "royale · 3 levels"
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "world@1",
+      "title": "The Cartographer's Tides",
+      "seed": 7318,
+      "view": "2d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "target": 10
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Old Port",
+          "tier": 0,
+          "talent": "first",
+          "seed": 7318,
+          "settings": {},
+          "brief": "Salt-worn docks where the first chart was drawn, barnacles claiming every mooring post, and relics half-buried in the tide-washed sand.",
+          "theme": "lagoon"
+        },
+        {
+          "id": "level-2",
+          "name": "Northern Passage",
+          "tier": 1,
+          "talent": "second",
+          "seed": 15237,
+          "settings": {
+            "target": 15
+          },
+          "brief": "Cold fog rolls between black rocks where the old cartographer lost her compass, and relics glint beneath green swells.",
+          "theme": "alpine"
+        },
+        {
+          "id": "level-3",
+          "name": "Home Voyage",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 23156,
+          "settings": {
+            "target": 20
+          },
+          "brief": "The final heading leads back through warm shallows where lantern-light dances on the harbour mouth and every relic finally comes home.",
+          "theme": "ember"
+        }
+      ]
+    },
+    "prompt": "Design a solo 2D shared world campaign. Three stages inspired by a cartographer mapping the tides. Give it a fresh title.",
+    "desc": "world · 3 levels"
+  }
+]

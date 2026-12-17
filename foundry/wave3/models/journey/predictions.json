@@ -1,0 +1,310 @@
+[
+  {
+    "text": "For the next scene use platform, hard, first skill, primary goal, double.",
+    "target": {
+      "pack": "platform",
+      "tier": 2,
+      "talent": "first",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "stars": 5
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a Waystone journey challenge with the provided details:\n\n---\n\n### Journey Challenge: \"The Crystal of Harmony\"\n\n**JSON Pack ID:** 1234567890\n\n**Tier:** Advanced\n\n**Talent:** Expert\n\n**Medal Index:** 10\n\n**Crystal Reward:** 100000000000",
+    "tuned": "{\"pack\":\"platform\",\"tier\":2,\"talent\":\"first\",\"medal\":0,\"reward\":2,\"settings\":{\"stars\":5}}"
+  },
+  {
+    "text": "For the next scene use platform, easy, second skill, primary goal, triple.",
+    "target": {
+      "pack": "platform",
+      "tier": 0,
+      "talent": "second",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "stars": 3
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a Waystone journey challenge:\n\n### Scene: The Crystal of Wisdom\n\n**Platform:** Platform 101\n**Easy:** Level 2\n**Second Skill:** Level 3\n**Primary Goal:** Achieve the highest level of proficiency in the Waystone Journey.\n**Triple:** \n- **Achieving the highest level of proficiency (Level 4)**\n-",
+    "tuned": "{\"pack\":\"platform\",\"tier\":0,\"talent\":\"second\",\"medal\":0,\"reward\":3,\"settings\":{\"stars\":3}}"
+  },
+  {
+    "text": "For the next scene use explore, standard, first skill, primary goal, triple.",
+    "target": {
+      "pack": "explore",
+      "tier": 1,
+      "talent": "first",
+      "medal": 0,
+      "reward": 3,
+      "settings": {}
+    },
+    "split": "test",
+    "base": "Sure! Let's design a waystone journey challenge using the provided JSON pack details.\n\n### Challenge Name: \"The Crystal of Knowledge\"\n\n#### **JSON Pack ID:** `1234567890`\n- **Tier:** Standard\n- **Talent:** First Skill\n- **Medal Index:** Primary Goal\n- **Triple:** Triple\n\n---\n\n**Objective:**\nExplore the vast",
+    "tuned": "{\"pack\":\"explore\",\"tier\":1,\"talent\":\"first\",\"medal\":0,\"reward\":3,\"settings\":{}}"
+  },
+  {
+    "text": "For the next scene use explore, hard, first skill, secondary goal, triple.",
+    "target": {
+      "pack": "explore",
+      "tier": 2,
+      "talent": "first",
+      "medal": 1,
+      "reward": 3,
+      "settings": {}
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a Waystone journey challenge with the specified parameters:\n\n---\n\n### Journey Challenge: \"The Crystal of the Ancients\"\n\n**JSON Pack ID:** 1234567890\n\n**Tier:** Hard\n\n**Talent:** First Skill\n\n**Secondary Goal:** Secondary Goal (e.g., Unlocking a new gemstone)\n\n**Triple:** Triple (e",
+    "tuned": "{\"pack\":\"explore\",\"tier\":2,\"talent\":\"first\",\"medal\":1,\"reward\":3,\"settings\":{}}"
+  },
+  {
+    "text": "For the next scene use runner, standard, second skill, secondary goal, double.",
+    "target": {
+      "pack": "runner",
+      "tier": 1,
+      "talent": "second",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "distance": 65
+      }
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"pack_id\": \"12345\",\n  \"tier\": \"standard\",\n  \"talent\": \"runner\",\n  \"medal_index\": \"second\",\n  \"crystal_reward\": \"double\",\n  \"native_settings\": {\n    \"challenge_name\": \"Waystone Journey Challenge\",\n    \"description\": \"A unique way to explore the ancient ways of the Way",
+    "tuned": "{\"pack\":\"runner\",\"tier\":1,\"talent\":\"second\",\"medal\":1,\"reward\":2,\"settings\":{\"distance\":65}}"
+  },
+  {
+    "text": "For the next scene use runner, standard, draft, secondary goal, triple.",
+    "target": {
+      "pack": "runner",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "distance": 65
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's an example of how you might design a Waystone journey challenge with the requested settings:\n\n### Challenge: \"The Crystal of the Ancients\"\n\n#### **JSON Pack ID:** `1234567890`\n#### **Tier:** Standard\n#### **Talent:** Runner\n#### **Medal Index:** 10\n#### **Crystal Reward:** 100",
+    "tuned": "{\"pack\":\"runner\",\"tier\":1,\"talent\":\"draft\",\"medal\":1,\"reward\":3,\"settings\":{\"distance\":65}}"
+  },
+  {
+    "text": "For the next scene use scroll, hard, first skill, secondary goal, triple.",
+    "target": {
+      "pack": "scroll",
+      "tier": 2,
+      "talent": "first",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "target": 9
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a Waystone journey challenge with the requested parameters:\n\n### Journey Challenge: \"The Crystal of Harmony\"\n\n#### **JSON Pack ID:** `1234567890`\n#### **Tier:** `Hard`\n#### **Talent:** `First Skill`\n#### **Medal Index:** `Triple`\n#### **Crystal Reward:** `100000",
+    "tuned": "{\"pack\":\"scroll\",\"tier\":2,\"talent\":\"first\",\"medal\":1,\"reward\":3,\"settings\":{\"target\":9}}"
+  },
+  {
+    "text": "For the next scene use scroll, standard, draft, primary goal, triple.",
+    "target": {
+      "pack": "scroll",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "target": 8
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's an example of how you might design a Waystone journey challenge with the specified JSON format:\n\n```json\n{\n  \"pack_id\": \"WY10\",\n  \"tier\": \"Primary Goal\",\n  \"talent\": {\n    \"name\": \"John Doe\",\n    \"level\": 5,\n    \"experience\": 2000\n  },\n  \"medal",
+    "tuned": "{\"pack\":\"scroll\",\"tier\":1,\"talent\":\"draft\",\"medal\":0,\"reward\":3,\"settings\":{\"target\":8}}"
+  },
+  {
+    "text": "For the next scene use capture, standard, first skill, primary goal, double.",
+    "target": {
+      "pack": "capture",
+      "tier": 1,
+      "talent": "first",
+      "medal": 0,
+      "reward": 2,
+      "settings": {}
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a Waystone journey challenge with the requested details:\n\n### Scene: The Crystal of Wisdom\n\n#### Capture\n- **Capture:** A crystal that embodies wisdom and knowledge.\n  - **Tier:** 10\n  - **Talent:** Insightful\n  - **Medal Index:** 5\n  - **Crystal Reward:** A rare gemstone with the symbol of",
+    "tuned": "{\"pack\":\"capture\",\"tier\":1,\"talent\":\"first\",\"medal\":0,\"reward\":2,\"settings\":{}}"
+  },
+  {
+    "text": "For the next scene use capture, easy, first skill, primary goal, triple.",
+    "target": {
+      "pack": "capture",
+      "tier": 0,
+      "talent": "first",
+      "medal": 0,
+      "reward": 3,
+      "settings": {}
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a Waystone journey challenge based on your request:\n\n### Scene: \"Capture, Easy, First Skill, Primary Goal, Triple\"\n\n#### **Scene Details:**\n- **Capture:** The player must capture an item from a specific location.\n- **Easy:** The player needs to complete this task quickly and efficiently.\n- **First Skill:** The player should be able to identify and",
+    "tuned": "{\"pack\":\"capture\",\"tier\":0,\"talent\":\"first\",\"medal\":0,\"reward\":3,\"settings\":{}}"
+  },
+  {
+    "text": "For the next scene use race, easy, first skill, primary goal, double.",
+    "target": {
+      "pack": "race",
+      "tier": 0,
+      "talent": "first",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "laps": 1
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a waystone journey challenge based on the provided details:\n\n### Challenge Name: \"The Race of Champions\"\n\n#### **JSON Pack ID:** `1234567890`\n#### **Tier:** Easy\n#### **Talent:** First Skill\n#### **Medal Index:** Primary Goal\n#### **Crystal Reward:** Double\n\n---\n\n**Objective:**\nNavigate",
+    "tuned": "{\"pack\":\"race\",\"tier\":0,\"talent\":\"first\",\"medal\":0,\"reward\":2,\"settings\":{\"laps\":1}}"
+  },
+  {
+    "text": "For the next scene use race, easy, draft, secondary goal, double.",
+    "target": {
+      "pack": "race",
+      "tier": 0,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "laps": 1
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a waystone journey challenge based on the provided details:\n\n### Challenge Name: \"The Race of Champions\"\n\n#### **JSON Pack ID:** `race-challenge-1`\n#### **Tier:** Easy\n#### **Talent:** Draft\n#### **Medal Index:** 2\n#### **Crystal Reward:** 500\n#### **Native Settings:**\n\n```json\n",
+    "tuned": "{\"pack\":\"race\",\"tier\":0,\"talent\":\"draft\",\"medal\":1,\"reward\":2,\"settings\":{\"laps\":1}}"
+  },
+  {
+    "text": "For the next scene use flight, easy, draft, primary goal, triple.",
+    "target": {
+      "pack": "flight",
+      "tier": 0,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "gates": 5
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a waystone journey challenge based on the provided details:\n\n### Scene: The Journey of Flight\n\n#### **JSON Pack ID:** `1234567890`\n#### **Tier:** Easy\n#### **Talent:** Draft\n#### **Medal Index:** 1\n#### **Crystal Reward:** 1000\n#### **Native Settings:",
+    "tuned": "{\"pack\":\"flight\",\"tier\":0,\"talent\":\"draft\",\"medal\":0,\"reward\":3,\"settings\":{\"gates\":5}}"
+  },
+  {
+    "text": "For the next scene use flight, easy, draft, secondary goal, double.",
+    "target": {
+      "pack": "flight",
+      "tier": 0,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "gates": 5
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a waystone journey challenge based on your request:\n\n### Design: \"Flight of the Eagles\"\n\n#### **JSON Pack ID:** `flight-of-the-eagles`\n#### **Tier:** Easy\n#### **Talent:** Draft\n#### **Medal Index:** Secondary Goal\n#### **Crystal Reward:** Double\n\n---\n\n**Objective:**\nThe objective is to fly over the highest",
+    "tuned": "{\"pack\":\"flight\",\"tier\":0,\"talent\":\"draft\",\"medal\":1,\"reward\":2,\"settings\":{\"gates\":5}}"
+  },
+  {
+    "text": "For the next scene use sport, standard, draft, secondary goal, triple.",
+    "target": {
+      "pack": "sport",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "goals": 3
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a waystone journey challenge based on the provided details:\n\n### Challenge Name: \"The Ultimate Sporty Journey\"\n\n#### **JSON Pack ID:** `1234567890`\n- **Tier:** Standard\n- **Talent:** Draft\n- **Medal Index:** Triple\n- **Crystal Reward:** 10000000",
+    "tuned": "{\"pack\":\"sport\",\"tier\":1,\"talent\":\"draft\",\"medal\":1,\"reward\":3,\"settings\":{\"goals\":2}}"
+  },
+  {
+    "text": "For the next scene use sport, hard, first skill, secondary goal, double.",
+    "target": {
+      "pack": "sport",
+      "tier": 2,
+      "talent": "first",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "goals": 4
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a waystone journey challenge that fits your request:\n\n---\n\n### Challenge: \"The Ultimate Sportive Journey\"\n\n**JSON Pack ID:** 1234567890\n\n**Tier:** Advanced\n\n**Talent:** Expert\n\n**Medal Index:** 10\n\n**Crystal Reward:** 100000000000",
+    "tuned": "{\"pack\":\"sport\",\"tier\":2,\"talent\":\"first\",\"medal\":1,\"reward\":2,\"settings\":{\"goals\":4}}"
+  },
+  {
+    "text": "For the next scene use royale, easy, first skill, primary goal, triple.",
+    "target": {
+      "pack": "royale",
+      "tier": 0,
+      "talent": "first",
+      "medal": 0,
+      "reward": 3,
+      "settings": {}
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"pack_id\": \"royale\",\n  \"tier\": \"easy\",\n  \"talent\": \"first skill\",\n  \"gold\": \"primary goal\",\n  \"triple\": \"triples\"\n}\n```",
+    "tuned": "{\"pack\":\"royale\",\"tier\":0,\"talent\":\"first\",\"medal\":0,\"reward\":3,\"settings\":{}}"
+  },
+  {
+    "text": "For the next scene use royale, standard, draft, secondary goal, double.",
+    "target": {
+      "pack": "royale",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 2,
+      "settings": {}
+    },
+    "split": "test",
+    "base": "Sure! Here's a waystone journey challenge designed for the next scene using the provided JSON pack:\n\n```json\n{\n  \"pack\": {\n    \"id\": \"royale\",\n    \"tier\": \"standard\",\n    \"talent\": \"draft\",\n    \"medalIndex\": 2,\n    \"crystalReward\": \"secondary\",\n    \"nativeSettings\": {}\n  },\n  \"scene\":",
+    "tuned": "{\"pack\":\"royale\",\"tier\":1,\"talent\":\"draft\",\"medal\":1,\"reward\":2,\"settings\":{}}"
+  },
+  {
+    "text": "For the next scene use world, easy, first skill, secondary goal, double.",
+    "target": {
+      "pack": "world",
+      "tier": 0,
+      "talent": "first",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "target": 9
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a Waystone journey challenge with the specified details:\n\n### Scene: The Crystal of Wisdom\n\n#### World:\n- **Name:** The Crystal of Wisdom\n- **Description:** A mystical realm where ancient artifacts and relics are scattered across the land. It is said that the Crystal of Wisdom holds the key to unlocking the secrets of the universe.\n\n#### Easy Tier:\n- **Talent",
+    "tuned": "{\"pack\":\"world\",\"tier\":0,\"talent\":\"first\",\"medal\":1,\"reward\":2,\"settings\":{\"target\":9}}"
+  },
+  {
+    "text": "For the next scene use world, standard, draft, secondary goal, triple.",
+    "target": {
+      "pack": "world",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "target": 10
+      }
+    },
+    "split": "test",
+    "base": "Sure! Let's create a waystone journey challenge using the provided JSON pack details.\n\n### Challenge Details:\n- **World**: World of Warcraft\n- **Standard**: Standard\n- **Talent**: None (since it’s not specified)\n- **Medal Index**: 0\n- **Crystal Reward**: None\n- **Native Settings**:\n  - **Objective**: Complete the quest \"The Crystal of",
+    "tuned": "{\"pack\":\"world\",\"tier\":1,\"talent\":\"draft\",\"medal\":1,\"reward\":3,\"settings\":{\"target\":10}}"
+  }
+]

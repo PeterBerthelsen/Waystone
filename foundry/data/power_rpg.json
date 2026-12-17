@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Chorus — Train all collected spirits together.",
+  "second": "Feast — Turn spare food into hearts."
+ },
+ "rows": [
+  {
+   "text": "chorus",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want chorus.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to chorus",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my rpg game use chorus.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is chorus",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need chorus please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for chorus.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "train all collected spirits together.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want train all collected spirits together..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to train all collected spirits together.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my rpg game use train all collected spirits together..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is train all collected spirits together.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need train all collected spirits together. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for train all collected spirits together..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "train team",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want train team.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to train team",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my rpg game use train team.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is train team",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need train team please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for train team.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "all spirits",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want all spirits.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to all spirits",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my rpg game use all spirits.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is all spirits",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need all spirits please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for all spirits.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "level together",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want level together.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to level together",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my rpg game use level together.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is level together",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need level together please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for level together.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "group training",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Improve every companion.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Teach the whole party at once.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Strengthen all my pets.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "feast",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want feast.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to feast",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my rpg game use feast.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is feast",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need feast please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for feast.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "turn spare food into hearts.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want turn spare food into hearts..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to turn spare food into hearts.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my rpg game use turn spare food into hearts..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is turn spare food into hearts.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need turn spare food into hearts. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for turn spare food into hearts..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "food for hearts",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want food for hearts.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to food for hearts",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my rpg game use food for hearts.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is food for hearts",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need food for hearts please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for food for hearts.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "eat",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want eat.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to eat",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my rpg game use eat.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is eat",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need eat please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for eat.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "heal",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want heal.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to heal",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my rpg game use heal.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is heal",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need heal please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for heal.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "recover with snacks",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Spend rations to recover.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Convert leftovers into health.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Use fruit for healing.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "task": "power_rogue",
+  "base": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "device": "mps",
+  "rank": 8,
+  "parameters": 46080,
+  "seed": 17,
+  "learning_rate": 0.004,
+  "epoch": 10,
+  "train": 70,
+  "validation": 2,
+  "baseline": {
+    "correct": 2,
+    "total": 6,
+    "accuracy": 0.3333,
+    "loss": 0.77283
+  },
+  "trained": {
+    "correct": 3,
+    "total": 6,
+    "accuracy": 0.5,
+    "loss": 0.83938
+  },
+  "cached_vs_reload": 6,
+  "seconds": 0.65,
+  "training_data_sha256": "2150f1282a723416006598a56560356c8b8a8b4fb48ebc0c8df4e5420ea4163e",
+  "weights_sha256": "24588f02f5cab0fd94405ee08a9f3cf5443875d3d571cd6f1864a6a3750f6fca"
+}

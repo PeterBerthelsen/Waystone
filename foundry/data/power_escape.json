@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Lens — Reveal the coordinates of a missing clue.",
+  "second": "Decoder — Fill the next lock symbol after finding all clues."
+ },
+ "rows": [
+  {
+   "text": "lens",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want lens.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to lens",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my escape game use lens.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is lens",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need lens please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for lens.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "reveal the coordinates of a missing clue.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want reveal the coordinates of a missing clue..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to reveal the coordinates of a missing clue.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my escape game use reveal the coordinates of a missing clue..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is reveal the coordinates of a missing clue.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need reveal the coordinates of a missing clue. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for reveal the coordinates of a missing clue..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "find clue",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want find clue.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to find clue",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my escape game use find clue.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is find clue",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need find clue please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for find clue.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "locate item",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want locate item.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to locate item",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my escape game use locate item.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is locate item",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need locate item please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for locate item.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "coordinates",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want coordinates.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to coordinates",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my escape game use coordinates.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is coordinates",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need coordinates please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for coordinates.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "missing object",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Tell me where to look.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Point to an undiscovered artifact.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Reveal the location of the last clue.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "decoder",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want decoder.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to decoder",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my escape game use decoder.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is decoder",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need decoder please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for decoder.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "fill the next lock symbol after finding all clues.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want fill the next lock symbol after finding all clues..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to fill the next lock symbol after finding all clues.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my escape game use fill the next lock symbol after finding all clues..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is fill the next lock symbol after finding all clues.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need fill the next lock symbol after finding all clues. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for fill the next lock symbol after finding all clues..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "solve lock",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want solve lock.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to solve lock",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my escape game use solve lock.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is solve lock",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need solve lock please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for solve lock.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "fill symbol",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want fill symbol.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to fill symbol",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my escape game use fill symbol.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is fill symbol",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need fill symbol please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for fill symbol.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "decode combination",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want decode combination.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to decode combination",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my escape game use decode combination.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is decode combination",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need decode combination please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for decode combination.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "code help",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Complete part of the sequence.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Give me the next digit.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Help open the lock after collecting everything.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

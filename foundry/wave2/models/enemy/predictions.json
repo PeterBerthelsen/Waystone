@@ -1,0 +1,178 @@
+[
+  {
+    "text": "Implement this brief for the next scene, close, stand still, pursue.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"command\": \"pursue\",\n  \"radius\": 10,\n  \"sequence\": \"west\"\n}\n```",
+    "tuned": "{\"radius\":2,\"idle\":[\"wait\"],\"alert\":[\"seek\"]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, close, pace sideways, feint.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"command\": \"feint\",\n  \"radius\": 10,\n  \"sequence\": \"west\"\n}\n```",
+    "tuned": "{\"radius\":2,\"idle\":[\"east\",\"west\"],\"alert\":[\"seek\",\"flee\",\"seek\",\"wait\"]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, close, circle, hesitate.",
+    "target": {
+      "radius": 2,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "wait",
+        "seek"
+      ]
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"command\": \"circle\",\n  \"radius\": 10,\n  \"sequence\": \"west\"\n}\n```",
+    "tuned": "{\"radius\":2,\"idle\":[\"east\",\"south\",\"west\",\"north\"],\"alert\":[\"wait\",\"seek\"]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, nearby, pace sideways, pursue.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"command\": \"pursue\",\n  \"radius\": 5,\n  \"sequence\": \"west\"\n}\n```",
+    "tuned": "{\"radius\":3,\"idle\":[\"east\",\"west\"],\"alert\":[\"seek\"]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, nearby, pace vertically, feint.",
+    "target": {
+      "radius": 3,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"command\": \"feint\",\n  \"radius\": 10,\n  \"sequence\": \"west\"\n}\n```",
+    "tuned": "{\"radius\":3,\"idle\":[\"south\",\"north\"],\"alert\":[\"seek\",\"flee\",\"seek\",\"wait\"]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, watchful, stand still, shy.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "wait"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"command\": \"wait\",\n  \"sensing_radius\": 10,\n  \"idle_turn_sequence\": \"west\",\n  \"alert_turn_sequence\": \"west\"\n}\n```",
+    "tuned": "{\"radius\":4,\"idle\":[\"wait\"],\"alert\":[\"flee\",\"wait\"]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, watchful, pace vertically, pursue.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "south",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"command\": \"seek\",\n  \"radius\": 10,\n  \"sequence\": \"north\"\n}\n```",
+    "tuned": "{\"radius\":4,\"idle\":[\"south\",\"north\"],\"alert\":[\"seek\"]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, watchful, circle, feint.",
+    "target": {
+      "radius": 4,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek",
+        "flee",
+        "seek",
+        "wait"
+      ]
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"command\": \"circle\",\n  \"radius\": 10,\n  \"sequence\": \"west\"\n}\n```",
+    "tuned": "{\"radius\":4,\"idle\":[\"east\",\"south\",\"west\",\"north\"],\"alert\":[\"seek\",\"flee\",\"seek\",\"wait\"]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, far sighted, pace sideways, shy.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "west"
+      ],
+      "alert": [
+        "flee",
+        "wait"
+      ]
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"command\": \"flee\",\n  \"sensing_radius\": 10,\n  \"idle_turn_sequence\": \"west\",\n  \"alert_turn_sequence\": \"east\"\n}\n```",
+    "tuned": "{\"radius\":6,\"idle\":[\"east\",\"west\"],\"alert\":[\"flee\",\"wait\"]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, far sighted, circle, pursue.",
+    "target": {
+      "radius": 6,
+      "idle": [
+        "east",
+        "south",
+        "west",
+        "north"
+      ],
+      "alert": [
+        "seek"
+      ]
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"command\": \"pursue\",\n  \"radius\": 10,\n  \"sequence\": \"west\"\n}\n```",
+    "tuned": "{\"radius\":6,\"idle\":[\"east\",\"south\",\"west\",\"north\"],\"alert\":[\"seek\"]}"
+  }
+]

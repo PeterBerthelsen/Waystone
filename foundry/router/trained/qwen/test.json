@@ -1,0 +1,668 @@
+[
+  {
+    "text": "Swap fruit into rows of three.",
+    "target": {
+      "pack": "match3"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"match3\"}",
+    "exact": true
+  },
+  {
+    "text": "Make combos by trading adjacent candies.",
+    "target": {
+      "pack": "match3"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"expedition\"}",
+    "exact": false
+  },
+  {
+    "text": "Win by connecting four pieces.",
+    "target": {
+      "pack": "lines"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"lines\"}",
+    "exact": true
+  },
+  {
+    "text": "Try to complete a diagonal before your opponent.",
+    "target": {
+      "pack": "lines"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"lines\"}",
+    "exact": true
+  },
+  {
+    "text": "The highest numbered card takes the pot.",
+    "target": {
+      "pack": "cards"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"cards\"}",
+    "exact": true
+  },
+  {
+    "text": "Trump your opponent with a royal suit.",
+    "target": {
+      "pack": "cards"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"cards\"}",
+    "exact": true
+  },
+  {
+    "text": "Test my history knowledge.",
+    "target": {
+      "pack": "quiz"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"story\"}",
+    "exact": false
+  },
+  {
+    "text": "Pick the correct fact from four possibilities.",
+    "target": {
+      "pack": "quiz"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"story\"}",
+    "exact": false
+  },
+  {
+    "text": "Shove boxes onto warehouse targets.",
+    "target": {
+      "pack": "push"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"push\"}",
+    "exact": true
+  },
+  {
+    "text": "Move cargo onto the marked docks.",
+    "target": {
+      "pack": "push"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"push\"}",
+    "exact": true
+  },
+  {
+    "text": "A group votes after hearing clues.",
+    "target": {
+      "pack": "party"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"escape\"}",
+    "exact": false
+  },
+  {
+    "text": "Guess a direction in secret with friends.",
+    "target": {
+      "pack": "party"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"party\"}",
+    "exact": true
+  },
+  {
+    "text": "The choices I make change the narrative.",
+    "target": {
+      "pack": "story"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"story\"}",
+    "exact": true
+  },
+  {
+    "text": "Give me a book with branching paths.",
+    "target": {
+      "pack": "story"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"story\"}",
+    "exact": true
+  },
+  {
+    "text": "Search cabinets for clues and open the door.",
+    "target": {
+      "pack": "escape"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"escape\"}",
+    "exact": true
+  },
+  {
+    "text": "Get me out of a locked observatory.",
+    "target": {
+      "pack": "escape"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"escape\"}",
+    "exact": true
+  },
+  {
+    "text": "Press keys in time to a song.",
+    "target": {
+      "pack": "rhythm"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"rhythm\"}",
+    "exact": true
+  },
+  {
+    "text": "Hit the notes as they fall.",
+    "target": {
+      "pack": "rhythm"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"rhythm\"}",
+    "exact": true
+  },
+  {
+    "text": "Move units on squares one turn at a time.",
+    "target": {
+      "pack": "tactics"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"tactics\"}",
+    "exact": true
+  },
+  {
+    "text": "Hold a beacon with a squad for several turns.",
+    "target": {
+      "pack": "tactics"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"tactics\"}",
+    "exact": true
+  },
+  {
+    "text": "Raise a team of magical pets.",
+    "target": {
+      "pack": "rpg"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"expedition\"}",
+    "exact": false
+  },
+  {
+    "text": "Train spirits to beat the gatekeeper.",
+    "target": {
+      "pack": "rpg"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"rpg\"}",
+    "exact": true
+  },
+  {
+    "text": "The monsters move only after I take a step.",
+    "target": {
+      "pack": "rogue"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"rogue\"}",
+    "exact": true
+  },
+  {
+    "text": "A different dungeon and key on every run.",
+    "target": {
+      "pack": "rogue"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"dungeon\"}",
+    "exact": false
+  },
+  {
+    "text": "Collect logs and berries before nightfall.",
+    "target": {
+      "pack": "survival"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"survival\"}",
+    "exact": true
+  },
+  {
+    "text": "Stay fed and build a hut.",
+    "target": {
+      "pack": "survival"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"survival\"}",
+    "exact": true
+  },
+  {
+    "text": "Make roads and homes on a budget.",
+    "target": {
+      "pack": "builder"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"builder\"}",
+    "exact": true
+  },
+  {
+    "text": "Keep a small city's finances afloat.",
+    "target": {
+      "pack": "builder"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"builder\"}",
+    "exact": true
+  },
+  {
+    "text": "Automate the movement of ore to a mill.",
+    "target": {
+      "pack": "factory"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"factory\"}",
+    "exact": true
+  },
+  {
+    "text": "Meet quotas using belts and machinery.",
+    "target": {
+      "pack": "factory"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"factory\"}",
+    "exact": true
+  },
+  {
+    "text": "Water seedlings until harvest.",
+    "target": {
+      "pack": "farm"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"farm\"}",
+    "exact": true
+  },
+  {
+    "text": "Tend a field of pumpkins every day.",
+    "target": {
+      "pack": "farm"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"farm\"}",
+    "exact": true
+  },
+  {
+    "text": "Match a tower blueprint with cubes.",
+    "target": {
+      "pack": "sandbox"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"sandbox\"}",
+    "exact": true
+  },
+  {
+    "text": "Let me place and remove coloured bricks.",
+    "target": {
+      "pack": "sandbox"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"sandbox\"}",
+    "exact": true
+  },
+  {
+    "text": "Research technology while conquering territory.",
+    "target": {
+      "pack": "empire"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"empire\"}",
+    "exact": true
+  },
+  {
+    "text": "Grow my nation across a continent.",
+    "target": {
+      "pack": "empire"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"empire\"}",
+    "exact": true
+  },
+  {
+    "text": "Hold off successive groups at my gate.",
+    "target": {
+      "pack": "defense"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"defense\"}",
+    "exact": true
+  },
+  {
+    "text": "Protect a route with sentry towers.",
+    "target": {
+      "pack": "defense"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"defense\"}",
+    "exact": true
+  },
+  {
+    "text": "Build up resources and rush a rival base.",
+    "target": {
+      "pack": "rts"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"rts\"}",
+    "exact": true
+  },
+  {
+    "text": "Command scouts without waiting for turns.",
+    "target": {
+      "pack": "rts"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"tactics\"}",
+    "exact": false
+  },
+  {
+    "text": "Lead a minion wave to a crystal.",
+    "target": {
+      "pack": "moba"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"expedition\"}",
+    "exact": false
+  },
+  {
+    "text": "March down a lane with allied units.",
+    "target": {
+      "pack": "moba"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"tactics\"}",
+    "exact": false
+  },
+  {
+    "text": "Hop from rock to rock to the summit.",
+    "target": {
+      "pack": "platform"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"expedition\"}",
+    "exact": false
+  },
+  {
+    "text": "Collect stars on floating platforms.",
+    "target": {
+      "pack": "platform"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"arena\"}",
+    "exact": false
+  },
+  {
+    "text": "Get new abilities to revisit earlier areas.",
+    "target": {
+      "pack": "explore"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"explore\"}",
+    "exact": true
+  },
+  {
+    "text": "Find wings and return to an unreachable ledge.",
+    "target": {
+      "pack": "explore"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"explore\"}",
+    "exact": true
+  },
+  {
+    "text": "Leap over obstacles on an endless track.",
+    "target": {
+      "pack": "runner"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"platform\"}",
+    "exact": false
+  },
+  {
+    "text": "Compete against a recording of my run.",
+    "target": {
+      "pack": "runner"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"rhythm\"}",
+    "exact": false
+  },
+  {
+    "text": "Stay clear of floating orbs while grabbing stars.",
+    "target": {
+      "pack": "arena"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"arena\"}",
+    "exact": true
+  },
+  {
+    "text": "Chase a high score in a single arena.",
+    "target": {
+      "pack": "arena"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"arena\"}",
+    "exact": true
+  },
+  {
+    "text": "Press floor plates to unlock a gate.",
+    "target": {
+      "pack": "dungeon"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"dungeon\"}",
+    "exact": true
+  },
+  {
+    "text": "Light two rings in a dungeon.",
+    "target": {
+      "pack": "dungeon"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"dungeon\"}",
+    "exact": true
+  },
+  {
+    "text": "Bring friends out of a cavern with crystals.",
+    "target": {
+      "pack": "expedition"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"expedition\"}",
+    "exact": true
+  },
+  {
+    "text": "Help downed teammates as we flee underground.",
+    "target": {
+      "pack": "expedition"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"moba\"}",
+    "exact": false
+  },
+  {
+    "text": "Pick up rare items and get stronger.",
+    "target": {
+      "pack": "loot"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"loot\"}",
+    "exact": true
+  },
+  {
+    "text": "Unlock boons while collecting treasure.",
+    "target": {
+      "pack": "loot"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"world\"}",
+    "exact": false
+  },
+  {
+    "text": "Face a single opponent in the ring.",
+    "target": {
+      "pack": "duel"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"duel\"}",
+    "exact": true
+  },
+  {
+    "text": "Time your guard against a sparring partner.",
+    "target": {
+      "pack": "duel"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"duel\"}",
+    "exact": true
+  },
+  {
+    "text": "Sneak past patrols without being spotted.",
+    "target": {
+      "pack": "stealth"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"stealth\"}",
+    "exact": true
+  },
+  {
+    "text": "Stay out of the guards' sight.",
+    "target": {
+      "pack": "stealth"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"stealth\"}",
+    "exact": true
+  },
+  {
+    "text": "Evade descending debris on a moving screen.",
+    "target": {
+      "pack": "scroll"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"scroll\"}",
+    "exact": true
+  },
+  {
+    "text": "Pilot through falling objects and gather energy.",
+    "target": {
+      "pack": "scroll"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"scroll\"}",
+    "exact": true
+  },
+  {
+    "text": "Take control of three marked positions.",
+    "target": {
+      "pack": "capture"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"tactics\"}",
+    "exact": false
+  },
+  {
+    "text": "Claim objectives in a first person view.",
+    "target": {
+      "pack": "capture"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"capture\"}",
+    "exact": true
+  },
+  {
+    "text": "Drive through checkpoints around a circuit.",
+    "target": {
+      "pack": "race"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"race\"}",
+    "exact": true
+  },
+  {
+    "text": "Steer a fast car around bends.",
+    "target": {
+      "pack": "race"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"race\"}",
+    "exact": true
+  },
+  {
+    "text": "Fly a craft through hoops in the sky.",
+    "target": {
+      "pack": "flight"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"flight\"}",
+    "exact": true
+  },
+  {
+    "text": "Adjust altitude and dock a shuttle.",
+    "target": {
+      "pack": "flight"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"flight\"}",
+    "exact": true
+  },
+  {
+    "text": "Kick a ball into a net.",
+    "target": {
+      "pack": "sport"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"sport\"}",
+    "exact": true
+  },
+  {
+    "text": "Get the puck across their goal line.",
+    "target": {
+      "pack": "sport"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"sport\"}",
+    "exact": true
+  },
+  {
+    "text": "Stay alive as the safe circle gets smaller.",
+    "target": {
+      "pack": "royale"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"royale\"}",
+    "exact": true
+  },
+  {
+    "text": "Be the last one in a closing ring.",
+    "target": {
+      "pack": "royale"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"royale\"}",
+    "exact": true
+  },
+  {
+    "text": "Gather relics in a persistent online universe.",
+    "target": {
+      "pack": "world"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"world\"}",
+    "exact": true
+  },
+  {
+    "text": "Meet other people across connected regions.",
+    "target": {
+      "pack": "world"
+    },
+    "split": "test",
+    "response": "{\"pack\":\"world\"}",
+    "exact": true
+  }
+]

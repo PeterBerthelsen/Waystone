@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "cards@1",
+  "title": "Royal Night Market Card Game",
+  "seed": 59423,
+  "view": "2d",
+  "theme": "alpine",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "rounds": 6
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Low tide",
+      "tier": 0,
+      "talent": "first",
+      "seed": 59423,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Trade winds",
+      "tier": 1,
+      "talent": "second",
+      "seed": 67342,
+      "settings": {
+        "rounds": 7
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "Crown regatta",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 75261,
+      "settings": {
+        "rounds": 8
+      }
+    }
+  ]
+}

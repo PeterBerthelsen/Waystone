@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Spring — Launch straight up even while airborne.",
+  "second": "Float — Slow your fall for five seconds."
+ },
+ "rows": [
+  {
+   "text": "spring",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want spring.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to spring",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my platform game use spring.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is spring",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need spring please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for spring.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "launch straight up even while airborne.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want launch straight up even while airborne..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to launch straight up even while airborne.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my platform game use launch straight up even while airborne..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is launch straight up even while airborne.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need launch straight up even while airborne. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for launch straight up even while airborne..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "jump higher",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want jump higher.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to jump higher",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my platform game use jump higher.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is jump higher",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need jump higher please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for jump higher.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "spring up",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want spring up.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to spring up",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my platform game use spring up.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is spring up",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need spring up please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for spring up.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "midair launch",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want midair launch.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to midair launch",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my platform game use midair launch.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is midair launch",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need midair launch please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for midair launch.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "boost upwards",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Give me another jump in the air.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Shoot straight up above the platform.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Help me gain height.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "float",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want float.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to float",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my platform game use float.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is float",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need float please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for float.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "slow your fall for five seconds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want slow your fall for five seconds..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to slow your fall for five seconds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my platform game use slow your fall for five seconds..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is slow your fall for five seconds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need slow your fall for five seconds. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for slow your fall for five seconds..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "slow fall",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want slow fall.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to slow fall",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my platform game use slow fall.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is slow fall",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need slow fall please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for slow fall.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "glide",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want glide.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to glide",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my platform game use glide.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is glide",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need glide please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for glide.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "float down",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want float down.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to float down",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my platform game use float down.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is float down",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need float down please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for float down.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "gentle descent",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Make gravity weaker on the way down.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Let me drift like a feather.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Keep me from dropping so quickly.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

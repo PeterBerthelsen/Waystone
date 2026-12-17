@@ -1,0 +1,677 @@
+{
+  "model": [
+    {
+      "prompt": "My blue owl should be tall. Give her a flat crown and three feathers per wing.",
+      "raw": "{\"body\":[30,26,46],\"crest\":0,\"feathers\":3,\"paint\":\"indigo\"}",
+      "value": {
+        "body": [
+          30,
+          26,
+          46
+        ],
+        "crest": 0,
+        "feathers": 3,
+        "paint": "indigo"
+      },
+      "expected": {
+        "body": [
+          30,
+          26,
+          46
+        ],
+        "crest": 0,
+        "feathers": 3,
+        "paint": "indigo"
+      },
+      "exact": true
+    },
+    {
+      "prompt": "Give me a tiny red automaton with five feathers and a pair of high horns.",
+      "raw": "{\"body\":[28,23,30],\"crest\":26,\"feathers\":5,\"paint\":\"coral\"}",
+      "value": {
+        "body": [
+          28,
+          23,
+          30
+        ],
+        "crest": 26,
+        "feathers": 5,
+        "paint": "coral"
+      },
+      "expected": {
+        "body": [
+          28,
+          23,
+          30
+        ],
+        "crest": 26,
+        "feathers": 5,
+        "paint": "coral"
+      },
+      "exact": true
+    },
+    {
+      "prompt": "Two feathers are enough for this wide golden bird with short tufts.",
+      "raw": "{\"body\":[28,23,33],\"crest\":18,\"feathers\":2,\"paint\":\"honey\"}",
+      "value": {
+        "body": [
+          28,
+          23,
+          33
+        ],
+        "crest": 18,
+        "feathers": 2,
+        "paint": "honey"
+      },
+      "expected": {
+        "body": [
+          42,
+          28,
+          33
+        ],
+        "crest": 10,
+        "feathers": 2,
+        "paint": "honey"
+      },
+      "exact": false
+    },
+    {
+      "prompt": "Round greenish teal bird, four feathers, ears that come to a point.",
+      "raw": "{\"body\":[37,30,38],\"crest\":18,\"feathers\":4,\"paint\":\"jade\"}",
+      "value": {
+        "body": [
+          37,
+          30,
+          38
+        ],
+        "crest": 18,
+        "feathers": 4,
+        "paint": "jade"
+      },
+      "expected": {
+        "body": [
+          37,
+          30,
+          38
+        ],
+        "crest": 18,
+        "feathers": 4,
+        "paint": "jade"
+      },
+      "exact": true
+    }
+  ],
+  "rig": [
+    {
+      "prompt": "Take it slow. Spread both wings wide once and keep looking straight ahead.",
+      "raw": "{\"frames\":48,\"wing\":[0,28,0,28,0],\"head\":[0,0,0,0,0]}",
+      "value": {
+        "frames": 48,
+        "wing": [
+          0,
+          28,
+          0,
+          28,
+          0
+        ],
+        "head": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "frames": 48,
+        "wing": [
+          0,
+          35,
+          65,
+          35,
+          0
+        ],
+        "head": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "exact": false
+    },
+    {
+      "prompt": "A quick flutter, glance to the right.",
+      "raw": "{\"frames\":16,\"wing\":[0,28,0,28,0],\"head\":[0,-14,-34,-18,0]}",
+      "value": {
+        "frames": 16,
+        "wing": [
+          0,
+          28,
+          0,
+          28,
+          0
+        ],
+        "head": [
+          0,
+          -14,
+          -34,
+          -18,
+          0
+        ]
+      },
+      "expected": {
+        "frames": 16,
+        "wing": [
+          0,
+          28,
+          0,
+          28,
+          0
+        ],
+        "head": [
+          0,
+          -14,
+          -34,
+          -18,
+          0
+        ]
+      },
+      "exact": true
+    },
+    {
+      "prompt": "Have the owl swivel left then right while doing a steady swoop.",
+      "raw": "{\"frames\":36,\"wing\":[0,18,4,0,0],\"head\":[0,32,0,-32,0]}",
+      "value": {
+        "frames": 36,
+        "wing": [
+          0,
+          18,
+          4,
+          0,
+          0
+        ],
+        "head": [
+          0,
+          32,
+          0,
+          -32,
+          0
+        ]
+      },
+      "expected": {
+        "frames": 36,
+        "wing": [
+          0,
+          62,
+          30,
+          12,
+          0
+        ],
+        "head": [
+          0,
+          32,
+          0,
+          -32,
+          0
+        ]
+      },
+      "exact": false
+    },
+    {
+      "prompt": "A brisk little twitch with her head turned left.",
+      "raw": "{\"frames\":24,\"wing\":[0,18,4,0,0],\"head\":[0,14,34,18,0]}",
+      "value": {
+        "frames": 24,
+        "wing": [
+          0,
+          18,
+          4,
+          0,
+          0
+        ],
+        "head": [
+          0,
+          14,
+          34,
+          18,
+          0
+        ]
+      },
+      "expected": {
+        "frames": 24,
+        "wing": [
+          0,
+          18,
+          4,
+          0,
+          0
+        ],
+        "head": [
+          0,
+          14,
+          34,
+          18,
+          0
+        ]
+      },
+      "exact": true
+    }
+  ],
+  "level": [
+    {
+      "prompt": "Build a stone map with a north bar and south staircase.",
+      "raw": "{\"north\":[17,18,19,20,21,22],\"south\":[33,34,43,44,53,54],\"tile\":4}",
+      "value": {
+        "north": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "south": [
+          33,
+          34,
+          43,
+          44,
+          53,
+          54
+        ],
+        "tile": 4
+      },
+      "expected": {
+        "north": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "south": [
+          33,
+          34,
+          43,
+          44,
+          53,
+          54
+        ],
+        "tile": 4
+      },
+      "exact": true
+    },
+    {
+      "prompt": "Pine forest. Columns up north, separate pillars in the south.",
+      "raw": "{\"north\":[9,13,26,30],\"south\":[34,42,50,37,45,53],\"tile\":2}",
+      "value": {
+        "north": [
+          9,
+          13,
+          26,
+          30
+        ],
+        "south": [
+          34,
+          42,
+          50,
+          37,
+          45,
+          53
+        ],
+        "tile": 2
+      },
+      "expected": {
+        "north": [
+          10,
+          18,
+          26,
+          13,
+          21,
+          29
+        ],
+        "south": [
+          33,
+          37,
+          50,
+          54
+        ],
+        "tile": 2
+      },
+      "exact": false
+    },
+    {
+      "prompt": "Staircase on top, columns at the bottom. Made of brick.",
+      "raw": "{\"north\":[10,18,26,13,21,29],\"south\":[34,42,50,37,45,53],\"tile\":1}",
+      "value": {
+        "north": [
+          10,
+          18,
+          26,
+          13,
+          21,
+          29
+        ],
+        "south": [
+          34,
+          42,
+          50,
+          37,
+          45,
+          53
+        ],
+        "tile": 1
+      },
+      "expected": {
+        "north": [
+          9,
+          10,
+          19,
+          20,
+          29,
+          30
+        ],
+        "south": [
+          34,
+          42,
+          50,
+          37,
+          45,
+          53
+        ],
+        "tile": 1
+      },
+      "exact": false
+    },
+    {
+      "prompt": "Use the ruin theme with north pillars above a south bar.",
+      "raw": "{\"north\":[9,13,26,30],\"south\":[41,42,43,44,45,46],\"tile\":3}",
+      "value": {
+        "north": [
+          9,
+          13,
+          26,
+          30
+        ],
+        "south": [
+          41,
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "tile": 3
+      },
+      "expected": {
+        "north": [
+          9,
+          13,
+          26,
+          30
+        ],
+        "south": [
+          41,
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "tile": 3
+      },
+      "exact": true
+    }
+  ],
+  "enemy": [
+    {
+      "prompt": "Keep still until I come within two steps. Then pursue me.",
+      "raw": "{\"radius\":2,\"idle\":[\"wait\"],\"alert\":[\"seek\"]}",
+      "value": {
+        "radius": 2,
+        "idle": [
+          "wait"
+        ],
+        "alert": [
+          "seek"
+        ]
+      },
+      "expected": {
+        "radius": 2,
+        "idle": [
+          "wait"
+        ],
+        "alert": [
+          "seek"
+        ]
+      },
+      "exact": true
+    },
+    {
+      "prompt": "A watchful ghost that circles around and backs off when I approach.",
+      "raw": "{\"radius\":4,\"idle\":[\"east\",\"south\",\"west\",\"north\"],\"alert\":[\"flee\",\"wait\"]}",
+      "value": {
+        "radius": 4,
+        "idle": [
+          "east",
+          "south",
+          "west",
+          "north"
+        ],
+        "alert": [
+          "flee",
+          "wait"
+        ]
+      },
+      "expected": {
+        "radius": 4,
+        "idle": [
+          "east",
+          "south",
+          "west",
+          "north"
+        ],
+        "alert": [
+          "flee",
+          "wait"
+        ]
+      },
+      "exact": true
+    },
+    {
+      "prompt": "Far sighted. It should feint after pacing vertically.",
+      "raw": "{\"radius\":6,\"idle\":[\"south\",\"north\"],\"alert\":[\"seek\",\"flee\",\"seek\",\"wait\"]}",
+      "value": {
+        "radius": 6,
+        "idle": [
+          "south",
+          "north"
+        ],
+        "alert": [
+          "seek",
+          "flee",
+          "seek",
+          "wait"
+        ]
+      },
+      "expected": {
+        "radius": 6,
+        "idle": [
+          "south",
+          "north"
+        ],
+        "alert": [
+          "seek",
+          "flee",
+          "seek",
+          "wait"
+        ]
+      },
+      "exact": true
+    },
+    {
+      "prompt": "Pace sideways and hesitate when someone gets nearby.",
+      "raw": "{\"radius\":4,\"idle\":[\"east\",\"west\"],\"alert\":[\"wait\",\"seek\"]}",
+      "value": {
+        "radius": 4,
+        "idle": [
+          "east",
+          "west"
+        ],
+        "alert": [
+          "wait",
+          "seek"
+        ]
+      },
+      "expected": {
+        "radius": 3,
+        "idle": [
+          "east",
+          "west"
+        ],
+        "alert": [
+          "wait",
+          "seek"
+        ]
+      },
+      "exact": false
+    }
+  ],
+  "test": [
+    {
+      "prompt": "Walk into the wall. Then find the key and exit. Check the replay.",
+      "raw": "{\"probe\":[\"wall\"],\"route\":[\"key\",\"gate\"],\"checks\":[\"restore\"]}",
+      "value": {
+        "probe": [
+          "wall"
+        ],
+        "route": [
+          "key",
+          "gate"
+        ],
+        "checks": [
+          "restore"
+        ]
+      },
+      "expected": {
+        "probe": [
+          "wall"
+        ],
+        "route": [
+          "key",
+          "gate"
+        ],
+        "checks": [
+          "restore"
+        ]
+      },
+      "exact": true
+    },
+    {
+      "prompt": "Start with an invalid click, take a snack first and play the same run twice.",
+      "raw": "{\"probe\":[\"range\"],\"route\":[\"fruit\",\"key\",\"gate\"],\"checks\":[\"restore\",\"repeat\"]}",
+      "value": {
+        "probe": [
+          "range"
+        ],
+        "route": [
+          "fruit",
+          "key",
+          "gate"
+        ],
+        "checks": [
+          "restore",
+          "repeat"
+        ]
+      },
+      "expected": {
+        "probe": [
+          "range"
+        ],
+        "route": [
+          "fruit",
+          "key",
+          "gate"
+        ],
+        "checks": [
+          "restore",
+          "repeat"
+        ]
+      },
+      "exact": true
+    },
+    {
+      "prompt": "Run a full input audit, return home with the key and do all replay checks.",
+      "raw": "{\"probe\":[\"wall\",\"range\",\"skip\"],\"route\":[\"key\",\"start\",\"gate\"],\"checks\":[\"restore\",\"corrupt\",\"repeat\"]}",
+      "value": {
+        "probe": [
+          "wall",
+          "range",
+          "skip"
+        ],
+        "route": [
+          "key",
+          "start",
+          "gate"
+        ],
+        "checks": [
+          "restore",
+          "corrupt",
+          "repeat"
+        ]
+      },
+      "expected": {
+        "probe": [
+          "wall",
+          "range",
+          "skip"
+        ],
+        "route": [
+          "key",
+          "start",
+          "gate"
+        ],
+        "checks": [
+          "restore",
+          "corrupt",
+          "repeat"
+        ]
+      },
+      "exact": true
+    },
+    {
+      "prompt": "Reject a skipped tile and try the locked door first. Corrupt the replay to check detection.",
+      "raw": "{\"probe\":[\"skip\"],\"route\":[\"locked\",\"key\",\"gate\"],\"checks\":[\"restore\"]}",
+      "value": {
+        "probe": [
+          "skip"
+        ],
+        "route": [
+          "locked",
+          "key",
+          "gate"
+        ],
+        "checks": [
+          "restore"
+        ]
+      },
+      "expected": {
+        "probe": [
+          "skip"
+        ],
+        "route": [
+          "locked",
+          "key",
+          "gate"
+        ],
+        "checks": [
+          "restore",
+          "corrupt"
+        ]
+      },
+      "exact": false
+    }
+  ]
+}

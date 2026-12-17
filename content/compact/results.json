@@ -1,0 +1,597 @@
+{
+  "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+  "rows": [
+    {
+      "id": "match3",
+      "prompt": "Design a solo 2D match-three campaign. Three stages inspired by a cherry soda bottling contest. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "second",
+        "first",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Cherry Soda Bottling Contest Match-3",
+      "ms": 523
+    },
+    {
+      "id": "lines",
+      "prompt": "Design a solo 3D abstract board campaign. Three stages inspired by a coral reef at low tide. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "second",
+        "first",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Reef at Low Tide",
+      "ms": 467
+    },
+    {
+      "id": "cards",
+      "prompt": "Design a solo 2D trick taking card game campaign. Three stages inspired by the royal night market. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "first",
+        "second",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Royal Night Market Card Game",
+      "ms": 399
+    },
+    {
+      "id": "quiz",
+      "prompt": "Design a solo 2D trivia quiz on planets campaign. Three stages inspired by an interplanetary school trip. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "second",
+        "first",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Planetary Quest",
+      "ms": 362
+    },
+    {
+      "id": "push",
+      "prompt": "Design a solo 3D crate puzzle campaign. Three stages inspired by sorting parcels on an airship. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "second",
+        "first",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Sorting Airships",
+      "ms": 282
+    },
+    {
+      "id": "party",
+      "prompt": "Design a solo 2D party game campaign. Three stages inspired by a compass that tells riddles. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "first",
+        "second",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Riddle Racer",
+      "ms": 279
+    },
+    {
+      "id": "story",
+      "prompt": "Design a solo 2D visual novel with a lost key campaign. Three stages inspired by a postmaster who delivers memories. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "first",
+        "second",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Lost Memories",
+      "ms": 435
+    },
+    {
+      "id": "escape",
+      "prompt": "Design a solo 3D escape room campaign. Three stages inspired by a clockmaker stranded in an observatory. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "second",
+        "first",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Clockmaker Escape Room",
+      "ms": 383
+    },
+    {
+      "id": "rhythm",
+      "prompt": "Design a solo 2D rhythm game campaign. Three stages inspired by a firefly orchestra. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "first",
+        "second",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Firefly Symphony",
+      "ms": 309
+    },
+    {
+      "id": "tactics",
+      "prompt": "Design a solo 2D tactical RPG campaign. Three stages inspired by the last lighthouse. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "second",
+        "first",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Last Lighthouse",
+      "ms": 308
+    },
+    {
+      "id": "rpg",
+      "prompt": "Design a solo 3D creature collection campaign. Three stages inspired by a lantern parade of forest spirits. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "second",
+        "first",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Lantern Parade Creatures",
+      "ms": 351
+    },
+    {
+      "id": "rogue",
+      "prompt": "Design a solo 2D roguelike campaign. Three stages inspired by a salt mine lost beneath the waves. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "second",
+        "first",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Salt Mine Campaign",
+      "ms": 360
+    },
+    {
+      "id": "survival",
+      "prompt": "Design a solo 2D survival crafting campaign. Three stages inspired by a winter camp in the north. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "first",
+        "second",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "North's Winter Craft",
+      "ms": 373
+    },
+    {
+      "id": "builder",
+      "prompt": "Design a solo 3D city builder campaign. Three stages inspired by a harbour for migrating whales. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "second",
+        "first",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Whale Harbour City Builder",
+      "ms": 295
+    },
+    {
+      "id": "factory",
+      "prompt": "Design a solo 2D factory game campaign. Three stages inspired by clockwork bees delivering pollen. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "second",
+        "first",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Clockwork Bees",
+      "ms": 313
+    },
+    {
+      "id": "farm",
+      "prompt": "Design a solo 2D farming game campaign. Three stages inspired by a rooftop vegetable garden. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "first",
+        "second",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Rooftop Farming",
+      "ms": 574
+    },
+    {
+      "id": "sandbox",
+      "prompt": "Design a solo 3D voxel sandbox campaign. Three stages inspired by skyline architects on floating islands. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "first",
+        "second",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Skyline Sandbox",
+      "ms": 328
+    },
+    {
+      "id": "empire",
+      "prompt": "Design a solo 2D 4x campaign. Three stages inspired by a council of trading islands. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "first",
+        "second",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Island Council",
+      "ms": 237
+    },
+    {
+      "id": "defense",
+      "prompt": "Design a solo 2D tower defense campaign. Three stages inspired by a hilltop bell tower at dusk. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "second",
+        "first",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Dusk's Tower",
+      "ms": 266
+    },
+    {
+      "id": "rts",
+      "prompt": "Design a solo 3D real-time strategy campaign. Three stages inspired by a race to settle the copper frontier. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "first",
+        "second",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Copper Frontier",
+      "ms": 264
+    },
+    {
+      "id": "moba",
+      "prompt": "Design a solo 2D MOBA campaign. Three stages inspired by the three crossings at moonrise. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "second",
+        "first",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Moonrise",
+      "ms": 226
+    },
+    {
+      "id": "platform",
+      "prompt": "Design a solo 2D precision platformer campaign. Three stages inspired by climbing a giant wind chime. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "first",
+        "second",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Wind Chime Climber",
+      "ms": 240
+    },
+    {
+      "id": "explore",
+      "prompt": "Design a solo 3D metroidvania campaign. Three stages inspired by a moth recovering its wings. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "first",
+        "second",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Moth's Wings",
+      "ms": 290
+    },
+    {
+      "id": "runner",
+      "prompt": "Design a solo 2D endless runner campaign. Three stages inspired by a midnight train running late. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "second",
+        "first",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Midnight Runner",
+      "ms": 302
+    },
+    {
+      "id": "arena",
+      "prompt": "Design a solo 2D 2D arena campaign. Three stages inspired by a falling star festival. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "first",
+        "second",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Starfall",
+      "ms": 234
+    },
+    {
+      "id": "dungeon",
+      "prompt": "Design a solo 3D action adventure campaign. Three stages inspired by restoring a sunken temple. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "first",
+        "second",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Sunken Temples",
+      "ms": 305
+    },
+    {
+      "id": "expedition",
+      "prompt": "Design a solo 2D cave expedition campaign. Three stages inspired by a crystal cave rescue. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "first",
+        "second",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Crystal Cave Expedition",
+      "ms": 197
+    },
+    {
+      "id": "loot",
+      "prompt": "Design a solo 2D action RPG campaign. Three stages inspired by an amber collector in the dunes. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "first",
+        "second",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Amber Dunes",
+      "ms": 258
+    },
+    {
+      "id": "duel",
+      "prompt": "Design a solo 3D brawler campaign. Three stages inspired by rivals at a spring dance. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "second",
+        "first",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Rival Rhythms",
+      "ms": 233
+    },
+    {
+      "id": "stealth",
+      "prompt": "Design a solo 2D stealth campaign. Three stages inspired by a velvet thief in the snow. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "second",
+        "first",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Snowy Veil",
+      "ms": 305
+    },
+    {
+      "id": "scroll",
+      "prompt": "Design a solo 2D scrolling arcade campaign. Three stages inspired by sailing through drifting lanterns. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "second",
+        "first",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Sailing Through Lanterns",
+      "ms": 318
+    },
+    {
+      "id": "capture",
+      "prompt": "Design a solo 3D capture points campaign. Three stages inspired by a relay through the salt flats. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "second",
+        "first",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Salt Flats Relay Capture Points",
+      "ms": 298
+    },
+    {
+      "id": "race",
+      "prompt": "Design a solo 2D car racing campaign. Three stages inspired by a sunset canyon grand prix. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "first",
+        "second",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Sunset Canyon Grand Prix",
+      "ms": 364
+    },
+    {
+      "id": "flight",
+      "prompt": "Design a solo 2D flight simulator campaign. Three stages inspired by an alpine postal service. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "second",
+        "first",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Alpine Post Office",
+      "ms": 266
+    },
+    {
+      "id": "sport",
+      "prompt": "Design a solo 3D soccer campaign. Three stages inspired by a seaside cup final. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "second",
+        "first",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Soccer's Final",
+      "ms": 388
+    },
+    {
+      "id": "royale",
+      "prompt": "Design a solo 2D battle royale campaign. Three stages inspired by the last island above the tide. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "second",
+        "first",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Island Rising",
+      "ms": 318
+    },
+    {
+      "id": "world",
+      "prompt": "Design a solo 2D shared world campaign. Three stages inspired by a cartographer mapping the tides. Give it a fresh title.",
+      "routed": true,
+      "talents": [
+        "second",
+        "first",
+        "draft"
+      ],
+      "valid": true,
+      "intent": true,
+      "unique": true,
+      "initialized": true,
+      "title": "Tidal Tales",
+      "ms": 283
+    }
+  ]
+}

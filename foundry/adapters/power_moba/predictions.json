@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Get back to spawn.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Restore my team's headquarters.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Warp home immediately.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Support the friends next to me.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Recharge my ability.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Buff the group around me.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  }
+]

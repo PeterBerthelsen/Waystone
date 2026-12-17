@@ -1,0 +1,29 @@
+{
+  "task": "power_dungeon",
+  "base": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "device": "mps",
+  "rank": 8,
+  "parameters": 46080,
+  "seed": 17,
+  "learning_rate": 0.004,
+  "epoch": 14,
+  "train": 70,
+  "validation": 2,
+  "baseline": {
+    "correct": 5,
+    "total": 6,
+    "accuracy": 0.8333,
+    "loss": 0.49701
+  },
+  "trained": {
+    "correct": 5,
+    "total": 6,
+    "accuracy": 0.8333,
+    "loss": 0.38845
+  },
+  "cached_vs_reload": 6,
+  "seconds": 0.7,
+  "training_data_sha256": "65d2a79104fdf57cc42ccb06ebfc79213f5e4057105c251c7fe9df3010f13a08",
+  "weights_sha256": "05e4e61f543c8203462ee8e51ba3ddee8e6582da312d0141eab2105908cf0e49"
+}

@@ -1,0 +1,282 @@
+[
+  {
+    "text": "For the next scene use match3, standard, draft, secondary goal, triple.",
+    "target": {
+      "pack": "match3",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "target": 900
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a waystone table challenge based on the provided details:\n\n---\n\n### Challenge: Match3 Table Challenge\n\n**Objective:** Complete all 10 matches in the current game to unlock the next level.\n\n**Tier:** Standard\n\n**Talent:** None (This is a standard challenge)\n\n**Medal Index:** 5\n\n**Crystal Reward:** 200 Crystal Points\n\n**Native Settings",
+    "tuned": "{\"pack\":\"match3\",\"tier\":1,\"talent\":\"draft\",\"medal\":1,\"reward\":3,\"settings\":{\"target\":900}}"
+  },
+  {
+    "text": "For the next scene use match3, hard, second skill, primary goal, triple.",
+    "target": {
+      "pack": "match3",
+      "tier": 2,
+      "talent": "second",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "target": 1000
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a waystone table challenge based on the provided details:\n\n---\n\n### Challenge: Match3 Hard Second Skill Triple\n\n**Objective:** Complete all 10 matches in a row to win the game.\n\n**Tier:** Hard\n\n**Talent:** Secondary\n\n**Medal Index:** Primary Goal\n\n**Crystal Reward:** Triple\n\n**Native Settings:**\n- **Match Count:** 10\n",
+    "tuned": "{\"pack\":\"match3\",\"tier\":2,\"talent\":\"second\",\"medal\":0,\"reward\":3,\"settings\":{\"target\":1000}}"
+  },
+  {
+    "text": "For the next scene use lines, hard, first skill, secondary goal, double.",
+    "target": {
+      "pack": "lines",
+      "tier": 2,
+      "talent": "first",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "line": 5
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's an example of how you might structure your design for a waystone table challenge:\n\n---\n\n**Scene: The Crystal Quest**\n\n**Objective:** To collect the highest number of crystals in the shortest time possible.\n\n**Characters:**\n- **Talent:** Crystal Collector (Tier 1)\n- **Medal Index:** 50\n\n**Description:**\nYou are at the entrance to a mystical",
+    "tuned": "{\"pack\":\"lines\",\"tier\":2,\"talent\":\"first\",\"medal\":1,\"reward\":2,\"settings\":{\"line\":5}}"
+  },
+  {
+    "text": "For the next scene use lines, easy, first skill, primary goal, triple.",
+    "target": {
+      "pack": "lines",
+      "tier": 0,
+      "talent": "first",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "line": 3
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a simple way to design a Waystone table challenge with the requested elements:\n\n---\n\n**Scene: The Challenge of the Crystal**\n\n**Objective:** To collect the highest number of crystals in the shortest time possible.\n\n**Primary Goal:** Achieve the Triple Stage of the Waystone Table Challenge.\n\n**Triple:** \n1. **First Skill:** Collect 500 crystals.\n2. **Primary",
+    "tuned": "{\"pack\":\"lines\",\"tier\":0,\"talent\":\"first\",\"medal\":0,\"reward\":3,\"settings\":{\"line\":3}}"
+  },
+  {
+    "text": "For the next scene use cards, easy, first skill, primary goal, double.",
+    "target": {
+      "pack": "cards",
+      "tier": 0,
+      "talent": "first",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "rounds": 5
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a card-based waystone table challenge:\n\n---\n\n**Card Name:** **\"The Crystal of Unity\"**\n\n**Objective:** To collect all 100 crystals in the world.\n\n**Primary Goal:** Double your crystal collection by completing the task within the given time frame.\n\n**Double:** Collecting all 100 crystals will grant you an additional 500 points",
+    "tuned": "{\"pack\":\"cards\",\"tier\":0,\"talent\":\"first\",\"medal\":0,\"reward\":2,\"settings\":{\"rounds\":5}}"
+  },
+  {
+    "text": "For the next scene use cards, standard, first skill, secondary goal, triple.",
+    "target": {
+      "pack": "cards",
+      "tier": 1,
+      "talent": "first",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "rounds": 6
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a way to design a card-based scenario using the provided JSON pack:\n\n### Scenario: \"The Crystal of Unity\"\n\n**Objective:** To collect all three crystals required for the final objective.\n\n---\n\n#### **Card 1: The Crystal of Unity**\n- **Pack ID:** 001\n- **Tier:** 1\n- **Talent:** 1\n- **Medal",
+    "tuned": "{\"pack\":\"cards\",\"tier\":1,\"talent\":\"first\",\"medal\":1,\"reward\":3,\"settings\":{\"rounds\":6}}"
+  },
+  {
+    "text": "For the next scene use quiz, easy, first skill, primary goal, double.",
+    "target": {
+      "pack": "quiz",
+      "tier": 0,
+      "talent": "first",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "rounds": 5
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a simple way to design a Waystone table challenge with the specified requirements:\n\n### Challenge: \"Quiz - Easy - First Skill\"\n\n#### **Objective:** \nTo complete the first skill in the Waystone table.\n\n#### **Primary Goal:**\n- Complete the first skill within 10 minutes.\n\n#### **Double:**\n- The player must also pass all subsequent skills within the same timeframe.\n\n",
+    "tuned": "{\"pack\":\"quiz\",\"tier\":0,\"talent\":\"first\",\"medal\":0,\"reward\":2,\"settings\":{\"rounds\":5}}"
+  },
+  {
+    "text": "For the next scene use quiz, hard, second skill, secondary goal, double.",
+    "target": {
+      "pack": "quiz",
+      "tier": 2,
+      "talent": "second",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "rounds": 7
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a way to design a waystone table challenge for the next scene using the provided details:\n\n---\n\n### Challenge: The Crystal Quest\n\n**Objective:** To unlock the legendary Crystal of Harmony, which grants you the ability to control the flow of energy in your environment.\n\n**Tier:** 2\n\n**Talent:** Secondary Goal: Double\n\n**Medal Index:** 10\n\n**Crystal",
+    "tuned": "{\"pack\":\"quiz\",\"tier\":2,\"talent\":\"second\",\"medal\":1,\"reward\":2,\"settings\":{\"rounds\":7}}"
+  },
+  {
+    "text": "For the next scene use push, standard, first skill, primary goal, double.",
+    "target": {
+      "pack": "push",
+      "tier": 1,
+      "talent": "first",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "crates": 2
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a waystone table challenge based on your request:\n\n---\n\n### Challenge: **Push**\n\n**Objective:** \nTo push through obstacles with precision and strength.\n\n**Tier:** \n1st\n\n**Talent:** \nStrength\n\n**Medal Index:** \n1\n\n**Crystal Reward:** \nGold Star\n\n**Native Settings:**\n- **Push:** 50% chance to hit targets.\n",
+    "tuned": "{\"pack\":\"push\",\"tier\":1,\"talent\":\"first\",\"medal\":0,\"reward\":2,\"settings\":{\"crates\":2}}"
+  },
+  {
+    "text": "For the next scene use push, hard, second skill, secondary goal, triple.",
+    "target": {
+      "pack": "push",
+      "tier": 2,
+      "talent": "second",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "crates": 3
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a waystone table challenge based on your request:\n\n---\n\n### Challenge: **Push, Hard, Second Skill, Secondary Goal, Triple**\n\n**Objective:** To complete the third objective in the third skill of the second tier.\n\n**Tier:** Tier 3\n\n**Talent:** Pusher\n\n**Medal Index:** 10\n\n**Crystal Reward:** 5000 Crystal Points",
+    "tuned": "{\"pack\":\"push\",\"tier\":2,\"talent\":\"second\",\"medal\":1,\"reward\":3,\"settings\":{\"crates\":3}}"
+  },
+  {
+    "text": "For the next scene use party, easy, first skill, secondary goal, double.",
+    "target": {
+      "pack": "party",
+      "tier": 0,
+      "talent": "first",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "rounds": 3
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a waystone table challenge for the next scene:\n\n---\n\n**Challenge: Party Party**\n\n**Objective:** Complete all tasks within the party without any errors.\n\n**Tier:** Easy\n\n**Talent:** First Skill\n\n**Medal Index:** 1\n\n**Crystal Reward:** 50 Crystal Points\n\n**Native Settings:**\n- **Party Size:** 20\n- **Difficulty Level",
+    "tuned": "{\"pack\":\"party\",\"tier\":0,\"talent\":\"first\",\"medal\":1,\"reward\":2,\"settings\":{\"rounds\":3}}"
+  },
+  {
+    "text": "For the next scene use party, standard, first skill, primary goal, double.",
+    "target": {
+      "pack": "party",
+      "tier": 1,
+      "talent": "first",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "rounds": 4
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a waystone table challenge for the next scene using the \"Party\" pack with the following details:\n\n### Challenge: Party Table Challenge\n\n**Objective:** To gather all necessary ingredients to create a functional party table.\n\n---\n\n#### **Talent:** \n- **First Skill:** Gather Ingredients (10 points)\n- **Primary Goal:** Complete the task within 24 hours.\n- **Double",
+    "tuned": "{\"pack\":\"party\",\"tier\":1,\"talent\":\"first\",\"medal\":0,\"reward\":2,\"settings\":{\"rounds\":4}}"
+  },
+  {
+    "text": "For the next scene use story, easy, first skill, secondary goal, triple.",
+    "target": {
+      "pack": "story",
+      "tier": 0,
+      "talent": "first",
+      "medal": 1,
+      "reward": 3,
+      "settings": {}
+    },
+    "split": "test",
+    "base": "Sure! Let's create a waystone table challenge that involves a simple yet engaging storyline, an easy first skill, a secondary goal, and three additional challenges.\n\n### Challenge: The Magic Mirror\n\n**Objective:** To find the hidden treasure in the enchanted forest using only your first skill.\n\n---\n\n#### Story:\nYou are a young adventurer named Alex, who has just discovered a magical mirror in the heart of the forest",
+    "tuned": "{\"pack\":\"story\",\"tier\":0,\"talent\":\"first\",\"medal\":1,\"reward\":3,\"settings\":{}}"
+  },
+  {
+    "text": "For the next scene use story, easy, second skill, secondary goal, double.",
+    "target": {
+      "pack": "story",
+      "tier": 0,
+      "talent": "second",
+      "medal": 1,
+      "reward": 2,
+      "settings": {}
+    },
+    "split": "test",
+    "base": "Sure! Let's create a waystone table challenge that involves a simple yet effective setup for an easy second skill, a secondary goal, and a double.\n\n### Challenge: Easy Second Skill Setup\n\n#### **Objective:**\nCreate a waystone table with a simple yet effective setup for an easy second skill.\n\n---\n\n**Story:**\nYou are a skilled archer who has just completed your first level in the Way",
+    "tuned": "{\"pack\":\"story\",\"tier\":0,\"talent\":\"second\",\"medal\":1,\"reward\":2,\"settings\":{}}"
+  },
+  {
+    "text": "For the next scene use escape, standard, second skill, secondary goal, double.",
+    "target": {
+      "pack": "escape",
+      "tier": 1,
+      "talent": "second",
+      "medal": 1,
+      "reward": 2,
+      "settings": {}
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"pack_id\": \"12345\",\n  \"tier\": \"Expert\",\n  \"talent\": \"Escape\",\n  \"medal_index\": \"Second\",\n  \"crystal_reward\": \"Double\",\n  \"native_settings\": {\n    \"escape_skill\": \"Escape\",\n    \"second_skill\": \"Second Escape\",\n    \"secondary_goal\": \"Double Escape\"\n ",
+    "tuned": "{\"pack\":\"escape\",\"tier\":1,\"talent\":\"second\",\"medal\":1,\"reward\":2,\"settings\":{}}"
+  },
+  {
+    "text": "For the next scene use escape, standard, second skill, secondary goal, triple.",
+    "target": {
+      "pack": "escape",
+      "tier": 1,
+      "talent": "second",
+      "medal": 1,
+      "reward": 3,
+      "settings": {}
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"pack_id\": \"12345\",\n  \"tier\": \"Expert\",\n  \"talent\": \"Master\",\n  \"medal_index\": \"6\",\n  \"crystal_reward\": {\n    \"type\": \"Crystal of Mastery\",\n    \"value\": 1000\n  },\n  \"native_settings\": {\n    \"escape\": true,\n    \"",
+    "tuned": "{\"pack\":\"escape\",\"tier\":1,\"talent\":\"second\",\"medal\":1,\"reward\":3,\"settings\":{}}"
+  },
+  {
+    "text": "For the next scene use rhythm, easy, second skill, primary goal, triple.",
+    "target": {
+      "pack": "rhythm",
+      "tier": 0,
+      "talent": "second",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "beats": 28
+      }
+    },
+    "split": "test",
+    "base": "Sure! Let's create a waystone table challenge that fits your description:\n\n---\n\n### Challenge: \"Rhythm of the Second Skill\"\n\n**Objective:** To master the rhythm of the second skill in the given pack.\n\n**Tier:** 2\n\n**Talent:** Easy\n\n**Medal Index:** 1\n\n**Crystal Reward:** 50 Crystal Points\n\n**Native Settings:**\n\n- **Skill Level",
+    "tuned": "{\"pack\":\"rhythm\",\"tier\":0,\"talent\":\"second\",\"medal\":0,\"reward\":3,\"settings\":{\"beats\":28}}"
+  },
+  {
+    "text": "For the next scene use rhythm, easy, first skill, secondary goal, triple.",
+    "target": {
+      "pack": "rhythm",
+      "tier": 0,
+      "talent": "first",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "beats": 28
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a simple way to design a Waystone table challenge with the requested elements:\n\n---\n\n**Scene: The Challenge of Rhythm**\n\n**Rhythm**\n- **Pack ID:** 1234567890\n- **Tier:** Beginner\n- **Talent:** Easy\n- **Medal Index:** 1\n- **Crystal Reward:** 100 Crystal",
+    "tuned": "{\"pack\":\"rhythm\",\"tier\":0,\"talent\":\"first\",\"medal\":1,\"reward\":3,\"settings\":{\"beats\":28}}"
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "format": 2,
+  "pack": "rogue@1",
+  "title": "The Six Lanterns",
+  "seed": 7314,
+  "view": "2d",
+  "theme": "ember",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "foes": 2
+  },
+  "rooms": [
+    {
+      "name": "Outer hall",
+      "seed": 7314
+    },
+    {
+      "name": "Great stair",
+      "seed": 7715
+    },
+    {
+      "name": "North court",
+      "seed": 8116
+    },
+    {
+      "name": "Atrium",
+      "seed": 8517
+    },
+    {
+      "name": "Moon garden",
+      "seed": 8918
+    },
+    {
+      "name": "The vault",
+      "seed": 9319
+    }
+  ]
+}

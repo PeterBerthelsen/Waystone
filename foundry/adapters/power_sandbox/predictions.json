@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Make unfinished towers taller.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Add one layer to short stacks.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Build all incomplete sites at once.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Fix blocks that are too tall.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Shorten the oversized stacks.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Shave off the extra floors.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "first"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "task": "power_moba",
+  "base": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "device": "mps",
+  "rank": 8,
+  "parameters": 46080,
+  "seed": 17,
+  "learning_rate": 0.004,
+  "epoch": 7,
+  "train": 70,
+  "validation": 2,
+  "baseline": {
+    "correct": 4,
+    "total": 6,
+    "accuracy": 0.6667,
+    "loss": 0.53805
+  },
+  "trained": {
+    "correct": 5,
+    "total": 6,
+    "accuracy": 0.8333,
+    "loss": 0.20178
+  },
+  "cached_vs_reload": 6,
+  "seconds": 0.67,
+  "training_data_sha256": "7a6a132f2c30b9ebe62e309b19165d246ed3e0ae87bcb6eac1bcdf0f8bb60d4f",
+  "weights_sha256": "4c56960a89f9a42c82ff5e24c7cb13512e1de2e77f2ac804eaf390e4389f6c4b"
+}

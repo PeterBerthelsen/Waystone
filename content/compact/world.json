@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "world@1",
+  "title": "Tidal Tales",
+  "seed": 23944,
+  "view": "2d",
+  "theme": "alpine",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "target": 10
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Old port",
+      "tier": 0,
+      "talent": "second",
+      "seed": 23944,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Northern passage",
+      "tier": 1,
+      "talent": "first",
+      "seed": 31863,
+      "settings": {
+        "target": 15
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "Home voyage",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 39782,
+      "settings": {
+        "target": 20
+      }
+    }
+  ]
+}

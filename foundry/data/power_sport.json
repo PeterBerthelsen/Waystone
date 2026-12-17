@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Interception — Move to the ball and stop it.",
+  "second": "Breakaway — Dash forward with a fresh kick."
+ },
+ "rows": [
+  {
+   "text": "interception",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want interception.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to interception",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my sport game use interception.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is interception",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need interception please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for interception.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "move to the ball and stop it.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want move to the ball and stop it..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to move to the ball and stop it.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my sport game use move to the ball and stop it..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is move to the ball and stop it.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need move to the ball and stop it. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for move to the ball and stop it..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "stop ball",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want stop ball.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to stop ball",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my sport game use stop ball.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is stop ball",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need stop ball please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for stop ball.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "intercept",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want intercept.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to intercept",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my sport game use intercept.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is intercept",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need intercept please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for intercept.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "block",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want block.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to block",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my sport game use block.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is block",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need block please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for block.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "chase ball",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Get to the ball and halt it.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Prevent the ball from rolling.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Take possession defensively.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "breakaway",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want breakaway.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to breakaway",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my sport game use breakaway.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is breakaway",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need breakaway please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for breakaway.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "dash forward with a fresh kick.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want dash forward with a fresh kick..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to dash forward with a fresh kick.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my sport game use dash forward with a fresh kick..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is dash forward with a fresh kick.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need dash forward with a fresh kick. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for dash forward with a fresh kick..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "dash forward",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want dash forward.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to dash forward",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my sport game use dash forward.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is dash forward",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need dash forward please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for dash forward.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "kick",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want kick.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to kick",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my sport game use kick.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is kick",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need kick please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for kick.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "advance",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want advance.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to advance",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my sport game use advance.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is advance",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need advance please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for advance.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "offensive rush",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Let me kick again right away.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Sprint towards the goal.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Give me a running kick.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

@@ -1,0 +1,1012 @@
+{
+ "instruction": "Route a playtest failure to the first diagnostic step.",
+ "options": {
+  "schema": "validate game file",
+  "solver": "check reachability",
+  "replay": "check deterministic replay",
+  "render": "inspect graphics and assets",
+  "input": "inspect controls"
+ },
+ "rows": [
+  {
+   "text": "schema error",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — schema error",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "QA observed schema error.",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw schema error.",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, schema error",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "missing settings",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — missing settings",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "QA observed missing settings.",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw missing settings.",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, missing settings",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "invalid game",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — invalid game",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "QA observed invalid game.",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw invalid game.",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, invalid game",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "field out of range",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — field out of range",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "QA observed field out of range.",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw field out of range.",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, field out of range",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "unexpected key",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — unexpected key",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "QA observed unexpected key.",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw unexpected key.",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, unexpected key",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "validation failed",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — validation failed",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "QA observed validation failed.",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw validation failed.",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, validation failed",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "illegal seed",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — illegal seed",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "QA observed illegal seed.",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw illegal seed.",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, illegal seed",
+   "label": "schema",
+   "split": "train"
+  },
+  {
+   "text": "invalid pack",
+   "label": "schema",
+   "split": "val"
+  },
+  {
+   "text": "unknown property",
+   "label": "schema",
+   "split": "val"
+  },
+  {
+   "text": "The level count exceeds the allowed maximum.",
+   "label": "schema",
+   "split": "test"
+  },
+  {
+   "text": "Required title is absent.",
+   "label": "schema",
+   "split": "test"
+  },
+  {
+   "text": "Avatar is incompatible with view.",
+   "label": "schema",
+   "split": "test"
+  },
+  {
+   "text": "solver timeout",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — solver timeout",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "QA observed solver timeout.",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw solver timeout.",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, solver timeout",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "cannot win",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — cannot win",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "QA observed cannot win.",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw cannot win.",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, cannot win",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "unreachable goal",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — unreachable goal",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "QA observed unreachable goal.",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw unreachable goal.",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, unreachable goal",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "trapped player",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — trapped player",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "QA observed trapped player.",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw trapped player.",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, trapped player",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "no winning route",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — no winning route",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "QA observed no winning route.",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw no winning route.",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, no winning route",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "impossible map",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — impossible map",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "QA observed impossible map.",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw impossible map.",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, impossible map",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "blocked path",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — blocked path",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "QA observed blocked path.",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw blocked path.",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, blocked path",
+   "label": "solver",
+   "split": "train"
+  },
+  {
+   "text": "no exit path",
+   "label": "solver",
+   "split": "val"
+  },
+  {
+   "text": "insufficient turns",
+   "label": "solver",
+   "split": "val"
+  },
+  {
+   "text": "Cannot reach the last gem before time runs out.",
+   "label": "solver",
+   "split": "test"
+  },
+  {
+   "text": "The door sits behind a wall.",
+   "label": "solver",
+   "split": "test"
+  },
+  {
+   "text": "Nobody has been able to finish stage five.",
+   "label": "solver",
+   "split": "test"
+  },
+  {
+   "text": "checksum mismatch",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — checksum mismatch",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "QA observed checksum mismatch.",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw checksum mismatch.",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, checksum mismatch",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "replay differs",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — replay differs",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "QA observed replay differs.",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw replay differs.",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, replay differs",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "non deterministic",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — non deterministic",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "QA observed non deterministic.",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw non deterministic.",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, non deterministic",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "desync",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — desync",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "QA observed desync.",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw desync.",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, desync",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "replay divergence",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — replay divergence",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "QA observed replay divergence.",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw replay divergence.",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, replay divergence",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "different final state",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — different final state",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "QA observed different final state.",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw different final state.",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, different final state",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "same input different result",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — same input different result",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "QA observed same input different result.",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw same input different result.",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, same input different result",
+   "label": "replay",
+   "split": "train"
+  },
+  {
+   "text": "replay mismatch",
+   "label": "replay",
+   "split": "val"
+  },
+  {
+   "text": "seed drift",
+   "label": "replay",
+   "split": "val"
+  },
+  {
+   "text": "Playback picked another winner.",
+   "label": "replay",
+   "split": "test"
+  },
+  {
+   "text": "Running identical commands twice gives different scores.",
+   "label": "replay",
+   "split": "test"
+  },
+  {
+   "text": "Restored simulation disagrees with the recording.",
+   "label": "replay",
+   "split": "test"
+  },
+  {
+   "text": "blank screen",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — blank screen",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "QA observed blank screen.",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw blank screen.",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, blank screen",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "missing mesh",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — missing mesh",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "QA observed missing mesh.",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw missing mesh.",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, missing mesh",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "black canvas",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — black canvas",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "QA observed black canvas.",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw black canvas.",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, black canvas",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "texture error",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — texture error",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "QA observed texture error.",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw texture error.",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, texture error",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "shader failed",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — shader failed",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "QA observed shader failed.",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw shader failed.",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, shader failed",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "low frame rate",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — low frame rate",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "QA observed low frame rate.",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw low frame rate.",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, low frame rate",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "WebGL crash",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — WebGL crash",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "QA observed WebGL crash.",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw WebGL crash.",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, WebGL crash",
+   "label": "render",
+   "split": "train"
+  },
+  {
+   "text": "model invisible",
+   "label": "render",
+   "split": "val"
+  },
+  {
+   "text": "missing textures",
+   "label": "render",
+   "split": "val"
+  },
+  {
+   "text": "Everything runs at five frames a second.",
+   "label": "render",
+   "split": "test"
+  },
+  {
+   "text": "The GLB failed to load.",
+   "label": "render",
+   "split": "test"
+  },
+  {
+   "text": "I hear sounds but see nothing.",
+   "label": "render",
+   "split": "test"
+  },
+  {
+   "text": "stuck key",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — stuck key",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "QA observed stuck key.",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw stuck key.",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, stuck key",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "no input",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — no input",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "QA observed no input.",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw no input.",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, no input",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "button inactive",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — button inactive",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "QA observed button inactive.",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw button inactive.",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, button inactive",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "touch failed",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — touch failed",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "QA observed touch failed.",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw touch failed.",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, touch failed",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "controller disconnected",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — controller disconnected",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "QA observed controller disconnected.",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw controller disconnected.",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, controller disconnected",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "unresponsive controls",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — unresponsive controls",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "QA observed unresponsive controls.",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw unresponsive controls.",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, unresponsive controls",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "keyboard lag",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "Bug report — keyboard lag",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "QA observed keyboard lag.",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "During play I saw keyboard lag.",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "Issue in level two, keyboard lag",
+   "label": "input",
+   "split": "train"
+  },
+  {
+   "text": "cannot click",
+   "label": "input",
+   "split": "val"
+  },
+  {
+   "text": "tap ignored",
+   "label": "input",
+   "split": "val"
+  },
+  {
+   "text": "My character keeps moving after I let go.",
+   "label": "input",
+   "split": "test"
+  },
+  {
+   "text": "Nothing happens when I press space.",
+   "label": "input",
+   "split": "test"
+  },
+  {
+   "text": "The joystick doesn't respond.",
+   "label": "input",
+   "split": "test"
+  }
+ ]
+}

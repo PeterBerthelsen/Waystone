@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Slingshot — Boost for two seconds.",
+  "second": "Apex — Aim at the next gate and brake into the turn."
+ },
+ "rows": [
+  {
+   "text": "slingshot",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want slingshot.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to slingshot",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my race game use slingshot.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is slingshot",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need slingshot please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for slingshot.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "boost for two seconds.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want boost for two seconds..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to boost for two seconds.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my race game use boost for two seconds..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is boost for two seconds.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need boost for two seconds. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for boost for two seconds..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "speed boost",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want speed boost.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to speed boost",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my race game use speed boost.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is speed boost",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need speed boost please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for speed boost.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "accelerate",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want accelerate.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to accelerate",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my race game use accelerate.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is accelerate",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need accelerate please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for accelerate.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "go faster",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want go faster.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to go faster",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my race game use go faster.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is go faster",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need go faster please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for go faster.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "extra speed",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Give me a burst of acceleration.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "I need straight line speed.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Outpace the other cars.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "apex",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want apex.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to apex",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my race game use apex.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is apex",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need apex please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for apex.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "aim at the next gate and brake into the turn.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want aim at the next gate and brake into the turn..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to aim at the next gate and brake into the turn.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my race game use aim at the next gate and brake into the turn..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is aim at the next gate and brake into the turn.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need aim at the next gate and brake into the turn. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for aim at the next gate and brake into the turn..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "steering assist",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want steering assist.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to steering assist",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my race game use steering assist.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is steering assist",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need steering assist please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for steering assist.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "brake",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want brake.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to brake",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my race game use brake.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is brake",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need brake please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for brake.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "cornering",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want cornering.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to cornering",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my race game use cornering.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is cornering",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need cornering please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for cornering.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "help turning",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Line me up with the next gate.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Slow down before bends.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Keep me on track in curves.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

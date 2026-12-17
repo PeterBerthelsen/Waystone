@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Give me another jump in the air.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Shoot straight up above the platform.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Help me gain height.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Make gravity weaker on the way down.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Let me drift like a feather.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Keep me from dropping so quickly.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "first"
+  }
+]

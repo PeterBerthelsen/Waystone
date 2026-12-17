@@ -1,0 +1,19 @@
+{
+  "test": {
+    "total": 74,
+    "exact": 58,
+    "accepted": 46,
+    "correct": 46
+  },
+  "challenge": {
+    "total": 37,
+    "exact": 31,
+    "accepted": 20,
+    "correct": 20
+  },
+  "warmMs": {
+    "median": 0.010291999999999746,
+    "p95": 0.021041999999997785,
+    "queries": 2220
+  }
+}

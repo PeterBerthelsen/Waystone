@@ -1,0 +1,13 @@
+{
+  "format": 2,
+  "pack": "sport@1",
+  "title": "Tidal Cup",
+  "seed": 42,
+  "view": "2d",
+  "theme": "lagoon",
+  "profile": "couch",
+  "players": 2,
+  "settings": {
+    "goals": 3
+  }
+}

@@ -1,0 +1,610 @@
+{
+ "instruction": "Choose challenge level. Use standard unless a difficulty is specified.",
+ "options": {
+  "easy": "easy",
+  "standard": "normal",
+  "hard": "hard"
+ },
+ "rows": [
+  {
+   "text": "easy",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with easy.",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "I want easy please.",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, easy.",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use easy",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "beginner",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with beginner.",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "I want beginner please.",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, beginner.",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use beginner",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "gentle challenge",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with gentle challenge.",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "I want gentle challenge please.",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, gentle challenge.",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use gentle challenge",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "for kids",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with for kids.",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "I want for kids please.",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, for kids.",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use for kids",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "forgiving",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with forgiving.",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "I want forgiving please.",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, forgiving.",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use forgiving",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "simple",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with simple.",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "I want simple please.",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, simple.",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use simple",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "relaxing",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with relaxing.",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "I want relaxing please.",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, relaxing.",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use relaxing",
+   "label": "easy",
+   "split": "train"
+  },
+  {
+   "text": "very casual",
+   "label": "easy",
+   "split": "val"
+  },
+  {
+   "text": "little difficulty",
+   "label": "easy",
+   "split": "val"
+  },
+  {
+   "text": "Let my youngest win.",
+   "label": "easy",
+   "split": "test"
+  },
+  {
+   "text": "Keep it accessible to newcomers.",
+   "label": "easy",
+   "split": "test"
+  },
+  {
+   "text": "No stress at all please.",
+   "label": "easy",
+   "split": "test"
+  },
+  {
+   "text": "standard",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with standard.",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "I want standard please.",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, standard.",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use standard",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "normal difficulty",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with normal difficulty.",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "I want normal difficulty please.",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, normal difficulty.",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use normal difficulty",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "balanced",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with balanced.",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "I want balanced please.",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, balanced.",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use balanced",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "medium",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with medium.",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "I want medium please.",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, medium.",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use medium",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "fair",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with fair.",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "I want fair please.",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, fair.",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use fair",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "regular",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with regular.",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "I want regular please.",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, regular.",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use regular",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "default",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with default.",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "I want default please.",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, default.",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use default",
+   "label": "standard",
+   "split": "train"
+  },
+  {
+   "text": "moderate challenge",
+   "label": "standard",
+   "split": "val"
+  },
+  {
+   "text": "everyday",
+   "label": "standard",
+   "split": "val"
+  },
+  {
+   "text": "Somewhere in the middle.",
+   "label": "standard",
+   "split": "test"
+  },
+  {
+   "text": "Use the usual rules.",
+   "label": "standard",
+   "split": "test"
+  },
+  {
+   "text": "Let me race a car.",
+   "label": "standard",
+   "split": "test"
+  },
+  {
+   "text": "hard",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with hard.",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "I want hard please.",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, hard.",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use hard",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "challenging",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with challenging.",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "I want challenging please.",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, challenging.",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use challenging",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "tough",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with tough.",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "I want tough please.",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, tough.",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use tough",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "expert",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with expert.",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "I want expert please.",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, expert.",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use expert",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "extreme",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with extreme.",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "I want extreme please.",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, extreme.",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use extreme",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "punishing",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with punishing.",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "I want punishing please.",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, punishing.",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use punishing",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "difficult",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with difficult.",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "I want difficult please.",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, difficult.",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use difficult",
+   "label": "hard",
+   "split": "train"
+  },
+  {
+   "text": "very tricky",
+   "label": "hard",
+   "split": "val"
+  },
+  {
+   "text": "veteran",
+   "label": "hard",
+   "split": "val"
+  },
+  {
+   "text": "Give experienced players a real test.",
+   "label": "hard",
+   "split": "test"
+  },
+  {
+   "text": "I want to struggle to win.",
+   "label": "hard",
+   "split": "test"
+  },
+  {
+   "text": "Make it brutal.",
+   "label": "hard",
+   "split": "test"
+  }
+ ]
+}

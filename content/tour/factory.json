@@ -1,0 +1,49 @@
+{
+  "format": 2,
+  "pack": "factory@1",
+  "title": "Pollen Engine",
+  "seed": 17,
+  "view": "2d",
+  "theme": "orchard",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "quota": 6
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "First Batch",
+      "tier": 0,
+      "talent": "first",
+      "seed": 17,
+      "settings": {},
+      "brief": "Dawn light gilds the apiary gates as young worker bees buzz from blossom mine to pollen mill, their wings still damp.",
+      "theme": "orchard"
+    },
+    {
+      "id": "level-2",
+      "name": "Freight Yard",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7936,
+      "settings": {
+        "quota": 9
+      },
+      "brief": "Crates of compressed pollen stack under canvas awnings while the hive foreman watches every belt junction for slack.",
+      "theme": "lagoon"
+    },
+    {
+      "id": "level-3",
+      "name": "Night Shift",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15855,
+      "settings": {
+        "quota": 12
+      },
+      "brief": "Lantern glow reflects off brass gears as the colony works through darkness, chasing the last quota before the queen wakes.",
+      "theme": "ember"
+    }
+  ]
+}

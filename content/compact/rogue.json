@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "rogue@1",
+  "title": "Salt Mine Campaign",
+  "seed": 76635,
+  "view": "2d",
+  "theme": "alpine",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "foes": 3
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Outer court",
+      "tier": 0,
+      "talent": "second",
+      "seed": 76635,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Silent galleries",
+      "tier": 1,
+      "talent": "first",
+      "seed": 84554,
+      "settings": {
+        "foes": 4
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "The vault",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 92473,
+      "settings": {
+        "foes": 5
+      }
+    }
+  ]
+}

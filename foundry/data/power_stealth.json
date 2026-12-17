@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Decoy — Lure the patrol to the opposite corner.",
+  "second": "Cloak — Walk undetected for five seconds."
+ },
+ "rows": [
+  {
+   "text": "decoy",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want decoy.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to decoy",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my stealth game use decoy.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is decoy",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need decoy please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for decoy.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "lure the patrol to the opposite corner.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want lure the patrol to the opposite corner..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to lure the patrol to the opposite corner.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my stealth game use lure the patrol to the opposite corner..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is lure the patrol to the opposite corner.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need lure the patrol to the opposite corner. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for lure the patrol to the opposite corner..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "distract guards",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want distract guards.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to distract guards",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my stealth game use distract guards.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is distract guards",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need distract guards please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for distract guards.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "lure away",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want lure away.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to lure away",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my stealth game use lure away.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is lure away",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need lure away please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for lure away.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "send patrol away",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want send patrol away.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to send patrol away",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my stealth game use send patrol away.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is send patrol away",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need send patrol away please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for send patrol away.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "divert sentries",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Draw attention to another corner.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Make guards look elsewhere.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Get the patrol out of my path.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "cloak",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want cloak.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to cloak",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my stealth game use cloak.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is cloak",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need cloak please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for cloak.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "walk undetected for five seconds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want walk undetected for five seconds..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to walk undetected for five seconds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my stealth game use walk undetected for five seconds..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is walk undetected for five seconds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need walk undetected for five seconds. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for walk undetected for five seconds..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "hide",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want hide.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to hide",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my stealth game use hide.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is hide",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need hide please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for hide.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "invisible",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want invisible.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to invisible",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my stealth game use invisible.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is invisible",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need invisible please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for invisible.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "undetected",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want undetected.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to undetected",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my stealth game use undetected.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is undetected",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need undetected please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for undetected.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "sneak past",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Let me walk unseen.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Make me disappear for a moment.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Stop them spotting me.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

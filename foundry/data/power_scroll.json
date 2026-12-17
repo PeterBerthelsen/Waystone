@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Reverse — Send all drifters back to the top.",
+  "second": "Tractor — Pull in nearby stars for six seconds."
+ },
+ "rows": [
+  {
+   "text": "reverse",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want reverse.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to reverse",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my scroll game use reverse.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is reverse",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need reverse please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for reverse.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "send all drifters back to the top.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want send all drifters back to the top..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to send all drifters back to the top.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my scroll game use send all drifters back to the top..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is send all drifters back to the top.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need send all drifters back to the top. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for send all drifters back to the top..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "reset drifters",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want reset drifters.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to reset drifters",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my scroll game use reset drifters.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is reset drifters",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need reset drifters please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for reset drifters.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "push back",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want push back.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to push back",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my scroll game use push back.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is push back",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need push back please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for push back.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "return to top",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want return to top.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to return to top",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my scroll game use return to top.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is return to top",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need return to top please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for return to top.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "reverse debris",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Send all the objects upwards.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Move hazards back where they started.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Clear the falling obstacles.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "tractor",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want tractor.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to tractor",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my scroll game use tractor.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is tractor",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need tractor please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for tractor.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "pull in nearby stars for six seconds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want pull in nearby stars for six seconds..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to pull in nearby stars for six seconds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my scroll game use pull in nearby stars for six seconds..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is pull in nearby stars for six seconds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need pull in nearby stars for six seconds. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for pull in nearby stars for six seconds..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "attract stars",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want attract stars.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to attract stars",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my scroll game use attract stars.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is attract stars",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need attract stars please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for attract stars.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "collect stars",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want collect stars.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to collect stars",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my scroll game use collect stars.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is collect stars",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need collect stars please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for collect stars.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "magnet",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want magnet.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to magnet",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my scroll game use magnet.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is magnet",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need magnet please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for magnet.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "pull rewards",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Bring the pickups closer.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Gather stars from a distance.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Draw nearby collectibles towards me.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

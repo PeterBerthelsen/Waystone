@@ -1,0 +1,128 @@
+[
+  {
+    "text": "Let her catch her breath.",
+    "target": "Idle",
+    "baseline": "Jump",
+    "trained": "Bow"
+  },
+  {
+    "text": "He just stands there on the dock.",
+    "target": "Idle",
+    "baseline": "Walk",
+    "trained": "Walk"
+  },
+  {
+    "text": "Loop a little breathing while stationary.",
+    "target": "Idle",
+    "baseline": "Jump",
+    "trained": "Bow"
+  },
+  {
+    "text": "Have my bear saunter across the garden.",
+    "target": "Walk",
+    "baseline": "Walk",
+    "trained": "Walk"
+  },
+  {
+    "text": "One foot after the other at a leisurely pace.",
+    "target": "Walk",
+    "baseline": "Jump",
+    "trained": "Walk"
+  },
+  {
+    "text": "She wanders down the trail.",
+    "target": "Walk",
+    "baseline": "Jump",
+    "trained": "Walk"
+  },
+  {
+    "text": "My courier should hurry to the finish.",
+    "target": "Run",
+    "baseline": "Jump",
+    "trained": "Jump"
+  },
+  {
+    "text": "He takes off at top speed.",
+    "target": "Run",
+    "baseline": "Walk",
+    "trained": "Walk"
+  },
+  {
+    "text": "Gallop around the lake.",
+    "target": "Run",
+    "baseline": "Jump",
+    "trained": "Run"
+  },
+  {
+    "text": "Send my rabbit soaring over a puddle.",
+    "target": "Jump",
+    "baseline": "Jump",
+    "trained": "Jump"
+  },
+  {
+    "text": "Clear that fence in one bound.",
+    "target": "Jump",
+    "baseline": "Jump",
+    "trained": "Walk"
+  },
+  {
+    "text": "Lift off and land again.",
+    "target": "Jump",
+    "baseline": "Jump",
+    "trained": "Jump"
+  },
+  {
+    "text": "The little fox jerks back in fright.",
+    "target": "React",
+    "baseline": "Walk",
+    "trained": "Bow"
+  },
+  {
+    "text": "Give the bear a sudden double take.",
+    "target": "React",
+    "baseline": "Jump",
+    "trained": "React"
+  },
+  {
+    "text": "She gets a scare when the door opens.",
+    "target": "React",
+    "baseline": "Walk",
+    "trained": "Bow"
+  },
+  {
+    "text": "My runner signals hello to her friends.",
+    "target": "Wave",
+    "baseline": "Run",
+    "trained": "Bow"
+  },
+  {
+    "text": "He lifts a hand to welcome us.",
+    "target": "Wave",
+    "baseline": "Jump",
+    "trained": "Bow"
+  },
+  {
+    "text": "Have the hare wave at the audience.",
+    "target": "Wave",
+    "baseline": "Bow",
+    "trained": "Wave"
+  },
+  {
+    "text": "He bends at the waist after the show.",
+    "target": "Bow",
+    "baseline": "Jump",
+    "trained": "Bow"
+  },
+  {
+    "text": "Thank the crowd with a deep nod.",
+    "target": "Bow",
+    "baseline": "Jump",
+    "trained": "Bow"
+  },
+  {
+    "text": "My fox should bow before the queen.",
+    "target": "Bow",
+    "baseline": "Jump",
+    "trained": "Bow"
+  }
+]

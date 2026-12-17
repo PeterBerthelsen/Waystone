@@ -1,0 +1,74 @@
+[
+  {
+    "text": "Use chilly blue peaks.",
+    "target": "alpine",
+    "baseline": "orchard",
+    "trained": "alpine"
+  },
+  {
+    "text": "A ski lodge in a blizzard.",
+    "target": "alpine",
+    "baseline": "orchard",
+    "trained": "alpine"
+  },
+  {
+    "text": "Frosted summits at dawn.",
+    "target": "alpine",
+    "baseline": "alpine",
+    "trained": "alpine"
+  },
+  {
+    "text": "The woods are turning yellow.",
+    "target": "orchard",
+    "baseline": "orchard",
+    "trained": "orchard"
+  },
+  {
+    "text": "Pear trees in a sunny field.",
+    "target": "orchard",
+    "baseline": "alpine",
+    "trained": "orchard"
+  },
+  {
+    "text": "Give it leafy shades of green.",
+    "target": "orchard",
+    "baseline": "lagoon",
+    "trained": "orchard"
+  },
+  {
+    "text": "Set it on a sandy shore.",
+    "target": "lagoon",
+    "baseline": "alpine",
+    "trained": "lagoon"
+  },
+  {
+    "text": "A dolphin in azure waters.",
+    "target": "lagoon",
+    "baseline": "alpine",
+    "trained": "alpine"
+  },
+  {
+    "text": "Palm trees on a reef.",
+    "target": "lagoon",
+    "baseline": "lagoon",
+    "trained": "lagoon"
+  },
+  {
+    "text": "Orange light from a furnace.",
+    "target": "ember",
+    "baseline": "orchard",
+    "trained": "ember"
+  },
+  {
+    "text": "A blazing inferno.",
+    "target": "ember",
+    "baseline": "ember",
+    "trained": "ember"
+  },
+  {
+    "text": "The mountain erupts with glowing magma.",
+    "target": "ember",
+    "baseline": "alpine",
+    "trained": "ember"
+  }
+]

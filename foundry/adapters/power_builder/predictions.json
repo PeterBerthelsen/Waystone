@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Pay me for pairs of buildings.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Raise funds with shops.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Get more currency.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Place two structures without paying.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Skip construction costs.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Give me a pair of free houses.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  }
+]

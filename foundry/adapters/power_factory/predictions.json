@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Produce twice as much material.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Boost the mine for three cycles.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Extract resources faster.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Transport a batch of stored goods.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Empty the warehouse.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Push more containers down the belt.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  }
+]

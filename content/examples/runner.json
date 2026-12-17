@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "runner@1",
+  "title": "Lantern Run",
+  "seed": 42,
+  "view": "2d",
+  "theme": "lagoon",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "distance": 65
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Quayside",
+      "tier": 0,
+      "talent": "first",
+      "seed": 42,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Lantern street",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7961,
+      "settings": {
+        "distance": 85
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "Sky parade",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15880,
+      "settings": {
+        "distance": 105
+      }
+    }
+  ]
+}

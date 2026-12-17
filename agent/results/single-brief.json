@@ -1,0 +1,40 @@
+{
+  "model": "Qwen2.5-0.5B-Instruct",
+  "brief": "Build me a 3D endless runner about a raccoon crossing snowy peaks with three stages and 65 metres.",
+  "steps": [
+    {
+      "task": "Build me a 3D endless runner about a raccoon crossing snowy peaks with three stages and 65 metres.",
+      "choice": "waystone_build",
+      "used": "waystone_build",
+      "correct": true,
+      "ms": 2253,
+      "ok": true
+    }
+  ],
+  "manualInterventions": 0,
+  "build": {
+    "project": "acceptance",
+    "title": "Snowy Peak Crossing",
+    "genre": "runner",
+    "model": "Qwen2.5-0.5B-Instruct",
+    "fields": {
+      "title": "Snowy Peak Crossing"
+    },
+    "warnings": [],
+    "checks": {
+      "genre": true,
+      "view": true,
+      "stages": true,
+      "solo": true,
+      "theme": true,
+      "avatar": true,
+      "distance": true
+    },
+    "stages": 3,
+    "repairs": [],
+    "cached": false,
+    "html": "projects/acceptance/index.html"
+  },
+  "durationMs": 2786,
+  "runnerCorrections": 0
+}

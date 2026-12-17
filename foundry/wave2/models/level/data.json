@@ -1,0 +1,8802 @@
+[
+  {
+    "text": "Implement this brief for the next scene, north columns, south columns, brick.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "test"
+  },
+  {
+    "text": "north columns, south columns, pine",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north columns, south columns, pine.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north columns, south columns, pine.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north columns, south columns, pine for this game.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "north columns, south columns, ruin",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north columns, south columns, ruin.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north columns, south columns, ruin.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north columns, south columns, ruin for this game.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "north columns, south columns, stone",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north columns, south columns, stone.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north columns, south columns, stone.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north columns, south columns, stone for this game.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "north columns, south staircase, brick",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north columns, south staircase, brick.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north columns, south staircase, brick.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north columns, south staircase, brick for this game.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "north columns, south staircase, pine",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north columns, south staircase, pine.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north columns, south staircase, pine.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north columns, south staircase, pine for this game.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "north columns, south staircase, ruin",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north columns, south staircase, ruin.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north columns, south staircase, ruin.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north columns, south staircase, ruin for this game.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, north columns, south staircase, stone.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "test"
+  },
+  {
+    "text": "north columns, south bar, brick",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north columns, south bar, brick.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north columns, south bar, brick.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north columns, south bar, brick for this game.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "north columns, south bar, pine",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north columns, south bar, pine.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north columns, south bar, pine.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north columns, south bar, pine for this game.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with north columns, south bar, ruin.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "val"
+  },
+  {
+    "text": "north columns, south bar, stone",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north columns, south bar, stone.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north columns, south bar, stone.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north columns, south bar, stone for this game.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "north columns, south pillars, brick",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north columns, south pillars, brick.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north columns, south pillars, brick.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north columns, south pillars, brick for this game.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, north columns, south pillars, pine.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "test"
+  },
+  {
+    "text": "north columns, south pillars, ruin",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north columns, south pillars, ruin.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north columns, south pillars, ruin.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north columns, south pillars, ruin for this game.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "north columns, south pillars, stone",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north columns, south pillars, stone.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north columns, south pillars, stone.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north columns, south pillars, stone for this game.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "north staircase, south columns, brick",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north staircase, south columns, brick.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north staircase, south columns, brick.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north staircase, south columns, brick for this game.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with north staircase, south columns, pine.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "val"
+  },
+  {
+    "text": "north staircase, south columns, ruin",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north staircase, south columns, ruin.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north staircase, south columns, ruin.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north staircase, south columns, ruin for this game.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "north staircase, south columns, stone",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north staircase, south columns, stone.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north staircase, south columns, stone.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north staircase, south columns, stone for this game.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, north staircase, south staircase, brick.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "test"
+  },
+  {
+    "text": "north staircase, south staircase, pine",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north staircase, south staircase, pine.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north staircase, south staircase, pine.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north staircase, south staircase, pine for this game.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "north staircase, south staircase, ruin",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north staircase, south staircase, ruin.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north staircase, south staircase, ruin.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north staircase, south staircase, ruin for this game.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "north staircase, south staircase, stone",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north staircase, south staircase, stone.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north staircase, south staircase, stone.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north staircase, south staircase, stone for this game.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "north staircase, south bar, brick",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north staircase, south bar, brick.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north staircase, south bar, brick.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north staircase, south bar, brick for this game.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "north staircase, south bar, pine",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north staircase, south bar, pine.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north staircase, south bar, pine.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north staircase, south bar, pine for this game.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "north staircase, south bar, ruin",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north staircase, south bar, ruin.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north staircase, south bar, ruin.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north staircase, south bar, ruin for this game.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, north staircase, south bar, stone.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "test"
+  },
+  {
+    "text": "north staircase, south pillars, brick",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north staircase, south pillars, brick.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north staircase, south pillars, brick.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north staircase, south pillars, brick for this game.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "north staircase, south pillars, pine",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north staircase, south pillars, pine.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north staircase, south pillars, pine.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north staircase, south pillars, pine for this game.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with north staircase, south pillars, ruin.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "val"
+  },
+  {
+    "text": "north staircase, south pillars, stone",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north staircase, south pillars, stone.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north staircase, south pillars, stone.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north staircase, south pillars, stone for this game.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "north bar, south columns, brick",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north bar, south columns, brick.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north bar, south columns, brick.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north bar, south columns, brick for this game.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "north bar, south columns, pine",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north bar, south columns, pine.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north bar, south columns, pine.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north bar, south columns, pine for this game.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, north bar, south columns, ruin.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "test"
+  },
+  {
+    "text": "north bar, south columns, stone",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north bar, south columns, stone.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north bar, south columns, stone.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north bar, south columns, stone for this game.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "north bar, south staircase, brick",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north bar, south staircase, brick.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north bar, south staircase, brick.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north bar, south staircase, brick for this game.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with north bar, south staircase, pine.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "val"
+  },
+  {
+    "text": "north bar, south staircase, ruin",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north bar, south staircase, ruin.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north bar, south staircase, ruin.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north bar, south staircase, ruin for this game.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "north bar, south staircase, stone",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north bar, south staircase, stone.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north bar, south staircase, stone.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north bar, south staircase, stone for this game.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, north bar, south bar, brick.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "test"
+  },
+  {
+    "text": "north bar, south bar, pine",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north bar, south bar, pine.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north bar, south bar, pine.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north bar, south bar, pine for this game.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "north bar, south bar, ruin",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north bar, south bar, ruin.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north bar, south bar, ruin.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north bar, south bar, ruin for this game.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "north bar, south bar, stone",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north bar, south bar, stone.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north bar, south bar, stone.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north bar, south bar, stone for this game.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "north bar, south pillars, brick",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north bar, south pillars, brick.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north bar, south pillars, brick.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north bar, south pillars, brick for this game.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "north bar, south pillars, pine",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north bar, south pillars, pine.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north bar, south pillars, pine.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north bar, south pillars, pine for this game.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "north bar, south pillars, ruin",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north bar, south pillars, ruin.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north bar, south pillars, ruin.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north bar, south pillars, ruin for this game.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, north bar, south pillars, stone.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "test"
+  },
+  {
+    "text": "north pillars, south columns, brick",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north pillars, south columns, brick.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north pillars, south columns, brick.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north pillars, south columns, brick for this game.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "north pillars, south columns, pine",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north pillars, south columns, pine.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north pillars, south columns, pine.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north pillars, south columns, pine for this game.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "north pillars, south columns, ruin",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north pillars, south columns, ruin.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north pillars, south columns, ruin.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north pillars, south columns, ruin for this game.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with north pillars, south columns, stone.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "val"
+  },
+  {
+    "text": "north pillars, south staircase, brick",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north pillars, south staircase, brick.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north pillars, south staircase, brick.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north pillars, south staircase, brick for this game.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "north pillars, south staircase, pine",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north pillars, south staircase, pine.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north pillars, south staircase, pine.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north pillars, south staircase, pine for this game.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, north pillars, south staircase, ruin.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "test"
+  },
+  {
+    "text": "north pillars, south staircase, stone",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north pillars, south staircase, stone.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north pillars, south staircase, stone.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north pillars, south staircase, stone for this game.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "north pillars, south bar, brick",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north pillars, south bar, brick.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north pillars, south bar, brick.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north pillars, south bar, brick for this game.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with north pillars, south bar, pine.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "val"
+  },
+  {
+    "text": "north pillars, south bar, ruin",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north pillars, south bar, ruin.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north pillars, south bar, ruin.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north pillars, south bar, ruin for this game.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "north pillars, south bar, stone",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north pillars, south bar, stone.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north pillars, south bar, stone.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north pillars, south bar, stone for this game.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, north pillars, south pillars, brick.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "test"
+  },
+  {
+    "text": "north pillars, south pillars, pine",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north pillars, south pillars, pine.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north pillars, south pillars, pine.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north pillars, south pillars, pine for this game.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "north pillars, south pillars, ruin",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north pillars, south pillars, ruin.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north pillars, south pillars, ruin.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north pillars, south pillars, ruin for this game.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "north pillars, south pillars, stone",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, north pillars, south pillars, stone.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use north pillars, south pillars, stone.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need north pillars, south pillars, stone for this game.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the north, uprights in the south, evergreens.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like pine, south columns, north columns.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the south, evergreens, uprights in the north.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north columns, pine, uprights in the south.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the north, uprights in the south, ancient columns.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like ruin, south columns, north columns.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the south, ancient columns, uprights in the north.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north columns, ruin, uprights in the south.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the north, uprights in the south, boulders.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like stone, south columns, north columns.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the south, boulders, uprights in the north.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north columns, stone, uprights in the south.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the north, steps in the south, masonry.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like brick, south staircase, north columns.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the south, masonry, uprights in the north.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north columns, brick, steps in the south.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the north, steps in the south, evergreens.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like pine, south staircase, north columns.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the south, evergreens, uprights in the north.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north columns, pine, steps in the south.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the north, steps in the south, ancient columns.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like ruin, south staircase, north columns.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the south, ancient columns, uprights in the north.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north columns, ruin, steps in the south.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the north, horizontal beam in the south, masonry.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like brick, south bar, north columns.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the south, masonry, uprights in the north.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north columns, brick, horizontal beam in the south.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the north, horizontal beam in the south, evergreens.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like pine, south bar, north columns.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the south, evergreens, uprights in the north.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north columns, pine, horizontal beam in the south.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the north, horizontal beam in the south, boulders.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like stone, south bar, north columns.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the south, boulders, uprights in the north.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north columns, stone, horizontal beam in the south.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the north, isolated posts in the south, masonry.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like brick, south pillars, north columns.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the south, masonry, uprights in the north.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north columns, brick, isolated posts in the south.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the north, isolated posts in the south, ancient columns.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like ruin, south pillars, north columns.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the south, ancient columns, uprights in the north.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north columns, ruin, isolated posts in the south.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the north, isolated posts in the south, boulders.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like stone, south pillars, north columns.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the south, boulders, uprights in the north.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north columns, stone, isolated posts in the south.",
+    "target": {
+      "north": [
+        10,
+        18,
+        26,
+        13,
+        21,
+        29
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the north, uprights in the south, masonry.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like brick, south columns, north staircase.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the south, masonry, steps in the north.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north staircase, brick, uprights in the south.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the north, uprights in the south, ancient columns.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like ruin, south columns, north staircase.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the south, ancient columns, steps in the north.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north staircase, ruin, uprights in the south.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the north, uprights in the south, boulders.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like stone, south columns, north staircase.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the south, boulders, steps in the north.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north staircase, stone, uprights in the south.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the north, steps in the south, evergreens.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like pine, south staircase, north staircase.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the south, evergreens, steps in the north.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north staircase, pine, steps in the south.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the north, steps in the south, ancient columns.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like ruin, south staircase, north staircase.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the south, ancient columns, steps in the north.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north staircase, ruin, steps in the south.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the north, steps in the south, boulders.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like stone, south staircase, north staircase.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the south, boulders, steps in the north.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north staircase, stone, steps in the south.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the north, horizontal beam in the south, masonry.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like brick, south bar, north staircase.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the south, masonry, steps in the north.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north staircase, brick, horizontal beam in the south.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the north, horizontal beam in the south, evergreens.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like pine, south bar, north staircase.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the south, evergreens, steps in the north.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north staircase, pine, horizontal beam in the south.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the north, horizontal beam in the south, ancient columns.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like ruin, south bar, north staircase.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the south, ancient columns, steps in the north.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north staircase, ruin, horizontal beam in the south.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the north, isolated posts in the south, masonry.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like brick, south pillars, north staircase.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the south, masonry, steps in the north.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north staircase, brick, isolated posts in the south.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the north, isolated posts in the south, evergreens.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like pine, south pillars, north staircase.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the south, evergreens, steps in the north.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north staircase, pine, isolated posts in the south.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the north, isolated posts in the south, boulders.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like stone, south pillars, north staircase.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the south, boulders, steps in the north.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north staircase, stone, isolated posts in the south.",
+    "target": {
+      "north": [
+        9,
+        10,
+        19,
+        20,
+        29,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the north, uprights in the south, masonry.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like brick, south columns, north bar.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the south, masonry, horizontal beam in the north.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north bar, brick, uprights in the south.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the north, uprights in the south, evergreens.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like pine, south columns, north bar.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the south, evergreens, horizontal beam in the north.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north bar, pine, uprights in the south.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the north, uprights in the south, boulders.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like stone, south columns, north bar.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the south, boulders, horizontal beam in the north.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north bar, stone, uprights in the south.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the north, steps in the south, masonry.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like brick, south staircase, north bar.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the south, masonry, horizontal beam in the north.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north bar, brick, steps in the south.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the north, steps in the south, ancient columns.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like ruin, south staircase, north bar.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the south, ancient columns, horizontal beam in the north.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north bar, ruin, steps in the south.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the north, steps in the south, boulders.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like stone, south staircase, north bar.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the south, boulders, horizontal beam in the north.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north bar, stone, steps in the south.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the north, horizontal beam in the south, evergreens.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like pine, south bar, north bar.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the south, evergreens, horizontal beam in the north.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north bar, pine, horizontal beam in the south.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the north, horizontal beam in the south, ancient columns.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like ruin, south bar, north bar.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the south, ancient columns, horizontal beam in the north.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north bar, ruin, horizontal beam in the south.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the north, horizontal beam in the south, boulders.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like stone, south bar, north bar.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the south, boulders, horizontal beam in the north.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north bar, stone, horizontal beam in the south.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the north, isolated posts in the south, masonry.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like brick, south pillars, north bar.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the south, masonry, horizontal beam in the north.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north bar, brick, isolated posts in the south.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the north, isolated posts in the south, evergreens.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like pine, south pillars, north bar.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the south, evergreens, horizontal beam in the north.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north bar, pine, isolated posts in the south.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the north, isolated posts in the south, ancient columns.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like ruin, south pillars, north bar.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the south, ancient columns, horizontal beam in the north.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north bar, ruin, isolated posts in the south.",
+    "target": {
+      "north": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the north, uprights in the south, masonry.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like brick, south columns, north pillars.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the south, masonry, isolated posts in the north.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north pillars, brick, uprights in the south.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the north, uprights in the south, evergreens.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like pine, south columns, north pillars.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the south, evergreens, isolated posts in the north.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north pillars, pine, uprights in the south.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the north, uprights in the south, ancient columns.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like ruin, south columns, north pillars.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like uprights in the south, ancient columns, isolated posts in the north.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north pillars, ruin, uprights in the south.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        34,
+        42,
+        50,
+        37,
+        45,
+        53
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the north, steps in the south, masonry.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like brick, south staircase, north pillars.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the south, masonry, isolated posts in the north.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north pillars, brick, steps in the south.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the north, steps in the south, evergreens.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like pine, south staircase, north pillars.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the south, evergreens, isolated posts in the north.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north pillars, pine, steps in the south.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the north, steps in the south, boulders.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like stone, south staircase, north pillars.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like steps in the south, boulders, isolated posts in the north.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north pillars, stone, steps in the south.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        34,
+        43,
+        44,
+        53,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the north, horizontal beam in the south, masonry.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like brick, south bar, north pillars.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the south, masonry, isolated posts in the north.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north pillars, brick, horizontal beam in the south.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 1
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the north, horizontal beam in the south, ancient columns.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like ruin, south bar, north pillars.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the south, ancient columns, isolated posts in the north.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north pillars, ruin, horizontal beam in the south.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the north, horizontal beam in the south, boulders.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like stone, south bar, north pillars.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like horizontal beam in the south, boulders, isolated posts in the north.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north pillars, stone, horizontal beam in the south.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the north, isolated posts in the south, evergreens.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like pine, south pillars, north pillars.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the south, evergreens, isolated posts in the north.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north pillars, pine, isolated posts in the south.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 2
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the north, isolated posts in the south, ancient columns.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like ruin, south pillars, north pillars.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the south, ancient columns, isolated posts in the north.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north pillars, ruin, isolated posts in the south.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 3
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the north, isolated posts in the south, boulders.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like stone, south pillars, north pillars.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like isolated posts in the south, boulders, isolated posts in the north.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  },
+  {
+    "text": "I would like north pillars, stone, isolated posts in the south.",
+    "target": {
+      "north": [
+        9,
+        13,
+        26,
+        30
+      ],
+      "south": [
+        33,
+        37,
+        50,
+        54
+      ],
+      "tile": 4
+    },
+    "split": "train"
+  }
+]

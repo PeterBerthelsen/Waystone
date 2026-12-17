@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "defense@1",
+  "title": "Beacon Keep",
+  "seed": 42,
+  "view": "2d",
+  "theme": "ember",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "waves": 4
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Bridge watch",
+      "tier": 0,
+      "talent": "first",
+      "seed": 42,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Two bends",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7961,
+      "settings": {
+        "waves": 5
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "Final convoy",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15880,
+      "settings": {
+        "waves": 6
+      }
+    }
+  ]
+}

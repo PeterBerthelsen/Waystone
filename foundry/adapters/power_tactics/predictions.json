@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Walk an additional square.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Increase my scout's reach.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Get across the map faster.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Repair a wounded unit.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Restore two hearts.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Keep my selected ally alive.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  }
+]

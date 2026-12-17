@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Recall — Warp back to the checkpoint with your wing.",
+  "second": "Vault — Launch high enough to skip a ledge."
+ },
+ "rows": [
+  {
+   "text": "recall",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want recall.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to recall",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my explore game use recall.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is recall",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need recall please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for recall.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "warp back to the checkpoint with your wing.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want warp back to the checkpoint with your wing..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to warp back to the checkpoint with your wing.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my explore game use warp back to the checkpoint with your wing..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is warp back to the checkpoint with your wing.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need warp back to the checkpoint with your wing. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for warp back to the checkpoint with your wing..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "return checkpoint",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want return checkpoint.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to return checkpoint",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my explore game use return checkpoint.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is return checkpoint",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need return checkpoint please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for return checkpoint.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "warp back",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want warp back.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to warp back",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my explore game use warp back.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is warp back",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need warp back please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for warp back.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "recall wing",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want recall wing.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to recall wing",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my explore game use recall wing.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is recall wing",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need recall wing please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for recall wing.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "go back to save point",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Take the charm to the last checkpoint.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Teleport me backwards.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Return to where I saved.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "vault",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want vault.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to vault",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my explore game use vault.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is vault",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need vault please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for vault.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "launch high enough to skip a ledge.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want launch high enough to skip a ledge..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to launch high enough to skip a ledge.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my explore game use launch high enough to skip a ledge..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is launch high enough to skip a ledge.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need launch high enough to skip a ledge. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for launch high enough to skip a ledge..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "high jump",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want high jump.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to high jump",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my explore game use high jump.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is high jump",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need high jump please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for high jump.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "skip ledge",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want skip ledge.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to skip ledge",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my explore game use skip ledge.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is skip ledge",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need skip ledge please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for skip ledge.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "vault upwards",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want vault upwards.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to vault upwards",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my explore game use vault upwards.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is vault upwards",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need vault upwards please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for vault upwards.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "launch into air",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Let me jump over a platform.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Boost me up to the next floor.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Get above that high shelf.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

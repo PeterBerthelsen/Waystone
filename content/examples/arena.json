@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "arena@1",
+  "title": "Wisp Hollow",
+  "seed": 42,
+  "view": "2d",
+  "theme": "orchard",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "target": 12
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Firefly meadow",
+      "tier": 0,
+      "talent": "first",
+      "seed": 42,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Whirling lights",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7961,
+      "settings": {
+        "target": 17
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "Moonfall",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15880,
+      "settings": {
+        "target": 22
+      }
+    }
+  ]
+}

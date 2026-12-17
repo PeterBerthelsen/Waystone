@@ -1,0 +1,49 @@
+{
+  "format": 2,
+  "pack": "duel@1",
+  "title": "Waltz of Thorned Crowns",
+  "seed": 7318,
+  "view": "3d",
+  "theme": "orchard",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "health": 6
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Garden Ring",
+      "tier": 0,
+      "talent": "first",
+      "seed": 7318,
+      "settings": {},
+      "brief": "Morning dew clings to stone petals as your first rival bows beneath a canopy of pale wisteria, waiting for the music to begin.",
+      "theme": "lagoon"
+    },
+    {
+      "id": "level-2",
+      "name": "Petal Flurry",
+      "tier": 1,
+      "talent": "second",
+      "seed": 15237,
+      "settings": {
+        "health": 7
+      },
+      "brief": "Wind carries torn blossoms across the dance floor where a second rival spins in silence, each step scattering luminous pollen.",
+      "theme": "orchard"
+    },
+    {
+      "id": "level-3",
+      "name": "Blossom Final",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 23156,
+      "settings": {
+        "health": 8
+      },
+      "brief": "The last rival stands beneath a shattered chandelier of crystal petals, crowned in thorns, as the final chord swells overhead.",
+      "theme": "alpine"
+    }
+  ]
+}

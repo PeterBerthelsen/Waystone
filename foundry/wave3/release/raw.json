@@ -1,0 +1,808 @@
+{
+  "cast": [
+    {
+      "prompt": "Design fox, stout, scarf, teal.",
+      "raw": "{\"species\":\"fox\",\"body\":[38,29],\"gear\":\"scarf\",\"jacket\":\"teal\"}",
+      "value": {
+        "species": "fox",
+        "body": [
+          38,
+          29
+        ],
+        "gear": "scarf",
+        "jacket": "teal"
+      }
+    },
+    {
+      "prompt": "Design rabbit, tall, pack, violet.",
+      "raw": "{\"species\":\"rabbit\",\"body\":[46,22],\"gear\":\"pack\",\"jacket\":\"violet\"}",
+      "value": {
+        "species": "rabbit",
+        "body": [
+          46,
+          22
+        ],
+        "gear": "pack",
+        "jacket": "violet"
+      }
+    },
+    {
+      "prompt": "Design bear, stout, cape, coral.",
+      "raw": "{\"species\":\"bear\",\"body\":[38,29],\"gear\":\"cape\",\"jacket\":\"coral\"}",
+      "value": {
+        "species": "bear",
+        "body": [
+          38,
+          29
+        ],
+        "gear": "cape",
+        "jacket": "coral"
+      }
+    },
+    {
+      "prompt": "Design mouse, small, scarf, gold.",
+      "raw": "{\"species\":\"mouse\",\"body\":[30,20],\"gear\":\"scarf\",\"jacket\":\"gold\"}",
+      "value": {
+        "species": "mouse",
+        "body": [
+          30,
+          20
+        ],
+        "gear": "scarf",
+        "jacket": "gold"
+      }
+    },
+    {
+      "prompt": "Design raccoon, stout, pack, teal.",
+      "raw": "{\"species\":\"raccoon\",\"body\":[38,29],\"gear\":\"pack\",\"jacket\":\"teal\"}",
+      "value": {
+        "species": "raccoon",
+        "body": [
+          38,
+          29
+        ],
+        "gear": "pack",
+        "jacket": "teal"
+      }
+    },
+    {
+      "prompt": "Design lynx, tall, cape, gold.",
+      "raw": "{\"species\":\"lynx\",\"body\":[46,22],\"gear\":\"cape\",\"jacket\":\"gold\"}",
+      "value": {
+        "species": "lynx",
+        "body": [
+          46,
+          22
+        ],
+        "gear": "cape",
+        "jacket": "gold"
+      }
+    }
+  ],
+  "gait": [
+    {
+      "prompt": "Design walk, steady, relaxed arms, slight tilt.",
+      "raw": "{\"cycle\":[\"walk\",42,7],\"frames\":32,\"swing\":28,\"lean\":8}",
+      "value": {
+        "cycle": [
+          "walk",
+          42,
+          7
+        ],
+        "frames": 32,
+        "swing": 28,
+        "lean": 8
+      }
+    },
+    {
+      "prompt": "Design run, fast, strong arms, forward lean.",
+      "raw": "{\"cycle\":[\"run\",78,19],\"frames\":16,\"swing\":46,\"lean\":18}",
+      "value": {
+        "cycle": [
+          "run",
+          78,
+          19
+        ],
+        "frames": 16,
+        "swing": 46,
+        "lean": 18
+      }
+    },
+    {
+      "prompt": "Design sneak, slow, quiet arms, slight tilt.",
+      "raw": "{\"cycle\":[\"sneak\",32,5],\"frames\":40,\"swing\":12,\"lean\":8}",
+      "value": {
+        "cycle": [
+          "sneak",
+          32,
+          5
+        ],
+        "frames": 40,
+        "swing": 12,
+        "lean": 8
+      }
+    },
+    {
+      "prompt": "Design hop, brisk, relaxed arms, slight tilt.",
+      "raw": "{\"cycle\":[\"hop\",50,22],\"frames\":24,\"swing\":28,\"lean\":8}",
+      "value": {
+        "cycle": [
+          "hop",
+          50,
+          22
+        ],
+        "frames": 24,
+        "swing": 28,
+        "lean": 8
+      }
+    },
+    {
+      "prompt": "Design march, steady, strong arms, upright.",
+      "raw": "{\"cycle\":[\"march\",48,18],\"frames\":32,\"swing\":46,\"lean\":0}",
+      "value": {
+        "cycle": [
+          "march",
+          48,
+          18
+        ],
+        "frames": 32,
+        "swing": 46,
+        "lean": 0
+      }
+    }
+  ],
+  "prop": [
+    {
+      "prompt": "Design fir, high, ornate, spring.",
+      "raw": "{\"mesh\":\"fir\",\"height\":280,\"details\":5,\"palette\":\"spring\"}",
+      "value": {
+        "mesh": "fir",
+        "height": 280,
+        "details": 5,
+        "palette": "spring"
+      }
+    },
+    {
+      "prompt": "Design maple, high, trimmed, autumn.",
+      "raw": "{\"mesh\":\"maple\",\"height\":280,\"details\":3,\"palette\":\"autumn\"}",
+      "value": {
+        "mesh": "maple",
+        "height": 280,
+        "details": 3,
+        "palette": "autumn"
+      }
+    },
+    {
+      "prompt": "Design crystal, medium, ornate, dusk.",
+      "raw": "{\"mesh\":\"crystal\",\"height\":175,\"details\":5,\"palette\":\"dusk\"}",
+      "value": {
+        "mesh": "crystal",
+        "height": 175,
+        "details": 5,
+        "palette": "dusk"
+      }
+    },
+    {
+      "prompt": "Design mushroom, low, trimmed, autumn.",
+      "raw": "{\"mesh\":\"mushroom\",\"height\":90,\"details\":3,\"palette\":\"autumn\"}",
+      "value": {
+        "mesh": "mushroom",
+        "height": 90,
+        "details": 3,
+        "palette": "autumn"
+      }
+    },
+    {
+      "prompt": "Design arch, high, ornate, winter.",
+      "raw": "{\"mesh\":\"arch\",\"height\":280,\"details\":5,\"palette\":\"winter\"}",
+      "value": {
+        "mesh": "arch",
+        "height": 280,
+        "details": 5,
+        "palette": "winter"
+      }
+    },
+    {
+      "prompt": "Design cabin, high, ornate, autumn.",
+      "raw": "{\"mesh\":\"cabin\",\"height\":280,\"details\":5,\"palette\":\"autumn\"}",
+      "value": {
+        "mesh": "cabin",
+        "height": 280,
+        "details": 5,
+        "palette": "autumn"
+      }
+    },
+    {
+      "prompt": "Design lantern, medium, trimmed, spring.",
+      "raw": "{\"mesh\":\"lantern\",\"height\":175,\"details\":3,\"palette\":\"spring\"}",
+      "value": {
+        "mesh": "lantern",
+        "height": 175,
+        "details": 3,
+        "palette": "spring"
+      }
+    },
+    {
+      "prompt": "Design rock, low, trimmed, winter.",
+      "raw": "{\"mesh\":\"rock\",\"height\":90,\"details\":3,\"palette\":\"winter\"}",
+      "value": {
+        "mesh": "rock",
+        "height": 90,
+        "details": 3,
+        "palette": "winter"
+      }
+    }
+  ],
+  "world": [
+    {
+      "prompt": "Design meadow, rolling, stream, wooded, loop.",
+      "raw": "{\"climate\":\"meadow\",\"relief\":[62,5],\"river\":90,\"grove\":30,\"roads\":\"loop\"}",
+      "value": {
+        "climate": "meadow",
+        "relief": [
+          62,
+          5
+        ],
+        "river": 90,
+        "grove": 30,
+        "roads": "loop"
+      }
+    },
+    {
+      "prompt": "Design tundra, highlands, river, sparse, fork.",
+      "raw": "{\"climate\":\"tundra\",\"relief\":[140,8],\"river\":210,\"grove\":12,\"roads\":\"fork\"}",
+      "value": {
+        "climate": "tundra",
+        "relief": [
+          140,
+          8
+        ],
+        "river": 210,
+        "grove": 12,
+        "roads": "fork"
+      }
+    },
+    {
+      "prompt": "Design autumn, rolling, dry, dense, cross.",
+      "raw": "{\"climate\":\"autumn\",\"relief\":[62,5],\"river\":0,\"grove\":56,\"roads\":\"cross\"}",
+      "value": {
+        "climate": "autumn",
+        "relief": [
+          62,
+          5
+        ],
+        "river": 0,
+        "grove": 56,
+        "roads": "cross"
+      }
+    },
+    {
+      "prompt": "Design twilight, highlands, stream, wooded, loop.",
+      "raw": "{\"climate\":\"twilight\",\"relief\":[140,8],\"river\":90,\"grove\":30,\"roads\":\"loop\"}",
+      "value": {
+        "climate": "twilight",
+        "relief": [
+          140,
+          8
+        ],
+        "river": 90,
+        "grove": 30,
+        "roads": "loop"
+      }
+    }
+  ],
+  "table": [
+    {
+      "prompt": "Design match3, easy, first skill, primary goal, double.",
+      "raw": "{\"pack\":\"match3\",\"tier\":0,\"talent\":\"first\",\"medal\":0,\"reward\":2,\"settings\":{\"target\":800}}",
+      "value": {
+        "pack": "match3",
+        "tier": 0,
+        "talent": "first",
+        "medal": 0,
+        "reward": 2,
+        "settings": {
+          "target": 800
+        }
+      }
+    },
+    {
+      "prompt": "Design lines, standard, draft, secondary goal, double.",
+      "raw": "{\"pack\":\"lines\",\"tier\":1,\"talent\":\"draft\",\"medal\":1,\"reward\":2,\"settings\":{\"line\":4}}",
+      "value": {
+        "pack": "lines",
+        "tier": 1,
+        "talent": "draft",
+        "medal": 1,
+        "reward": 2,
+        "settings": {
+          "line": 4
+        }
+      }
+    },
+    {
+      "prompt": "Design cards, hard, second skill, primary goal, triple.",
+      "raw": "{\"pack\":\"cards\",\"tier\":2,\"talent\":\"second\",\"medal\":0,\"reward\":3,\"settings\":{\"rounds\":7}}",
+      "value": {
+        "pack": "cards",
+        "tier": 2,
+        "talent": "second",
+        "medal": 0,
+        "reward": 3,
+        "settings": {
+          "rounds": 7
+        }
+      }
+    },
+    {
+      "prompt": "Design quiz, easy, first skill, secondary goal, triple.",
+      "raw": "{\"pack\":\"quiz\",\"tier\":0,\"talent\":\"first\",\"medal\":1,\"reward\":3,\"settings\":{\"rounds\":5}}",
+      "value": {
+        "pack": "quiz",
+        "tier": 0,
+        "talent": "first",
+        "medal": 1,
+        "reward": 3,
+        "settings": {
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "prompt": "Design push, standard, draft, primary goal, double.",
+      "raw": "{\"pack\":\"push\",\"tier\":1,\"talent\":\"draft\",\"medal\":0,\"reward\":2,\"settings\":{\"crates\":2}}",
+      "value": {
+        "pack": "push",
+        "tier": 1,
+        "talent": "draft",
+        "medal": 0,
+        "reward": 2,
+        "settings": {
+          "crates": 2
+        }
+      }
+    },
+    {
+      "prompt": "Design party, hard, second skill, secondary goal, double.",
+      "raw": "{\"pack\":\"party\",\"tier\":2,\"talent\":\"second\",\"medal\":1,\"reward\":2,\"settings\":{\"rounds\":5}}",
+      "value": {
+        "pack": "party",
+        "tier": 2,
+        "talent": "second",
+        "medal": 1,
+        "reward": 2,
+        "settings": {
+          "rounds": 5
+        }
+      }
+    },
+    {
+      "prompt": "Design story, easy, first skill, primary goal, triple.",
+      "raw": "{\"pack\":\"story\",\"tier\":0,\"talent\":\"first\",\"medal\":0,\"reward\":3,\"settings\":{}}",
+      "value": {
+        "pack": "story",
+        "tier": 0,
+        "talent": "first",
+        "medal": 0,
+        "reward": 3,
+        "settings": {}
+      }
+    },
+    {
+      "prompt": "Design escape, standard, draft, secondary goal, triple.",
+      "raw": "{\"pack\":\"escape\",\"tier\":1,\"talent\":\"draft\",\"medal\":1,\"reward\":3,\"settings\":{}}",
+      "value": {
+        "pack": "escape",
+        "tier": 1,
+        "talent": "draft",
+        "medal": 1,
+        "reward": 3,
+        "settings": {}
+      }
+    },
+    {
+      "prompt": "Design rhythm, hard, second skill, primary goal, double.",
+      "raw": "{\"pack\":\"rhythm\",\"tier\":2,\"talent\":\"second\",\"medal\":0,\"reward\":2,\"settings\":{\"beats\":36}}",
+      "value": {
+        "pack": "rhythm",
+        "tier": 2,
+        "talent": "second",
+        "medal": 0,
+        "reward": 2,
+        "settings": {
+          "beats": 36
+        }
+      }
+    }
+  ],
+  "frontier": [
+    {
+      "prompt": "Design tactics, standard, second skill, secondary goal, triple.",
+      "raw": "{\"pack\":\"tactics\",\"tier\":2,\"talent\":\"second\",\"medal\":1,\"reward\":3,\"settings\":{\"hold\":4}}",
+      "value": {
+        "pack": "tactics",
+        "tier": 2,
+        "talent": "second",
+        "medal": 1,
+        "reward": 3,
+        "settings": {
+          "hold": 4
+        }
+      }
+    },
+    {
+      "prompt": "Design rpg, hard, first skill, primary goal, triple.",
+      "raw": "{\"pack\":\"rpg\",\"tier\":2,\"talent\":\"first\",\"medal\":0,\"reward\":3,\"settings\":{\"spirits\":4}}",
+      "value": {
+        "pack": "rpg",
+        "tier": 2,
+        "talent": "first",
+        "medal": 0,
+        "reward": 3,
+        "settings": {
+          "spirits": 4
+        }
+      }
+    },
+    {
+      "prompt": "Design rogue, easy, draft, secondary goal, double.",
+      "raw": "{\"pack\":\"rogue\",\"tier\":0,\"talent\":\"draft\",\"medal\":1,\"reward\":2,\"settings\":{\"foes\":2}}",
+      "value": {
+        "pack": "rogue",
+        "tier": 0,
+        "talent": "draft",
+        "medal": 1,
+        "reward": 2,
+        "settings": {
+          "foes": 2
+        }
+      }
+    },
+    {
+      "prompt": "Design survival, standard, second skill, primary goal, double.",
+      "raw": "{\"pack\":\"survival\",\"tier\":1,\"talent\":\"second\",\"medal\":0,\"reward\":2,\"settings\":{\"days\":3}}",
+      "value": {
+        "pack": "survival",
+        "tier": 1,
+        "talent": "second",
+        "medal": 0,
+        "reward": 2,
+        "settings": {
+          "days": 3
+        }
+      }
+    },
+    {
+      "prompt": "Design builder, hard, first skill, secondary goal, triple.",
+      "raw": "{\"pack\":\"builder\",\"tier\":2,\"talent\":\"first\",\"medal\":1,\"reward\":3,\"settings\":{\"months\":13}}",
+      "value": {
+        "pack": "builder",
+        "tier": 2,
+        "talent": "first",
+        "medal": 1,
+        "reward": 3,
+        "settings": {
+          "months": 13
+        }
+      }
+    },
+    {
+      "prompt": "Design factory, easy, draft, primary goal, triple.",
+      "raw": "{\"pack\":\"factory\",\"tier\":0,\"talent\":\"draft\",\"medal\":0,\"reward\":3,\"settings\":{\"quota\":5}}",
+      "value": {
+        "pack": "factory",
+        "tier": 0,
+        "talent": "draft",
+        "medal": 0,
+        "reward": 3,
+        "settings": {
+          "quota": 5
+        }
+      }
+    },
+    {
+      "prompt": "Design farm, standard, second skill, secondary goal, double.",
+      "raw": "{\"pack\":\"farm\",\"tier\":1,\"talent\":\"second\",\"medal\":1,\"reward\":2,\"settings\":{\"target\":6}}",
+      "value": {
+        "pack": "farm",
+        "tier": 1,
+        "talent": "second",
+        "medal": 1,
+        "reward": 2,
+        "settings": {
+          "target": 6
+        }
+      }
+    },
+    {
+      "prompt": "Design sandbox, hard, first skill, primary goal, double.",
+      "raw": "{\"pack\":\"sandbox\",\"tier\":2,\"talent\":\"first\",\"medal\":0,\"reward\":2,\"settings\":{\"towers\":7}}",
+      "value": {
+        "pack": "sandbox",
+        "tier": 2,
+        "talent": "first",
+        "medal": 0,
+        "reward": 2,
+        "settings": {
+          "towers": 7
+        }
+      }
+    },
+    {
+      "prompt": "Design empire, easy, draft, secondary goal, triple.",
+      "raw": "{\"pack\":\"empire\",\"tier\":0,\"talent\":\"draft\",\"medal\":1,\"reward\":3,\"settings\":{\"rounds\":14}}",
+      "value": {
+        "pack": "empire",
+        "tier": 0,
+        "talent": "draft",
+        "medal": 1,
+        "reward": 3,
+        "settings": {
+          "rounds": 14
+        }
+      }
+    }
+  ],
+  "arcade": [
+    {
+      "prompt": "Design defense, hard, draft, primary goal, double.",
+      "raw": "{\"pack\":\"defense\",\"tier\":2,\"talent\":\"draft\",\"medal\":0,\"reward\":2,\"settings\":{\"waves\":5}}",
+      "value": {
+        "pack": "defense",
+        "tier": 2,
+        "talent": "draft",
+        "medal": 0,
+        "reward": 2,
+        "settings": {
+          "waves": 5
+        }
+      }
+    },
+    {
+      "prompt": "Design rts, easy, second skill, secondary goal, double.",
+      "raw": "{\"pack\":\"rts\",\"tier\":0,\"talent\":\"second\",\"medal\":1,\"reward\":2,\"settings\":{\"income\":1}}",
+      "value": {
+        "pack": "rts",
+        "tier": 0,
+        "talent": "second",
+        "medal": 1,
+        "reward": 2,
+        "settings": {
+          "income": 1
+        }
+      }
+    },
+    {
+      "prompt": "Design moba, standard, first skill, primary goal, triple.",
+      "raw": "{\"pack\":\"moba\",\"tier\":1,\"talent\":\"draft\",\"medal\":0,\"reward\":3,\"settings\":{\"waves\":5}}",
+      "value": {
+        "pack": "moba",
+        "tier": 1,
+        "talent": "draft",
+        "medal": 0,
+        "reward": 3,
+        "settings": {
+          "waves": 5
+        }
+      }
+    },
+    {
+      "prompt": "Design arena, hard, draft, secondary goal, triple.",
+      "raw": "{\"pack\":\"arena\",\"tier\":2,\"talent\":\"draft\",\"medal\":1,\"reward\":3,\"settings\":{\"target\":13}}",
+      "value": {
+        "pack": "arena",
+        "tier": 2,
+        "talent": "draft",
+        "medal": 1,
+        "reward": 3,
+        "settings": {
+          "target": 13
+        }
+      }
+    },
+    {
+      "prompt": "Design dungeon, easy, second skill, primary goal, double.",
+      "raw": "{\"pack\":\"dungeon\",\"tier\":0,\"talent\":\"second\",\"medal\":0,\"reward\":2,\"settings\":{}}",
+      "value": {
+        "pack": "dungeon",
+        "tier": 0,
+        "talent": "second",
+        "medal": 0,
+        "reward": 2,
+        "settings": {}
+      }
+    },
+    {
+      "prompt": "Design expedition, standard, first skill, secondary goal, double.",
+      "raw": "{\"pack\":\"expedition\",\"tier\":1,\"talent\":\"first\",\"medal\":1,\"reward\":2,\"settings\":{\"target\":8}}",
+      "value": {
+        "pack": "expedition",
+        "tier": 1,
+        "talent": "first",
+        "medal": 1,
+        "reward": 2,
+        "settings": {
+          "target": 8
+        }
+      }
+    },
+    {
+      "prompt": "Design loot, hard, draft, primary goal, triple.",
+      "raw": "{\"pack\":\"loot\",\"tier\":2,\"talent\":\"draft\",\"medal\":0,\"reward\":3,\"settings\":{\"target\":8}}",
+      "value": {
+        "pack": "loot",
+        "tier": 2,
+        "talent": "draft",
+        "medal": 0,
+        "reward": 3,
+        "settings": {
+          "target": 8
+        }
+      }
+    },
+    {
+      "prompt": "Design duel, easy, second skill, secondary goal, triple.",
+      "raw": "{\"pack\":\"duel\",\"tier\":0,\"talent\":\"second\",\"medal\":1,\"reward\":3,\"settings\":{\"health\":5}}",
+      "value": {
+        "pack": "duel",
+        "tier": 0,
+        "talent": "second",
+        "medal": 1,
+        "reward": 3,
+        "settings": {
+          "health": 5
+        }
+      }
+    },
+    {
+      "prompt": "Design stealth, standard, first skill, primary goal, double.",
+      "raw": "{\"pack\":\"stealth\",\"tier\":1,\"talent\":\"first\",\"medal\":0,\"reward\":2,\"settings\":{\"guards\":3}}",
+      "value": {
+        "pack": "stealth",
+        "tier": 1,
+        "talent": "first",
+        "medal": 0,
+        "reward": 2,
+        "settings": {
+          "guards": 3
+        }
+      }
+    }
+  ],
+  "journey": [
+    {
+      "prompt": "Design platform, easy, first skill, secondary goal, triple.",
+      "raw": "{\"pack\":\"platform\",\"tier\":0,\"talent\":\"first\",\"medal\":1,\"reward\":3,\"settings\":{\"stars\":3}}",
+      "value": {
+        "pack": "platform",
+        "tier": 0,
+        "talent": "first",
+        "medal": 1,
+        "reward": 3,
+        "settings": {
+          "stars": 3
+        }
+      }
+    },
+    {
+      "prompt": "Design explore, standard, draft, primary goal, triple.",
+      "raw": "{\"pack\":\"explore\",\"tier\":1,\"talent\":\"draft\",\"medal\":0,\"reward\":3,\"settings\":{}}",
+      "value": {
+        "pack": "explore",
+        "tier": 1,
+        "talent": "draft",
+        "medal": 0,
+        "reward": 3,
+        "settings": {}
+      }
+    },
+    {
+      "prompt": "Design runner, hard, second skill, secondary goal, double.",
+      "raw": "{\"pack\":\"runner\",\"tier\":2,\"talent\":\"second\",\"medal\":1,\"reward\":2,\"settings\":{\"distance\":75}}",
+      "value": {
+        "pack": "runner",
+        "tier": 2,
+        "talent": "second",
+        "medal": 1,
+        "reward": 2,
+        "settings": {
+          "distance": 75
+        }
+      }
+    },
+    {
+      "prompt": "Design scroll, easy, first skill, primary goal, double.",
+      "raw": "{\"pack\":\"scroll\",\"tier\":0,\"talent\":\"first\",\"medal\":0,\"reward\":2,\"settings\":{\"target\":7}}",
+      "value": {
+        "pack": "scroll",
+        "tier": 0,
+        "talent": "first",
+        "medal": 0,
+        "reward": 2,
+        "settings": {
+          "target": 7
+        }
+      }
+    },
+    {
+      "prompt": "Design capture, standard, draft, secondary goal, triple.",
+      "raw": "{\"pack\":\"capture\",\"tier\":1,\"talent\":\"draft\",\"medal\":1,\"reward\":3,\"settings\":{}}",
+      "value": {
+        "pack": "capture",
+        "tier": 1,
+        "talent": "draft",
+        "medal": 1,
+        "reward": 3,
+        "settings": {}
+      }
+    },
+    {
+      "prompt": "Design race, hard, second skill, primary goal, triple.",
+      "raw": "{\"pack\":\"race\",\"tier\":2,\"talent\":\"second\",\"medal\":0,\"reward\":3,\"settings\":{\"laps\":3}}",
+      "value": {
+        "pack": "race",
+        "tier": 2,
+        "talent": "second",
+        "medal": 0,
+        "reward": 3,
+        "settings": {
+          "laps": 3
+        }
+      }
+    },
+    {
+      "prompt": "Design flight, easy, first skill, secondary goal, double.",
+      "raw": "{\"pack\":\"flight\",\"tier\":0,\"talent\":\"first\",\"medal\":1,\"reward\":2,\"settings\":{\"gates\":5}}",
+      "value": {
+        "pack": "flight",
+        "tier": 0,
+        "talent": "first",
+        "medal": 1,
+        "reward": 2,
+        "settings": {
+          "gates": 5
+        }
+      }
+    },
+    {
+      "prompt": "Design sport, standard, draft, primary goal, double.",
+      "raw": "{\"pack\":\"sport\",\"tier\":1,\"talent\":\"draft\",\"medal\":0,\"reward\":2,\"settings\":{\"goals\":3}}",
+      "value": {
+        "pack": "sport",
+        "tier": 1,
+        "talent": "draft",
+        "medal": 0,
+        "reward": 2,
+        "settings": {
+          "goals": 3
+        }
+      }
+    },
+    {
+      "prompt": "Design royale, hard, second skill, secondary goal, triple.",
+      "raw": "{\"pack\":\"royale\",\"tier\":2,\"talent\":\"second\",\"medal\":1,\"reward\":3,\"settings\":{}}",
+      "value": {
+        "pack": "royale",
+        "tier": 2,
+        "talent": "second",
+        "medal": 1,
+        "reward": 3,
+        "settings": {}
+      }
+    },
+    {
+      "prompt": "Design world, easy, first skill, primary goal, triple.",
+      "raw": "{\"pack\":\"world\",\"tier\":0,\"talent\":\"first\",\"medal\":0,\"reward\":3,\"settings\":{\"target\":9}}",
+      "value": {
+        "pack": "world",
+        "tier": 0,
+        "talent": "first",
+        "medal": 0,
+        "reward": 3,
+        "settings": {
+          "target": 9
+        }
+      }
+    }
+  ]
+}

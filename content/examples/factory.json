@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "factory@1",
+  "title": "Copper Valley",
+  "seed": 42,
+  "view": "2d",
+  "theme": "ember",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "quota": 6
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "First batch",
+      "tier": 0,
+      "talent": "first",
+      "seed": 42,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Freight yard",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7961,
+      "settings": {
+        "quota": 9
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "Night shift",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15880,
+      "settings": {
+        "quota": 12
+      }
+    }
+  ]
+}

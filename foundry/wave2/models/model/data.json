@@ -1,0 +1,6274 @@
+[
+  {
+    "text": "Implement this brief for the next scene, round, flat crown, two feathers, teal.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "test"
+  },
+  {
+    "text": "round, flat crown, two feathers, red",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, flat crown, two feathers, red.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with round, flat crown, two feathers, blue.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "val"
+  },
+  {
+    "text": "round, flat crown, two feathers, gold",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, flat crown, two feathers, gold.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, flat crown, three feathers, teal",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, flat crown, three feathers, teal.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, flat crown, three feathers, red",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, flat crown, three feathers, red.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, flat crown, three feathers, blue",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, flat crown, three feathers, blue.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, flat crown, three feathers, gold",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, flat crown, three feathers, gold.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, flat crown, four feathers, teal",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, flat crown, four feathers, teal.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with round, flat crown, four feathers, red.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "val"
+  },
+  {
+    "text": "round, flat crown, four feathers, blue",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, flat crown, four feathers, blue.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, round, flat crown, four feathers, gold.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "test"
+  },
+  {
+    "text": "round, flat crown, five feathers, teal",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, flat crown, five feathers, teal.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, flat crown, five feathers, red",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, flat crown, five feathers, red.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, flat crown, five feathers, blue",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, flat crown, five feathers, blue.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, flat crown, five feathers, gold",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, flat crown, five feathers, gold.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, short tufts, two feathers, teal",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, short tufts, two feathers, teal.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, short tufts, two feathers, red",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, short tufts, two feathers, red.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, short tufts, two feathers, blue",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, short tufts, two feathers, blue.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, short tufts, two feathers, gold",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, short tufts, two feathers, gold.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, short tufts, three feathers, teal",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, short tufts, three feathers, teal.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, round, short tufts, three feathers, red.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "test"
+  },
+  {
+    "text": "round, short tufts, three feathers, blue",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, short tufts, three feathers, blue.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with round, short tufts, three feathers, gold.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "val"
+  },
+  {
+    "text": "round, short tufts, four feathers, teal",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, short tufts, four feathers, teal.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, short tufts, four feathers, red",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, short tufts, four feathers, red.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, short tufts, four feathers, blue",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, short tufts, four feathers, blue.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, short tufts, four feathers, gold",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, short tufts, four feathers, gold.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, round, short tufts, five feathers, teal.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "test"
+  },
+  {
+    "text": "round, short tufts, five feathers, red",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, short tufts, five feathers, red.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with round, short tufts, five feathers, blue.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "val"
+  },
+  {
+    "text": "round, short tufts, five feathers, gold",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, short tufts, five feathers, gold.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, pointed ears, two feathers, teal",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, pointed ears, two feathers, teal.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with round, pointed ears, two feathers, red.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "val"
+  },
+  {
+    "text": "round, pointed ears, two feathers, blue",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, pointed ears, two feathers, blue.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, round, pointed ears, two feathers, gold.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "test"
+  },
+  {
+    "text": "round, pointed ears, three feathers, teal",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, pointed ears, three feathers, teal.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, pointed ears, three feathers, red",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, pointed ears, three feathers, red.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, pointed ears, three feathers, blue",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, pointed ears, three feathers, blue.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, pointed ears, three feathers, gold",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, pointed ears, three feathers, gold.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with round, pointed ears, four feathers, teal.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "val"
+  },
+  {
+    "text": "round, pointed ears, four feathers, red",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, pointed ears, four feathers, red.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, round, pointed ears, four feathers, blue.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "test"
+  },
+  {
+    "text": "round, pointed ears, four feathers, gold",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, pointed ears, four feathers, gold.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, pointed ears, five feathers, teal",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, pointed ears, five feathers, teal.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, pointed ears, five feathers, red",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, pointed ears, five feathers, red.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, pointed ears, five feathers, blue",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, pointed ears, five feathers, blue.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, pointed ears, five feathers, gold",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, pointed ears, five feathers, gold.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, high horns, two feathers, teal",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, high horns, two feathers, teal.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, high horns, two feathers, red",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, high horns, two feathers, red.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, high horns, two feathers, blue",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, high horns, two feathers, blue.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, high horns, two feathers, gold",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, high horns, two feathers, gold.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, round, high horns, three feathers, teal.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "test"
+  },
+  {
+    "text": "round, high horns, three feathers, red",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, high horns, three feathers, red.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with round, high horns, three feathers, blue.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "val"
+  },
+  {
+    "text": "round, high horns, three feathers, gold",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, high horns, three feathers, gold.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, high horns, four feathers, teal",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, high horns, four feathers, teal.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, high horns, four feathers, red",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, high horns, four feathers, red.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, high horns, four feathers, blue",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, high horns, four feathers, blue.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, high horns, four feathers, gold",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, high horns, four feathers, gold.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "round, high horns, five feathers, teal",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, high horns, five feathers, teal.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with round, high horns, five feathers, red.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "val"
+  },
+  {
+    "text": "round, high horns, five feathers, blue",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, round, high horns, five feathers, blue.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, round, high horns, five feathers, gold.",
+    "target": {
+      "body": [
+        37,
+        30,
+        38
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "test"
+  },
+  {
+    "text": "tall, flat crown, two feathers, teal",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, flat crown, two feathers, teal.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, flat crown, two feathers, red",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, flat crown, two feathers, red.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, flat crown, two feathers, blue",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, flat crown, two feathers, blue.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, flat crown, two feathers, gold",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, flat crown, two feathers, gold.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with tall, flat crown, three feathers, teal.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "val"
+  },
+  {
+    "text": "tall, flat crown, three feathers, red",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, flat crown, three feathers, red.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, tall, flat crown, three feathers, blue.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "test"
+  },
+  {
+    "text": "tall, flat crown, three feathers, gold",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, flat crown, three feathers, gold.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, flat crown, four feathers, teal",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, flat crown, four feathers, teal.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, flat crown, four feathers, red",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, flat crown, four feathers, red.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, flat crown, four feathers, blue",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, flat crown, four feathers, blue.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, flat crown, four feathers, gold",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, flat crown, four feathers, gold.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, flat crown, five feathers, teal",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, flat crown, five feathers, teal.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, tall, flat crown, five feathers, red.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "test"
+  },
+  {
+    "text": "tall, flat crown, five feathers, blue",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, flat crown, five feathers, blue.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with tall, flat crown, five feathers, gold.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "val"
+  },
+  {
+    "text": "Implement this brief for the next scene, tall, short tufts, two feathers, teal.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "test"
+  },
+  {
+    "text": "tall, short tufts, two feathers, red",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, short tufts, two feathers, red.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with tall, short tufts, two feathers, blue.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "val"
+  },
+  {
+    "text": "tall, short tufts, two feathers, gold",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, short tufts, two feathers, gold.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, short tufts, three feathers, teal",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, short tufts, three feathers, teal.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, short tufts, three feathers, red",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, short tufts, three feathers, red.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, short tufts, three feathers, blue",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, short tufts, three feathers, blue.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, short tufts, three feathers, gold",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, short tufts, three feathers, gold.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, short tufts, four feathers, teal",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, short tufts, four feathers, teal.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with tall, short tufts, four feathers, red.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "val"
+  },
+  {
+    "text": "tall, short tufts, four feathers, blue",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, short tufts, four feathers, blue.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, tall, short tufts, four feathers, gold.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "test"
+  },
+  {
+    "text": "tall, short tufts, five feathers, teal",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, short tufts, five feathers, teal.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, short tufts, five feathers, red",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, short tufts, five feathers, red.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, short tufts, five feathers, blue",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, short tufts, five feathers, blue.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, short tufts, five feathers, gold",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, short tufts, five feathers, gold.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, pointed ears, two feathers, teal",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, pointed ears, two feathers, teal.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, pointed ears, two feathers, red",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, pointed ears, two feathers, red.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, pointed ears, two feathers, blue",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, pointed ears, two feathers, blue.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, pointed ears, two feathers, gold",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, pointed ears, two feathers, gold.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, pointed ears, three feathers, teal",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, pointed ears, three feathers, teal.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, tall, pointed ears, three feathers, red.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "test"
+  },
+  {
+    "text": "tall, pointed ears, three feathers, blue",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, pointed ears, three feathers, blue.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with tall, pointed ears, three feathers, gold.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "val"
+  },
+  {
+    "text": "tall, pointed ears, four feathers, teal",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, pointed ears, four feathers, teal.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, pointed ears, four feathers, red",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, pointed ears, four feathers, red.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, pointed ears, four feathers, blue",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, pointed ears, four feathers, blue.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, pointed ears, four feathers, gold",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, pointed ears, four feathers, gold.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, tall, pointed ears, five feathers, teal.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "test"
+  },
+  {
+    "text": "tall, pointed ears, five feathers, red",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, pointed ears, five feathers, red.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with tall, pointed ears, five feathers, blue.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "val"
+  },
+  {
+    "text": "tall, pointed ears, five feathers, gold",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, pointed ears, five feathers, gold.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, high horns, two feathers, teal",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, high horns, two feathers, teal.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with tall, high horns, two feathers, red.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "val"
+  },
+  {
+    "text": "tall, high horns, two feathers, blue",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, high horns, two feathers, blue.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, tall, high horns, two feathers, gold.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "test"
+  },
+  {
+    "text": "tall, high horns, three feathers, teal",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, high horns, three feathers, teal.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, high horns, three feathers, red",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, high horns, three feathers, red.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, high horns, three feathers, blue",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, high horns, three feathers, blue.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, high horns, three feathers, gold",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, high horns, three feathers, gold.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with tall, high horns, four feathers, teal.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "val"
+  },
+  {
+    "text": "tall, high horns, four feathers, red",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, high horns, four feathers, red.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, tall, high horns, four feathers, blue.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "test"
+  },
+  {
+    "text": "tall, high horns, four feathers, gold",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, high horns, four feathers, gold.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, high horns, five feathers, teal",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, high horns, five feathers, teal.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, high horns, five feathers, red",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, high horns, five feathers, red.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, high horns, five feathers, blue",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, high horns, five feathers, blue.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tall, high horns, five feathers, gold",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tall, high horns, five feathers, gold.",
+    "target": {
+      "body": [
+        30,
+        26,
+        46
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, flat crown, two feathers, teal",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, flat crown, two feathers, teal.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, wide, flat crown, two feathers, red.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "test"
+  },
+  {
+    "text": "wide, flat crown, two feathers, blue",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, flat crown, two feathers, blue.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with wide, flat crown, two feathers, gold.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "val"
+  },
+  {
+    "text": "wide, flat crown, three feathers, teal",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, flat crown, three feathers, teal.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, flat crown, three feathers, red",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, flat crown, three feathers, red.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, flat crown, three feathers, blue",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, flat crown, three feathers, blue.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, flat crown, three feathers, gold",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, flat crown, three feathers, gold.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, wide, flat crown, four feathers, teal.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "test"
+  },
+  {
+    "text": "wide, flat crown, four feathers, red",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, flat crown, four feathers, red.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with wide, flat crown, four feathers, blue.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "val"
+  },
+  {
+    "text": "wide, flat crown, four feathers, gold",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, flat crown, four feathers, gold.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, flat crown, five feathers, teal",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, flat crown, five feathers, teal.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, flat crown, five feathers, red",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, flat crown, five feathers, red.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, flat crown, five feathers, blue",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, flat crown, five feathers, blue.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, flat crown, five feathers, gold",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, flat crown, five feathers, gold.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, short tufts, two feathers, teal",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, short tufts, two feathers, teal.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, short tufts, two feathers, red",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, short tufts, two feathers, red.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, short tufts, two feathers, blue",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, short tufts, two feathers, blue.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, short tufts, two feathers, gold",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, short tufts, two feathers, gold.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with wide, short tufts, three feathers, teal.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "val"
+  },
+  {
+    "text": "wide, short tufts, three feathers, red",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, short tufts, three feathers, red.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, wide, short tufts, three feathers, blue.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "test"
+  },
+  {
+    "text": "wide, short tufts, three feathers, gold",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, short tufts, three feathers, gold.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, short tufts, four feathers, teal",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, short tufts, four feathers, teal.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, short tufts, four feathers, red",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, short tufts, four feathers, red.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, short tufts, four feathers, blue",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, short tufts, four feathers, blue.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, short tufts, four feathers, gold",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, short tufts, four feathers, gold.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, short tufts, five feathers, teal",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, short tufts, five feathers, teal.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, wide, short tufts, five feathers, red.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "test"
+  },
+  {
+    "text": "wide, short tufts, five feathers, blue",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, short tufts, five feathers, blue.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with wide, short tufts, five feathers, gold.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "val"
+  },
+  {
+    "text": "Implement this brief for the next scene, wide, pointed ears, two feathers, teal.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "test"
+  },
+  {
+    "text": "wide, pointed ears, two feathers, red",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, pointed ears, two feathers, red.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with wide, pointed ears, two feathers, blue.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "val"
+  },
+  {
+    "text": "wide, pointed ears, two feathers, gold",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, pointed ears, two feathers, gold.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, pointed ears, three feathers, teal",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, pointed ears, three feathers, teal.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, pointed ears, three feathers, red",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, pointed ears, three feathers, red.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, pointed ears, three feathers, blue",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, pointed ears, three feathers, blue.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, pointed ears, three feathers, gold",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, pointed ears, three feathers, gold.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, pointed ears, four feathers, teal",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, pointed ears, four feathers, teal.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with wide, pointed ears, four feathers, red.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "val"
+  },
+  {
+    "text": "wide, pointed ears, four feathers, blue",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, pointed ears, four feathers, blue.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, wide, pointed ears, four feathers, gold.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "test"
+  },
+  {
+    "text": "wide, pointed ears, five feathers, teal",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, pointed ears, five feathers, teal.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, pointed ears, five feathers, red",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, pointed ears, five feathers, red.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, pointed ears, five feathers, blue",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, pointed ears, five feathers, blue.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, pointed ears, five feathers, gold",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, pointed ears, five feathers, gold.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, high horns, two feathers, teal",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, high horns, two feathers, teal.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, high horns, two feathers, red",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, high horns, two feathers, red.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, high horns, two feathers, blue",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, high horns, two feathers, blue.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, high horns, two feathers, gold",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, high horns, two feathers, gold.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, high horns, three feathers, teal",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, high horns, three feathers, teal.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, wide, high horns, three feathers, red.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "test"
+  },
+  {
+    "text": "wide, high horns, three feathers, blue",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, high horns, three feathers, blue.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with wide, high horns, three feathers, gold.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "val"
+  },
+  {
+    "text": "wide, high horns, four feathers, teal",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, high horns, four feathers, teal.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, high horns, four feathers, red",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, high horns, four feathers, red.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, high horns, four feathers, blue",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, high horns, four feathers, blue.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "wide, high horns, four feathers, gold",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, high horns, four feathers, gold.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, wide, high horns, five feathers, teal.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "test"
+  },
+  {
+    "text": "wide, high horns, five feathers, red",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, high horns, five feathers, red.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with wide, high horns, five feathers, blue.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "val"
+  },
+  {
+    "text": "wide, high horns, five feathers, gold",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wide, high horns, five feathers, gold.",
+    "target": {
+      "body": [
+        42,
+        28,
+        33
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, flat crown, two feathers, teal",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, flat crown, two feathers, teal.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, flat crown, two feathers, red",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, flat crown, two feathers, red.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, flat crown, two feathers, blue",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, flat crown, two feathers, blue.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, flat crown, two feathers, gold",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, flat crown, two feathers, gold.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, flat crown, three feathers, teal",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, flat crown, three feathers, teal.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with tiny, flat crown, three feathers, red.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "val"
+  },
+  {
+    "text": "tiny, flat crown, three feathers, blue",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, flat crown, three feathers, blue.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, tiny, flat crown, three feathers, gold.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "test"
+  },
+  {
+    "text": "tiny, flat crown, four feathers, teal",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, flat crown, four feathers, teal.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, flat crown, four feathers, red",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, flat crown, four feathers, red.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, flat crown, four feathers, blue",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, flat crown, four feathers, blue.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, flat crown, four feathers, gold",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, flat crown, four feathers, gold.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with tiny, flat crown, five feathers, teal.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "val"
+  },
+  {
+    "text": "tiny, flat crown, five feathers, red",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, flat crown, five feathers, red.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, tiny, flat crown, five feathers, blue.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "test"
+  },
+  {
+    "text": "tiny, flat crown, five feathers, gold",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, flat crown, five feathers, gold.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 0,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, short tufts, two feathers, teal",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, short tufts, two feathers, teal.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, tiny, short tufts, two feathers, red.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "test"
+  },
+  {
+    "text": "tiny, short tufts, two feathers, blue",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, short tufts, two feathers, blue.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with tiny, short tufts, two feathers, gold.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "val"
+  },
+  {
+    "text": "tiny, short tufts, three feathers, teal",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, short tufts, three feathers, teal.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, short tufts, three feathers, red",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, short tufts, three feathers, red.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, short tufts, three feathers, blue",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, short tufts, three feathers, blue.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, short tufts, three feathers, gold",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, short tufts, three feathers, gold.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, tiny, short tufts, four feathers, teal.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "test"
+  },
+  {
+    "text": "tiny, short tufts, four feathers, red",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, short tufts, four feathers, red.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with tiny, short tufts, four feathers, blue.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "val"
+  },
+  {
+    "text": "tiny, short tufts, four feathers, gold",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, short tufts, four feathers, gold.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, short tufts, five feathers, teal",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, short tufts, five feathers, teal.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, short tufts, five feathers, red",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, short tufts, five feathers, red.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, short tufts, five feathers, blue",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, short tufts, five feathers, blue.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, short tufts, five feathers, gold",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, short tufts, five feathers, gold.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 10,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, pointed ears, two feathers, teal",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, pointed ears, two feathers, teal.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, pointed ears, two feathers, red",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, pointed ears, two feathers, red.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, pointed ears, two feathers, blue",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, pointed ears, two feathers, blue.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, pointed ears, two feathers, gold",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, pointed ears, two feathers, gold.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with tiny, pointed ears, three feathers, teal.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "val"
+  },
+  {
+    "text": "tiny, pointed ears, three feathers, red",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, pointed ears, three feathers, red.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, tiny, pointed ears, three feathers, blue.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "test"
+  },
+  {
+    "text": "tiny, pointed ears, three feathers, gold",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, pointed ears, three feathers, gold.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, pointed ears, four feathers, teal",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, pointed ears, four feathers, teal.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, pointed ears, four feathers, red",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, pointed ears, four feathers, red.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, pointed ears, four feathers, blue",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, pointed ears, four feathers, blue.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, pointed ears, four feathers, gold",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, pointed ears, four feathers, gold.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, pointed ears, five feathers, teal",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, pointed ears, five feathers, teal.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, tiny, pointed ears, five feathers, red.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "test"
+  },
+  {
+    "text": "tiny, pointed ears, five feathers, blue",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, pointed ears, five feathers, blue.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with tiny, pointed ears, five feathers, gold.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 18,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "val"
+  },
+  {
+    "text": "Implement this brief for the next scene, tiny, high horns, two feathers, teal.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "jade"
+    },
+    "split": "test"
+  },
+  {
+    "text": "tiny, high horns, two feathers, red",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, high horns, two feathers, red.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with tiny, high horns, two feathers, blue.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "indigo"
+    },
+    "split": "val"
+  },
+  {
+    "text": "tiny, high horns, two feathers, gold",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, high horns, two feathers, gold.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 2,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, high horns, three feathers, teal",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, high horns, three feathers, teal.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, high horns, three feathers, red",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, high horns, three feathers, red.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, high horns, three feathers, blue",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, high horns, three feathers, blue.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, high horns, three feathers, gold",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, high horns, three feathers, gold.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 3,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, high horns, four feathers, teal",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, high horns, four feathers, teal.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with tiny, high horns, four feathers, red.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "coral"
+    },
+    "split": "val"
+  },
+  {
+    "text": "tiny, high horns, four feathers, blue",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, high horns, four feathers, blue.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, tiny, high horns, four feathers, gold.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 4,
+      "paint": "honey"
+    },
+    "split": "test"
+  },
+  {
+    "text": "tiny, high horns, five feathers, teal",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, high horns, five feathers, teal.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "jade"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, high horns, five feathers, red",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, high horns, five feathers, red.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "coral"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, high horns, five feathers, blue",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, high horns, five feathers, blue.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "indigo"
+    },
+    "split": "train"
+  },
+  {
+    "text": "tiny, high horns, five feathers, gold",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, tiny, high horns, five feathers, gold.",
+    "target": {
+      "body": [
+        28,
+        23,
+        30
+      ],
+      "crest": 26,
+      "feathers": 5,
+      "paint": "honey"
+    },
+    "split": "train"
+  }
+]

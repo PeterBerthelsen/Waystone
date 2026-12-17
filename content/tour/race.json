@@ -1,0 +1,49 @@
+{
+  "format": 2,
+  "pack": "race@1",
+  "title": "Canyon Ember Sprint",
+  "seed": 7731,
+  "view": "2d",
+  "theme": "ember",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "laps": 3
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Sundown",
+      "tier": 0,
+      "talent": "first",
+      "seed": 7731,
+      "settings": {},
+      "brief": "The canyon walls glow amber as the first lap begins, dust curling behind you under a sky melting into violet.",
+      "theme": "ember"
+    },
+    {
+      "id": "level-2",
+      "name": "Hairpin Loop",
+      "tier": 1,
+      "talent": "second",
+      "seed": 15650,
+      "settings": {
+        "laps": 4
+      },
+      "brief": "Tight switchbacks carve through rust-red rock where the sun catches only the upper ridges and shadows pool below.",
+      "theme": "ember"
+    },
+    {
+      "id": "level-3",
+      "name": "Midnight Cup",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 23569,
+      "settings": {
+        "laps": 5
+      },
+      "brief": "Stars emerge as the last lap unfolds, headlights cutting through cool canyon darkness scented with night-blooming cactus.",
+      "theme": "ember"
+    }
+  ]
+}

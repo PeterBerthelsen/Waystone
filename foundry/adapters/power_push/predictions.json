@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Bring the cargo towards me.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Pull a block away from the wall.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Move a crate backwards.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Send me back to the beginning.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Reset just my character.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Take me to the starting square.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  }
+]

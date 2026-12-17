@@ -1,0 +1,49 @@
+{
+  "format": 2,
+  "pack": "arena@1",
+  "title": "Emberfall Festival",
+  "seed": 7731,
+  "view": "2d",
+  "theme": "ember",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "target": 12
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "First Light on the Meadow",
+      "tier": 0,
+      "talent": "first",
+      "seed": 7731,
+      "settings": {},
+      "brief": "Grasses hum with warmth as the first ember of the festival drifts loose over the wildflowers.",
+      "theme": "orchard"
+    },
+    {
+      "id": "level-2",
+      "name": "The Spiral of Lanterns",
+      "tier": 1,
+      "talent": "second",
+      "seed": 15650,
+      "settings": {
+        "target": 17
+      },
+      "brief": "Old lantern-light swirls in a restless vortex, pulling stray sparks into a dizzying dance.",
+      "theme": "ember"
+    },
+    {
+      "id": "level-3",
+      "name": "Moonfall Over Still Water",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 23569,
+      "settings": {
+        "target": 22
+      },
+      "brief": "The sky cracks open one final time and silver shards sink slow into the dark lagoon below.",
+      "theme": "lagoon"
+    }
+  ]
+}

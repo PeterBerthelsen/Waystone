@@ -1,0 +1,534 @@
+{
+  "id": "race",
+  "prompt": "Make a 3D kart racing game with an ember theme. Give me three stages with two laps each.",
+  "model": "Qwen4-35B-A3B-oQ3e-mtp",
+  "notes": "The direct game races against other karts. Waystone uses timed checkpoint laps. Its built-in recipe supplied the design after both model calls returned unusable fields.",
+  "sha256": {
+    "direct": "916c6b0c6daca9c0b1f550d73f4fcbcf02f407b024f6b723845b0b6eadf13192",
+    "waystone": "b0b99b69d1adfccea4171603cbb825e03b1a37c32ab397fc306d1ab24738e654"
+  },
+  "direct": {
+    "config": {
+      "model": "Qwen4-35B-A3B-oQ3e-mtp",
+      "temperature": 0,
+      "max_tokens": 6144,
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are an expert web game developer. Build the complete playable game requested by the user as one self-contained offline HTML file. Use inline HTML, CSS and JavaScript, no remote files, dependencies or APIs. Use browser-native rendering of your choice. Make it attractive and fun with polished art, clear controls, a restart option, keyboard or mouse and touch support. Fit the viewport, including phone screens. Return the complete HTML document only. Keep it compact enough to finish in 6000 tokens."
+        },
+        {
+          "role": "user",
+          "content": "Make a 3D kart racing game with an ember theme. Give me three stages with two laps each."
+        }
+      ]
+    },
+    "finish_reason": "length",
+    "usage": {
+      "prompt_tokens": 151,
+      "completion_tokens": 6144,
+      "total_tokens": 6295,
+      "input_tokens": 151,
+      "output_tokens": 6144,
+      "prompt_tokens_details": {
+        "cached_tokens": 122
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "time_to_first_token": 0.64,
+      "total_time": 86.81,
+      "prompt_eval_duration": 0.64,
+      "generation_duration": 86.17,
+      "prompt_tokens_per_second": 45.47,
+      "generation_tokens_per_second": 71.3
+    },
+    "continuation": {
+      "prompt": "Your response was truncated mid-file. Continue from exactly the final character through </html>. Return ONLY the missing text that should be appended to complete the playable game. No markdown fences or explanations, no repeated code.",
+      "limit": 8192,
+      "finish": "stop",
+      "usage": {
+        "prompt_tokens": 6346,
+        "completion_tokens": 728,
+        "total_tokens": 7074,
+        "input_tokens": 6346,
+        "output_tokens": 728,
+        "prompt_tokens_details": {
+          "cached_tokens": 122
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "time_to_first_token": 7.91,
+        "total_time": 18.44,
+        "prompt_eval_duration": 7.91,
+        "generation_duration": 10.53,
+        "prompt_tokens_per_second": 787.19,
+        "generation_tokens_per_second": 69.15
+      },
+      "offset": 16148
+    },
+    "repair": {
+      "prompt": "The minimap covers the whole screen. The variable viewDist is out of scope in gameLoop. The camera is facing the wrong way because of the sign of camAngle when projecting the kart. Return minimal exact string replacements to fix these issues. Output only JSON {\"edits\":[{\"from\":\"exact substring to replace once\",\"to\":\"replacement\"}]}. Do not repeat the whole file.",
+      "response": "```json\n{\"edits\":[\n{\"from\":\"#minimap{position:absolute;top:10px;right:10px;border:1px solid #ff450066;border-radius:4px}\",\"to\":\"#minimap{position:absolute;top:10px;right:10px;width:150px;height:150px;border:1px solid #ff450066;border-radius:4px}\"},\n{\"from\":\"const viewDist=80;\\nconst startT=Math.floor(player.t)-5;\",\"to\":\"const startT=Math.floor(player.t)-5;\"},\n{\"from\":\"const ft=Math.floor(Math.random()*viewDist||30);\",\"to\":\"const ft=Math.floor(Math.random()*30);\"},\n{\"from\":\"const camAngle=Math.atan2(pDir.x,pDir.z);\",\"to\":\"const camAngle=Math.atan2(pDir.x,pDir.z)+Math.PI;\"},\n{\"from\":\"const rx=dx*cos-dz*sin;\\nconst rz=dx*sin+dz*cos;\",\"to\":\"const rx=dx*cos+dz*sin;\\nconst rz=-dx*sin+dz*cos;\"}\n]}\n```",
+      "usage": {
+        "prompt_tokens": 7109,
+        "completion_tokens": 253,
+        "total_tokens": 7362,
+        "input_tokens": 7109,
+        "output_tokens": 253,
+        "prompt_tokens_details": {
+          "cached_tokens": 6144
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "time_to_first_token": 1.1,
+        "total_time": 4.61,
+        "prompt_eval_duration": 1.1,
+        "generation_duration": 3.51,
+        "prompt_tokens_per_second": 876.05,
+        "generation_tokens_per_second": 72.08
+      },
+      "applied": [
+        1,
+        3,
+        5
+      ]
+    }
+  },
+  "waystone": {
+    "design": {
+      "format": 2,
+      "pack": "race@1",
+      "title": "Sunset Circuit",
+      "seed": 33930,
+      "view": "3d",
+      "theme": "ember",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "laps": 2
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Sundown",
+          "tier": 0,
+          "talent": "second",
+          "seed": 33930,
+          "settings": {},
+          "brief": "Pass numbered gates in order. Tap a gate for steering assist or accelerate with Up and steer with Left and Right. Shift brakes."
+        },
+        {
+          "id": "level-2",
+          "name": "Hairpin loop",
+          "tier": 1,
+          "talent": "draft",
+          "seed": 41849,
+          "settings": {},
+          "brief": "Pass numbered gates in order. Tap a gate for steering assist or accelerate with Up and steer with Left and Right. Shift brakes."
+        },
+        {
+          "id": "level-3",
+          "name": "Midnight cup",
+          "tier": 2,
+          "talent": "first",
+          "seed": 49768,
+          "settings": {},
+          "brief": "Pass numbered gates in order. Tap a gate for steering assist or accelerate with Up and steer with Left and Right. Shift brakes."
+        }
+      ]
+    },
+    "direction": {
+      "via": "local recipes",
+      "fields": {},
+      "attempted": "Qwen4-35B-A3B-oQ3e-mtp",
+      "warnings": [
+        "Expected ',' or ']' after array element in JSON at position 336 (line 1 column 337)",
+        "Unusable model fields"
+      ]
+    },
+    "checks": {
+      "genre": true,
+      "view": true,
+      "stages": true,
+      "solo": true,
+      "theme": true,
+      "laps": true
+    },
+    "stages": [
+      {
+        "level": 1,
+        "original": 33930,
+        "seed": 33930,
+        "attempts": 1,
+        "won": true,
+        "actions": 8,
+        "ticks": 615,
+        "checksum": "7dd3610b",
+        "content": "d87ef75d",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 41849,
+        "seed": 41849,
+        "attempts": 1,
+        "won": true,
+        "actions": 12,
+        "ticks": 626,
+        "checksum": "85f0efd2",
+        "content": "7806447f",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 49768,
+        "seed": 49768,
+        "attempts": 1,
+        "won": true,
+        "actions": 16,
+        "ticks": 756,
+        "checksum": "b3bdf8e4",
+        "content": "d0855ec3",
+        "stars": 3
+      }
+    ],
+    "replays": [
+      {
+        "v": 1,
+        "game": {
+          "format": 2,
+          "pack": "race@1",
+          "title": "Sunset Circuit",
+          "seed": 33930,
+          "view": "3d",
+          "theme": "ember",
+          "profile": "solo",
+          "players": 1,
+          "settings": {
+            "laps": 2
+          },
+          "tier": 0,
+          "talent": "second"
+        },
+        "tick": 615,
+        "log": [
+          [
+            0,
+            0,
+            {
+              "cell": 9
+            }
+          ],
+          [
+            53,
+            0,
+            {
+              "cell": 14
+            }
+          ],
+          [
+            135,
+            0,
+            {
+              "cell": 54
+            }
+          ],
+          [
+            215,
+            0,
+            {
+              "cell": 49
+            }
+          ],
+          [
+            295,
+            0,
+            {
+              "cell": 9
+            }
+          ],
+          [
+            375,
+            0,
+            {
+              "cell": 14
+            }
+          ],
+          [
+            455,
+            0,
+            {
+              "cell": 54
+            }
+          ],
+          [
+            535,
+            0,
+            {
+              "cell": 49
+            }
+          ]
+        ],
+        "checksum": "7dd3610b"
+      },
+      {
+        "v": 1,
+        "game": {
+          "format": 2,
+          "pack": "race@1",
+          "title": "Sunset Circuit",
+          "seed": 41849,
+          "view": "3d",
+          "theme": "ember",
+          "profile": "solo",
+          "players": 1,
+          "settings": {
+            "laps": 2
+          },
+          "tier": 1,
+          "talent": "draft"
+        },
+        "tick": 626,
+        "log": [
+          [
+            0,
+            0,
+            {
+              "cell": 9
+            }
+          ],
+          [
+            53,
+            0,
+            {
+              "cell": 14
+            }
+          ],
+          [
+            135,
+            0,
+            {
+              "cell": 54
+            }
+          ],
+          [
+            215,
+            0,
+            {
+              "cell": 50
+            }
+          ],
+          [
+            277,
+            0,
+            {
+              "cell": 34
+            }
+          ],
+          [
+            302,
+            0,
+            {
+              "cell": 33
+            }
+          ],
+          [
+            315,
+            0,
+            {
+              "cell": 9
+            }
+          ],
+          [
+            366,
+            0,
+            {
+              "cell": 14
+            }
+          ],
+          [
+            446,
+            0,
+            {
+              "cell": 54
+            }
+          ],
+          [
+            526,
+            0,
+            {
+              "cell": 50
+            }
+          ],
+          [
+            588,
+            0,
+            {
+              "cell": 34
+            }
+          ],
+          [
+            613,
+            0,
+            {
+              "cell": 33
+            }
+          ]
+        ],
+        "checksum": "85f0efd2"
+      },
+      {
+        "v": 1,
+        "game": {
+          "format": 2,
+          "pack": "race@1",
+          "title": "Sunset Circuit",
+          "seed": 49768,
+          "view": "3d",
+          "theme": "ember",
+          "profile": "solo",
+          "players": 1,
+          "settings": {
+            "laps": 2
+          },
+          "tier": 2,
+          "talent": "first"
+        },
+        "tick": 756,
+        "log": [
+          [
+            0,
+            0,
+            {
+              "cell": 9
+            }
+          ],
+          [
+            53,
+            0,
+            {
+              "cell": 11
+            }
+          ],
+          [
+            80,
+            0,
+            {
+              "cell": 27
+            }
+          ],
+          [
+            103,
+            0,
+            {
+              "cell": 29
+            }
+          ],
+          [
+            134,
+            0,
+            {
+              "cell": 13
+            }
+          ],
+          [
+            157,
+            0,
+            {
+              "cell": 15
+            }
+          ],
+          [
+            188,
+            0,
+            {
+              "cell": 55
+            }
+          ],
+          [
+            266,
+            0,
+            {
+              "cell": 49
+            }
+          ],
+          [
+            365,
+            0,
+            {
+              "cell": 9
+            }
+          ],
+          [
+            446,
+            0,
+            {
+              "cell": 11
+            }
+          ],
+          [
+            471,
+            0,
+            {
+              "cell": 27
+            }
+          ],
+          [
+            494,
+            0,
+            {
+              "cell": 29
+            }
+          ],
+          [
+            525,
+            0,
+            {
+              "cell": 13
+            }
+          ],
+          [
+            548,
+            0,
+            {
+              "cell": 15
+            }
+          ],
+          [
+            579,
+            0,
+            {
+              "cell": 55
+            }
+          ],
+          [
+            657,
+            0,
+            {
+              "cell": 49
+            }
+          ]
+        ],
+        "checksum": "b3bdf8e4"
+      }
+    ],
+    "instructionsFromBuilder": [
+      {
+        "system": "Return one JSON object only. You are naming a race game. Invent a short original title and choose a palette and a power slot. Example {\"title\":\"Night Orchard\",\"theme\":\"orchard\",\"talent\":\"second\"}. Valid theme values are orchard, alpine, lagoon, ember. Talent values are first, second, draft. Powers [[\"Slingshot\",\"Boost for two seconds.\"],[\"Apex\",\"Aim at the next gate and brake into the turn.\"]]",
+        "max_tokens": 100,
+        "temperature": 0
+      },
+      {
+        "system": "Give a two-word game title as plain text only.",
+        "max_tokens": 36,
+        "temperature": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Winch — Face a crate from below to pull it back one tile.",
+  "second": "Home — Return to the bottom left without moving crates."
+ },
+ "rows": [
+  {
+   "text": "winch",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want winch.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to winch",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my push game use winch.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is winch",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need winch please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for winch.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "face a crate from below to pull it back one tile.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want face a crate from below to pull it back one tile..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to face a crate from below to pull it back one tile.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my push game use face a crate from below to pull it back one tile..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is face a crate from below to pull it back one tile.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need face a crate from below to pull it back one tile. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for face a crate from below to pull it back one tile..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "pull crate",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want pull crate.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to pull crate",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my push game use pull crate.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is pull crate",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need pull crate please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for pull crate.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "drag box",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want drag box.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to drag box",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my push game use drag box.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is drag box",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need drag box please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for drag box.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "reverse push",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want reverse push.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to reverse push",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my push game use reverse push.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is reverse push",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need reverse push please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for reverse push.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "tug a box",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Bring the cargo towards me.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Pull a block away from the wall.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Move a crate backwards.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "home",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want home.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to home",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my push game use home.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is home",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need home please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for home.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "return to the bottom left without moving crates.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want return to the bottom left without moving crates..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to return to the bottom left without moving crates.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my push game use return to the bottom left without moving crates..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is return to the bottom left without moving crates.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need return to the bottom left without moving crates. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for return to the bottom left without moving crates..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "teleport home",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want teleport home.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to teleport home",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my push game use teleport home.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is teleport home",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need teleport home please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for teleport home.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "return to start",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want return to start.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to return to start",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my push game use return to start.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is return to start",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need return to start please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for return to start.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "reset position",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want reset position.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to reset position",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my push game use reset position.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is reset position",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need reset position please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for reset position.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "warp to bottom left",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Send me back to the beginning.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Reset just my character.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Take me to the starting square.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

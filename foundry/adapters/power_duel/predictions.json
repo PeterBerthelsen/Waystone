@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Put me where the rival stands.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Daze my opponent.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Change places with the other player.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Block incoming moves.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Give me protection for three seconds.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Restore my guard meter.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  }
+]

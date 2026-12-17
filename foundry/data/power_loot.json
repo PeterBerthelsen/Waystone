@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Forge — Unlock your boon choice immediately.",
+  "second": "Alchemist — Trade two hearts for a five-second sprint."
+ },
+ "rows": [
+  {
+   "text": "forge",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want forge.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to forge",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my loot game use forge.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is forge",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need forge please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for forge.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "unlock your boon choice immediately.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want unlock your boon choice immediately..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to unlock your boon choice immediately.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my loot game use unlock your boon choice immediately..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is unlock your boon choice immediately.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need unlock your boon choice immediately. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for unlock your boon choice immediately..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "immediate boon",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want immediate boon.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to immediate boon",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my loot game use immediate boon.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is immediate boon",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need immediate boon please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for immediate boon.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "unlock upgrade",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want unlock upgrade.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to unlock upgrade",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my loot game use unlock upgrade.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is unlock upgrade",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need unlock upgrade please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for unlock upgrade.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "choose perk",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want choose perk.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to choose perk",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my loot game use choose perk.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is choose perk",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need choose perk please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for choose perk.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "early reward",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Give me my power choice now.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Skip the wait for an upgrade.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Pick a bonus immediately.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "alchemist",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want alchemist.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to alchemist",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my loot game use alchemist.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is alchemist",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need alchemist please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for alchemist.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "trade two hearts for a five-second sprint.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want trade two hearts for a five-second sprint..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to trade two hearts for a five-second sprint.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my loot game use trade two hearts for a five-second sprint..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is trade two hearts for a five-second sprint.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need trade two hearts for a five-second sprint. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for trade two hearts for a five-second sprint..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "sprint",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want sprint.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to sprint",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my loot game use sprint.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is sprint",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need sprint please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for sprint.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "run fast",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want run fast.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to run fast",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my loot game use run fast.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is run fast",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need run fast please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for run fast.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "speed for hearts",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want speed for hearts.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to speed for hearts",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my loot game use speed for hearts.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is speed for hearts",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need speed for hearts please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for speed for hearts.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "trade life for speed",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Let me move quicker.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Spend health on a burst of speed.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Race ahead for five seconds.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

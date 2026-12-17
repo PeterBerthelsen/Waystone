@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "party@1",
+  "title": "Riddle Racer",
+  "seed": 8341,
+  "view": "2d",
+  "theme": "alpine",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "rounds": 4
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Compass rose",
+      "tier": 0,
+      "talent": "first",
+      "seed": 8341,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "After sunset",
+      "tier": 1,
+      "talent": "second",
+      "seed": 16260,
+      "settings": {
+        "rounds": 5
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "Beyond the pole",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 24179,
+      "settings": {
+        "rounds": 6
+      }
+    }
+  ]
+}

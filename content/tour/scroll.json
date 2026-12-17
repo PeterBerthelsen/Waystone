@@ -1,0 +1,49 @@
+{
+  "format": 2,
+  "pack": "scroll@1",
+  "title": "Lantern Tide",
+  "seed": 7314,
+  "view": "2d",
+  "theme": "lagoon",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "target": 8
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Lantern Gate",
+      "tier": 0,
+      "talent": "first",
+      "seed": 7314,
+      "settings": {},
+      "brief": "Amber light bleeds through iron scaffolds as drifting lanterns clog the narrow channel between two sleeping towers.",
+      "theme": "ember"
+    },
+    {
+      "id": "level-2",
+      "name": "Orchard Current",
+      "tier": 1,
+      "talent": "second",
+      "seed": 15233,
+      "settings": {
+        "target": 12
+      },
+      "brief": "Warm mist carries the scent of burning blossoms through a wide basin where lanterns pile in slow, luminous drifts.",
+      "theme": "orchard"
+    },
+    {
+      "id": "level-3",
+      "name": "Aurora Storm",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 23152,
+      "settings": {
+        "target": 16
+      },
+      "brief": "Green fire splits the sky above open water as a swarm of lanterns surges toward the horizon in a blinding tide.",
+      "theme": "lagoon"
+    }
+  ]
+}

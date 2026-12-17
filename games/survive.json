@@ -1,0 +1,18 @@
+{
+  "title": "Wisp Watch",
+  "ability": "ward",
+  "hero": "fox",
+  "scarf": "violet",
+  "world": "twilight",
+  "mode": "survive",
+  "difficulty": "easy",
+  "seed": 273,
+  "course": [
+    "patrol",
+    "weave",
+    "patrol",
+    "boost",
+    "patrol",
+    "weave"
+  ]
+}

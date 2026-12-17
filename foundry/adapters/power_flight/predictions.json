@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Let me steer but set the altitude.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Get me level with the hoop.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Automatically climb or descend.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Guide my vehicle through the ring.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Do both steering and height for me.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Aim the craft without my input.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  }
+]

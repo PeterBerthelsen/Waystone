@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Grace — Widen timing for the next eight beats.",
+  "second": "Encore — Double points for eight beats."
+ },
+ "rows": [
+  {
+   "text": "grace",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want grace.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to grace",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my rhythm game use grace.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is grace",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need grace please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for grace.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "widen timing for the next eight beats.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want widen timing for the next eight beats..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to widen timing for the next eight beats.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my rhythm game use widen timing for the next eight beats..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is widen timing for the next eight beats.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need widen timing for the next eight beats. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for widen timing for the next eight beats..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "wider timing",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want wider timing.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to wider timing",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my rhythm game use wider timing.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is wider timing",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need wider timing please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for wider timing.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "forgive late taps",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want forgive late taps.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to forgive late taps",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my rhythm game use forgive late taps.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is forgive late taps",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need forgive late taps please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for forgive late taps.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "easy beats",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want easy beats.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to easy beats",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my rhythm game use easy beats.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is easy beats",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need easy beats please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for easy beats.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "timing tolerance",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Let early taps count.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Make it easier to hit notes.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Give me more time around each beat.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "encore",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want encore.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to encore",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my rhythm game use encore.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is encore",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need encore please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for encore.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "double points for eight beats.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want double points for eight beats..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to double points for eight beats.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my rhythm game use double points for eight beats..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is double points for eight beats.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need double points for eight beats. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for double points for eight beats..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "double score",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want double score.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to double score",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my rhythm game use double score.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is double score",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need double score please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for double score.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "more points",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want more points.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to more points",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my rhythm game use more points.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is more points",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need more points please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for more points.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "score bonus",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want score bonus.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to score bonus",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my rhythm game use score bonus.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is score bonus",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need score bonus please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for score bonus.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "multiply points",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Get twice the reward.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Boost my score for a few notes.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Make every hit worth extra.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

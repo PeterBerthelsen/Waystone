@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Refuge — Blink to the centre and shield briefly.",
+  "second": "Ring out — Push nearby rivals outside the safe circle."
+ },
+ "rows": [
+  {
+   "text": "refuge",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want refuge.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to refuge",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my royale game use refuge.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is refuge",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need refuge please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for refuge.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "blink to the centre and shield briefly.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want blink to the centre and shield briefly..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to blink to the centre and shield briefly.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my royale game use blink to the centre and shield briefly..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is blink to the centre and shield briefly.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need blink to the centre and shield briefly. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for blink to the centre and shield briefly..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "safe center",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want safe center.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to safe center",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my royale game use safe center.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is safe center",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need safe center please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for safe center.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "warp inside",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want warp inside.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to warp inside",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my royale game use warp inside.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is warp inside",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need warp inside please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for warp inside.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "shield",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want shield.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to shield",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my royale game use shield.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is shield",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need shield please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for shield.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "move to middle",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Bring me back into the safe zone.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Protect me at the centre.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Teleport away from the edge.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "ring out",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want ring out.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to ring out",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my royale game use ring out.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is ring out",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need ring out please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for ring out.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "push nearby rivals outside the safe circle.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want push nearby rivals outside the safe circle..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to push nearby rivals outside the safe circle.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my royale game use push nearby rivals outside the safe circle..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is push nearby rivals outside the safe circle.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need push nearby rivals outside the safe circle. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for push nearby rivals outside the safe circle..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "push rivals",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want push rivals.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to push rivals",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my royale game use push rivals.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is push rivals",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need push rivals please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for push rivals.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "knock out",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want knock out.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to knock out",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my royale game use knock out.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is knock out",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need knock out please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for knock out.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "repel",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want repel.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to repel",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my royale game use repel.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is repel",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need repel please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for repel.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "force others out",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Move the competition beyond the boundary.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Shove players outside the circle.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Send my rivals over the edge.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "instruction": "Design a Waystone journey challenge. JSON pack id, tier, talent, medal index, crystal reward and native settings. Use the requested pack.",
+  "epochs": 6,
+  "batch": 8
+}

@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Rewind — Go back one choice.",
+  "second": "Foresight — Read a glimpse of each next scene."
+ },
+ "rows": [
+  {
+   "text": "rewind",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want rewind.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to rewind",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my story game use rewind.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is rewind",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need rewind please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for rewind.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "go back one choice.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want go back one choice..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to go back one choice.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my story game use go back one choice..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is go back one choice.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need go back one choice. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for go back one choice..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "undo",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want undo.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to undo",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my story game use undo.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is undo",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need undo please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for undo.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "go back",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want go back.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to go back",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my story game use go back.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is go back",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need go back please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for go back.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "reverse choice",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want reverse choice.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to reverse choice",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my story game use reverse choice.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is reverse choice",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need reverse choice please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for reverse choice.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "last decision",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Change what I just chose.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Revisit the previous scene.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Take one step backwards.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "foresight",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want foresight.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to foresight",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my story game use foresight.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is foresight",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need foresight please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for foresight.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "read a glimpse of each next scene.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want read a glimpse of each next scene..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to read a glimpse of each next scene.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my story game use read a glimpse of each next scene..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is read a glimpse of each next scene.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need read a glimpse of each next scene. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for read a glimpse of each next scene..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "look ahead",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want look ahead.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to look ahead",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my story game use look ahead.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is look ahead",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need look ahead please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for look ahead.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "preview",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want preview.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to preview",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my story game use preview.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is preview",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need preview please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for preview.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "future",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want future.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to future",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my story game use future.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is future",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need future please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for future.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "see outcomes",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Predict what happens next.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Show me where both paths lead.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Let me read a little further before choosing.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

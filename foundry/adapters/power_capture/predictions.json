@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Jump straight to an open marker.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Move instantly to the closest objective.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Skip the journey to a point.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Increase my running pace.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Give me six seconds of fast movement.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Let me race across the map.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  }
+]

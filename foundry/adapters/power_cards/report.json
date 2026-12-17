@@ -1,0 +1,29 @@
+{
+  "task": "power_cards",
+  "base": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "device": "mps",
+  "rank": 8,
+  "parameters": 46080,
+  "seed": 17,
+  "learning_rate": 0.004,
+  "epoch": 10,
+  "train": 70,
+  "validation": 2,
+  "baseline": {
+    "correct": 3,
+    "total": 6,
+    "accuracy": 0.5,
+    "loss": 0.63302
+  },
+  "trained": {
+    "correct": 3,
+    "total": 6,
+    "accuracy": 0.5,
+    "loss": 0.63239
+  },
+  "cached_vs_reload": 6,
+  "seconds": 0.74,
+  "training_data_sha256": "75613396cab8cad92684a36874c031ac2f10c161ff2765cfb3074995a65fb908",
+  "weights_sha256": "de9a8e06a3cb0ae9d8618d4f68b054cee01885969ea51bb41136eced33d1cd08"
+}

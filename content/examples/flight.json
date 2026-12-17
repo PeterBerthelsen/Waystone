@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "flight@1",
+  "title": "Sky Post",
+  "seed": 42,
+  "view": "3d",
+  "theme": "alpine",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "gates": 6
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "First delivery",
+      "tier": 0,
+      "talent": "first",
+      "seed": 42,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Cloud mail",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7961,
+      "settings": {
+        "gates": 8
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "Polar express",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15880,
+      "settings": {
+        "gates": 10
+      }
+    }
+  ]
+}

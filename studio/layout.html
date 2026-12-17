@@ -1,0 +1,127 @@
+<header>
+  <strong
+    ><svg viewBox="0 0 36 36" width="33" height="33" fill="#ffba51">
+      <path
+        d="M0 25 13 3h8L8 25zM11 25 23 5l12 20h-8l-4-7-4 7zM9 28h18l-9 6z"
+      /></svg
+    >Waystone</strong
+  >
+  <div class="divider"></div>
+  <div class="projects">
+    <button id="file"><span></span><span data-icon="down"></span></button>
+    <div id="menu" hidden>
+      <small>EXAMPLE GAMES</small>
+      <div id="games"></div>
+      <button id="upload" data-icon="upload">Import blueprint</button
+      ><input id="import" type="file" accept=".json" hidden />
+    </div>
+  </div>
+  <button id="library" title="Game library" aria-label="Game library">
+    <svg
+      viewBox="0 0 20 20"
+      width="17"
+      height="17"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.7"
+    >
+      <rect x="2" y="2" width="6" height="6" rx="1" />
+      <rect x="12" y="2" width="6" height="6" rx="1" />
+      <rect x="2" y="12" width="6" height="6" rx="1" />
+      <rect x="12" y="12" width="6" height="6" rx="1" /></svg
+    ><span>Library</span></button
+  ><button id="booth" title="Character review">Art lab</button
+  ><button id="motionLab">Motion lab</button>
+  <div class="grow"></div>
+  <button id="profile" title="Account" aria-label="Account">
+    <svg
+      width="18"
+      height="18"
+      viewBox="0 0 20 20"
+      stroke="currentColor"
+      fill="none"
+      stroke-width="1.7"
+    >
+      <circle cx="10" cy="6" r="3.5" />
+      <path d="M3 18a7 6 0 0 1 14 0" />
+    </svg>
+  </button>
+  <button id="undo" data-icon="undo" title="Undo" aria-label="Undo"></button
+  ><button id="redo" data-icon="redo" title="Redo" aria-label="Redo"></button>
+  <div class="divider"></div>
+  <button id="export" data-icon="download">Export game</button>
+</header>
+<main>
+  <section id="viewport"><!--PLAYER--></section>
+  <aside>
+    <nav>
+      <button data-icon="sliders" class="active" id="design">Design</button
+      ><button data-icon="code" id="source">Blueprint</button>
+    </nav>
+    <div class="scroll">
+      <div id="form">
+        <div class="label">
+          <label for="prompt">Game prompt</label
+          ><button id="inspire" data-icon="dice" title="Try a sample prompt">
+            Inspire me
+          </button>
+        </div>
+        <div class="box">
+          <textarea
+            id="prompt"
+            maxlength="1800"
+            placeholder="Describe a game, or a change to this one…"
+          ></textarea>
+          <div class="model">
+            <span data-icon="chip"></span><span id="model">Connecting…</span
+            ><i></i>
+          </div>
+        </div>
+        <label class="revise"
+          ><input type="checkbox" id="edit" /> Edit the current game</label
+        >
+        <button id="generate" class="primary wide" data-icon="magic">
+          Generate game
+        </button>
+        <div id="selection" aria-live="polite"></div>
+        <hr />
+        <div class="label">
+          <label for="genre">Game rules</label
+          ><button id="toolbox">Scene &amp; rules</button>
+        </div>
+        <select id="genre" aria-label="Game rules"></select>
+        <div class="label">
+          <p id="cap"></p>
+          <button id="levels">Campaign</button>
+        </div>
+        <p id="review"></p>
+        <div id="custom"></div>
+        <div id="legacy">
+          <div class="label">
+            Character
+            <div id="scarves"></div>
+          </div>
+          <div id="cast"></div>
+          <div id="settings"></div>
+        </div>
+      </div>
+      <div id="json" hidden>
+        <div class="label">
+          <label for="raw">Game blueprint</label
+          ><button id="save" data-icon="download">Save JSON</button>
+        </div>
+        <textarea
+          id="raw"
+          spellcheck="false"
+          aria-label="Game blueprint"
+        ></textarea>
+        <button id="apply" class="primary wide" data-icon="check">
+          Apply changes
+        </button>
+        <p id="test"></p>
+        <p id="hint"></p>
+      </div>
+    </div>
+  </aside>
+</main>
+<output hidden role="status"></output>

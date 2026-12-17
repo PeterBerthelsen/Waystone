@@ -1,0 +1,21 @@
+{
+  "title": "Frostline",
+  "ability": "spring",
+  "hero": "hare",
+  "scarf": "red",
+  "world": "frost",
+  "mode": "sprint",
+  "difficulty": "normal",
+  "seed": 72,
+  "course": [
+    "boost",
+    "right",
+    "weave",
+    "gap",
+    "left",
+    "patrol",
+    "boost",
+    "hurdle",
+    "trail"
+  ]
+}

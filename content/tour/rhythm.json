@@ -1,0 +1,51 @@
+{
+  "format": 2,
+  "pack": "rhythm@1",
+  "title": "Lantern Wing Sonata",
+  "seed": 7731,
+  "view": "2d",
+  "theme": "orchard",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "bpm": 96,
+    "beats": 32,
+    "offset": 0
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Sound Check",
+      "tier": 0,
+      "talent": "first",
+      "seed": 7731,
+      "settings": {},
+      "brief": "A hollow reed bed hums with static as the first firefly flickers awake, testing its glow against the dark.",
+      "theme": "lagoon"
+    },
+    {
+      "id": "level-2",
+      "name": "Night Session",
+      "tier": 1,
+      "talent": "second",
+      "seed": 15650,
+      "settings": {
+        "bpm": 108
+      },
+      "brief": "Lanterns swarm the orchard canopy in loose spirals, their pulses syncing to a rhythm only they can hear.",
+      "theme": "orchard"
+    },
+    {
+      "id": "level-3",
+      "name": "Encore",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 23569,
+      "settings": {
+        "bpm": 120
+      },
+      "brief": "The grove erupts in blazing gold as every firefly rises at once, painting the alpine sky with living light.",
+      "theme": "alpine"
+    }
+  ]
+}

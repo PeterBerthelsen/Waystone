@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Keep my neighbour from taking land.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Pay to halt their advance.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Stop rival borders growing.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Reward inventions with cash.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Give me gold for discoveries.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Make research pay.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  }
+]

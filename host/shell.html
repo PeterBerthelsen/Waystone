@@ -1,0 +1,65 @@
+<div id="stage" class="v2">
+  <canvas id="surface" tabindex="0" aria-label="Game surface"></canvas>
+  <div class="shade"></div>
+  <div class="overlay">
+    <div id="status"></div>
+    <div id="controls">
+      <button id="guide" aria-label="How to play" title="How to play">?</button>
+      <button id="reset" title="Pause" aria-label="Pause">Ⅱ</button>
+      <button
+        id="prefs"
+        title="Settings and saves"
+        aria-label="Settings and saves"
+      >
+        ⚙
+      </button>
+      <button id="full" title="Fullscreen" aria-label="Fullscreen">⛶</button>
+    </div>
+  </div>
+  <div id="chart" aria-label="Nearby islands" hidden></div>
+  <span id="cursorReadout" class="srBoard" role="status"></span>
+  <div class="scorebar"></div>
+  <div class="promptCard">
+    <div id="text" dir="auto" aria-live="polite"></div>
+    <div id="actions"></div>
+    <div id="talents"></div>
+  </div>
+  <div class="movePad" hidden>
+    <div id="stick"><span></span></div>
+    <button id="padB">B</button><button id="padA">A</button>
+  </div>
+  <div id="banner">
+    <section id="chapter" hidden>
+      <div class="levelRow">
+        <strong id="stageName"></strong><span id="stageCount"></span>
+      </div>
+      <div id="levelList" role="group" aria-label="Campaign levels"></div>
+      <div id="mission" dir="auto"></div>
+      <div id="talentIntro"></div>
+      <div id="medals"></div>
+    </section>
+    <h1></h1>
+    <p id="objective"></p>
+    <button class="primary" id="play"></button
+    ><button hidden id="retry">Replay level</button>
+    <div class="lobby" hidden>
+      <div class="row">
+        <button id="make" class="primary">Create room</button
+        ><button id="queue">Quick match</button
+        ><button id="account">Account</button>
+      </div>
+      <div class="row">
+        <input
+          id="code"
+          aria-label="Room code"
+          placeholder="Room code"
+          maxlength="6"
+        /><button id="join">Join</button><button id="watch">Watch</button>
+      </div>
+    </div>
+    <div class="seatList" hidden></div>
+  </div>
+  <div id="burst" aria-hidden="true"></div>
+  <div class="notice" role="status"></div>
+</div>
+<div class="legend packLegend"></div>

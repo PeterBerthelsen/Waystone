@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "factory@1",
+  "title": "Clockwork Bees",
+  "seed": 45415,
+  "view": "2d",
+  "theme": "alpine",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "quota": 6
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "First batch",
+      "tier": 0,
+      "talent": "second",
+      "seed": 45415,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Freight yard",
+      "tier": 1,
+      "talent": "first",
+      "seed": 53334,
+      "settings": {
+        "quota": 9
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "Night shift",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 61253,
+      "settings": {
+        "quota": 12
+      }
+    }
+  ]
+}

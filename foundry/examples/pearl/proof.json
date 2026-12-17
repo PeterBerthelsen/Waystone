@@ -1,0 +1,107 @@
+{
+  "prompt": "Make a solo match-three game called \"Pearl Parade\", tropical ocean palette, 3 stages, power to sweep the horizontal and vertical lines.",
+  "applied": {
+    "art": "lagoon",
+    "power_match3": "second"
+  },
+  "models": {
+    "art": {
+      "input": "tropical ocean palette",
+      "choice": "lagoon",
+      "selected": "lagoon",
+      "scores": {
+        "alpine": 0.0001,
+        "orchard": 0.0133,
+        "lagoon": 0.9862,
+        "ember": 0.0004
+      }
+    },
+    "renderer": {
+      "input": "Make a solo match-three game called \"Pearl Parade\", tropical ocean palette, 3 stages, power to sweep the horizontal and vertical lines.",
+      "choice": "2d",
+      "selected": "2d",
+      "scores": {
+        "2d": 0.9329,
+        "3d": 0.0671
+      }
+    },
+    "balancer": {
+      "input": "Make a solo match-three game called \"Pearl Parade\", tropical ocean palette, 3 stages, power to sweep the horizontal and vertical lines.",
+      "choice": "hard",
+      "selected": null,
+      "scores": {
+        "easy": 0.0106,
+        "standard": 0.2988,
+        "hard": 0.6906
+      }
+    },
+    "pace": {
+      "input": "Make a solo match-three game called \"Pearl Parade\", tropical ocean palette, 3 stages, power to sweep the horizontal and vertical lines.",
+      "choice": "medium",
+      "selected": "medium",
+      "scores": {
+        "short": 0.0065,
+        "medium": 0.985,
+        "long": 0.0085
+      }
+    },
+    "mechanic": {
+      "input": "power to sweep the horizontal and vertical lines",
+      "choice": "second",
+      "selected": "second",
+      "scores": {
+        "first": 0.0255,
+        "second": 0.7156,
+        "draft": 0.0363,
+        "rotate": 0.2226
+      }
+    },
+    "power_match3": {
+      "input": "sweep the horizontal and vertical lines",
+      "choice": "second",
+      "selected": "second",
+      "scores": {
+        "first": 0.0002,
+        "second": 0.9998
+      }
+    }
+  },
+  "reports": [
+    {
+      "level": 1,
+      "original": 75691,
+      "seed": 75691,
+      "attempts": 1,
+      "won": true,
+      "actions": 28,
+      "ticks": 0,
+      "checksum": "dfa81d7d",
+      "content": "4f535c39",
+      "stars": 3
+    },
+    {
+      "level": 2,
+      "original": 83610,
+      "seed": 83610,
+      "attempts": 1,
+      "won": true,
+      "actions": 50,
+      "ticks": 0,
+      "checksum": "56016faf",
+      "content": "e1b8a2b1",
+      "stars": 1
+    },
+    {
+      "level": 3,
+      "original": 91529,
+      "seed": 91529,
+      "attempts": 1,
+      "won": true,
+      "actions": 38,
+      "ticks": 0,
+      "checksum": "9de5ebae",
+      "content": "43629728",
+      "stars": 3
+    }
+  ]
+}

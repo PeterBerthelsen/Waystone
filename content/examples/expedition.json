@@ -1,0 +1,14 @@
+{
+  "format": 2,
+  "pack": "expedition@1",
+  "title": "Crystal Caverns",
+  "seed": 42,
+  "view": "3d",
+  "theme": "alpine",
+  "profile": "room",
+  "players": 4,
+  "settings": {
+    "target": 8
+  },
+  "avatar": "bramble"
+}

@@ -1,0 +1,4739 @@
+{
+ "instruction": "Choose the Waystone game genre.",
+ "options": {
+  "match3": "match-three",
+  "lines": "abstract board",
+  "cards": "card game",
+  "quiz": "quiz",
+  "push": "sokoban",
+  "party": "party game",
+  "story": "visual novel",
+  "escape": "escape room",
+  "rhythm": "rhythm",
+  "tactics": "tactical rpg",
+  "rpg": "creature",
+  "rogue": "roguelike",
+  "survival": "survival crafting",
+  "builder": "city builder",
+  "factory": "factory",
+  "farm": "farming",
+  "sandbox": "voxel",
+  "empire": "4x",
+  "defense": "tower defense",
+  "rts": "real-time strategy",
+  "moba": "moba",
+  "platform": "platformer",
+  "explore": "metroidvania",
+  "runner": "endless runner",
+  "arena": "score attack",
+  "dungeon": "action adventure",
+  "expedition": "co-op cave",
+  "loot": "action rpg",
+  "duel": "fighting",
+  "stealth": "stealth",
+  "scroll": "scrolling arcade",
+  "capture": "first person",
+  "race": "kart",
+  "flight": "flight",
+  "sport": "soccer",
+  "royale": "battle royale",
+  "world": "persistent world"
+ },
+ "rows": [
+  {
+   "text": "match3",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "I want a match3 game.",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about match3.",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "match-three",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "I want a match-three game.",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about match-three.",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "match 3",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "I want a match 3 game.",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about match 3.",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "match-3",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "I want a match-3 game.",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about match-3.",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "match three",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "I want a match three game.",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about match three.",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "jewel",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "I want a jewel game.",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about jewel.",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "gem swap",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "I want a gem swap game.",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about gem swap.",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "tile puzzle",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "I want a tile puzzle game.",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about tile puzzle.",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "Swap adjacent gems to match three or more. Reach the target before running out of moves.",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "I want a Swap adjacent gems to match three or more. Reach the target before running out of moves. game.",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Swap adjacent gems to match three or more. Reach the target before running out of moves..",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "Orchard Rush",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "I want a Orchard Rush game.",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Orchard Rush.",
+   "label": "match3",
+   "split": "train"
+  },
+  {
+   "text": "align jewels",
+   "label": "match3",
+   "split": "val"
+  },
+  {
+   "text": "Swap fruit into rows of three.",
+   "label": "match3",
+   "split": "test"
+  },
+  {
+   "text": "Make combos by trading adjacent candies.",
+   "label": "match3",
+   "split": "test"
+  },
+  {
+   "text": "lines",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "I want a lines game.",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about lines.",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "abstract board",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "I want a abstract board game.",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about abstract board.",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "board game",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "I want a board game game.",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about board game.",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "tabletop",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "I want a tabletop game.",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about tabletop.",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "connect four",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "I want a connect four game.",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about connect four.",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "four in a row",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "I want a four in a row game.",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about four in a row.",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "connect 4",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "I want a connect 4 game.",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about connect 4.",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "tic tac toe",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "I want a tic tac toe game.",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about tic tac toe.",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "line game",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "I want a line game game.",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about line game.",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "Place a stone to connect an unbroken line before your opponent.",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "I want a Place a stone to connect an unbroken line before your opponent. game.",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Place a stone to connect an unbroken line before your opponent..",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "Coral Lines",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "I want a Coral Lines game.",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Coral Lines.",
+   "label": "lines",
+   "split": "train"
+  },
+  {
+   "text": "place stones in a row",
+   "label": "lines",
+   "split": "val"
+  },
+  {
+   "text": "Win by connecting four pieces.",
+   "label": "lines",
+   "split": "test"
+  },
+  {
+   "text": "Try to complete a diagonal before your opponent.",
+   "label": "lines",
+   "split": "test"
+  },
+  {
+   "text": "cards",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "I want a cards game.",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about cards.",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "card game",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "I want a card game game.",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about card game.",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "hidden hands",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "I want a hidden hands game.",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about hidden hands.",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "deckbuild",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "I want a deckbuild game.",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about deckbuild.",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "deck build",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "I want a deck build game.",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about deck build.",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "drafting",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "I want a drafting game.",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about drafting.",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "trick taking",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "I want a trick taking game.",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about trick taking.",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "playing cards",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "I want a playing cards game.",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about playing cards.",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "Choose a card. Highest rank claims the trick. The crown suit beats other suits.",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "I want a Choose a card. Highest rank claims the trick. The crown suit beats other suits. game.",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Choose a card. Highest rank claims the trick. The crown suit beats other suits..",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "Crown & Current",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "I want a Crown & Current game.",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Crown & Current.",
+   "label": "cards",
+   "split": "train"
+  },
+  {
+   "text": "win the trick",
+   "label": "cards",
+   "split": "val"
+  },
+  {
+   "text": "The highest numbered card takes the pot.",
+   "label": "cards",
+   "split": "test"
+  },
+  {
+   "text": "Trump your opponent with a royal suit.",
+   "label": "cards",
+   "split": "test"
+  },
+  {
+   "text": "quiz",
+   "label": "quiz",
+   "split": "train"
+  },
+  {
+   "text": "I want a quiz game.",
+   "label": "quiz",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about quiz.",
+   "label": "quiz",
+   "split": "train"
+  },
+  {
+   "text": "trivia",
+   "label": "quiz",
+   "split": "train"
+  },
+  {
+   "text": "I want a trivia game.",
+   "label": "quiz",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about trivia.",
+   "label": "quiz",
+   "split": "train"
+  },
+  {
+   "text": "learning game",
+   "label": "quiz",
+   "split": "train"
+  },
+  {
+   "text": "I want a learning game game.",
+   "label": "quiz",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about learning game.",
+   "label": "quiz",
+   "split": "train"
+  },
+  {
+   "text": "question bank",
+   "label": "quiz",
+   "split": "train"
+  },
+  {
+   "text": "I want a question bank game.",
+   "label": "quiz",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about question bank.",
+   "label": "quiz",
+   "split": "train"
+  },
+  {
+   "text": "word game",
+   "label": "quiz",
+   "split": "train"
+  },
+  {
+   "text": "I want a word game game.",
+   "label": "quiz",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about word game.",
+   "label": "quiz",
+   "split": "train"
+  },
+  {
+   "text": "Choose the right answer. Take turns and build a lead.",
+   "label": "quiz",
+   "split": "train"
+  },
+  {
+   "text": "I want a Choose the right answer. Take turns and build a lead. game.",
+   "label": "quiz",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Choose the right answer. Take turns and build a lead..",
+   "label": "quiz",
+   "split": "train"
+  },
+  {
+   "text": "Wild Wisdom",
+   "label": "quiz",
+   "split": "train"
+  },
+  {
+   "text": "I want a Wild Wisdom game.",
+   "label": "quiz",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Wild Wisdom.",
+   "label": "quiz",
+   "split": "train"
+  },
+  {
+   "text": "answer questions",
+   "label": "quiz",
+   "split": "val"
+  },
+  {
+   "text": "Test my history knowledge.",
+   "label": "quiz",
+   "split": "test"
+  },
+  {
+   "text": "Pick the correct fact from four possibilities.",
+   "label": "quiz",
+   "split": "test"
+  },
+  {
+   "text": "push",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "I want a push game.",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about push.",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "sokoban",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "I want a sokoban game.",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about sokoban.",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "push puzzle",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "I want a push puzzle game.",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about push puzzle.",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "logic puzzle",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "I want a logic puzzle game.",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about logic puzzle.",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "spatial puzzle",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "I want a spatial puzzle game.",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about spatial puzzle.",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "crate puzzle",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "I want a crate puzzle game.",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about crate puzzle.",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "Tap a neighboring tile to push each crate onto a gold dock. Undo a mistake with the back arrow.",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "I want a Tap a neighboring tile to push each crate onto a gold dock. Undo a mistake with the back arrow. game.",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Tap a neighboring tile to push each crate onto a gold dock. Undo a mistake with the back arrow..",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "Lantern Freight",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "I want a Lantern Freight game.",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Lantern Freight.",
+   "label": "push",
+   "split": "train"
+  },
+  {
+   "text": "slide crates",
+   "label": "push",
+   "split": "val"
+  },
+  {
+   "text": "Shove boxes onto warehouse targets.",
+   "label": "push",
+   "split": "test"
+  },
+  {
+   "text": "Move cargo onto the marked docks.",
+   "label": "push",
+   "split": "test"
+  },
+  {
+   "text": "party",
+   "label": "party",
+   "split": "train"
+  },
+  {
+   "text": "I want a party game.",
+   "label": "party",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about party.",
+   "label": "party",
+   "split": "train"
+  },
+  {
+   "text": "party game",
+   "label": "party",
+   "split": "train"
+  },
+  {
+   "text": "I want a party game game.",
+   "label": "party",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about party game.",
+   "label": "party",
+   "split": "train"
+  },
+  {
+   "text": "social deduction",
+   "label": "party",
+   "split": "train"
+  },
+  {
+   "text": "I want a social deduction game.",
+   "label": "party",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about social deduction.",
+   "label": "party",
+   "split": "train"
+  },
+  {
+   "text": "secret roles",
+   "label": "party",
+   "split": "train"
+  },
+  {
+   "text": "I want a secret roles game.",
+   "label": "party",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about secret roles.",
+   "label": "party",
+   "split": "train"
+  },
+  {
+   "text": "voting game",
+   "label": "party",
+   "split": "train"
+  },
+  {
+   "text": "I want a voting game game.",
+   "label": "party",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about voting game.",
+   "label": "party",
+   "split": "train"
+  },
+  {
+   "text": "Decode the compass clue. Each player gets one sealed vote per round.",
+   "label": "party",
+   "split": "train"
+  },
+  {
+   "text": "I want a Decode the compass clue. Each player gets one sealed vote per round. game.",
+   "label": "party",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Decode the compass clue. Each player gets one sealed vote per round..",
+   "label": "party",
+   "split": "train"
+  },
+  {
+   "text": "Secret Compass",
+   "label": "party",
+   "split": "train"
+  },
+  {
+   "text": "I want a Secret Compass game.",
+   "label": "party",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Secret Compass.",
+   "label": "party",
+   "split": "train"
+  },
+  {
+   "text": "secret ballots",
+   "label": "party",
+   "split": "val"
+  },
+  {
+   "text": "A group votes after hearing clues.",
+   "label": "party",
+   "split": "test"
+  },
+  {
+   "text": "Guess a direction in secret with friends.",
+   "label": "party",
+   "split": "test"
+  },
+  {
+   "text": "story",
+   "label": "story",
+   "split": "train"
+  },
+  {
+   "text": "I want a story game.",
+   "label": "story",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about story.",
+   "label": "story",
+   "split": "train"
+  },
+  {
+   "text": "visual novel",
+   "label": "story",
+   "split": "train"
+  },
+  {
+   "text": "I want a visual novel game.",
+   "label": "story",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about visual novel.",
+   "label": "story",
+   "split": "train"
+  },
+  {
+   "text": "interactive fiction",
+   "label": "story",
+   "split": "train"
+  },
+  {
+   "text": "I want a interactive fiction game.",
+   "label": "story",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about interactive fiction.",
+   "label": "story",
+   "split": "train"
+  },
+  {
+   "text": "branching story",
+   "label": "story",
+   "split": "train"
+  },
+  {
+   "text": "I want a branching story game.",
+   "label": "story",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about branching story.",
+   "label": "story",
+   "split": "train"
+  },
+  {
+   "text": "dialogue game",
+   "label": "story",
+   "split": "train"
+  },
+  {
+   "text": "I want a dialogue game game.",
+   "label": "story",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about dialogue game.",
+   "label": "story",
+   "split": "train"
+  },
+  {
+   "text": "Choose a path through the isles. Your decisions change the ending.",
+   "label": "story",
+   "split": "train"
+  },
+  {
+   "text": "I want a Choose a path through the isles. Your decisions change the ending. game.",
+   "label": "story",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Choose a path through the isles. Your decisions change the ending..",
+   "label": "story",
+   "split": "train"
+  },
+  {
+   "text": "The Last Ferry",
+   "label": "story",
+   "split": "train"
+  },
+  {
+   "text": "I want a The Last Ferry game.",
+   "label": "story",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about The Last Ferry.",
+   "label": "story",
+   "split": "train"
+  },
+  {
+   "text": "many endings",
+   "label": "story",
+   "split": "val"
+  },
+  {
+   "text": "The choices I make change the narrative.",
+   "label": "story",
+   "split": "test"
+  },
+  {
+   "text": "Give me a book with branching paths.",
+   "label": "story",
+   "split": "test"
+  },
+  {
+   "text": "escape",
+   "label": "escape",
+   "split": "train"
+  },
+  {
+   "text": "I want a escape game.",
+   "label": "escape",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about escape.",
+   "label": "escape",
+   "split": "train"
+  },
+  {
+   "text": "escape room",
+   "label": "escape",
+   "split": "train"
+  },
+  {
+   "text": "I want a escape room game.",
+   "label": "escape",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about escape room.",
+   "label": "escape",
+   "split": "train"
+  },
+  {
+   "text": "point and click",
+   "label": "escape",
+   "split": "train"
+  },
+  {
+   "text": "I want a point and click game.",
+   "label": "escape",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about point and click.",
+   "label": "escape",
+   "split": "train"
+  },
+  {
+   "text": "hidden object",
+   "label": "escape",
+   "split": "train"
+  },
+  {
+   "text": "I want a hidden object game.",
+   "label": "escape",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about hidden object.",
+   "label": "escape",
+   "split": "train"
+  },
+  {
+   "text": "adventure puzzle",
+   "label": "escape",
+   "split": "train"
+  },
+  {
+   "text": "I want a adventure puzzle game.",
+   "label": "escape",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about adventure puzzle.",
+   "label": "escape",
+   "split": "train"
+  },
+  {
+   "text": "Investigate the room. Combine clues to unlock the observatory.",
+   "label": "escape",
+   "split": "train"
+  },
+  {
+   "text": "I want a Investigate the room. Combine clues to unlock the observatory. game.",
+   "label": "escape",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Investigate the room. Combine clues to unlock the observatory..",
+   "label": "escape",
+   "split": "train"
+  },
+  {
+   "text": "Observatory",
+   "label": "escape",
+   "split": "train"
+  },
+  {
+   "text": "I want a Observatory game.",
+   "label": "escape",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Observatory.",
+   "label": "escape",
+   "split": "train"
+  },
+  {
+   "text": "locked chamber",
+   "label": "escape",
+   "split": "val"
+  },
+  {
+   "text": "Search cabinets for clues and open the door.",
+   "label": "escape",
+   "split": "test"
+  },
+  {
+   "text": "Get me out of a locked observatory.",
+   "label": "escape",
+   "split": "test"
+  },
+  {
+   "text": "rhythm",
+   "label": "rhythm",
+   "split": "train"
+  },
+  {
+   "text": "I want a rhythm game.",
+   "label": "rhythm",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about rhythm.",
+   "label": "rhythm",
+   "split": "train"
+  },
+  {
+   "text": "music game",
+   "label": "rhythm",
+   "split": "train"
+  },
+  {
+   "text": "I want a music game game.",
+   "label": "rhythm",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about music game.",
+   "label": "rhythm",
+   "split": "train"
+  },
+  {
+   "text": "beat map",
+   "label": "rhythm",
+   "split": "train"
+  },
+  {
+   "text": "I want a beat map game.",
+   "label": "rhythm",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about beat map.",
+   "label": "rhythm",
+   "split": "train"
+  },
+  {
+   "text": "beatmap",
+   "label": "rhythm",
+   "split": "train"
+  },
+  {
+   "text": "I want a beatmap game.",
+   "label": "rhythm",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about beatmap.",
+   "label": "rhythm",
+   "split": "train"
+  },
+  {
+   "text": "Tap a lane as its note crosses the gold line. Use 1–4 or touch.",
+   "label": "rhythm",
+   "split": "train"
+  },
+  {
+   "text": "I want a Tap a lane as its note crosses the gold line. Use 1–4 or touch. game.",
+   "label": "rhythm",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Tap a lane as its note crosses the gold line. Use 1–4 or touch..",
+   "label": "rhythm",
+   "split": "train"
+  },
+  {
+   "text": "Neon Pulse",
+   "label": "rhythm",
+   "split": "train"
+  },
+  {
+   "text": "I want a Neon Pulse game.",
+   "label": "rhythm",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Neon Pulse.",
+   "label": "rhythm",
+   "split": "train"
+  },
+  {
+   "text": "follow the music",
+   "label": "rhythm",
+   "split": "val"
+  },
+  {
+   "text": "Press keys in time to a song.",
+   "label": "rhythm",
+   "split": "test"
+  },
+  {
+   "text": "Hit the notes as they fall.",
+   "label": "rhythm",
+   "split": "test"
+  },
+  {
+   "text": "tactics",
+   "label": "tactics",
+   "split": "train"
+  },
+  {
+   "text": "I want a tactics game.",
+   "label": "tactics",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about tactics.",
+   "label": "tactics",
+   "split": "train"
+  },
+  {
+   "text": "tactical rpg",
+   "label": "tactics",
+   "split": "train"
+  },
+  {
+   "text": "I want a tactical rpg game.",
+   "label": "tactics",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about tactical rpg.",
+   "label": "tactics",
+   "split": "train"
+  },
+  {
+   "text": "grid strategy",
+   "label": "tactics",
+   "split": "train"
+  },
+  {
+   "text": "I want a grid strategy game.",
+   "label": "tactics",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about grid strategy.",
+   "label": "tactics",
+   "split": "train"
+  },
+  {
+   "text": "turn based strategy",
+   "label": "tactics",
+   "split": "train"
+  },
+  {
+   "text": "I want a turn based strategy game.",
+   "label": "tactics",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about turn based strategy.",
+   "label": "tactics",
+   "split": "train"
+  },
+  {
+   "text": "turn-based strategy",
+   "label": "tactics",
+   "split": "train"
+  },
+  {
+   "text": "I want a turn-based strategy game.",
+   "label": "tactics",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about turn-based strategy.",
+   "label": "tactics",
+   "split": "train"
+  },
+  {
+   "text": "Select a scout, then move or challenge a nearby rival. Hold the beacon for three turns.",
+   "label": "tactics",
+   "split": "train"
+  },
+  {
+   "text": "I want a Select a scout, then move or challenge a nearby rival. Hold the beacon for three turns. game.",
+   "label": "tactics",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Select a scout, then move or challenge a nearby rival. Hold the beacon for three turns..",
+   "label": "tactics",
+   "split": "train"
+  },
+  {
+   "text": "Tidebound",
+   "label": "tactics",
+   "split": "train"
+  },
+  {
+   "text": "I want a Tidebound game.",
+   "label": "tactics",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Tidebound.",
+   "label": "tactics",
+   "split": "train"
+  },
+  {
+   "text": "turn based squad",
+   "label": "tactics",
+   "split": "val"
+  },
+  {
+   "text": "Move units on squares one turn at a time.",
+   "label": "tactics",
+   "split": "test"
+  },
+  {
+   "text": "Hold a beacon with a squad for several turns.",
+   "label": "tactics",
+   "split": "test"
+  },
+  {
+   "text": "rpg",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "I want a rpg game.",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about rpg.",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "creature",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "I want a creature game.",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about creature.",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "turn based rpg",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "I want a turn based rpg game.",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about turn based rpg.",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "turn-based rpg",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "I want a turn-based rpg game.",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about turn-based rpg.",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "monster collection",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "I want a monster collection game.",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about monster collection.",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "monster taming",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "I want a monster taming game.",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about monster taming.",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "companion rpg",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "I want a companion rpg game.",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about companion rpg.",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "Recruit the spirits, train your team and defeat the keeper at the far gate.",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "I want a Recruit the spirits, train your team and defeat the keeper at the far gate. game.",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Recruit the spirits, train your team and defeat the keeper at the far gate..",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "Willow League",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "I want a Willow League game.",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Willow League.",
+   "label": "rpg",
+   "split": "train"
+  },
+  {
+   "text": "befriend monsters",
+   "label": "rpg",
+   "split": "val"
+  },
+  {
+   "text": "Raise a team of magical pets.",
+   "label": "rpg",
+   "split": "test"
+  },
+  {
+   "text": "Train spirits to beat the gatekeeper.",
+   "label": "rpg",
+   "split": "test"
+  },
+  {
+   "text": "rogue",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "I want a rogue game.",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about rogue.",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "roguelike",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "I want a roguelike game.",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about roguelike.",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "roguelite",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "I want a roguelite game.",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about roguelite.",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "rogue-like",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "I want a rogue-like game.",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about rogue-like.",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "rogue-lite",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "I want a rogue-lite game.",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about rogue-lite.",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "procedural dungeon",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "I want a procedural dungeon game.",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about procedural dungeon.",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "Explore the dark, find the key and reach the door. Enemies move when you do.",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "I want a Explore the dark, find the key and reach the door. Enemies move when you do. game.",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Explore the dark, find the key and reach the door. Enemies move when you do..",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "Moon Vault",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "I want a Moon Vault game.",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Moon Vault.",
+   "label": "rogue",
+   "split": "train"
+  },
+  {
+   "text": "random caves",
+   "label": "rogue",
+   "split": "val"
+  },
+  {
+   "text": "The monsters move only after I take a step.",
+   "label": "rogue",
+   "split": "test"
+  },
+  {
+   "text": "A different dungeon and key on every run.",
+   "label": "rogue",
+   "split": "test"
+  },
+  {
+   "text": "survival",
+   "label": "survival",
+   "split": "train"
+  },
+  {
+   "text": "I want a survival game.",
+   "label": "survival",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about survival.",
+   "label": "survival",
+   "split": "train"
+  },
+  {
+   "text": "survival crafting",
+   "label": "survival",
+   "split": "train"
+  },
+  {
+   "text": "I want a survival crafting game.",
+   "label": "survival",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about survival crafting.",
+   "label": "survival",
+   "split": "train"
+  },
+  {
+   "text": "survival and crafting",
+   "label": "survival",
+   "split": "train"
+  },
+  {
+   "text": "I want a survival and crafting game.",
+   "label": "survival",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about survival and crafting.",
+   "label": "survival",
+   "split": "train"
+  },
+  {
+   "text": "survive the night",
+   "label": "survival",
+   "split": "train"
+  },
+  {
+   "text": "I want a survive the night game.",
+   "label": "survival",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about survive the night.",
+   "label": "survival",
+   "split": "train"
+  },
+  {
+   "text": "crafting game",
+   "label": "survival",
+   "split": "train"
+  },
+  {
+   "text": "I want a crafting game game.",
+   "label": "survival",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about crafting game.",
+   "label": "survival",
+   "split": "train"
+  },
+  {
+   "text": "Gather wood and fruit, craft a shelter and survive the nights.",
+   "label": "survival",
+   "split": "train"
+  },
+  {
+   "text": "I want a Gather wood and fruit, craft a shelter and survive the nights. game.",
+   "label": "survival",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Gather wood and fruit, craft a shelter and survive the nights..",
+   "label": "survival",
+   "split": "train"
+  },
+  {
+   "text": "Pine & Flint",
+   "label": "survival",
+   "split": "train"
+  },
+  {
+   "text": "I want a Pine & Flint game.",
+   "label": "survival",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Pine & Flint.",
+   "label": "survival",
+   "split": "train"
+  },
+  {
+   "text": "make a shelter",
+   "label": "survival",
+   "split": "val"
+  },
+  {
+   "text": "Collect logs and berries before nightfall.",
+   "label": "survival",
+   "split": "test"
+  },
+  {
+   "text": "Stay fed and build a hut.",
+   "label": "survival",
+   "split": "test"
+  },
+  {
+   "text": "builder",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "I want a builder game.",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about builder.",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "city builder",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "I want a city builder game.",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about city builder.",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "city-builder",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "I want a city-builder game.",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about city-builder.",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "city building",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "I want a city building game.",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about city building.",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "city-building",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "I want a city-building game.",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about city-building.",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "tycoon",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "I want a tycoon game.",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about tycoon.",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "town simulator",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "I want a town simulator game.",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about town simulator.",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "management game",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "I want a management game game.",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about management game.",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "Connect houses and workshops to the main road. End each month with a balanced budget.",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "I want a Connect houses and workshops to the main road. End each month with a balanced budget. game.",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Connect houses and workshops to the main road. End each month with a balanced budget..",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "Harbor Works",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "I want a Harbor Works game.",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Harbor Works.",
+   "label": "builder",
+   "split": "train"
+  },
+  {
+   "text": "manage a town",
+   "label": "builder",
+   "split": "val"
+  },
+  {
+   "text": "Make roads and homes on a budget.",
+   "label": "builder",
+   "split": "test"
+  },
+  {
+   "text": "Keep a small city's finances afloat.",
+   "label": "builder",
+   "split": "test"
+  },
+  {
+   "text": "factory",
+   "label": "factory",
+   "split": "train"
+  },
+  {
+   "text": "I want a factory game.",
+   "label": "factory",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about factory.",
+   "label": "factory",
+   "split": "train"
+  },
+  {
+   "text": "automation",
+   "label": "factory",
+   "split": "train"
+  },
+  {
+   "text": "I want a automation game.",
+   "label": "factory",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about automation.",
+   "label": "factory",
+   "split": "train"
+  },
+  {
+   "text": "production chain",
+   "label": "factory",
+   "split": "train"
+  },
+  {
+   "text": "I want a production chain game.",
+   "label": "factory",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about production chain.",
+   "label": "factory",
+   "split": "train"
+  },
+  {
+   "text": "conveyor",
+   "label": "factory",
+   "split": "train"
+  },
+  {
+   "text": "I want a conveyor game.",
+   "label": "factory",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about conveyor.",
+   "label": "factory",
+   "split": "train"
+  },
+  {
+   "text": "Connect the mine on the left to the mill with belts. Sell finished goods to meet quota.",
+   "label": "factory",
+   "split": "train"
+  },
+  {
+   "text": "I want a Connect the mine on the left to the mill with belts. Sell finished goods to meet quota. game.",
+   "label": "factory",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Connect the mine on the left to the mill with belts. Sell finished goods to meet quota..",
+   "label": "factory",
+   "split": "train"
+  },
+  {
+   "text": "Copper Valley",
+   "label": "factory",
+   "split": "train"
+  },
+  {
+   "text": "I want a Copper Valley game.",
+   "label": "factory",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Copper Valley.",
+   "label": "factory",
+   "split": "train"
+  },
+  {
+   "text": "route materials",
+   "label": "factory",
+   "split": "val"
+  },
+  {
+   "text": "Automate the movement of ore to a mill.",
+   "label": "factory",
+   "split": "test"
+  },
+  {
+   "text": "Meet quotas using belts and machinery.",
+   "label": "factory",
+   "split": "test"
+  },
+  {
+   "text": "farm",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "I want a farm game.",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about farm.",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "farming",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "I want a farming game.",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about farming.",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "farm sim",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "I want a farm sim game.",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about farm sim.",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "cozy",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "I want a cozy game.",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about cozy.",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "life sim",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "I want a life sim game.",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about life sim.",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "farm game",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "I want a farm game game.",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about farm game.",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "Plant crops, water them each day and harvest before winter.",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "I want a Plant crops, water them each day and harvest before winter. game.",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Plant crops, water them each day and harvest before winter..",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "Honey Acre",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "I want a Honey Acre game.",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Honey Acre.",
+   "label": "farm",
+   "split": "train"
+  },
+  {
+   "text": "grow vegetables",
+   "label": "farm",
+   "split": "val"
+  },
+  {
+   "text": "Water seedlings until harvest.",
+   "label": "farm",
+   "split": "test"
+  },
+  {
+   "text": "Tend a field of pumpkins every day.",
+   "label": "farm",
+   "split": "test"
+  },
+  {
+   "text": "sandbox",
+   "label": "sandbox",
+   "split": "train"
+  },
+  {
+   "text": "I want a sandbox game.",
+   "label": "sandbox",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about sandbox.",
+   "label": "sandbox",
+   "split": "train"
+  },
+  {
+   "text": "voxel",
+   "label": "sandbox",
+   "split": "train"
+  },
+  {
+   "text": "I want a voxel game.",
+   "label": "sandbox",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about voxel.",
+   "label": "sandbox",
+   "split": "train"
+  },
+  {
+   "text": "building game",
+   "label": "sandbox",
+   "split": "train"
+  },
+  {
+   "text": "I want a building game game.",
+   "label": "sandbox",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about building game.",
+   "label": "sandbox",
+   "split": "train"
+  },
+  {
+   "text": "block world",
+   "label": "sandbox",
+   "split": "train"
+  },
+  {
+   "text": "I want a block world game.",
+   "label": "sandbox",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about block world.",
+   "label": "sandbox",
+   "split": "train"
+  },
+  {
+   "text": "Construct colored towers matching the numbered blueprints. Tap to build or remove a block.",
+   "label": "sandbox",
+   "split": "train"
+  },
+  {
+   "text": "I want a Construct colored towers matching the numbered blueprints. Tap to build or remove a block. game.",
+   "label": "sandbox",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Construct colored towers matching the numbered blueprints. Tap to build or remove a block..",
+   "label": "sandbox",
+   "split": "train"
+  },
+  {
+   "text": "Cloud Mason",
+   "label": "sandbox",
+   "split": "train"
+  },
+  {
+   "text": "I want a Cloud Mason game.",
+   "label": "sandbox",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Cloud Mason.",
+   "label": "sandbox",
+   "split": "train"
+  },
+  {
+   "text": "stack blocks",
+   "label": "sandbox",
+   "split": "val"
+  },
+  {
+   "text": "Match a tower blueprint with cubes.",
+   "label": "sandbox",
+   "split": "test"
+  },
+  {
+   "text": "Let me place and remove coloured bricks.",
+   "label": "sandbox",
+   "split": "test"
+  },
+  {
+   "text": "empire",
+   "label": "empire",
+   "split": "train"
+  },
+  {
+   "text": "I want a empire game.",
+   "label": "empire",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about empire.",
+   "label": "empire",
+   "split": "train"
+  },
+  {
+   "text": "4x",
+   "label": "empire",
+   "split": "train"
+  },
+  {
+   "text": "I want a 4x game.",
+   "label": "empire",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about 4x.",
+   "label": "empire",
+   "split": "train"
+  },
+  {
+   "text": "grand strategy",
+   "label": "empire",
+   "split": "train"
+  },
+  {
+   "text": "I want a grand strategy game.",
+   "label": "empire",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about grand strategy.",
+   "label": "empire",
+   "split": "train"
+  },
+  {
+   "text": "civilization",
+   "label": "empire",
+   "split": "train"
+  },
+  {
+   "text": "I want a civilization game.",
+   "label": "empire",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about civilization.",
+   "label": "empire",
+   "split": "train"
+  },
+  {
+   "text": "empire builder",
+   "label": "empire",
+   "split": "train"
+  },
+  {
+   "text": "I want a empire builder game.",
+   "label": "empire",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about empire builder.",
+   "label": "empire",
+   "split": "train"
+  },
+  {
+   "text": "Expand from your capital, gather supplies and research navigation. Claim the largest territory.",
+   "label": "empire",
+   "split": "train"
+  },
+  {
+   "text": "I want a Expand from your capital, gather supplies and research navigation. Claim the largest territory. game.",
+   "label": "empire",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Expand from your capital, gather supplies and research navigation. Claim the largest territory..",
+   "label": "empire",
+   "split": "train"
+  },
+  {
+   "text": "Island Council",
+   "label": "empire",
+   "split": "train"
+  },
+  {
+   "text": "I want a Island Council game.",
+   "label": "empire",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Island Council.",
+   "label": "empire",
+   "split": "train"
+  },
+  {
+   "text": "expand borders",
+   "label": "empire",
+   "split": "val"
+  },
+  {
+   "text": "Research technology while conquering territory.",
+   "label": "empire",
+   "split": "test"
+  },
+  {
+   "text": "Grow my nation across a continent.",
+   "label": "empire",
+   "split": "test"
+  },
+  {
+   "text": "defense",
+   "label": "defense",
+   "split": "train"
+  },
+  {
+   "text": "I want a defense game.",
+   "label": "defense",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about defense.",
+   "label": "defense",
+   "split": "train"
+  },
+  {
+   "text": "tower defense",
+   "label": "defense",
+   "split": "train"
+  },
+  {
+   "text": "I want a tower defense game.",
+   "label": "defense",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about tower defense.",
+   "label": "defense",
+   "split": "train"
+  },
+  {
+   "text": "tower defence",
+   "label": "defense",
+   "split": "train"
+  },
+  {
+   "text": "I want a tower defence game.",
+   "label": "defense",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about tower defence.",
+   "label": "defense",
+   "split": "train"
+  },
+  {
+   "text": "wave defense",
+   "label": "defense",
+   "split": "train"
+  },
+  {
+   "text": "I want a wave defense game.",
+   "label": "defense",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about wave defense.",
+   "label": "defense",
+   "split": "train"
+  },
+  {
+   "text": "Place sentries beside the trail. Protect the gate through the final wave.",
+   "label": "defense",
+   "split": "train"
+  },
+  {
+   "text": "I want a Place sentries beside the trail. Protect the gate through the final wave. game.",
+   "label": "defense",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Place sentries beside the trail. Protect the gate through the final wave..",
+   "label": "defense",
+   "split": "train"
+  },
+  {
+   "text": "Beacon Keep",
+   "label": "defense",
+   "split": "train"
+  },
+  {
+   "text": "I want a Beacon Keep game.",
+   "label": "defense",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Beacon Keep.",
+   "label": "defense",
+   "split": "train"
+  },
+  {
+   "text": "guard the path",
+   "label": "defense",
+   "split": "val"
+  },
+  {
+   "text": "Hold off successive groups at my gate.",
+   "label": "defense",
+   "split": "test"
+  },
+  {
+   "text": "Protect a route with sentry towers.",
+   "label": "defense",
+   "split": "test"
+  },
+  {
+   "text": "rts",
+   "label": "rts",
+   "split": "train"
+  },
+  {
+   "text": "I want a rts game.",
+   "label": "rts",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about rts.",
+   "label": "rts",
+   "split": "train"
+  },
+  {
+   "text": "real-time strategy",
+   "label": "rts",
+   "split": "train"
+  },
+  {
+   "text": "I want a real-time strategy game.",
+   "label": "rts",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about real-time strategy.",
+   "label": "rts",
+   "split": "train"
+  },
+  {
+   "text": "real time strategy",
+   "label": "rts",
+   "split": "train"
+  },
+  {
+   "text": "I want a real time strategy game.",
+   "label": "rts",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about real time strategy.",
+   "label": "rts",
+   "split": "train"
+  },
+  {
+   "text": "rts game",
+   "label": "rts",
+   "split": "train"
+  },
+  {
+   "text": "I want a rts game game.",
+   "label": "rts",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about rts game.",
+   "label": "rts",
+   "split": "train"
+  },
+  {
+   "text": "Choose a rally point. Gather income, train scouts and claim the opposing base.",
+   "label": "rts",
+   "split": "train"
+  },
+  {
+   "text": "I want a Choose a rally point. Gather income, train scouts and claim the opposing base. game.",
+   "label": "rts",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Choose a rally point. Gather income, train scouts and claim the opposing base..",
+   "label": "rts",
+   "split": "train"
+  },
+  {
+   "text": "Frontier Guild",
+   "label": "rts",
+   "split": "train"
+  },
+  {
+   "text": "I want a Frontier Guild game.",
+   "label": "rts",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Frontier Guild.",
+   "label": "rts",
+   "split": "train"
+  },
+  {
+   "text": "real time economy",
+   "label": "rts",
+   "split": "val"
+  },
+  {
+   "text": "Build up resources and rush a rival base.",
+   "label": "rts",
+   "split": "test"
+  },
+  {
+   "text": "Command scouts without waiting for turns.",
+   "label": "rts",
+   "split": "test"
+  },
+  {
+   "text": "moba",
+   "label": "moba",
+   "split": "train"
+  },
+  {
+   "text": "I want a moba game.",
+   "label": "moba",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about moba.",
+   "label": "moba",
+   "split": "train"
+  },
+  {
+   "text": "battle arena",
+   "label": "moba",
+   "split": "train"
+  },
+  {
+   "text": "I want a battle arena game.",
+   "label": "moba",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about battle arena.",
+   "label": "moba",
+   "split": "train"
+  },
+  {
+   "text": "team objective",
+   "label": "moba",
+   "split": "train"
+  },
+  {
+   "text": "I want a team objective game.",
+   "label": "moba",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about team objective.",
+   "label": "moba",
+   "split": "train"
+  },
+  {
+   "text": "Lead your wave down the lane. Capture the opposing crystal with your allies.",
+   "label": "moba",
+   "split": "train"
+  },
+  {
+   "text": "I want a Lead your wave down the lane. Capture the opposing crystal with your allies. game.",
+   "label": "moba",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Lead your wave down the lane. Capture the opposing crystal with your allies..",
+   "label": "moba",
+   "split": "train"
+  },
+  {
+   "text": "Three Crossings",
+   "label": "moba",
+   "split": "train"
+  },
+  {
+   "text": "I want a Three Crossings game.",
+   "label": "moba",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Three Crossings.",
+   "label": "moba",
+   "split": "train"
+  },
+  {
+   "text": "lane control",
+   "label": "moba",
+   "split": "val"
+  },
+  {
+   "text": "Lead a minion wave to a crystal.",
+   "label": "moba",
+   "split": "test"
+  },
+  {
+   "text": "March down a lane with allied units.",
+   "label": "moba",
+   "split": "test"
+  },
+  {
+   "text": "platform",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "I want a platform game.",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about platform.",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "platformer",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "I want a platformer game.",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about platformer.",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "platform game",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "I want a platform game game.",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about platform game.",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "precision traversal",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "I want a precision traversal game.",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about precision traversal.",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "side scroller",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "I want a side scroller game.",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about side scroller.",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "side-scroller",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "I want a side-scroller game.",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about side-scroller.",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "Jump among the ledges, collect stars and reach the summit.",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "I want a Jump among the ledges, collect stars and reach the summit. game.",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Jump among the ledges, collect stars and reach the summit..",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "Leapwood",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "I want a Leapwood game.",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Leapwood.",
+   "label": "platform",
+   "split": "train"
+  },
+  {
+   "text": "jump up ledges",
+   "label": "platform",
+   "split": "val"
+  },
+  {
+   "text": "Hop from rock to rock to the summit.",
+   "label": "platform",
+   "split": "test"
+  },
+  {
+   "text": "Collect stars on floating platforms.",
+   "label": "platform",
+   "split": "test"
+  },
+  {
+   "text": "explore",
+   "label": "explore",
+   "split": "train"
+  },
+  {
+   "text": "I want a explore game.",
+   "label": "explore",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about explore.",
+   "label": "explore",
+   "split": "train"
+  },
+  {
+   "text": "metroidvania",
+   "label": "explore",
+   "split": "train"
+  },
+  {
+   "text": "I want a metroidvania game.",
+   "label": "explore",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about metroidvania.",
+   "label": "explore",
+   "split": "train"
+  },
+  {
+   "text": "backtracking",
+   "label": "explore",
+   "split": "train"
+  },
+  {
+   "text": "I want a backtracking game.",
+   "label": "explore",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about backtracking.",
+   "label": "explore",
+   "split": "train"
+  },
+  {
+   "text": "exploration platformer",
+   "label": "explore",
+   "split": "train"
+  },
+  {
+   "text": "I want a exploration platformer game.",
+   "label": "explore",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about exploration platformer.",
+   "label": "explore",
+   "split": "train"
+  },
+  {
+   "text": "Find the wing charm, then double-jump back through the upper gate.",
+   "label": "explore",
+   "split": "train"
+  },
+  {
+   "text": "I want a Find the wing charm, then double-jump back through the upper gate. game.",
+   "label": "explore",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Find the wing charm, then double-jump back through the upper gate..",
+   "label": "explore",
+   "split": "train"
+  },
+  {
+   "text": "Echo Garden",
+   "label": "explore",
+   "split": "train"
+  },
+  {
+   "text": "I want a Echo Garden game.",
+   "label": "explore",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Echo Garden.",
+   "label": "explore",
+   "split": "train"
+  },
+  {
+   "text": "unlock double jump",
+   "label": "explore",
+   "split": "val"
+  },
+  {
+   "text": "Get new abilities to revisit earlier areas.",
+   "label": "explore",
+   "split": "test"
+  },
+  {
+   "text": "Find wings and return to an unreachable ledge.",
+   "label": "explore",
+   "split": "test"
+  },
+  {
+   "text": "runner",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "I want a runner game.",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about runner.",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "endless runner",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "I want a endless runner game.",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about endless runner.",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "side scrolling runner",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "I want a side scrolling runner game.",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about side scrolling runner.",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "ghost race",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "I want a ghost race game.",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about ghost race.",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "2d runner",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "I want a 2d runner game.",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about 2d runner.",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "2d sprint",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "I want a 2d sprint game.",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about 2d sprint.",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "Jump on the beat and clear the barriers. Race your ghost to the finish.",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "I want a Jump on the beat and clear the barriers. Race your ghost to the finish. game.",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Jump on the beat and clear the barriers. Race your ghost to the finish..",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "Lantern Run",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "I want a Lantern Run game.",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Lantern Run.",
+   "label": "runner",
+   "split": "train"
+  },
+  {
+   "text": "automatic sprint",
+   "label": "runner",
+   "split": "val"
+  },
+  {
+   "text": "Leap over obstacles on an endless track.",
+   "label": "runner",
+   "split": "test"
+  },
+  {
+   "text": "Compete against a recording of my run.",
+   "label": "runner",
+   "split": "test"
+  },
+  {
+   "text": "arena",
+   "label": "arena",
+   "split": "train"
+  },
+  {
+   "text": "I want a arena game.",
+   "label": "arena",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about arena.",
+   "label": "arena",
+   "split": "train"
+  },
+  {
+   "text": "score attack",
+   "label": "arena",
+   "split": "train"
+  },
+  {
+   "text": "I want a score attack game.",
+   "label": "arena",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about score attack.",
+   "label": "arena",
+   "split": "train"
+  },
+  {
+   "text": "2d arena",
+   "label": "arena",
+   "split": "train"
+  },
+  {
+   "text": "I want a 2d arena game.",
+   "label": "arena",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about 2d arena.",
+   "label": "arena",
+   "split": "train"
+  },
+  {
+   "text": "arcade arena",
+   "label": "arena",
+   "split": "train"
+  },
+  {
+   "text": "I want a arcade arena game.",
+   "label": "arena",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about arcade arena.",
+   "label": "arena",
+   "split": "train"
+  },
+  {
+   "text": "snake game",
+   "label": "arena",
+   "split": "train"
+  },
+  {
+   "text": "I want a snake game game.",
+   "label": "arena",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about snake game.",
+   "label": "arena",
+   "split": "train"
+  },
+  {
+   "text": "Dodge the drifting wisps and collect all the stars before time runs out.",
+   "label": "arena",
+   "split": "train"
+  },
+  {
+   "text": "I want a Dodge the drifting wisps and collect all the stars before time runs out. game.",
+   "label": "arena",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Dodge the drifting wisps and collect all the stars before time runs out..",
+   "label": "arena",
+   "split": "train"
+  },
+  {
+   "text": "Wisp Hollow",
+   "label": "arena",
+   "split": "train"
+  },
+  {
+   "text": "I want a Wisp Hollow game.",
+   "label": "arena",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Wisp Hollow.",
+   "label": "arena",
+   "split": "train"
+  },
+  {
+   "text": "dodge and collect",
+   "label": "arena",
+   "split": "val"
+  },
+  {
+   "text": "Stay clear of floating orbs while grabbing stars.",
+   "label": "arena",
+   "split": "test"
+  },
+  {
+   "text": "Chase a high score in a single arena.",
+   "label": "arena",
+   "split": "test"
+  },
+  {
+   "text": "dungeon",
+   "label": "dungeon",
+   "split": "train"
+  },
+  {
+   "text": "I want a dungeon game.",
+   "label": "dungeon",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about dungeon.",
+   "label": "dungeon",
+   "split": "train"
+  },
+  {
+   "text": "action adventure",
+   "label": "dungeon",
+   "split": "train"
+  },
+  {
+   "text": "I want a action adventure game.",
+   "label": "dungeon",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about action adventure.",
+   "label": "dungeon",
+   "split": "train"
+  },
+  {
+   "text": "action-adventure",
+   "label": "dungeon",
+   "split": "train"
+  },
+  {
+   "text": "I want a action-adventure game.",
+   "label": "dungeon",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about action-adventure.",
+   "label": "dungeon",
+   "split": "train"
+  },
+  {
+   "text": "dungeon crawler",
+   "label": "dungeon",
+   "split": "train"
+  },
+  {
+   "text": "I want a dungeon crawler game.",
+   "label": "dungeon",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about dungeon crawler.",
+   "label": "dungeon",
+   "split": "train"
+  },
+  {
+   "text": "switch puzzle",
+   "label": "dungeon",
+   "split": "train"
+  },
+  {
+   "text": "I want a switch puzzle game.",
+   "label": "dungeon",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about switch puzzle.",
+   "label": "dungeon",
+   "split": "train"
+  },
+  {
+   "text": "Light both pressure plates, then cross the gate. Watch for moving wisps.",
+   "label": "dungeon",
+   "split": "train"
+  },
+  {
+   "text": "I want a Light both pressure plates, then cross the gate. Watch for moving wisps. game.",
+   "label": "dungeon",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Light both pressure plates, then cross the gate. Watch for moving wisps..",
+   "label": "dungeon",
+   "split": "train"
+  },
+  {
+   "text": "Twin Locks",
+   "label": "dungeon",
+   "split": "train"
+  },
+  {
+   "text": "I want a Twin Locks game.",
+   "label": "dungeon",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Twin Locks.",
+   "label": "dungeon",
+   "split": "train"
+  },
+  {
+   "text": "step on switches",
+   "label": "dungeon",
+   "split": "val"
+  },
+  {
+   "text": "Press floor plates to unlock a gate.",
+   "label": "dungeon",
+   "split": "test"
+  },
+  {
+   "text": "Light two rings in a dungeon.",
+   "label": "dungeon",
+   "split": "test"
+  },
+  {
+   "text": "expedition",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "I want a expedition game.",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about expedition.",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "co-op cave",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "I want a co-op cave game.",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about co-op cave.",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "coop cave",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "I want a coop cave game.",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about coop cave.",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "cooperative cave",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "I want a cooperative cave game.",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about cooperative cave.",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "cave exploration",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "I want a cave exploration game.",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about cave exploration.",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "co-op rpg",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "I want a co-op rpg game.",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about co-op rpg.",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "online co-op",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "I want a online co-op game.",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about online co-op.",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "cooperative dungeon",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "I want a cooperative dungeon game.",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about cooperative dungeon.",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "Recover the lost crystals, revive your friends and meet at the exit.",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "I want a Recover the lost crystals, revive your friends and meet at the exit. game.",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Recover the lost crystals, revive your friends and meet at the exit..",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "Crystal Caverns",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "I want a Crystal Caverns game.",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Crystal Caverns.",
+   "label": "expedition",
+   "split": "train"
+  },
+  {
+   "text": "revive fellow explorers",
+   "label": "expedition",
+   "split": "val"
+  },
+  {
+   "text": "Bring friends out of a cavern with crystals.",
+   "label": "expedition",
+   "split": "test"
+  },
+  {
+   "text": "Help downed teammates as we flee underground.",
+   "label": "expedition",
+   "split": "test"
+  },
+  {
+   "text": "loot",
+   "label": "loot",
+   "split": "train"
+  },
+  {
+   "text": "I want a loot game.",
+   "label": "loot",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about loot.",
+   "label": "loot",
+   "split": "train"
+  },
+  {
+   "text": "action rpg",
+   "label": "loot",
+   "split": "train"
+  },
+  {
+   "text": "I want a action rpg game.",
+   "label": "loot",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about action rpg.",
+   "label": "loot",
+   "split": "train"
+  },
+  {
+   "text": "action-rpg",
+   "label": "loot",
+   "split": "train"
+  },
+  {
+   "text": "I want a action-rpg game.",
+   "label": "loot",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about action-rpg.",
+   "label": "loot",
+   "split": "train"
+  },
+  {
+   "text": "loot game",
+   "label": "loot",
+   "split": "train"
+  },
+  {
+   "text": "I want a loot game game.",
+   "label": "loot",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about loot game.",
+   "label": "loot",
+   "split": "train"
+  },
+  {
+   "text": "arpg",
+   "label": "loot",
+   "split": "train"
+  },
+  {
+   "text": "I want a arpg game.",
+   "label": "loot",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about arpg.",
+   "label": "loot",
+   "split": "train"
+  },
+  {
+   "text": "Collect charms and gain levels. Use a pulse to clear wisps and awaken the shrine.",
+   "label": "loot",
+   "split": "train"
+  },
+  {
+   "text": "I want a Collect charms and gain levels. Use a pulse to clear wisps and awaken the shrine. game.",
+   "label": "loot",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Collect charms and gain levels. Use a pulse to clear wisps and awaken the shrine..",
+   "label": "loot",
+   "split": "train"
+  },
+  {
+   "text": "Amber Run",
+   "label": "loot",
+   "split": "train"
+  },
+  {
+   "text": "I want a Amber Run game.",
+   "label": "loot",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Amber Run.",
+   "label": "loot",
+   "split": "train"
+  },
+  {
+   "text": "level up with charms",
+   "label": "loot",
+   "split": "val"
+  },
+  {
+   "text": "Pick up rare items and get stronger.",
+   "label": "loot",
+   "split": "test"
+  },
+  {
+   "text": "Unlock boons while collecting treasure.",
+   "label": "loot",
+   "split": "test"
+  },
+  {
+   "text": "duel",
+   "label": "duel",
+   "split": "train"
+  },
+  {
+   "text": "I want a duel game.",
+   "label": "duel",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about duel.",
+   "label": "duel",
+   "split": "train"
+  },
+  {
+   "text": "fighting",
+   "label": "duel",
+   "split": "train"
+  },
+  {
+   "text": "I want a fighting game.",
+   "label": "duel",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about fighting.",
+   "label": "duel",
+   "split": "train"
+  },
+  {
+   "text": "brawler",
+   "label": "duel",
+   "split": "train"
+  },
+  {
+   "text": "I want a brawler game.",
+   "label": "duel",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about brawler.",
+   "label": "duel",
+   "split": "train"
+  },
+  {
+   "text": "brawling",
+   "label": "duel",
+   "split": "train"
+  },
+  {
+   "text": "I want a brawling game.",
+   "label": "duel",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about brawling.",
+   "label": "duel",
+   "split": "train"
+  },
+  {
+   "text": "duel game",
+   "label": "duel",
+   "split": "train"
+  },
+  {
+   "text": "I want a duel game game.",
+   "label": "duel",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about duel game.",
+   "label": "duel",
+   "split": "train"
+  },
+  {
+   "text": "Face a rival in the ring. Time a pulse or guard to win the duel.",
+   "label": "duel",
+   "split": "train"
+  },
+  {
+   "text": "I want a Face a rival in the ring. Time a pulse or guard to win the duel. game.",
+   "label": "duel",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Face a rival in the ring. Time a pulse or guard to win the duel..",
+   "label": "duel",
+   "split": "train"
+  },
+  {
+   "text": "Petal Clash",
+   "label": "duel",
+   "split": "train"
+  },
+  {
+   "text": "I want a Petal Clash game.",
+   "label": "duel",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Petal Clash.",
+   "label": "duel",
+   "split": "train"
+  },
+  {
+   "text": "one on one",
+   "label": "duel",
+   "split": "val"
+  },
+  {
+   "text": "Face a single opponent in the ring.",
+   "label": "duel",
+   "split": "test"
+  },
+  {
+   "text": "Time your guard against a sparring partner.",
+   "label": "duel",
+   "split": "test"
+  },
+  {
+   "text": "stealth",
+   "label": "stealth",
+   "split": "train"
+  },
+  {
+   "text": "I want a stealth game.",
+   "label": "stealth",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about stealth.",
+   "label": "stealth",
+   "split": "train"
+  },
+  {
+   "text": "horror",
+   "label": "stealth",
+   "split": "train"
+  },
+  {
+   "text": "I want a horror game.",
+   "label": "stealth",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about horror.",
+   "label": "stealth",
+   "split": "train"
+  },
+  {
+   "text": "hide and seek",
+   "label": "stealth",
+   "split": "train"
+  },
+  {
+   "text": "I want a hide and seek game.",
+   "label": "stealth",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about hide and seek.",
+   "label": "stealth",
+   "split": "train"
+  },
+  {
+   "text": "Move outside the sentries’ vision cones. Find the key and escape.",
+   "label": "stealth",
+   "split": "train"
+  },
+  {
+   "text": "I want a Move outside the sentries’ vision cones. Find the key and escape. game.",
+   "label": "stealth",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Move outside the sentries’ vision cones. Find the key and escape..",
+   "label": "stealth",
+   "split": "train"
+  },
+  {
+   "text": "Quiet Steps",
+   "label": "stealth",
+   "split": "train"
+  },
+  {
+   "text": "I want a Quiet Steps game.",
+   "label": "stealth",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Quiet Steps.",
+   "label": "stealth",
+   "split": "train"
+  },
+  {
+   "text": "avoid guards",
+   "label": "stealth",
+   "split": "val"
+  },
+  {
+   "text": "Sneak past patrols without being spotted.",
+   "label": "stealth",
+   "split": "test"
+  },
+  {
+   "text": "Stay out of the guards' sight.",
+   "label": "stealth",
+   "split": "test"
+  },
+  {
+   "text": "scroll",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "I want a scroll game.",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about scroll.",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "scrolling arcade",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "I want a scrolling arcade game.",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about scrolling arcade.",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "top-down action",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "I want a top-down action game.",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about top-down action.",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "arcade shooter",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "I want a arcade shooter game.",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about arcade shooter.",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "shoot em up",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "I want a shoot em up game.",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about shoot em up.",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "shmup",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "I want a shmup game.",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about shmup.",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "Fly through falling debris. Gather energy and pulse to clear space.",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "I want a Fly through falling debris. Gather energy and pulse to clear space. game.",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Fly through falling debris. Gather energy and pulse to clear space..",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "Aurora Drift",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "I want a Aurora Drift game.",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Aurora Drift.",
+   "label": "scroll",
+   "split": "train"
+  },
+  {
+   "text": "vertical arcade",
+   "label": "scroll",
+   "split": "val"
+  },
+  {
+   "text": "Evade descending debris on a moving screen.",
+   "label": "scroll",
+   "split": "test"
+  },
+  {
+   "text": "Pilot through falling objects and gather energy.",
+   "label": "scroll",
+   "split": "test"
+  },
+  {
+   "text": "capture",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "I want a capture game.",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about capture.",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "first person",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "I want a first person game.",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about first person.",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "first-person",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "I want a first-person game.",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about first-person.",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "third person",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "I want a third person game.",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about third person.",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "third-person",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "I want a third-person game.",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about third-person.",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "fps game",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "I want a fps game game.",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about fps game.",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "capture points",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "I want a capture points game.",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about capture points.",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "Move between the markers and secure the three control points.",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "I want a Move between the markers and secure the three control points. game.",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Move between the markers and secure the three control points..",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "Prism Relay",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "I want a Prism Relay game.",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Prism Relay.",
+   "label": "capture",
+   "split": "train"
+  },
+  {
+   "text": "secure zones",
+   "label": "capture",
+   "split": "val"
+  },
+  {
+   "text": "Take control of three marked positions.",
+   "label": "capture",
+   "split": "test"
+  },
+  {
+   "text": "Claim objectives in a first person view.",
+   "label": "capture",
+   "split": "test"
+  },
+  {
+   "text": "race",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "I want a race game.",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about race.",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "kart",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "I want a kart game.",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about kart.",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "car race",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "I want a car race game.",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about car race.",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "car racing",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "I want a car racing game.",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about car racing.",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "racing game",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "I want a racing game game.",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about racing game.",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "vehicle race",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "I want a vehicle race game.",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about vehicle race.",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "motorsport",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "I want a motorsport game.",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about motorsport.",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "Steer around the track through numbered checkpoints. Complete every lap.",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "I want a Steer around the track through numbered checkpoints. Complete every lap. game.",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Steer around the track through numbered checkpoints. Complete every lap..",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "Sunset Circuit",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "I want a Sunset Circuit game.",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Sunset Circuit.",
+   "label": "race",
+   "split": "train"
+  },
+  {
+   "text": "complete laps",
+   "label": "race",
+   "split": "val"
+  },
+  {
+   "text": "Drive through checkpoints around a circuit.",
+   "label": "race",
+   "split": "test"
+  },
+  {
+   "text": "Steer a fast car around bends.",
+   "label": "race",
+   "split": "test"
+  },
+  {
+   "text": "flight",
+   "label": "flight",
+   "split": "train"
+  },
+  {
+   "text": "I want a flight game.",
+   "label": "flight",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about flight.",
+   "label": "flight",
+   "split": "train"
+  },
+  {
+   "text": "space simulator",
+   "label": "flight",
+   "split": "train"
+  },
+  {
+   "text": "I want a space simulator game.",
+   "label": "flight",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about space simulator.",
+   "label": "flight",
+   "split": "train"
+  },
+  {
+   "text": "vehicle sim",
+   "label": "flight",
+   "split": "train"
+  },
+  {
+   "text": "I want a vehicle sim game.",
+   "label": "flight",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about vehicle sim.",
+   "label": "flight",
+   "split": "train"
+  },
+  {
+   "text": "airplane",
+   "label": "flight",
+   "split": "train"
+  },
+  {
+   "text": "I want a airplane game.",
+   "label": "flight",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about airplane.",
+   "label": "flight",
+   "split": "train"
+  },
+  {
+   "text": "spaceship",
+   "label": "flight",
+   "split": "train"
+  },
+  {
+   "text": "I want a spaceship game.",
+   "label": "flight",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about spaceship.",
+   "label": "flight",
+   "split": "train"
+  },
+  {
+   "text": "Pilot the courier through numbered beacons. Adjust speed and altitude to dock.",
+   "label": "flight",
+   "split": "train"
+  },
+  {
+   "text": "I want a Pilot the courier through numbered beacons. Adjust speed and altitude to dock. game.",
+   "label": "flight",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Pilot the courier through numbered beacons. Adjust speed and altitude to dock..",
+   "label": "flight",
+   "split": "train"
+  },
+  {
+   "text": "Sky Post",
+   "label": "flight",
+   "split": "train"
+  },
+  {
+   "text": "I want a Sky Post game.",
+   "label": "flight",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Sky Post.",
+   "label": "flight",
+   "split": "train"
+  },
+  {
+   "text": "pilot a plane",
+   "label": "flight",
+   "split": "val"
+  },
+  {
+   "text": "Fly a craft through hoops in the sky.",
+   "label": "flight",
+   "split": "test"
+  },
+  {
+   "text": "Adjust altitude and dock a shuttle.",
+   "label": "flight",
+   "split": "test"
+  },
+  {
+   "text": "sport",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "I want a sport game.",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about sport.",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "soccer",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "I want a soccer game.",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about soccer.",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "football",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "I want a football game.",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about football.",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "sports",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "I want a sports game.",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about sports.",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "hockey",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "I want a hockey game.",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about hockey.",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "ball game",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "I want a ball game game.",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about ball game.",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "Rush the ball into the opposing goal. First to the target wins.",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "I want a Rush the ball into the opposing goal. First to the target wins. game.",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Rush the ball into the opposing goal. First to the target wins..",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "Tidal Cup",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "I want a Tidal Cup game.",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Tidal Cup.",
+   "label": "sport",
+   "split": "train"
+  },
+  {
+   "text": "score goals",
+   "label": "sport",
+   "split": "val"
+  },
+  {
+   "text": "Kick a ball into a net.",
+   "label": "sport",
+   "split": "test"
+  },
+  {
+   "text": "Get the puck across their goal line.",
+   "label": "sport",
+   "split": "test"
+  },
+  {
+   "text": "royale",
+   "label": "royale",
+   "split": "train"
+  },
+  {
+   "text": "I want a royale game.",
+   "label": "royale",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about royale.",
+   "label": "royale",
+   "split": "train"
+  },
+  {
+   "text": "battle royale",
+   "label": "royale",
+   "split": "train"
+  },
+  {
+   "text": "I want a battle royale game.",
+   "label": "royale",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about battle royale.",
+   "label": "royale",
+   "split": "train"
+  },
+  {
+   "text": "shrinking arena",
+   "label": "royale",
+   "split": "train"
+  },
+  {
+   "text": "I want a shrinking arena game.",
+   "label": "royale",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about shrinking arena.",
+   "label": "royale",
+   "split": "train"
+  },
+  {
+   "text": "Stay inside the shrinking ring and outlast the other runners.",
+   "label": "royale",
+   "split": "train"
+  },
+  {
+   "text": "I want a Stay inside the shrinking ring and outlast the other runners. game.",
+   "label": "royale",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Stay inside the shrinking ring and outlast the other runners..",
+   "label": "royale",
+   "split": "train"
+  },
+  {
+   "text": "Last Light",
+   "label": "royale",
+   "split": "train"
+  },
+  {
+   "text": "I want a Last Light game.",
+   "label": "royale",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Last Light.",
+   "label": "royale",
+   "split": "train"
+  },
+  {
+   "text": "last survivor",
+   "label": "royale",
+   "split": "val"
+  },
+  {
+   "text": "Stay alive as the safe circle gets smaller.",
+   "label": "royale",
+   "split": "test"
+  },
+  {
+   "text": "Be the last one in a closing ring.",
+   "label": "royale",
+   "split": "test"
+  },
+  {
+   "text": "world",
+   "label": "world",
+   "split": "train"
+  },
+  {
+   "text": "I want a world game.",
+   "label": "world",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about world.",
+   "label": "world",
+   "split": "train"
+  },
+  {
+   "text": "persistent world",
+   "label": "world",
+   "split": "train"
+  },
+  {
+   "text": "I want a persistent world game.",
+   "label": "world",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about persistent world.",
+   "label": "world",
+   "split": "train"
+  },
+  {
+   "text": "social world",
+   "label": "world",
+   "split": "train"
+  },
+  {
+   "text": "I want a social world game.",
+   "label": "world",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about social world.",
+   "label": "world",
+   "split": "train"
+  },
+  {
+   "text": "mmo",
+   "label": "world",
+   "split": "train"
+  },
+  {
+   "text": "I want a mmo game.",
+   "label": "world",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about mmo.",
+   "label": "world",
+   "split": "train"
+  },
+  {
+   "text": "shared world",
+   "label": "world",
+   "split": "train"
+  },
+  {
+   "text": "I want a shared world game.",
+   "label": "world",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about shared world.",
+   "label": "world",
+   "split": "train"
+  },
+  {
+   "text": "Explore linked zones. Gather lost relics together and bring them home.",
+   "label": "world",
+   "split": "train"
+  },
+  {
+   "text": "I want a Explore linked zones. Gather lost relics together and bring them home. game.",
+   "label": "world",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Explore linked zones. Gather lost relics together and bring them home..",
+   "label": "world",
+   "split": "train"
+  },
+  {
+   "text": "Port Meridian",
+   "label": "world",
+   "split": "train"
+  },
+  {
+   "text": "I want a Port Meridian game.",
+   "label": "world",
+   "split": "train"
+  },
+  {
+   "text": "Make a solo game about Port Meridian.",
+   "label": "world",
+   "split": "train"
+  },
+  {
+   "text": "shared zones",
+   "label": "world",
+   "split": "val"
+  },
+  {
+   "text": "Gather relics in a persistent online universe.",
+   "label": "world",
+   "split": "test"
+  },
+  {
+   "text": "Meet other people across connected regions.",
+   "label": "world",
+   "split": "test"
+  }
+ ]
+}

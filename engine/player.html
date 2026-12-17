@@ -1,0 +1,46 @@
+<div id="stage">
+  <canvas id="scene" aria-label="3D game"></canvas>
+  <div class="shade"></div>
+  <div class="overlay">
+    <span id="badge"><i></i>Live preview</span>
+    <div id="controls">
+      <button
+        id="reset"
+        title="Restart"
+        aria-label="Restart"
+        data-icon="reset"
+      ></button>
+      <button
+        id="mute"
+        title="Toggle sound"
+        aria-label="Toggle sound"
+        data-icon="sound"
+      ></button>
+      <button
+        id="full"
+        title="Fullscreen"
+        aria-label="Fullscreen"
+        data-icon="full"
+      ></button>
+    </div>
+  </div>
+  <div id="hud" hidden>
+    <b id="hearts"></b><span id="progress"></span><span id="clock"></span>
+    <div id="track"><div></div></div>
+  </div>
+  <div id="banner">
+    <h1></h1>
+    <p id="objective"></p>
+    <button id="play" class="primary"></button>
+  </div>
+  <div id="touch" hidden>
+    <div id="stick"><span></span></div>
+    <button id="dash">Dash</button><button id="jump">Jump</button>
+  </div>
+</div>
+<div class="legend">
+  <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Move</span
+  ><span><kbd>Space</kbd> Jump</span><span><kbd>Shift</kbd> Dash</span
+  ><span><kbd>Esc</kbd> Pause</span
+  ><span class="mobile">Drag to move · Tap to jump or dash</span>
+</div>

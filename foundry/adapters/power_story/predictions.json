@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Change what I just chose.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Revisit the previous scene.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Take one step backwards.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Predict what happens next.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Show me where both paths lead.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Let me read a little further before choosing.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  }
+]

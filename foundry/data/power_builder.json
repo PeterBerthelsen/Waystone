@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Festival — Gain three coins for each pair of homes and shops.",
+  "second": "Grant — Build the next two structures for free."
+ },
+ "rows": [
+  {
+   "text": "festival",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want festival.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to festival",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my builder game use festival.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is festival",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need festival please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for festival.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "gain three coins for each pair of homes and shops.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want gain three coins for each pair of homes and shops..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to gain three coins for each pair of homes and shops.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my builder game use gain three coins for each pair of homes and shops..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is gain three coins for each pair of homes and shops.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need gain three coins for each pair of homes and shops. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for gain three coins for each pair of homes and shops..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "income",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want income.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to income",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my builder game use income.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is income",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need income please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for income.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "gain coins",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want gain coins.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to gain coins",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my builder game use gain coins.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is gain coins",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need gain coins please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for gain coins.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "money for houses",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want money for houses.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to money for houses",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my builder game use money for houses.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is money for houses",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need money for houses please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for money for houses.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "earn cash",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Pay me for pairs of buildings.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Raise funds with shops.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Get more currency.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "grant",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want grant.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to grant",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my builder game use grant.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is grant",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need grant please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for grant.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "build the next two structures for free.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want build the next two structures for free..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to build the next two structures for free.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my builder game use build the next two structures for free..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is build the next two structures for free.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need build the next two structures for free. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for build the next two structures for free..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "free building",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want free building.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to free building",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my builder game use free building.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is free building",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need free building please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for free building.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "waive cost",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want waive cost.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to waive cost",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my builder game use waive cost.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is waive cost",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need waive cost please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for waive cost.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "free construction",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want free construction.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to free construction",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my builder game use free construction.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is free construction",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need free construction please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for free construction.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "cost nothing",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Place two structures without paying.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Skip construction costs.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Give me a pair of free houses.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

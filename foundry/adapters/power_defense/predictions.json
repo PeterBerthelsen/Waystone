@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Reduce how fast they approach.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Delay the incoming crowd.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Make everyone on the path move slowly.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Let my guards act more often.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Make the towers much faster.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Triple the pace of my defenders.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  }
+]

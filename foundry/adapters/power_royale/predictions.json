@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Bring me back into the safe zone.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Protect me at the centre.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Teleport away from the edge.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Move the competition beyond the boundary.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Shove players outside the circle.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Send my rivals over the edge.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  }
+]

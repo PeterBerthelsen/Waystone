@@ -1,0 +1,6 @@
+{
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "instruction": "Build a modular outdoor asset. JSON mesh family, height in cm, detail count and palette.",
+  "epochs": 6,
+  "batch": 8
+}

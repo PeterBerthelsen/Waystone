@@ -1,0 +1,6 @@
+{
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "instruction": "Animate a courier. JSON locomotion style, frames at 24 fps, stride in cm, foot clearance in cm, arm arc and torso lean in degrees.",
+  "epochs": 6,
+  "batch": 8
+}

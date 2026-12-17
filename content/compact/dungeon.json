@@ -1,0 +1,37 @@
+{
+  "format": 2,
+  "pack": "dungeon@1",
+  "title": "Sunken Temples",
+  "seed": 37460,
+  "view": "3d",
+  "theme": "alpine",
+  "profile": "solo",
+  "players": 1,
+  "settings": {},
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Two seals",
+      "tier": 0,
+      "talent": "first",
+      "seed": 37460,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "The flooded lock",
+      "tier": 1,
+      "talent": "second",
+      "seed": 45379,
+      "settings": {}
+    },
+    {
+      "id": "level-3",
+      "name": "Sunken gateway",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 53298,
+      "settings": {}
+    }
+  ]
+}

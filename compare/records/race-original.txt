@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Ember Kart Racing</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;touch-action:none}
+canvas{display:block;width:100vw;height:100vh}
+#ui{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none}
+#hud{position:absolute;top:10px;left:10px;color:#ff6a00;font-size:14px;text-shadow:0 0 10px #ff4500}
+#hud div{margin:2px 0}
+#speed{position:absolute;bottom:10px;right:10px;color:#ffa500;font-size:22px;font-weight:bold;text-shadow:0 0 15px #ff4500}
+#minimap{position:absolute;top:10px;right:10px;border:1px solid #ff450066;border-radius:4px}
+#overlay{position:absolute;top:0;left:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;pointer-events:auto}
+.panel{background:rgba(0,0,0,0.85);border:2px solid #ff4500;border-radius:16px;padding:30px 40px;text-align:center;color:#fff;max-width:400px}
+.panel h1{color:#ff6a00;font-size:28px;text-shadow:0 0 20px #ff4500;margin-bottom:10px}
+.panel h2{color:#ffa500;font-size:20px;margin-bottom:10px}
+.panel p{color:#ccc;font-size:14px;margin:8px 0;line-height:1.5}
+.panel button{background:linear-gradient(to bottom,#ff6a00,#cc3300);color:#fff;border:none;padding:12px 30px;font-size:18px;border-radius:8px;cursor:pointer;margin-top:15px;text-shadow:0 1px 2px #000;pointer-events:auto}
+.panel button:hover{background:linear-gradient(to bottom,#ff8533,#ee4400)}
+#touchControls{position:absolute;bottom:0;left:0;width:100%;display:none;pointer-events:auto}
+.tbtn{position:absolute;width:60px;height:60px;border-radius:50%;background:rgba(255,100,0,0.3);border:2px solid rgba(255,100,0,0.5);color:#ff6a00;font-size:24px;display:flex;align-items:center;justify-content:center;user-select:none;-webkit-user-select:none}
+#tL{bottom:80px;left:20px}
+#tR{bottom:80px;right:20px}
+#tG{bottom:10px;left:50%;transform:translateX(-50%)}
+#tB{bottom:10px;left:50%;transform:translateX(-120px)}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="ui">
+<div id="hud"><div id="stage">Stage 1: Ember Valley</div><div id="lap">Lap 1/2</div><div id="pos">Position: 1st</div></div>
+<div id="speed">0 km/h</div>
+<canvas id="minimap" width="150" height="150"></canvas>
+<div id="overlay">
+<div class="panel" id="menuPanel">
+<h1>🔥 EMBER KART 🔥</h1>
+<p>3 Stages • 2 Laps Each</p>
+<p>Arrow Keys / WASD to drive<br>Space to brake</p>
+<button onclick="startGame()">START RACE</button>
+</div>
+</div>
+<div id="touchControls">
+<div class="tbtn" id="tL">◀</div>
+<div class="tbtn" id="tR">▶</div>
+<div class="tbtn" id="tG">▲</div>
+<div class="tbtn" id="tB">▼</div>
+</div>
+</div>
+<script>
+const canvas=document.getElementById('c'),ctx=canvas.getContext('2d');
+const mmCanvas=document.getElementById('minimap'),mmCtx=mmCanvas.getContext('2d');
+let W,H;
+function resize(){W=canvas.width=window.innerWidth;H=canvas.height=window.innerHeight}
+resize();window.addEventListener('resize',resize);
+
+// Touch detection
+const isTouch='ontouchstart'in window;
+if(isTouch)document.getElementById('touchControls').style.display='block';
+
+// Input
+const keys={};
+window.addEventListener('keydown',e=>{keys[e.code]=true;e.preventDefault()});
+window.addEventListener('keyup',e=>{keys[e.code]=false});
+
+// Touch controls
+const touchState={left:false,right:false,gas:false,brake:false};
+function setupTouch(id,key){
+const el=document.getElementById(id);
+el.addEventListener('touchstart',e=>{e.preventDefault();touchState[key]=true});
+el.addEventListener('touchend',e=>{e.preventDefault();touchState[key]=false});
+el.addEventListener('touchcancel',e=>{touchState[key]=false});
+}
+setupTouch('tL','left');setupTouch('tR','right');setupTouch('tG','gas');setupTouch('tB','brake');
+
+// Track generation
+function generateTrack(stage){
+const tracks=[
+// Stage 1: Ember Valley - oval-ish
+()=>{const pts=[];for(let i=0;i<20;i++){const a=i/20*Math.PI*2;const r=120+30*Math.sin(a*2)+20*Math.cos(a*3);pts.push({x:Math.cos(a)*r,z:Math.sin(a)*r})}return pts},
+// Stage 2: Lava Flats - figure-8 inspired
+()=>{const pts=[];for(let i=0;i<24;i++){const a=i/24*Math.PI*2;const r=100+50*Math.sin(a*2)*Math.cos(a);pts.push({x:Math.cos(a)*r+40*Math.sin(a*2),z:Math.sin(a)*r})}return pts},
+// Stage 3: Inferno Peak - complex
+()=>{const pts=[];for(let i=0;i<28;i++){const a=i/28*Math.PI*2;const r=110+40*Math.sin(a*3)+25*Math.cos(a*5)+15*Math.sin(a*7);pts.push({x:Math.cos(a)*r,z:Math.sin(a)*r})}return pts}
+];
+return tracks[stage]();
+}
+
+function smoothTrack(pts,subdiv){
+let result=[];
+for(let i=0;i<pts.length;i++){
+const p0=pts[(i-1+pts.length)%pts.length],p1=pts[i],p2=pts[(i+1)%pts.length];
+for(let t=0;t<subdiv;t++){
+const s=t/subdiv;
+const x=0.5*((2*p1.x)+(-p0.x+p2.x)*s+(2*p0.x-5*p1.x+4*p2.x-p3(p0,p1,p2,i,pts).x)*s*s+(-p0.x+3*p1.x-3*p2.x+p3(p0,p1,p2,i,pts).x)*s*s*s);
+const z=0.5*((2*p1.z)+(-p0.z+p2.z)*s+(2*p0.z-5*p1.z+4*p2.z-p3(p0,p1,p2,i,pts).z)*s*s+(-p0.z+3*p1.z-3*p2.z+p3(p0,p1,p2,i,pts).z)*s*s*s);
+result.push({x,z});
+}
+}
+return result;
+}
+function p3(a,b,c,i,pts){return pts[(i+2)%pts.length]}
+
+// Game state
+let gameState='menu';
+let currentStage=0;
+let track=[],trackLen=0;
+let player,aiKarts=[];
+let particles=[];
+let raceTime=0;
+let countdown=0;
+let stageNames=['Ember Valley','Lava Flats','Inferno Peak'];
+let stageColors=[
+{sky1:'#1a0a00',sky2:'#331500',ground:'#1a0800',track:'#2a1500',line:'#ff4500'},
+{sky1:'#0a0505',sky2:'#441111',ground:'#1a0505',track:'#331a0a',line:'#ff2200'},
+{sky1:'#0f0005',sky2:'#550022',ground:'#200010',track:'#3a1520',line:'#ff0044'}
+];
+
+function initTrack(){
+const raw=generateTrack(currentStage);
+track=smoothTrack(raw,5);
+trackLen=track.length;
+}
+
+function getTrackPos(t){
+const idx=((t%trackLen)+trackLen)%trackLen;
+const i=Math.floor(idx);
+const f=idx-i;
+const p1=track[i%trackLen],p2=track[(i+1)%trackLen];
+return{x:p1.x+(p2.x-p1.x)*f,z:p1.z+(p2.z-p1.z)*f};
+}
+
+function getTrackDir(t){
+const idx=((t%trackLen)+trackLen)%trackLen;
+const i=Math.floor(idx);
+const p1=track[i%trackLen],p2=track[(i+1)%trackLen];
+const dx=p2.x-p1.x,dz=p2.z-p1.z;
+const len=Math.sqrt(dx*dx+dz*dz);
+return{x:dx/len,z:dz/len};
+}
+
+function nearestTrackT(x,z){
+let best=0,bestD=Infinity;
+for(let i=0;i<trackLen;i++){
+const dx=track[i].x-x,dz=track[i].z-z;
+const d=dx*dx+dz*dz;
+if(d<bestD){bestD=d;best=i;}
+}
+return best;
+}
+
+function createKart(t,speed,isPlayer){
+return{
+t:t, // position along track (float)
+speed:speed||0,
+maxSpeed:isPlayer?3.5:3.0+Math.random()*0.5,
+accel:0.08,
+lateralOffset:(Math.random()-0.5)*15,
+lap:0,
+lastT:t,
+finished:false,
+isPlayer:isPlayer||false,
+color:isPlayer?'#ff6a00':['#ff2200','#ffaa00','#ff4466','#cc6600','#ff8833'][Math.floor(Math.random()*5)],
+steer:0
+};
+}
+
+function initRace(){
+initTrack();
+player=createKart(0,0,true);
+player.lateralOffset=0;
+aiKarts=[];
+for(let i=0;i<4;i++){
+aiKarts.push(createKart(-2-i*3,0,false));
+}
+particles=[];
+raceTime=0;
+countdown=3.99;
+gameState='countdown';
+}
+
+// 3D projection
+function project(x,y,z,camX,camY,camZ,camAngle){
+const dx=x-camX,dz=z-camZ;
+const cos=Math.cos(-camAngle),sin=Math.sin(-camAngle);
+const rx=dx*cos-dz*sin;
+const rz=dx*sin+dz*cos;
+if(rz<=0.1)return null;
+const fov=Math.min(W,H)*0.8;
+const sx=W/2+rx/rz*fov;
+const sy=H/2-(y-camY)/rz*fov;
+const s=fov/rz;
+return{x:sx,y:sy,z:rz,s:s};
+}
+
+// Particles
+function addParticle(x,y,z,vx,vy,vz,life,color){
+particles.push({x,y,z,vx,vy,vz,life,maxLife:life,color});
+}
+
+function updateParticles(dt){
+for(let i=particles.length-1;i>=0;i--){
+const p=particles[i];
+p.x+=p.vx*dt;p.y+=p.vy*dt;p.z+=p.vz*dt;
+p.vy-=0.5*dt;
+p.life-=dt;
+if(p.life<=0)particles.splice(i,1);
+}
+}
+
+// Ember particles in background
+let embers=[];
+function initEmbers(){
+embers=[];
+for(let i=0;i<60;i++){
+embers.push({x:Math.random()*W,y:Math.random()*H,s:Math.random()*3+1,sp:Math.random()*30+20,life:Math.random()});
+}
+}
+initEmbers();
+
+function drawBackground(sc){
+const grd=ctx.createLinearGradient(0,0,0,H);
+grd.addColorStop(0,sc.sky1);
+grd.addColorStop(0.5,sc.sky2);
+grd.addColorStop(1,'#000');
+ctx.fillStyle=grd;
+ctx.fillRect(0,0,W,H);
+
+// Embers
+for(const e of embers){
+e.y-=e.sp*0.016;
+e.x+=Math.sin(e.life*3)*0.5;
+e.life+=0.016;
+if(e.y<-10){e.y=H+10;e.x=Math.random()*W;}
+const alpha=0.3+0.3*Math.sin(e.life*2);
+ctx.fillStyle=`rgba(255,${100+Math.floor(e.life*50)%100},0,${alpha})`;
+ctx.beginPath();
+ctx.arc(e.x,e.y,e.s,0,Math.PI*2);
+ctx.fill();
+}
+}
+
+function drawTrack(camX,camY,camZ,camAngle,sc){
+const segments=[];
+const viewDist=80;
+const startT=Math.floor(player.t)-5;
+
+for(let i=0;i<viewDist;i++){
+const t=startT+i;
+const p=getTrackPos(t);
+const d=getTrackDir(t);
+const nx=-d.z,nz=d.x;
+const w=12;
+
+const l=project(p.x+nx*w,0,p.z+nz*w,camX,camY,camZ,camAngle);
+const r=project(p.x-nx*w,0,p.z-nz*w,camX,camY,camZ,camAngle);
+const cl=project(p.x+nx*w,0.3,p.z+nz*w,camX,camY,camZ,camAngle);
+const cr=project(p.x-nx*w,0.3,p.z-nz*w,camX,camY,camZ,camAngle);
+
+if(l&&r){
+segments.push({l,r,cl,cr,t,idx:i,p,d,nx,nz});
+}
+}
+
+// Draw from far to near
+for(let i=segments.length-1;i>=0;i--){
+const s=segments[i];
+const si=s.idx;
+const fade=Math.max(0,1-si/viewDist);
+
+// Track surface
+ctx.fillStyle=sc.track;
+ctx.globalAlpha=fade;
+ctx.beginPath();
+ctx.moveTo(s.l.x,s.l.y);
+ctx.lineTo(s.r.x,s.r.y);
+if(i<segments.length-1){
+const ns=segments[i+1];
+ctx.lineTo(ns.r.x,ns.r.y);
+ctx.lineTo(ns.l.x,ns.l.y);
+}
+ctx.closePath();
+ctx.fill();
+
+// Track edges (glowing)
+ctx.strokeStyle=sc.line;
+ctx.lineWidth=Math.max(1,2*fade);
+ctx.globalAlpha=fade*0.8;
+ctx.beginPath();
+ctx.moveTo(s.l.x,s.l.y);
+if(i<segments.length-1)ctx.lineTo(segments[i+1].l.x,segments[i+1].l.y);
+ctx.stroke();
+ctx.beginPath();
+ctx.moveTo(s.r.x,s.r.y);
+if(i<segments.length-1)ctx.lineTo(segments[i+1].r.x,segments[i+1].r.y);
+ctx.stroke();
+
+// Center line dashes
+if(Math.floor(s.t)%4<2){
+ctx.strokeStyle='#ff880066';
+ctx.lineWidth=1;
+ctx.globalAlpha=fade*0.5;
+const cx=(s.l.x+s.r.x)/2,cy=(s.l.y+s.r.y)/2;
+ctx.beginPath();
+ctx.arc(cx,cy,Math.max(1,3*fade),0,Math.PI*2);
+ctx.stroke();
+}
+}
+ctx.globalAlpha=1;
+
+// Ground glow near track
+for(let i=0;i<segments.length;i+=3){
+const s=segments[i];
+const fade=Math.max(0,1-s.idx/viewDist)*0.15;
+ctx.fillStyle=`rgba(255,69,0,${fade})`;
+ctx.beginPath();
+ctx.arc((s.l.x+s.r.x)/2,(s.l.y+s.r.y)/2,Math.max(2,20*fade),0,Math.PI*2);
+ctx.fill();
+}
+}
+
+function drawKart3D(kart,camX,camY,camZ,camAngle){
+const pos=getTrackPos(kart.t);
+const dir=getTrackDir(kart.t);
+const nx=-dir.z,nz=dir.x;
+const wx=pos.x+nx*kart.lateralOffset;
+const wz=pos.z+nz*kart.lateralOffset;
+
+const p=project(wx,1.5,wz,camX,camY,camZ,camAngle);
+if(!p||p.z>80)return;
+
+const size=Math.max(4,30/p.z*10);
+const fade=Math.max(0,Math.min(1,1-p.z/80));
+
+ctx.globalAlpha=fade;
+
+// Kart body
+ctx.fillStyle=kart.color;
+ctx.beginPath();
+ctx.ellipse(p.x,p.y,size*1.2,size*0.7,0,0,Math.PI*2);
+ctx.fill();
+
+// Glow
+ctx.shadowColor=kart.color;
+ctx.shadowBlur=size;
+ctx.fill();
+ctx.shadowBlur=0;
+
+// Driver
+ctx.fillStyle='#fff';
+ctx.beginPath();
+ctx.arc(p.x,p.y-size*0.5,size*0.35,0,Math.PI*2);
+ctx.fill();
+
+// Ember trail
+if(kart.speed>0.5){
+for(let i=0;i<3;i++){
+addParticle(wx-dir.x*2+nx*(Math.random()-0.5)*3,0.5+Math.random(),wz-dir.z*2+nz*(Math.random()-0.5)*3,
+(Math.random()-0.5)*2,Math.random()*3,
+(Math.random()-0.5)*2,0.5+Math.random()*0.5,kart.color);
+}
+}
+
+ctx.globalAlpha=1;
+}
+
+function drawParticles(camX,camY,camZ,camAngle){
+for(const p of particles){
+const pr=project(p.x,p.y,p.z,camX,camY,camZ,camAngle);
+if(!pr||pr.z>80)continue;
+const alpha=p.life/p.maxLife;
+const size=Math.max(1,5/pr.z*10*alpha);
+ctx.globalAlpha=alpha*0.8;
+ctx.fillStyle=p.color;
+ctx.beginPath();
+ctx.arc(pr.x,pr.y,size,0,Math.PI*2);
+ctx.fill();
+}
+ctx.globalAlpha=1;
+}
+
+function drawMinimap(){
+mmCtx.fillStyle='rgba(0,0,0,0.7)';
+mmCtx.fillRect(0,0,150,150);
+
+// Find bounds
+let minX=Infinity,maxX=-Infinity,minZ=Infinity,maxZ=-Infinity;
+for(const p of track){
+minX=Math.min(minX,p.x);maxX=Math.max(maxX,p.x);
+minZ=Math.min(minZ,p.z);maxZ=Math.max(maxZ,p.z);
+}
+const rangeX=maxX-minX||1,rangeZ=maxZ-minZ||1;
+const scale=Math.min(130/rangeX,130/rangeZ);
+const ox=75-(minX+maxX)/2*scale,oz=75-(minZ+maxZ)/2*scale;
+
+// Track
+mmCtx.strokeStyle='#ff4500';
+mmCtx.lineWidth=2;
+mmCtx.beginPath();
+for(let i=0;i<trackLen;i++){
+const x=track[i].x*scale+ox,z=track[i].z*scale+oz;
+if(i===0)mmCtx.moveTo(x,z);else mmCtx.lineTo(x,z);
+}
+mmCtx.closePath();
+mmCtx.stroke();
+
+// Player
+const pp=getTrackPos(player.t);
+mmCtx.fillStyle='#ff6a00';
+mmCtx.beginPath();
+mmCtx.arc(pp.x*scale+ox,pp.z*scale+oz,4,0,Math.PI*2);
+mmCtx.fill();
+
+// AI
+for(const ai of aiKarts){
+const ap=getTrackPos(ai.t);
+mmCtx.fillStyle=ai.color;
+mmCtx.beginPath();
+mmCtx.arc(ap.x*scale+ox,ap.z*scale+oz,3,0,Math.PI*2);
+mmCtx.fill();
+}
+}
+
+function updateKart(kart,dt,isAI){
+if(gameState==='countdown')return;
+if(kart.finished)return;
+
+if(isAI){
+// AI driving
+const targetSpeed=kart.maxSpeed*(0.85+0.1*Math.sin(kart.t*0.3));
+kart.speed+=(targetSpeed-kart.speed)*0.05;
+kart.lateralOffset+=Math.sin(kart.t*0.5+kart.color.length)*0.3;
+kart.lateralOffset=Math.max(-8,Math.min(8,kart.lateralOffset));
+}else{
+const gas=keys['ArrowUp']||keys['KeyW']||touchState.gas;
+const brake=keys['ArrowDown']||keys['KeyS']||keys['Space']||touchState.brake;
+const left=keys['ArrowLeft']||keys['KeyA']||touchState.left;
+const right=keys['ArrowRight']||keys['KeyD']||touchState.right;
+
+if(gas)kart.speed=Math.min(kart.speed+kart.accel*dt*60,kart.maxSpeed);
+else kart.speed*=0.98;
+if(brake)kart.speed=Math.max(kart.speed-kart.accel*2*dt*60,-0.5);
+
+if(left)kart.lateralOffset-=3*dt*60;
+if(right)kart.lateralOffset+=3*dt*60;
+kart.lateralOffset=Math.max(-10,Math.min(10,kart.lateralOffset));
+}
+
+const oldT=kart.t;
+kart.t+=kart.speed*dt*60;
+
+// Lap detection
+if(oldT>trackLen*0.8&&kart.t>=trackLen){
+kart.t-=trackLen;
+kart.lap++;
+if(kart.lap>=2){
+kart.finished=true;
+if(kart.isPlayer){
+gameState='stageComplete';
+}
+}
+}
+if(kart.t<0)kart.t+=trackLen;
+}
+
+function getPosition(){
+let pos=1;
+const myProgress=player.lap*trackLen+player.t;
+for(const ai of aiKarts){
+const aiProgress=ai.lap*trackLen+ai.t;
+if(aiProgress>myProgress)pos++;
+}
+return pos;
+}
+
+function getOrdinal(n){
+const s=['th','st','nd','rd'];
+const v=n%100;
+return n+(s[(v-20)%10]||s[v]||s[0]);
+}
+
+function updateHUD(){
+document.getElementById('stage').textContent=`Stage ${currentStage+1}: ${stageNames[currentStage]}`;
+document.getElementById('lap').textContent=`Lap ${Math.min(player.lap+1,2)}/2`;
+document.getElementById('pos').textContent=`Position: ${getOrdinal(getPosition())}`;
+document.getElementById('speed').textContent=`${Math.floor(Math.abs(player.speed)*80)} km/h`;
+}
+
+let lastTime=0;
+function gameLoop(time){
+const dt=Math.min(0.05,(time-lastTime)/1000);
+lastTime=time;
+
+if(gameState==='countdown'){
+countdown-=dt;
+if(countdown<=0){gameState='racing';countdown=0;}
+}
+
+if(gameState==='racing'){
+raceTime+=dt;
+updateKart(player,dt,false);
+for(const ai of aiKarts)updateKart(ai,dt,true);
+updateParticles(dt);
+
+// Check if all AI finished
+let allAIFinished=aiKarts.every(a=>a.finished);
+if(allAIFinished&&!player.finished){
+// Give player a moment then finish
+}
+}
+
+// Camera
+const pPos=getTrackPos(player.t);
+const pDir=getTrackDir(player.t);
+const camDist=15;
+const camHeight=8;
+const camX=pPos.x-pDir.x*camDist;
+const camZ=pPos.z-pDir.z*camDist;
+const camAngle=Math.atan2(pDir.x,pDir.z);
+
+// Draw
+const sc=stageColors[currentStage];
+drawBackground(sc);
+drawTrack(camX,camHeight,camZ,camAngle,sc);
+
+// Draw karts sorted by distance
+const allKarts=[player,...aiKarts];
+const kartData=allKarts.map(k=>{
+const pos=getTrackPos(k.t);
+const dx=pos.x-camX,dz=pos.z-camZ;
+const cos=Math.cos(-camAngle),sin=Math.sin(-camAngle);
+const rz=dx*sin+dz*cos;
+return{k,dist:rz};
+}).sort((a,b)=>b.dist-a.dist);
+
+for(const kd of kartData){
+drawKart3D(kd.k,camX,camHeight,camZ,camAngle);
+}
+
+drawParticles(camX,camHeight,camZ,camAngle);
+
+// Fire particles on track
+if(gameState==='racing'&&Math.random()<0.3){
+const ft=Math.floor(Math.random()*viewDist||30);
+const fp=getTrackPos(player.t+ft);
+addParticle(fp.x+(Math.random()-0.5)*20,0,fp.z+(Math.random()-0.5)*20,
+(Math.random()-0.5)*1,Math.random()*4,(Math.random()-0.5)*1,
+1+Math.random(),'orangered');
+}
+
+updateHUD();
+drawMinimap();
+
+// Countdown display
+if(gameState==='countdown'){
+ctx.fillStyle='rgba(0,0,0,0.5)';
+ctx.fillRect(0,0,W,H);
+ctx.textAlign='center';
+ctx.textBaseline='middle';
+const num=Math.ceil(countdown);
+const txt=num>0?num.toString():'GO!';
+ctx.font='bold '+Math.min(W,H)*0.25+'px Arial';
+ctx.fillStyle=num>0?'#ff6a00':'#00ff44';
+ctx.shadowColor=ctx.fillStyle;
+ctx.shadowBlur=30;
+ctx.fillText(txt,W/2,H/2);
+ctx.shadowBlur=0;
+}
+
+// Stage complete overlay
+if(gameState==='stageComplete'){
+ctx.fillStyle='rgba(0,0,0,0.6)';
+ctx.fillRect(0,0,W,H);
+ctx.textAlign='center';
+ctx.textBaseline='middle';
+ctx.font='bold '+Math.min(W,H)*0.08+'px Arial';
+ctx.fillStyle='#ff6a00';
+ctx.shadowColor='#ff4500';ctx.shadowBlur=20;
+ctx.fillText('STAGE COMPLETE!',W/2,H/2-40);
+ctx.font=Math.min(W,H)*0.05+'px Arial';
+ctx.fillStyle='#ffa500';
+ctx.fillText('Time: '+raceTime.toFixed(1)+'s  Position: '+getOrdinal(getPosition()),W/2,H/2+10);
+ctx.shadowBlur=0;
+ctx.font=Math.min(W,H)*0.04+'px Arial';
+ctx.fillStyle='#ccc';
+ctx.fillText(currentStage<2?'Next: '+stageNames[currentStage+1]:'You Win! Final Stage Cleared!',W/2,H/2+60);
+ctx.fillText('Tap or press ENTER to continue',W/2,H/2+90);
+}
+
+requestAnimationFrame(gameLoop);
+}
+
+function startGame(){
+currentStage=0;
+document.getElementById('overlay').style.display='none';
+initRace();
+requestAnimationFrame(gameLoop);
+}
+
+// Handle stage transition
+window.addEventListener('keydown',e=>{
+if(e.code==='Enter'||e.code==='Space'){
+if(gameState==='stageComplete'){
+if(currentStage<2){
+currentStage++;
+initRace();
+}else{
+gameState='menu';
+document.getElementById('overlay').style.display='flex';
+document.getElementById('menuPanel').innerHTML='<h1>🔥 CHAMPION! 🔥</h1><p>You conquered all 3 Ember stages!</p><button onclick="startGame()">RACE AGAIN</button>';
+}
+}
+}
+});
+
+// Touch/click for stage transition
+document.getElementById('overlay').addEventListener('click',e=>{
+if(gameState==='stageComplete'){
+if(currentStage<2){
+currentStage++;
+initRace();
+document.getElementById('overlay').style.display='none';
+}else{
+gameState='menu';
+document.getElementById('menuPanel').innerHTML='<h1>🔥 CHAMPION! 🔥</h1><p>You conquered all 3 Ember stages!</p><button onclick="startGame()">RACE AGAIN</button>';
+}
+}
+});
+</script>
+</body>
+</html>

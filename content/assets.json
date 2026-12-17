@@ -1,0 +1,123 @@
+{
+  "profiles": {
+    "biped": {
+      "type": "rigid",
+      "bytes": 750000,
+      "triangles": 15000,
+      "materials": 2,
+      "floor": 0.02,
+      "height": [1.5, 2.5],
+      "required": [
+        "Body",
+        "Head",
+        "ArmL",
+        "ArmR",
+        "LegL",
+        "LegR",
+        "EarL",
+        "EarR",
+        "Tail",
+        "Collar",
+        "Ribbon"
+      ]
+    },
+    "stag": {
+      "type": "skinned",
+      "bytes": 1000000,
+      "triangles": 16000,
+      "materials": 4,
+      "floor": 0.03,
+      "height": [1.4, 2],
+      "required": [
+        "Spine",
+        "Skull",
+        "FrontL",
+        "BackL",
+        "FrontR",
+        "BackR",
+        "Brush"
+      ],
+      "clips": ["Idle", "Walk", "Run", "Jump", "React", "Faint"]
+    },
+    "architecture": {
+      "type": "static",
+      "bytes": 2500000,
+      "triangles": 35000,
+      "materials": 12,
+      "floor": 0.05,
+      "height": [1, 25],
+      "required": ["DoorSocket"]
+    },
+    "vehicle": {
+      "type": "rigid",
+      "bytes": 1800000,
+      "triangles": 25000,
+      "materials": 8,
+      "floor": 0.04,
+      "height": [0.2, 6],
+      "required": ["Driver", "Axle"]
+    },
+    "prop": {
+      "type": "static",
+      "bytes": 360000,
+      "triangles": 8000,
+      "materials": 5,
+      "floor": 0.02,
+      "height": [0.02, 10],
+      "required": []
+    },
+    "kart": {
+      "type": "rigid",
+      "bytes": 1800000,
+      "triangles": 25000,
+      "materials": 8,
+      "floor": 0.04,
+      "height": [0.2, 6],
+      "required": ["Pilot", "Gull"]
+    }
+  },
+  "items": [
+    {
+      "id": "fox",
+      "profile": "biped",
+      "source": "blender/Cast.blend",
+      "rights": "original"
+    },
+    {
+      "id": "hare",
+      "profile": "biped",
+      "source": "blender/Cast.blend",
+      "rights": "original"
+    },
+    {
+      "id": "panda",
+      "profile": "biped",
+      "source": "blender/Cast.blend",
+      "rights": "original"
+    },
+    {
+      "id": "bramble",
+      "profile": "stag",
+      "source": "blender/Bramble.blend",
+      "rights": "original"
+    },
+    {
+      "id": "courier",
+      "profile": "vehicle",
+      "source": "blender/Workshop.blend",
+      "rights": "original"
+    },
+    {
+      "id": "gull",
+      "profile": "kart",
+      "source": "blender/Workshop.blend",
+      "rights": "original"
+    },
+    {
+      "id": "moon_gate",
+      "profile": "architecture",
+      "source": "blender/Workshop.blend",
+      "rights": "original"
+    }
+  ]
+}

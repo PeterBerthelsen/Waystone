@@ -1,0 +1,29 @@
+{
+  "task": "power_quiz",
+  "base": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "device": "mps",
+  "rank": 8,
+  "parameters": 46080,
+  "seed": 17,
+  "learning_rate": 0.004,
+  "epoch": 6,
+  "train": 70,
+  "validation": 2,
+  "baseline": {
+    "correct": 4,
+    "total": 6,
+    "accuracy": 0.6667,
+    "loss": 0.82759
+  },
+  "trained": {
+    "correct": 5,
+    "total": 6,
+    "accuracy": 0.8333,
+    "loss": 0.38933
+  },
+  "cached_vs_reload": 6,
+  "seconds": 0.67,
+  "training_data_sha256": "65cebfd9809ce77f18b673db049fdb15b64adbcf9e2640fd0c7f3d3d8bb43bcd",
+  "weights_sha256": "eabdf0d251254b2ffbf0bea34aabb97d786eaa0c245da36b4c7803497903913f"
+}

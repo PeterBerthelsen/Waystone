@@ -1,0 +1,335 @@
+[
+  {
+    "text": "I want to exchange neighboring sweets to start chain reactions.",
+    "target": {
+      "pack": "match3"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"expedition\"}",
+    "exact": false
+  },
+  {
+    "text": "Two people take turns making an unbroken row of counters on a board.",
+    "target": {
+      "pack": "lines"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"lines\"}",
+    "exact": true
+  },
+  {
+    "text": "Win a hand by following suit or playing a trump.",
+    "target": {
+      "pack": "cards"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"cards\"}",
+    "exact": true
+  },
+  {
+    "text": "Pick one of four answers about astronomy and keep a tally of correct replies.",
+    "target": {
+      "pack": "quiz"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"escape\"}",
+    "exact": false
+  },
+  {
+    "text": "The porter can only move a parcel by leaning against it. Get them all onto loading pads.",
+    "target": {
+      "pack": "push"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"push\"}",
+    "exact": true
+  },
+  {
+    "text": "At our gathering we all secretly choose north or west after an ambiguous hint.",
+    "target": {
+      "pack": "party"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"party\"}",
+    "exact": true
+  },
+  {
+    "text": "A decision at a fork in the plot should lead to a different finale.",
+    "target": {
+      "pack": "story"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"story\"}",
+    "exact": true
+  },
+  {
+    "text": "Investigate a sealed laboratory, decode its locks and get out.",
+    "target": {
+      "pack": "escape"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"escape\"}",
+    "exact": true
+  },
+  {
+    "text": "Tap each column when a falling note reaches the line in time with the song.",
+    "target": {
+      "pack": "rhythm"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"rhythm\"}",
+    "exact": true
+  },
+  {
+    "text": "Command a pair of scouts to occupy the beacon before the other squad.",
+    "target": {
+      "pack": "tactics"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"rts\"}",
+    "exact": false
+  },
+  {
+    "text": "Collect strange allies, make them stronger and beat the final keeper.",
+    "target": {
+      "pack": "rpg"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"moba\"}",
+    "exact": false
+  },
+  {
+    "text": "Find a key in randomly arranged passages where monsters move in step with me.",
+    "target": {
+      "pack": "rogue"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"rogue\"}",
+    "exact": true
+  },
+  {
+    "text": "Scavenge timber, eat fruit and last until morning under a roof.",
+    "target": {
+      "pack": "survival"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"survival\"}",
+    "exact": true
+  },
+  {
+    "text": "Manage a settlement and balance its housing, roads, jobs and taxes.",
+    "target": {
+      "pack": "builder"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"builder\"}",
+    "exact": true
+  },
+  {
+    "text": "I need to ship mined resources through a production line to a processing plant.",
+    "target": {
+      "pack": "factory"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"factory\"}",
+    "exact": true
+  },
+  {
+    "text": "Cultivate vegetables, irrigate them, then collect ripe produce before the cold comes.",
+    "target": {
+      "pack": "farm"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"farm\"}",
+    "exact": true
+  },
+  {
+    "text": "Reproduce a colored construction plan by piling up cubes.",
+    "target": {
+      "pack": "sandbox"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"sandbox\"}",
+    "exact": true
+  },
+  {
+    "text": "Take over the continent while developing technology and managing a treasury.",
+    "target": {
+      "pack": "empire"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"empire\"}",
+    "exact": true
+  },
+  {
+    "text": "Place defenders on bends in a winding trail so waves can't get to the end.",
+    "target": {
+      "pack": "defense"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"defense\"}",
+    "exact": true
+  },
+  {
+    "text": "Spend income as it arrives to produce units that advance on the enemy headquarters.",
+    "target": {
+      "pack": "rts"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"rts\"}",
+    "exact": true
+  },
+  {
+    "text": "Push a lane alongside my followers to break the other side's crystal.",
+    "target": {
+      "pack": "moba"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"explore\"}",
+    "exact": false
+  },
+  {
+    "text": "Hop between floating islands, gathering stars all the way to the highest ledge.",
+    "target": {
+      "pack": "platform"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"platform\"}",
+    "exact": true
+  },
+  {
+    "text": "A locked upper route should open after the character learns a second aerial jump.",
+    "target": {
+      "pack": "explore"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"flight\"}",
+    "exact": false
+  },
+  {
+    "text": "The scenery should speed past automatically while I leap over obstacles for distance.",
+    "target": {
+      "pack": "runner"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"platform\"}",
+    "exact": false
+  },
+  {
+    "text": "Weave between hazards in a small open field and grab stars before the clock expires.",
+    "target": {
+      "pack": "arena"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"arena\"}",
+    "exact": true
+  },
+  {
+    "text": "I want floor switches to open the door while spirits drift around the chamber.",
+    "target": {
+      "pack": "dungeon"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"rpg\"}",
+    "exact": false
+  },
+  {
+    "text": "Rescue downed companions and carry the cave treasures back together.",
+    "target": {
+      "pack": "expedition"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"expedition\"}",
+    "exact": true
+  },
+  {
+    "text": "Level my hero with collectible charms and pick rare upgrades at a shrine.",
+    "target": {
+      "pack": "loot"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"loot\"}",
+    "exact": true
+  },
+  {
+    "text": "I want to parry my opponent in a one-on-one showdown.",
+    "target": {
+      "pack": "duel"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"duel\"}",
+    "exact": true
+  },
+  {
+    "text": "Get into the building and reach the key without entering a patrol's field of view.",
+    "target": {
+      "pack": "stealth"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"sandbox\"}",
+    "exact": false
+  },
+  {
+    "text": "Pilot upwards through falling space junk and clear a path with bursts of light.",
+    "target": {
+      "pack": "scroll"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"flight\"}",
+    "exact": false
+  },
+  {
+    "text": "Secure the marked objectives in an open three dimensional map.",
+    "target": {
+      "pack": "capture"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"sandbox\"}",
+    "exact": false
+  },
+  {
+    "text": "Drive a little vehicle through each gate for several laps on a closed course.",
+    "target": {
+      "pack": "race"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"race\"}",
+    "exact": true
+  },
+  {
+    "text": "Climb and descend as I fly a glider through aerial rings.",
+    "target": {
+      "pack": "flight"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"flight\"}",
+    "exact": true
+  },
+  {
+    "text": "Dribble a ball past the defender and put it in the opposing net.",
+    "target": {
+      "pack": "sport"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"sport\"}",
+    "exact": true
+  },
+  {
+    "text": "The game ends when only one player remains in the contracting circle.",
+    "target": {
+      "pack": "royale"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"royale\"}",
+    "exact": true
+  },
+  {
+    "text": "Explore neighboring islands and remember which treasures I already picked up.",
+    "target": {
+      "pack": "world"
+    },
+    "split": "challenge",
+    "response": "{\"pack\":\"world\"}",
+    "exact": true
+  }
+]

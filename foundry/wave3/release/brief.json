@@ -1,0 +1,78 @@
+{
+  "cast": [
+    "Design fox, stout, scarf, teal.",
+    "Design rabbit, tall, pack, violet.",
+    "Design bear, stout, cape, coral.",
+    "Design mouse, small, scarf, gold.",
+    "Design raccoon, stout, pack, teal.",
+    "Design lynx, tall, cape, gold."
+  ],
+  "gait": [
+    "Design walk, steady, relaxed arms, slight tilt.",
+    "Design run, fast, strong arms, forward lean.",
+    "Design sneak, slow, quiet arms, slight tilt.",
+    "Design hop, brisk, relaxed arms, slight tilt.",
+    "Design march, steady, strong arms, upright."
+  ],
+  "prop": [
+    "Design fir, high, ornate, spring.",
+    "Design maple, high, trimmed, autumn.",
+    "Design crystal, medium, ornate, dusk.",
+    "Design mushroom, low, trimmed, autumn.",
+    "Design arch, high, ornate, winter.",
+    "Design cabin, high, ornate, autumn.",
+    "Design lantern, medium, trimmed, spring.",
+    "Design rock, low, trimmed, winter."
+  ],
+  "world": [
+    "Design meadow, rolling, stream, wooded, loop.",
+    "Design tundra, highlands, river, sparse, fork.",
+    "Design autumn, rolling, dry, dense, cross.",
+    "Design twilight, highlands, stream, wooded, loop."
+  ],
+  "table": [
+    "Design match3, easy, first skill, primary goal, double.",
+    "Design lines, standard, draft, secondary goal, double.",
+    "Design cards, hard, second skill, primary goal, triple.",
+    "Design quiz, easy, first skill, secondary goal, triple.",
+    "Design push, standard, draft, primary goal, double.",
+    "Design party, hard, second skill, secondary goal, double.",
+    "Design story, easy, first skill, primary goal, triple.",
+    "Design escape, standard, draft, secondary goal, triple.",
+    "Design rhythm, hard, second skill, primary goal, double."
+  ],
+  "frontier": [
+    "Design tactics, standard, second skill, secondary goal, triple.",
+    "Design rpg, hard, first skill, primary goal, triple.",
+    "Design rogue, easy, draft, secondary goal, double.",
+    "Design survival, standard, second skill, primary goal, double.",
+    "Design builder, hard, first skill, secondary goal, triple.",
+    "Design factory, easy, draft, primary goal, triple.",
+    "Design farm, standard, second skill, secondary goal, double.",
+    "Design sandbox, hard, first skill, primary goal, double.",
+    "Design empire, easy, draft, secondary goal, triple."
+  ],
+  "arcade": [
+    "Design defense, hard, draft, primary goal, double.",
+    "Design rts, easy, second skill, secondary goal, double.",
+    "Design moba, standard, first skill, primary goal, triple.",
+    "Design arena, hard, draft, secondary goal, triple.",
+    "Design dungeon, easy, second skill, primary goal, double.",
+    "Design expedition, standard, first skill, secondary goal, double.",
+    "Design loot, hard, draft, primary goal, triple.",
+    "Design duel, easy, second skill, secondary goal, triple.",
+    "Design stealth, standard, first skill, primary goal, double."
+  ],
+  "journey": [
+    "Design platform, easy, first skill, secondary goal, triple.",
+    "Design explore, standard, draft, primary goal, triple.",
+    "Design runner, hard, second skill, secondary goal, double.",
+    "Design scroll, easy, first skill, primary goal, double.",
+    "Design capture, standard, draft, secondary goal, triple.",
+    "Design race, hard, second skill, primary goal, triple.",
+    "Design flight, easy, first skill, secondary goal, double.",
+    "Design sport, standard, draft, primary goal, double.",
+    "Design royale, hard, second skill, secondary goal, triple.",
+    "Design world, easy, first skill, primary goal, triple."
+  ]
+}

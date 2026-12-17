@@ -1,0 +1,29 @@
+{
+  "task": "power_royale",
+  "base": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "device": "mps",
+  "rank": 8,
+  "parameters": 46080,
+  "seed": 17,
+  "learning_rate": 0.004,
+  "epoch": 31,
+  "train": 70,
+  "validation": 2,
+  "baseline": {
+    "correct": 4,
+    "total": 6,
+    "accuracy": 0.6667,
+    "loss": 0.38046
+  },
+  "trained": {
+    "correct": 4,
+    "total": 6,
+    "accuracy": 0.6667,
+    "loss": 0.61054
+  },
+  "cached_vs_reload": 6,
+  "seconds": 0.7,
+  "training_data_sha256": "17b00b0a5403a118306f560d665af2983a2b48ff47fc695394cf31e2629e01cb",
+  "weights_sha256": "d0354dcded85d2465b08114067540c54dbce441435a13015fff18a349656bd0d"
+}

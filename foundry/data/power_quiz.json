@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Narrow — Remove two wrong answers.",
+  "second": "Second chance — Retry the next wrong answer."
+ },
+ "rows": [
+  {
+   "text": "narrow",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want narrow.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to narrow",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my quiz game use narrow.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is narrow",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need narrow please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for narrow.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "remove two wrong answers.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want remove two wrong answers..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to remove two wrong answers.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my quiz game use remove two wrong answers..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is remove two wrong answers.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need remove two wrong answers. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for remove two wrong answers..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "remove answers",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want remove answers.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to remove answers",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my quiz game use remove answers.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is remove answers",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need remove answers please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for remove answers.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "eliminate options",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want eliminate options.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to eliminate options",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my quiz game use eliminate options.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is eliminate options",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need eliminate options please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for eliminate options.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "fifty fifty",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want fifty fifty.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to fifty fifty",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my quiz game use fifty fifty.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is fifty fifty",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need fifty fifty please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for fifty fifty.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "reduce choices",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Hide two incorrect responses.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Only leave a pair of options.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Cut the selection in half.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "second chance",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want second chance.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to second chance",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my quiz game use second chance.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is second chance",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need second chance please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for second chance.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "retry the next wrong answer.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want retry the next wrong answer..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to retry the next wrong answer.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my quiz game use retry the next wrong answer..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is retry the next wrong answer.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need retry the next wrong answer. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for retry the next wrong answer..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "try again",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want try again.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to try again",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my quiz game use try again.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is try again",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need try again please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for try again.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "redo",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want redo.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to redo",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my quiz game use redo.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is redo",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need redo please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for redo.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "retry mistake",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want retry mistake.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to retry mistake",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my quiz game use retry mistake.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is retry mistake",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need retry mistake please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for retry mistake.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "extra attempt",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Let me guess twice.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "A wrong answer should give me another shot.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Forgive one bad pick.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

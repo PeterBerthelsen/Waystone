@@ -1,0 +1,814 @@
+{
+  "id": "match3",
+  "prompt": "Make a lagoon-themed match-three game with five colors and three stages. Give me 24 moves to score 900 points.",
+  "model": "Qwen4-35B-A3B-oQ3e-mtp",
+  "notes": "The direct game uses a single move budget and advances at 300 and 600 points. Waystone sets a 900-point goal and 24 moves for each stage.",
+  "sha256": {
+    "direct": "99c55a2ae0ee9ac57a0414d370744a2b51cc3c7d47458e99b3d6921641331090",
+    "waystone": "204a6147f300333f12325e8325b37ba71d7e4259f209f7ea89185ed754cd65e6"
+  },
+  "direct": {
+    "config": {
+      "model": "Qwen4-35B-A3B-oQ3e-mtp",
+      "temperature": 0,
+      "max_tokens": 6144,
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are an expert web game developer. Build the complete playable game requested by the user as one self-contained offline HTML file. Use inline HTML, CSS and JavaScript, no remote files, dependencies or APIs. Use browser-native rendering of your choice. Make it attractive and fun with polished art, clear controls, a restart option, keyboard or mouse and touch support. Fit the viewport, including phone screens. Return the complete HTML document only. Keep it compact enough to finish in 6000 tokens."
+        },
+        {
+          "role": "user",
+          "content": "Make a lagoon-themed match-three game with five colors and three stages. Give me 24 moves to score 900 points."
+        }
+      ]
+    },
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 158,
+      "completion_tokens": 4393,
+      "total_tokens": 4551,
+      "input_tokens": 158,
+      "output_tokens": 4393,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "time_to_first_token": 0.59,
+      "total_time": 69.7,
+      "prompt_eval_duration": 0.59,
+      "generation_duration": 69.11,
+      "prompt_tokens_per_second": 269.99,
+      "generation_tokens_per_second": 63.56
+    }
+  },
+  "waystone": {
+    "design": {
+      "format": 2,
+      "pack": "match3@1",
+      "title": "Lagoon Match",
+      "seed": 83322,
+      "view": "2d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "colors": 5,
+        "moves": 24,
+        "target": 900
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "First harvest",
+          "tier": 0,
+          "talent": "first",
+          "seed": 83322,
+          "settings": {},
+          "brief": "Tap two neighboring gems. A row of four earns a shuffle. Cascades multiply the score without spending more moves."
+        },
+        {
+          "id": "level-2",
+          "name": "Glass orchard",
+          "tier": 1,
+          "talent": "draft",
+          "seed": 91241,
+          "settings": {},
+          "brief": "Tap two neighboring gems. A row of four earns a shuffle. Cascades multiply the score without spending more moves."
+        },
+        {
+          "id": "level-3",
+          "name": "Festival lights",
+          "tier": 2,
+          "talent": "second",
+          "seed": 99160,
+          "settings": {},
+          "brief": "Tap two neighboring gems. A row of four earns a shuffle. Cascades multiply the score without spending more moves."
+        }
+      ]
+    },
+    "direction": {
+      "via": "Qwen4-35B-A3B-oQ3e-mtp",
+      "fields": {
+        "title": "Lagoon Match"
+      },
+      "attempts": 2,
+      "warnings": [
+        "Unexpected end of JSON input"
+      ]
+    },
+    "checks": {
+      "genre": true,
+      "view": true,
+      "stages": true,
+      "solo": true,
+      "theme": true,
+      "colors": true,
+      "moves": true,
+      "target": true
+    },
+    "stages": [
+      {
+        "level": 1,
+        "original": 83322,
+        "seed": 83322,
+        "attempts": 1,
+        "won": true,
+        "actions": 38,
+        "ticks": 0,
+        "checksum": "28c8bc2e",
+        "content": "e4c6da0f",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 91241,
+        "seed": 91241,
+        "attempts": 1,
+        "won": true,
+        "actions": 16,
+        "ticks": 0,
+        "checksum": "05b6cabc",
+        "content": "59d30800",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 99160,
+        "seed": 99160,
+        "attempts": 1,
+        "won": true,
+        "actions": 28,
+        "ticks": 0,
+        "checksum": "2a127f33",
+        "content": "c9f82654",
+        "stars": 3
+      }
+    ],
+    "replays": [
+      {
+        "v": 1,
+        "game": {
+          "format": 2,
+          "pack": "match3@1",
+          "title": "Lagoon Match",
+          "seed": 83322,
+          "view": "2d",
+          "theme": "lagoon",
+          "profile": "solo",
+          "players": 1,
+          "settings": {
+            "colors": 5,
+            "moves": 24,
+            "target": 900
+          },
+          "tier": 0,
+          "talent": "first"
+        },
+        "tick": 0,
+        "log": [
+          [
+            0,
+            0,
+            {
+              "cell": 1
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 9
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 3
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 11
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 8
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 9
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 8
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 16
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 15
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 23
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 12
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 20
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 3
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 4
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 7
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 15
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 7
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 15
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 5
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 6
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 12
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 13
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 14
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 15
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 5
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 6
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 2
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 10
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 4
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 12
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 3
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 11
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 14
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 15
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 7
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 15
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 5
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 6
+            }
+          ]
+        ],
+        "checksum": "28c8bc2e"
+      },
+      {
+        "v": 1,
+        "game": {
+          "format": 2,
+          "pack": "match3@1",
+          "title": "Lagoon Match",
+          "seed": 91241,
+          "view": "2d",
+          "theme": "lagoon",
+          "profile": "solo",
+          "players": 1,
+          "settings": {
+            "colors": 5,
+            "moves": 24,
+            "target": 900
+          },
+          "tier": 1,
+          "talent": "draft"
+        },
+        "tick": 0,
+        "log": [
+          [
+            0,
+            0,
+            {
+              "cell": 1
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 9
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 5
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 6
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 5
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 6
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 3
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 11
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 1
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 9
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 12
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 20
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 3
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 11
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 20
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 21
+            }
+          ]
+        ],
+        "checksum": "05b6cabc"
+      },
+      {
+        "v": 1,
+        "game": {
+          "format": 2,
+          "pack": "match3@1",
+          "title": "Lagoon Match",
+          "seed": 99160,
+          "view": "2d",
+          "theme": "lagoon",
+          "profile": "solo",
+          "players": 1,
+          "settings": {
+            "colors": 5,
+            "moves": 24,
+            "target": 900
+          },
+          "tier": 2,
+          "talent": "second"
+        },
+        "tick": 0,
+        "log": [
+          [
+            0,
+            0,
+            {
+              "cell": 11
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 19
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 12
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 13
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 3
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 4
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 4
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 5
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 2
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 10
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 3
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 4
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 3
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 11
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 6
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 14
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 6
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 14
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 7
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 15
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 5
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 13
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 10
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 11
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 4
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 12
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 6
+            }
+          ],
+          [
+            0,
+            0,
+            {
+              "cell": 14
+            }
+          ]
+        ],
+        "checksum": "2a127f33"
+      }
+    ],
+    "instructionsFromBuilder": [
+      {
+        "system": "Return one JSON object only. You are naming a match3 game. Invent a short original title and choose a palette and a power slot. Example {\"title\":\"Night Orchard\",\"theme\":\"orchard\",\"talent\":\"second\"}. Valid theme values are orchard, alpine, lagoon, ember. Talent values are first, second, draft. Powers [[\"Prism\",\"Select a gem then clear its entire colour.\"],[\"Crosswind\",\"Select a gem then sweep its row and column.\"]]",
+        "max_tokens": 100,
+        "temperature": 0
+      },
+      {
+        "system": "Give a two-word game title as plain text only.",
+        "max_tokens": 36,
+        "temperature": 0
+      }
+    ]
+  }
+}

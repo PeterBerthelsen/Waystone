@@ -1,0 +1,47 @@
+{
+  "format": 2,
+  "pack": "match3@1",
+  "title": "Pearl Parade",
+  "seed": 75691,
+  "view": "2d",
+  "theme": "lagoon",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "colors": 5,
+    "moves": 24,
+    "target": 900
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "First harvest",
+      "tier": 0,
+      "talent": "second",
+      "seed": 75691,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Glass orchard",
+      "tier": 1,
+      "talent": "second",
+      "seed": 83610,
+      "settings": {
+        "target": 1050,
+        "moves": 28
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "Festival lights",
+      "tier": 2,
+      "talent": "second",
+      "seed": 91529,
+      "settings": {
+        "target": 1200,
+        "moves": 32
+      }
+    }
+  ]
+}

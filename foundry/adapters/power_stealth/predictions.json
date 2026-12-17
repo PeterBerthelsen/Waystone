@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Draw attention to another corner.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Make guards look elsewhere.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Get the patrol out of my path.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Let me walk unseen.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Make me disappear for a moment.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Stop them spotting me.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "first"
+  }
+]

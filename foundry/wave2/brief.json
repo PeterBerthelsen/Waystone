@@ -1,0 +1,16 @@
+{
+  "model": "Make the owl round, with pointed ears, four feathers and teal enamel.",
+  "rig": "A steady stretch while you look right.",
+  "level": [
+    "Place north pillars, south columns and pine trees.",
+    "Try a north staircase, south bar and stone.",
+    "Use north columns, south pillars and ruin walls."
+  ],
+  "enemy": "Make them watchful, pace sideways then hesitate.",
+  "test": [
+    "Full input audit, direct clear, all replay checks.",
+    "Wall collision, snack first, repeat run.",
+    "Jump rejection, return home, tamper test.",
+    "Invalid click, locked door first, replay."
+  ]
+}

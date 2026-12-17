@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "March — Give your selected unit one extra tile of reach.",
+  "second": "Rally — Restore two health to your selected unit."
+ },
+ "rows": [
+  {
+   "text": "march",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want march.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to march",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my tactics game use march.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is march",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need march please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for march.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "give your selected unit one extra tile of reach.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want give your selected unit one extra tile of reach..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to give your selected unit one extra tile of reach.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my tactics game use give your selected unit one extra tile of reach..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is give your selected unit one extra tile of reach.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need give your selected unit one extra tile of reach. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for give your selected unit one extra tile of reach..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "move farther",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want move farther.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to move farther",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my tactics game use move farther.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is move farther",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need move farther please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for move farther.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "more range",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want more range.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to more range",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my tactics game use more range.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is more range",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need more range please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for more range.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "extra step",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want extra step.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to extra step",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my tactics game use extra step.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is extra step",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need extra step please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for extra step.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "movement boost",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Walk an additional square.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Increase my scout's reach.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Get across the map faster.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "rally",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want rally.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to rally",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my tactics game use rally.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is rally",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need rally please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for rally.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "restore two health to your selected unit.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want restore two health to your selected unit..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to restore two health to your selected unit.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my tactics game use restore two health to your selected unit..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is restore two health to your selected unit.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need restore two health to your selected unit. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for restore two health to your selected unit..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "heal scout",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want heal scout.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to heal scout",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my tactics game use heal scout.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is heal scout",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need heal scout please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for heal scout.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "restore health",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want restore health.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to restore health",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my tactics game use restore health.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is restore health",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need restore health please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for restore health.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "recover unit",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want recover unit.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to recover unit",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my tactics game use recover unit.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is recover unit",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need recover unit please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for recover unit.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "heal teammate",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Repair a wounded unit.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Restore two hearts.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Keep my selected ally alive.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

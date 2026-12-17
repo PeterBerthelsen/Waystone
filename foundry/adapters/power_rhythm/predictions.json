@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Let early taps count.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Make it easier to hit notes.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Give me more time around each beat.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Get twice the reward.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Boost my score for a few notes.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Make every hit worth extra.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  }
+]

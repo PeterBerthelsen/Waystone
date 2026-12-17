@@ -1,0 +1,49 @@
+{
+  "format": 2,
+  "pack": "rogue@1",
+  "title": "Brine Hollow",
+  "seed": 7316,
+  "view": "2d",
+  "theme": "lagoon",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "foes": 3
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Outer Court",
+      "tier": 0,
+      "talent": "first",
+      "seed": 7316,
+      "settings": {},
+      "brief": "Tide-worn arches drip with salt as pale light bleeds through flooded gates, and something glides just beneath the brine.",
+      "theme": "lagoon"
+    },
+    {
+      "id": "level-2",
+      "name": "Silent Galleries",
+      "tier": 1,
+      "talent": "second",
+      "seed": 15235,
+      "settings": {
+        "foes": 4
+      },
+      "brief": "Carved corridors of crystallized sea breathe a cold hush, where footprints echo and unseen shapes drift between pillars of rock salt.",
+      "theme": "alpine"
+    },
+    {
+      "id": "level-3",
+      "name": "The Vault",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 23154,
+      "settings": {
+        "foes": 5
+      },
+      "brief": "The deepest chamber hums with mineral heat, its walls veined with ember-red halite, and the air tastes of iron and old ruin.",
+      "theme": "ember"
+    }
+  ]
+}

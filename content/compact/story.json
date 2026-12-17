@@ -1,0 +1,94 @@
+{
+  "format": 2,
+  "pack": "story@1",
+  "title": "Lost Memories",
+  "seed": 62384,
+  "view": "2d",
+  "theme": "alpine",
+  "profile": "solo",
+  "players": 1,
+  "settings": {},
+  "story": [
+    {
+      "text": "The postmaster has delivered your last memory to the wrong address. In the empty envelope you find a tiny brass key and a set of directions in your own handwriting.",
+      "choices": [
+        [
+          "Follow the directions",
+          1
+        ],
+        [
+          "Ask for the letter back",
+          2
+        ]
+      ]
+    },
+    {
+      "text": "At the edge of the snowbound pass, someone is humming the tune you used to sing. A stranger holds out an empty hand.",
+      "choices": [
+        [
+          "Hand over the key",
+          3
+        ],
+        [
+          "Sing the second verse",
+          4
+        ]
+      ]
+    },
+    {
+      "text": "The postmaster shows you the receipt. You sent the memory yourself, ten years from today. There is still time to change the address.",
+      "choices": [
+        [
+          "Send it back to tomorrow",
+          5
+        ],
+        [
+          "Deliver it yourself",
+          6
+        ]
+      ]
+    },
+    {
+      "text": "The stranger smiles and suddenly you remember your own face at seven. The tune comes back too. You leave the brass key in those small hands.",
+      "choices": []
+    },
+    {
+      "text": "Two voices turn into a chorus. Every window in the snowbound pass opens. Nobody remembers who wrote the tune. Everybody remembers how it ends.",
+      "choices": []
+    },
+    {
+      "text": "A decade passes before you hear that knock again. This time you remember to put two cups on the table.",
+      "choices": []
+    },
+    {
+      "text": "The address is a bench overlooking the snowbound pass. You sit down beside an older version of yourself and spend the afternoon trading stories.",
+      "choices": []
+    }
+  ],
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "First crossing",
+      "tier": 0,
+      "talent": "first",
+      "seed": 62384,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Road less taken",
+      "tier": 1,
+      "talent": "second",
+      "seed": 70303,
+      "settings": {}
+    },
+    {
+      "id": "level-3",
+      "name": "A different fate",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 78222,
+      "settings": {}
+    }
+  ]
+}

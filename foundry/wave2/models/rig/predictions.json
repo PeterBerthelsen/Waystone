@@ -1,0 +1,232 @@
+[
+  {
+    "text": "Implement this brief for the next scene, quick, flutter, look left.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "test",
+    "base": "Sure! Here's a quick, flutter, look left animation for the next scene:\n\n```json\n{\n  \"frames\": [\n    {\n      \"frame\": 0,\n      \"type\": \"fly\",\n      \"angle\": 0,\n      \"speed\": 100\n    },\n    {\n      \"frame\": 100,\n      \"type\": \"fly\",\n      \"angle\":",
+    "tuned": "{\"frames\":16,\"wing\":[0,28,0,28,0],\"head\":[0,14,34,18,0]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, quick, stretch, face forward.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "test",
+    "base": "Sure! Here's a quick, stretch, face forward animation for the next scene:\n\n```json\n{\n  \"frames\": [\n    {\n      \"frame\": 0,\n      \"type\": \"stretch\",\n      \"direction\": \"face-forward\"\n    },\n    {\n      \"frame\": 24,\n      \"type\": \"rotate\",\n      \"angle\": 90\n    },\n    {\n     ",
+    "tuned": "{\"frames\":16,\"wing\":[0,35,65,35,0],\"head\":[0,0,0,0,0]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, quick, twitch, look right.",
+    "target": {
+      "frames": 16,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        -14,
+        -34,
+        -18,
+        0
+      ]
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"frame\": 1,\n  \"type\": \"loop\",\n  \"frames\": [\n    {\n      \"frame\": 1,\n      \"type\": \"rotate\",\n      \"angle\": 0\n    },\n    {\n      \"frame\": 2,\n      \"type\": \"rotate\",\n      \"angle\": 90\n    },\n    {\n      \"frame\": 3",
+    "tuned": "{\"frames\":16,\"wing\":[0,18,4,0,0],\"head\":[0,-14,-34,-18,0]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, brisk, stretch, look left.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "test",
+    "base": "Sure! Here's a brief for the next scene, brisk, stretch, look left:\n\n---\n\n**Scene: The Owl's Adventure**\n\n**Duration:** 1 minute\n\n**Scene Description:**\n\nThe owl, with its sharp eyes and agile wings, takes a deep breath and stretches its long legs. It looks left, feeling the cool breeze on its feathers. The owl's head tilts slightly, and it",
+    "tuned": "{\"frames\":24,\"wing\":[0,35,65,35,0],\"head\":[0,14,34,18,0]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, brisk, swoop, face forward.",
+    "target": {
+      "frames": 24,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "test",
+    "base": "Sure! Here's a brief for the next scene, brisk, swoop, face forward:\n\n---\n\n**Scene: The Owl's Flight**\n\n**Characters:**\n- Owl (armature)\n- Bird (armature)\n- Bird's Head (armature)\n- Bird's Tail (armature)\n- Bird's Wings (armature)\n- Bird's Beak (armature)\n- Bird's Tail (",
+    "tuned": "{\"frames\":24,\"wing\":[0,62,30,12,0],\"head\":[0,0,0,0,0]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, steady, flutter, scan.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        28,
+        0,
+        28,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "test",
+    "base": "Sure! Here's a brief for the next scene, \"steady, flutter, scan\":\n\n---\n\n**Scene: \"steady, flutter, scan\"**\n\n---\n\n**Description:**\nThe owl is in a calm, still state. The owl's wings are spread wide, and the owl's head is yawing slightly. The owl's movements are steady and smooth, with a fluttery quality to them. The owl",
+    "tuned": "{\"frames\":36,\"wing\":[0,28,0,28,0],\"head\":[0,32,0,-32,0]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, steady, swoop, look left.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        62,
+        30,
+        12,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "test",
+    "base": "Sure! Here's a simple JSON structure for the loop animation:\n\n```json\n{\n  \"frames\": [\n    {\n      \"frame\": 0,\n      \"type\": \"loop\",\n      \"duration\": 1000,\n      \"loop\": true,\n      \"repeat\": true,\n      \"offset\": 0\n    },\n    {\n      \"frame\": 1000,\n     ",
+    "tuned": "{\"frames\":36,\"wing\":[0,62,30,12,0],\"head\":[0,14,34,18,0]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, steady, twitch, face forward.",
+    "target": {
+      "frames": 36,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "split": "test",
+    "base": "Sure! Here's a simple JSON structure for the animation:\n\n```json\n{\n  \"frames\": [\n    {\n      \"frame\": 0,\n      \"type\": \"walk\",\n      \"angle\": 0,\n      \"yaw\": 0\n    },\n    {\n      \"frame\": 24,\n      \"type\": \"walk\",\n      \"angle\": 20,\n      \"yaw\":",
+    "tuned": "{\"frames\":36,\"wing\":[0,18,4,0,0],\"head\":[0,0,0,0,0]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, slow, stretch, scan.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        35,
+        65,
+        35,
+        0
+      ],
+      "head": [
+        0,
+        32,
+        0,
+        -32,
+        0
+      ]
+    },
+    "split": "test",
+    "base": "Sure! Here's a brief for the next scene, slow, stretch, scan:\n\n---\n\n**Scene: The Owl's Journey**\n\n**Duration:** 1 minute\n\n**Scene Description:**\n\nThe owl, with its wings spread and head yawing, begins its journey through the forest. The owl's movements are slow and deliberate, stretching out its wings and scanning the surroundings. The owl's eyes are fixed on",
+    "tuned": "{\"frames\":48,\"wing\":[0,35,65,35,0],\"head\":[0,32,0,-32,0]}"
+  },
+  {
+    "text": "Implement this brief for the next scene, slow, twitch, look left.",
+    "target": {
+      "frames": 48,
+      "wing": [
+        0,
+        18,
+        4,
+        0,
+        0
+      ],
+      "head": [
+        0,
+        14,
+        34,
+        18,
+        0
+      ]
+    },
+    "split": "test",
+    "base": "Sure! Here's a simple JSON animation for the next scene, slow, twitch, and look left:\n\n```json\n{\n  \"frames\": [\n    {\n      \"frame\": 0,\n      \"type\": \"walk\",\n      \"angle\": 0,\n      \"speed\": 100\n    },\n    {\n      \"frame\": 100,\n      \"type\": \"walk\",\n",
+    "tuned": "{\"frames\":48,\"wing\":[0,18,4,0,0],\"head\":[0,14,34,18,0]}"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Send all the objects upwards.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Move hazards back where they started.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Clear the falling obstacles.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Bring the pickups closer.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Gather stars from a distance.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Draw nearby collectibles towards me.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  }
+]

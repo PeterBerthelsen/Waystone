@@ -1,0 +1,224 @@
+[
+  {
+    "prompt": "I want to exchange neighboring sweets to start chain reactions.",
+    "target": "match3",
+    "choice": "match3",
+    "confidence": 0.397471
+  },
+  {
+    "prompt": "Two people take turns making an unbroken row of counters on a board.",
+    "target": "lines",
+    "choice": "lines",
+    "confidence": 0.819343
+  },
+  {
+    "prompt": "Win a hand by following suit or playing a trump.",
+    "target": "cards",
+    "choice": "cards",
+    "confidence": 0.988494
+  },
+  {
+    "prompt": "Pick one of four answers about astronomy and keep a tally of correct replies.",
+    "target": "quiz",
+    "choice": "sandbox",
+    "confidence": 0.418845
+  },
+  {
+    "prompt": "The porter can only move a parcel by leaning against it. Get them all onto loading pads.",
+    "target": "push",
+    "choice": "push",
+    "confidence": 0.551039
+  },
+  {
+    "prompt": "At our gathering we all secretly choose north or west after an ambiguous hint.",
+    "target": "party",
+    "choice": "rts",
+    "confidence": 0.350286
+  },
+  {
+    "prompt": "A decision at a fork in the plot should lead to a different finale.",
+    "target": "story",
+    "choice": "story",
+    "confidence": 0.304764
+  },
+  {
+    "prompt": "Investigate a sealed laboratory, decode its locks and get out.",
+    "target": "escape",
+    "choice": "escape",
+    "confidence": 0.941569
+  },
+  {
+    "prompt": "Tap each column when a falling note reaches the line in time with the song.",
+    "target": "rhythm",
+    "choice": "rhythm",
+    "confidence": 0.914854
+  },
+  {
+    "prompt": "Command a pair of scouts to occupy the beacon before the other squad.",
+    "target": "tactics",
+    "choice": "tactics",
+    "confidence": 0.794701
+  },
+  {
+    "prompt": "Collect strange allies, make them stronger and beat the final keeper.",
+    "target": "rpg",
+    "choice": "rpg",
+    "confidence": 0.84694
+  },
+  {
+    "prompt": "Find a key in randomly arranged passages where monsters move in step with me.",
+    "target": "rogue",
+    "choice": "rogue",
+    "confidence": 0.934218
+  },
+  {
+    "prompt": "Scavenge timber, eat fruit and last until morning under a roof.",
+    "target": "survival",
+    "choice": "royale",
+    "confidence": 0.573048
+  },
+  {
+    "prompt": "Manage a settlement and balance its housing, roads, jobs and taxes.",
+    "target": "builder",
+    "choice": "builder",
+    "confidence": 0.982745
+  },
+  {
+    "prompt": "I need to ship mined resources through a production line to a processing plant.",
+    "target": "factory",
+    "choice": "factory",
+    "confidence": 0.971483
+  },
+  {
+    "prompt": "Cultivate vegetables, irrigate them, then collect ripe produce before the cold comes.",
+    "target": "farm",
+    "choice": "farm",
+    "confidence": 0.238823
+  },
+  {
+    "prompt": "Reproduce a colored construction plan by piling up cubes.",
+    "target": "sandbox",
+    "choice": "sandbox",
+    "confidence": 0.43017
+  },
+  {
+    "prompt": "Take over the continent while developing technology and managing a treasury.",
+    "target": "empire",
+    "choice": "empire",
+    "confidence": 0.768777
+  },
+  {
+    "prompt": "Place defenders on bends in a winding trail so waves can't get to the end.",
+    "target": "defense",
+    "choice": "defense",
+    "confidence": 0.974847
+  },
+  {
+    "prompt": "Spend income as it arrives to produce units that advance on the enemy headquarters.",
+    "target": "rts",
+    "choice": "rts",
+    "confidence": 0.902757
+  },
+  {
+    "prompt": "Push a lane alongside my followers to break the other side's crystal.",
+    "target": "moba",
+    "choice": "moba",
+    "confidence": 0.899864
+  },
+  {
+    "prompt": "Hop between floating islands, gathering stars all the way to the highest ledge.",
+    "target": "platform",
+    "choice": "platform",
+    "confidence": 0.95637
+  },
+  {
+    "prompt": "A locked upper route should open after the character learns a second aerial jump.",
+    "target": "explore",
+    "choice": "platform",
+    "confidence": 0.537463
+  },
+  {
+    "prompt": "The scenery should speed past automatically while I leap over obstacles for distance.",
+    "target": "runner",
+    "choice": "runner",
+    "confidence": 0.823362
+  },
+  {
+    "prompt": "Weave between hazards in a small open field and grab stars before the clock expires.",
+    "target": "arena",
+    "choice": "arena",
+    "confidence": 0.652056
+  },
+  {
+    "prompt": "I want floor switches to open the door while spirits drift around the chamber.",
+    "target": "dungeon",
+    "choice": "dungeon",
+    "confidence": 0.903633
+  },
+  {
+    "prompt": "Rescue downed companions and carry the cave treasures back together.",
+    "target": "expedition",
+    "choice": "rpg",
+    "confidence": 0.700996
+  },
+  {
+    "prompt": "Level my hero with collectible charms and pick rare upgrades at a shrine.",
+    "target": "loot",
+    "choice": "loot",
+    "confidence": 0.99741
+  },
+  {
+    "prompt": "I want to parry my opponent in a one-on-one showdown.",
+    "target": "duel",
+    "choice": "lines",
+    "confidence": 0.717338
+  },
+  {
+    "prompt": "Get into the building and reach the key without entering a patrol's field of view.",
+    "target": "stealth",
+    "choice": "stealth",
+    "confidence": 0.53075
+  },
+  {
+    "prompt": "Pilot upwards through falling space junk and clear a path with bursts of light.",
+    "target": "scroll",
+    "choice": "scroll",
+    "confidence": 0.87506
+  },
+  {
+    "prompt": "Secure the marked objectives in an open three dimensional map.",
+    "target": "capture",
+    "choice": "capture",
+    "confidence": 0.860365
+  },
+  {
+    "prompt": "Drive a little vehicle through each gate for several laps on a closed course.",
+    "target": "race",
+    "choice": "race",
+    "confidence": 0.943926
+  },
+  {
+    "prompt": "Climb and descend as I fly a glider through aerial rings.",
+    "target": "flight",
+    "choice": "flight",
+    "confidence": 0.424649
+  },
+  {
+    "prompt": "Dribble a ball past the defender and put it in the opposing net.",
+    "target": "sport",
+    "choice": "sport",
+    "confidence": 0.973538
+  },
+  {
+    "prompt": "The game ends when only one player remains in the contracting circle.",
+    "target": "royale",
+    "choice": "royale",
+    "confidence": 0.791546
+  },
+  {
+    "prompt": "Explore neighboring islands and remember which treasures I already picked up.",
+    "target": "world",
+    "choice": "world",
+    "confidence": 0.979036
+  }
+]

@@ -1,0 +1,1012 @@
+{
+ "instruction": "Select a story guide and keepsake motif.",
+ "options": {
+  "tide": "sailor and compass",
+  "time": "clockmaker and watch",
+  "court": "queen and crown",
+  "music": "musician and flute",
+  "post": "postmaster and letter"
+ },
+ "rows": [
+  {
+   "text": "sailor",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with sailor.",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "I want sailor please.",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, sailor.",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use sailor",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "ocean",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with ocean.",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "I want ocean please.",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, ocean.",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use ocean",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "ship",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with ship.",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "I want ship please.",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, ship.",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use ship",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "nautical",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with nautical.",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "I want nautical please.",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, nautical.",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use nautical",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "pirates",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with pirates.",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "I want pirates please.",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, pirates.",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use pirates",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "sea voyage",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with sea voyage.",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "I want sea voyage please.",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, sea voyage.",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use sea voyage",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "compass",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with compass.",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "I want compass please.",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, compass.",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use compass",
+   "label": "tide",
+   "split": "train"
+  },
+  {
+   "text": "lost at sea",
+   "label": "tide",
+   "split": "val"
+  },
+  {
+   "text": "boat",
+   "label": "tide",
+   "split": "val"
+  },
+  {
+   "text": "A captain looking for land.",
+   "label": "tide",
+   "split": "test"
+  },
+  {
+   "text": "Wind fills the sails.",
+   "label": "tide",
+   "split": "test"
+  },
+  {
+   "text": "Find the way home across the waves.",
+   "label": "tide",
+   "split": "test"
+  },
+  {
+   "text": "clockmaker",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with clockmaker.",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "I want clockmaker please.",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, clockmaker.",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use clockmaker",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "time travel",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with time travel.",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "I want time travel please.",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, time travel.",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use time travel",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "clock",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with clock.",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "I want clock please.",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, clock.",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use clock",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "watch",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with watch.",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "I want watch please.",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, watch.",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use watch",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "rewind",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with rewind.",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "I want rewind please.",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, rewind.",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use rewind",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "lost time",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with lost time.",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "I want lost time please.",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, lost time.",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use lost time",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "hours",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with hours.",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "I want hours please.",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, hours.",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use hours",
+   "label": "time",
+   "split": "train"
+  },
+  {
+   "text": "time loop",
+   "label": "time",
+   "split": "val"
+  },
+  {
+   "text": "time machine",
+   "label": "time",
+   "split": "val"
+  },
+  {
+   "text": "Stuck repeating yesterday.",
+   "label": "time",
+   "split": "test"
+  },
+  {
+   "text": "Everything freezes at midnight.",
+   "label": "time",
+   "split": "test"
+  },
+  {
+   "text": "Fix the past before the next tick.",
+   "label": "time",
+   "split": "test"
+  },
+  {
+   "text": "royal",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with royal.",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "I want royal please.",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, royal.",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use royal",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "palace",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with palace.",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "I want palace please.",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, palace.",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use palace",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "king",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with king.",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "I want king please.",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, king.",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use king",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "queen",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with queen.",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "I want queen please.",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, queen.",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use queen",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "crown",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with crown.",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "I want crown please.",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, crown.",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use crown",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "castle",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with castle.",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "I want castle please.",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, castle.",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use castle",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "monarch",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with monarch.",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "I want monarch please.",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, monarch.",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use monarch",
+   "label": "court",
+   "split": "train"
+  },
+  {
+   "text": "prince",
+   "label": "court",
+   "split": "val"
+  },
+  {
+   "text": "royalty",
+   "label": "court",
+   "split": "val"
+  },
+  {
+   "text": "A battle for the throne.",
+   "label": "court",
+   "split": "test"
+  },
+  {
+   "text": "The missing princess.",
+   "label": "court",
+   "split": "test"
+  },
+  {
+   "text": "Find the heir to a kingdom.",
+   "label": "court",
+   "split": "test"
+  },
+  {
+   "text": "music",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with music.",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "I want music please.",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, music.",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use music",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "flute",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with flute.",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "I want flute please.",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, flute.",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use flute",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "song",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with song.",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "I want song please.",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, song.",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use song",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "musician",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with musician.",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "I want musician please.",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, musician.",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use musician",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "melody",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with melody.",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "I want melody please.",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, melody.",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use melody",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "orchestra",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with orchestra.",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "I want orchestra please.",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, orchestra.",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use orchestra",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "concert",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with concert.",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "I want concert please.",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, concert.",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use concert",
+   "label": "music",
+   "split": "train"
+  },
+  {
+   "text": "singing",
+   "label": "music",
+   "split": "val"
+  },
+  {
+   "text": "band",
+   "label": "music",
+   "split": "val"
+  },
+  {
+   "text": "Find a forgotten tune.",
+   "label": "music",
+   "split": "test"
+  },
+  {
+   "text": "The silent violin.",
+   "label": "music",
+   "split": "test"
+  },
+  {
+   "text": "A bard on tour.",
+   "label": "music",
+   "split": "test"
+  },
+  {
+   "text": "letter",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with letter.",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "I want letter please.",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, letter.",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use letter",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "mail",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with mail.",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "I want mail please.",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, mail.",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use mail",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "post office",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with post office.",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "I want post office please.",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, post office.",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use post office",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "postmaster",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with postmaster.",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "I want postmaster please.",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, postmaster.",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use postmaster",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "envelope",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with envelope.",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "I want envelope please.",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, envelope.",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use envelope",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "postcard",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with postcard.",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "I want postcard please.",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, postcard.",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use postcard",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "delivery",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with delivery.",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "I want delivery please.",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, delivery.",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use delivery",
+   "label": "post",
+   "split": "train"
+  },
+  {
+   "text": "parcel",
+   "label": "post",
+   "split": "val"
+  },
+  {
+   "text": "mailbox",
+   "label": "post",
+   "split": "val"
+  },
+  {
+   "text": "A message without an address.",
+   "label": "post",
+   "split": "test"
+  },
+  {
+   "text": "The courier lost a package.",
+   "label": "post",
+   "split": "test"
+  },
+  {
+   "text": "Mystery of the missing stamp.",
+   "label": "post",
+   "split": "test"
+  }
+ ]
+}

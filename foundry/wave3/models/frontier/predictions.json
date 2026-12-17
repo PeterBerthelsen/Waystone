@@ -1,0 +1,290 @@
+[
+  {
+    "text": "For the next scene use tactics, hard, first skill, secondary goal, double.",
+    "target": {
+      "pack": "tactics",
+      "tier": 2,
+      "talent": "first",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "hold": 4
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a waystone frontier challenge with the requested details:\n\n---\n\n### Challenge Name: **\"The Crystal of the Ancients\"**\n\n**Objective:** \nTo collect the legendary crystal that grants the ability to control time itself.\n\n**Tier:** \n1st Tier\n\n**Talent:** \n- **First Skill:** Time Manipulation (20% chance)\n- **Secondary Goal:** \n  -",
+    "tuned": "{\"pack\":\"tactics\",\"tier\":2,\"talent\":\"first\",\"medal\":1,\"reward\":2,\"settings\":{\"hold\":4}}"
+  },
+  {
+    "text": "For the next scene use tactics, easy, first skill, secondary goal, double.",
+    "target": {
+      "pack": "tactics",
+      "tier": 0,
+      "talent": "first",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "hold": 2
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a simple waystone frontier challenge with the requested pack:\n\n### Challenge Name: \"The Crystal of Unyielding Strength\"\n\n#### Objective:\nTo gather the highest amount of crystals in the shortest time possible.\n\n#### Setup:\n- **Tactics**: Gather as many crystals as you can within 10 minutes.\n- **Easy Tier**: You have access to basic tools like a hammer and a saw",
+    "tuned": "{\"pack\":\"tactics\",\"tier\":0,\"talent\":\"first\",\"medal\":1,\"reward\":2,\"settings\":{\"hold\":2}}"
+  },
+  {
+    "text": "For the next scene use rpg, easy, first skill, secondary goal, triple.",
+    "target": {
+      "pack": "rpg",
+      "tier": 0,
+      "talent": "first",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "spirits": 2
+      }
+    },
+    "split": "test",
+    "base": "Sure! Let's design a waystone frontier challenge that fits your criteria:\n\n### Challenge Name: \"The Crystal of the Forgotten\"\n\n#### **Objective:** \nTo collect the legendary crystal from the ruins of an ancient civilization.\n\n#### **Tier:** Easy\n\n#### **Talent:** \n- **First Skill:** Gather Information\n- **Secondary Goal:** Unlock Ancient Knowledge\n- **Triple:** \n\n---\n\n**Challenge Description",
+    "tuned": "{\"pack\":\"rpg\",\"tier\":0,\"talent\":\"first\",\"medal\":1,\"reward\":3,\"settings\":{\"spirits\":2}}"
+  },
+  {
+    "text": "For the next scene use rpg, hard, second skill, primary goal, double.",
+    "target": {
+      "pack": "rpg",
+      "tier": 2,
+      "talent": "second",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "spirits": 4
+      }
+    },
+    "split": "test",
+    "base": "Sure! Let's design a waystone frontier challenge that fits your criteria:\n\n### Challenge Name: \"The Crystal of the Ancients\"\n\n#### **Objective:** \nTo unlock the ancient crystal that holds the key to unlocking the legendary realm of Eldoria.\n\n#### **Tier:** \n**Hard**\n\n#### **Talent:** \n- **Primary Goal:** \n  - Discover the hidden chambers within Eldoria.\n  \n-",
+    "tuned": "{\"pack\":\"rpg\",\"tier\":2,\"talent\":\"second\",\"medal\":0,\"reward\":2,\"settings\":{\"spirits\":4}}"
+  },
+  {
+    "text": "For the next scene use rogue, hard, draft, secondary goal, triple.",
+    "target": {
+      "pack": "rogue",
+      "tier": 2,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "foes": 4
+      }
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"pack_id\": \"Rogue\",\n  \"tier\": \"Hard\",\n  \"talent\": \"Draft\",\n  \"medal_index\": \"Secondary Goal\",\n  \"crystal_reward\": \"Triple\",\n  \"native_settings\": {\n    \"challenge_type\": \"Rogue Challenge\",\n    \"difficulty_level\": \"High\",\n    \"objective\": \"Craft a Rogue-like character with",
+    "tuned": "{\"pack\":\"rogue\",\"tier\":2,\"talent\":\"draft\",\"medal\":1,\"reward\":3,\"settings\":{\"foes\":4}}"
+  },
+  {
+    "text": "For the next scene use rogue, standard, second skill, secondary goal, double.",
+    "target": {
+      "pack": "rogue",
+      "tier": 1,
+      "talent": "second",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "foes": 3
+      }
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"pack_id\": \"Rogue\",\n  \"tier\": \"Standard\",\n  \"talent\": \"Second Skill\",\n  \"medal_index\": \"Secondary Goal\",\n  \"crystal_reward\": \"Double\",\n  \"native_settings\": {\n    \"level_up_cost\": \"1000\",\n    \"skill_points_per_level\": \"50\"\n  }\n}\n```",
+    "tuned": "{\"pack\":\"rogue\",\"tier\":1,\"talent\":\"second\",\"medal\":1,\"reward\":2,\"settings\":{\"foes\":3}}"
+  },
+  {
+    "text": "For the next scene use survival, standard, draft, primary goal, triple.",
+    "target": {
+      "pack": "survival",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "days": 3
+      }
+    },
+    "split": "test",
+    "base": "Sure! Let's design a waystone frontier challenge that fits the given criteria:\n\n### Challenge Name: \"The Crystal of the Ancients\"\n\n#### **JSON Pack ID:** 1234567890\n\n#### **Tier:** Standard\n\n#### **Talent:** Expert\n\n#### **Medal Index:** 10\n\n#### **Crystal Reward:** 1000000",
+    "tuned": "{\"pack\":\"survival\",\"tier\":1,\"talent\":\"draft\",\"medal\":0,\"reward\":3,\"settings\":{\"days\":3}}"
+  },
+  {
+    "text": "For the next scene use survival, easy, draft, primary goal, double.",
+    "target": {
+      "pack": "survival",
+      "tier": 0,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "days": 2
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a waystone frontier challenge with the specified details:\n\n---\n\n### Challenge Name: **\"Survival in the Crystal Realm\"**\n\n**Objective:** Survive in the Crystal Realm, earning the highest possible score.\n\n**Tier:** Easy\n\n**Talent:** Craftsmanship\n\n**Medal Index:** 100\n\n**Crystal Reward:** 5000 Crystal Points",
+    "tuned": "{\"pack\":\"survival\",\"tier\":0,\"talent\":\"draft\",\"medal\":0,\"reward\":2,\"settings\":{\"days\":2}}"
+  },
+  {
+    "text": "For the next scene use builder, hard, second skill, secondary goal, double.",
+    "target": {
+      "pack": "builder",
+      "tier": 2,
+      "talent": "second",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "months": 13
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a Waystone Frontier Challenge with the specified details:\n\n### Design: Waystone Frontier Challenge\n\n#### **JSON Pack ID:** 1234567890\n- **Tier:** Advanced\n- **Talent:** Expert\n- **Medal Index:** 10\n- **Crystal Reward:** 5000\n- **Native Settings:",
+    "tuned": "{\"pack\":\"builder\",\"tier\":2,\"talent\":\"second\",\"medal\":1,\"reward\":2,\"settings\":{\"months\":13}}"
+  },
+  {
+    "text": "For the next scene use builder, hard, second skill, primary goal, triple.",
+    "target": {
+      "pack": "builder",
+      "tier": 2,
+      "talent": "second",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "months": 13
+      }
+    },
+    "split": "test",
+    "base": "Sure! Let's design a waystone frontier challenge that fits your criteria:\n\n### Challenge Name: \"The Crystal of the Ancients\"\n\n#### **JSON Pack ID:** 1234567890\n\n#### **Tier:** Advanced\n\n#### **Talent:** Builder\n\n#### **Medal Index:** 10\n\n#### **Crystal Reward:** 10000000",
+    "tuned": "{\"pack\":\"builder\",\"tier\":2,\"talent\":\"second\",\"medal\":0,\"reward\":3,\"settings\":{\"months\":13}}"
+  },
+  {
+    "text": "For the next scene use factory, standard, draft, primary goal, triple.",
+    "target": {
+      "pack": "factory",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "quota": 6
+      }
+    },
+    "split": "test",
+    "base": "Sure! Let's design a waystone frontier challenge using the provided JSON pack details.\n\n### Challenge Details:\n- **JSON Pack ID:** `1234567890`\n- **Tier:** `primary`\n- **Talent:** `factory`\n- **Medal Index:** `100`\n- **Crystal Reward:** `10000`\n- **Native Settings:",
+    "tuned": "{\"pack\":\"factory\",\"tier\":1,\"talent\":\"draft\",\"medal\":0,\"reward\":3,\"settings\":{\"quota\":6}}"
+  },
+  {
+    "text": "For the next scene use factory, easy, second skill, secondary goal, triple.",
+    "target": {
+      "pack": "factory",
+      "tier": 0,
+      "talent": "second",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "quota": 5
+      }
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"pack_id\": \"factory\",\n  \"tier\": \"easy\",\n  \"talent\": \"second\",\n  \"medal_index\": \"secondary\",\n  \"crystal_reward\": \"triple\",\n  \"native_settings\": {\n    \"challenge_type\": \"factory\",\n    \"skill_level\": \"second\",\n    \"reward_multiplier\": 3,\n    \"difficulty\": \"medium",
+    "tuned": "{\"pack\":\"factory\",\"tier\":0,\"talent\":\"second\",\"medal\":1,\"reward\":3,\"settings\":{\"quota\":5}}"
+  },
+  {
+    "text": "For the next scene use farm, standard, first skill, secondary goal, double.",
+    "target": {
+      "pack": "farm",
+      "tier": 1,
+      "talent": "first",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "target": 6
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a Waystone Frontier Challenge with the given details:\n\n### Design: Waystone Frontier Challenge\n\n#### **Challenge Name:** \"The Crystal of the Ancients\"\n\n**Objective:** To collect the legendary Crystal of the Ancients, which grants the player a rare artifact that can unlock new levels in the Waystone Frontier.\n\n---\n\n### **Tier 1 (Standard)**\n- **T",
+    "tuned": "{\"pack\":\"farm\",\"tier\":1,\"talent\":\"first\",\"medal\":1,\"reward\":2,\"settings\":{\"target\":6}}"
+  },
+  {
+    "text": "For the next scene use farm, hard, draft, primary goal, triple.",
+    "target": {
+      "pack": "farm",
+      "tier": 2,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "target": 7
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a Waystone Frontier Challenge with the requested details:\n\n---\n\n### Design: Waystone Frontier Challenge\n\n#### **Scene:** Farming\n\n#### **Tier:** Hard\n\n#### **Talent:** Draft\n\n#### **Medal Index:** Primary Goal: Triple\n\n#### **Crystal Reward:** 1000 Crystal\n\n#### **Native Settings:**\n\n- **Objective:** To cultivate a",
+    "tuned": "{\"pack\":\"farm\",\"tier\":2,\"talent\":\"draft\",\"medal\":0,\"reward\":3,\"settings\":{\"target\":7}}"
+  },
+  {
+    "text": "For the next scene use sandbox, hard, second skill, secondary goal, triple.",
+    "target": {
+      "pack": "sandbox",
+      "tier": 2,
+      "talent": "second",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "towers": 7
+      }
+    },
+    "split": "test",
+    "base": "```json\n{\n  \"pack_id\": \"SANDBURY\",\n  \"tier\": \"Hard\",\n  \"talent\": \"Second Skill\",\n  \"medal_index\": \"Triple\",\n  \"crystal_reward\": \"100000\",\n  \"native_settings\": {\n    \"challenge_type\": \"Frontier Challenge\",\n    \"objective\": \"Secondary Goal\",\n    \"reward_multiplier",
+    "tuned": "{\"pack\":\"sandbox\",\"tier\":2,\"talent\":\"second\",\"medal\":1,\"reward\":3,\"settings\":{\"towers\":7}}"
+  },
+  {
+    "text": "For the next scene use sandbox, standard, draft, secondary goal, triple.",
+    "target": {
+      "pack": "sandbox",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "towers": 6
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's an example of how you might design a Waystone Frontier Challenge for the next scene using the provided JSON pack:\n\n```json\n{\n  \"scene\": {\n    \"name\": \"The Crystal Cave\",\n    \"description\": \"A mysterious cave with ancient crystals that hold secrets.\",\n    \"difficulty\": \"Sandbox\",\n    \"gold\": 10,\n    \"silver\": 5,\n",
+    "tuned": "{\"pack\":\"sandbox\",\"tier\":1,\"talent\":\"draft\",\"medal\":1,\"reward\":3,\"settings\":{\"towers\":6}}"
+  },
+  {
+    "text": "For the next scene use empire, hard, draft, secondary goal, triple.",
+    "target": {
+      "pack": "empire",
+      "tier": 2,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "rounds": 16
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a waystone frontier challenge based on the provided details:\n\n### Challenge Name: \"Empire of Valor\"\n\n#### **Objective:** \nTo conquer the Empire of Valor, a vast and treacherous realm filled with ancient ruins and powerful artifacts.\n\n#### **Tier:** \n**Hard**\n\n#### **Talent:** \n- **Advanced Engineer**\n- **Diplomatic Expert**\n-",
+    "tuned": "{\"pack\":\"empire\",\"tier\":2,\"talent\":\"draft\",\"medal\":1,\"reward\":3,\"settings\":{\"rounds\":16}}"
+  },
+  {
+    "text": "For the next scene use empire, hard, first skill, primary goal, triple.",
+    "target": {
+      "pack": "empire",
+      "tier": 2,
+      "talent": "first",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "rounds": 16
+      }
+    },
+    "split": "test",
+    "base": "Sure! Here's a design for a Waystone Frontier Challenge with the given details:\n\n---\n\n### Design: Empire Hard First Skill Challenge\n\n#### **Tier:** 1st Tier\n#### **Talent:** Empyrean Forge\n#### **Medal Index:** 3rd\n#### **Crystal Reward:** 5000 Crystal\n#### **Native Settings:**\n- **Objective:** To build an empire",
+    "tuned": "{\"pack\":\"empire\",\"tier\":2,\"talent\":\"first\",\"medal\":0,\"reward\":3,\"settings\":{\"rounds\":16}}"
+  }
+]

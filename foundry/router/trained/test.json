@@ -1,0 +1,446 @@
+[
+  {
+    "prompt": "Swap fruit into rows of three.",
+    "target": "match3",
+    "choice": "match3",
+    "confidence": 0.931655
+  },
+  {
+    "prompt": "Make combos by trading adjacent candies.",
+    "target": "match3",
+    "choice": "match3",
+    "confidence": 0.932139
+  },
+  {
+    "prompt": "Win by connecting four pieces.",
+    "target": "lines",
+    "choice": "lines",
+    "confidence": 0.994973
+  },
+  {
+    "prompt": "Try to complete a diagonal before your opponent.",
+    "target": "lines",
+    "choice": "lines",
+    "confidence": 0.984196
+  },
+  {
+    "prompt": "The highest numbered card takes the pot.",
+    "target": "cards",
+    "choice": "cards",
+    "confidence": 0.894783
+  },
+  {
+    "prompt": "Trump your opponent with a royal suit.",
+    "target": "cards",
+    "choice": "cards",
+    "confidence": 0.868538
+  },
+  {
+    "prompt": "Test my history knowledge.",
+    "target": "quiz",
+    "choice": "quiz",
+    "confidence": 0.631866
+  },
+  {
+    "prompt": "Pick the correct fact from four possibilities.",
+    "target": "quiz",
+    "choice": "lines",
+    "confidence": 0.372557
+  },
+  {
+    "prompt": "Shove boxes onto warehouse targets.",
+    "target": "push",
+    "choice": "push",
+    "confidence": 0.878528
+  },
+  {
+    "prompt": "Move cargo onto the marked docks.",
+    "target": "push",
+    "choice": "push",
+    "confidence": 0.936281
+  },
+  {
+    "prompt": "A group votes after hearing clues.",
+    "target": "party",
+    "choice": "party",
+    "confidence": 0.479825
+  },
+  {
+    "prompt": "Guess a direction in secret with friends.",
+    "target": "party",
+    "choice": "party",
+    "confidence": 0.944418
+  },
+  {
+    "prompt": "The choices I make change the narrative.",
+    "target": "story",
+    "choice": "story",
+    "confidence": 0.943371
+  },
+  {
+    "prompt": "Give me a book with branching paths.",
+    "target": "story",
+    "choice": "story",
+    "confidence": 0.852812
+  },
+  {
+    "prompt": "Search cabinets for clues and open the door.",
+    "target": "escape",
+    "choice": "escape",
+    "confidence": 0.990771
+  },
+  {
+    "prompt": "Get me out of a locked observatory.",
+    "target": "escape",
+    "choice": "escape",
+    "confidence": 0.981085
+  },
+  {
+    "prompt": "Press keys in time to a song.",
+    "target": "rhythm",
+    "choice": "runner",
+    "confidence": 0.234497
+  },
+  {
+    "prompt": "Hit the notes as they fall.",
+    "target": "rhythm",
+    "choice": "rhythm",
+    "confidence": 0.922578
+  },
+  {
+    "prompt": "Move units on squares one turn at a time.",
+    "target": "tactics",
+    "choice": "tactics",
+    "confidence": 0.931343
+  },
+  {
+    "prompt": "Hold a beacon with a squad for several turns.",
+    "target": "tactics",
+    "choice": "tactics",
+    "confidence": 0.997856
+  },
+  {
+    "prompt": "Raise a team of magical pets.",
+    "target": "rpg",
+    "choice": "rpg",
+    "confidence": 0.972794
+  },
+  {
+    "prompt": "Train spirits to beat the gatekeeper.",
+    "target": "rpg",
+    "choice": "rpg",
+    "confidence": 0.998605
+  },
+  {
+    "prompt": "The monsters move only after I take a step.",
+    "target": "rogue",
+    "choice": "rogue",
+    "confidence": 0.643244
+  },
+  {
+    "prompt": "A different dungeon and key on every run.",
+    "target": "rogue",
+    "choice": "dungeon",
+    "confidence": 0.492603
+  },
+  {
+    "prompt": "Collect logs and berries before nightfall.",
+    "target": "survival",
+    "choice": "rpg",
+    "confidence": 0.25702
+  },
+  {
+    "prompt": "Stay fed and build a hut.",
+    "target": "survival",
+    "choice": "survival",
+    "confidence": 0.569319
+  },
+  {
+    "prompt": "Make roads and homes on a budget.",
+    "target": "builder",
+    "choice": "builder",
+    "confidence": 0.987665
+  },
+  {
+    "prompt": "Keep a small city's finances afloat.",
+    "target": "builder",
+    "choice": "builder",
+    "confidence": 0.132259
+  },
+  {
+    "prompt": "Automate the movement of ore to a mill.",
+    "target": "factory",
+    "choice": "factory",
+    "confidence": 0.963586
+  },
+  {
+    "prompt": "Meet quotas using belts and machinery.",
+    "target": "factory",
+    "choice": "factory",
+    "confidence": 0.926694
+  },
+  {
+    "prompt": "Water seedlings until harvest.",
+    "target": "farm",
+    "choice": "farm",
+    "confidence": 0.81538
+  },
+  {
+    "prompt": "Tend a field of pumpkins every day.",
+    "target": "farm",
+    "choice": "arena",
+    "confidence": 0.484332
+  },
+  {
+    "prompt": "Match a tower blueprint with cubes.",
+    "target": "sandbox",
+    "choice": "sandbox",
+    "confidence": 0.997175
+  },
+  {
+    "prompt": "Let me place and remove coloured bricks.",
+    "target": "sandbox",
+    "choice": "match3",
+    "confidence": 0.284229
+  },
+  {
+    "prompt": "Research technology while conquering territory.",
+    "target": "empire",
+    "choice": "empire",
+    "confidence": 0.999979
+  },
+  {
+    "prompt": "Grow my nation across a continent.",
+    "target": "empire",
+    "choice": "factory",
+    "confidence": 0.237753
+  },
+  {
+    "prompt": "Hold off successive groups at my gate.",
+    "target": "defense",
+    "choice": "dungeon",
+    "confidence": 0.636571
+  },
+  {
+    "prompt": "Protect a route with sentry towers.",
+    "target": "defense",
+    "choice": "defense",
+    "confidence": 0.977552
+  },
+  {
+    "prompt": "Build up resources and rush a rival base.",
+    "target": "rts",
+    "choice": "rts",
+    "confidence": 0.908567
+  },
+  {
+    "prompt": "Command scouts without waiting for turns.",
+    "target": "rts",
+    "choice": "tactics",
+    "confidence": 0.665735
+  },
+  {
+    "prompt": "Lead a minion wave to a crystal.",
+    "target": "moba",
+    "choice": "moba",
+    "confidence": 0.987649
+  },
+  {
+    "prompt": "March down a lane with allied units.",
+    "target": "moba",
+    "choice": "moba",
+    "confidence": 0.637338
+  },
+  {
+    "prompt": "Hop from rock to rock to the summit.",
+    "target": "platform",
+    "choice": "platform",
+    "confidence": 0.478486
+  },
+  {
+    "prompt": "Collect stars on floating platforms.",
+    "target": "platform",
+    "choice": "platform",
+    "confidence": 0.998654
+  },
+  {
+    "prompt": "Get new abilities to revisit earlier areas.",
+    "target": "explore",
+    "choice": "world",
+    "confidence": 0.322604
+  },
+  {
+    "prompt": "Find wings and return to an unreachable ledge.",
+    "target": "explore",
+    "choice": "explore",
+    "confidence": 0.556774
+  },
+  {
+    "prompt": "Leap over obstacles on an endless track.",
+    "target": "runner",
+    "choice": "runner",
+    "confidence": 0.98607
+  },
+  {
+    "prompt": "Compete against a recording of my run.",
+    "target": "runner",
+    "choice": "runner",
+    "confidence": 0.444991
+  },
+  {
+    "prompt": "Stay clear of floating orbs while grabbing stars.",
+    "target": "arena",
+    "choice": "platform",
+    "confidence": 0.769759
+  },
+  {
+    "prompt": "Chase a high score in a single arena.",
+    "target": "arena",
+    "choice": "arena",
+    "confidence": 0.886455
+  },
+  {
+    "prompt": "Press floor plates to unlock a gate.",
+    "target": "dungeon",
+    "choice": "dungeon",
+    "confidence": 0.363596
+  },
+  {
+    "prompt": "Light two rings in a dungeon.",
+    "target": "dungeon",
+    "choice": "dungeon",
+    "confidence": 0.998308
+  },
+  {
+    "prompt": "Bring friends out of a cavern with crystals.",
+    "target": "expedition",
+    "choice": "expedition",
+    "confidence": 0.984329
+  },
+  {
+    "prompt": "Help downed teammates as we flee underground.",
+    "target": "expedition",
+    "choice": "moba",
+    "confidence": 0.262384
+  },
+  {
+    "prompt": "Pick up rare items and get stronger.",
+    "target": "loot",
+    "choice": "sport",
+    "confidence": 0.37093
+  },
+  {
+    "prompt": "Unlock boons while collecting treasure.",
+    "target": "loot",
+    "choice": "loot",
+    "confidence": 0.812326
+  },
+  {
+    "prompt": "Face a single opponent in the ring.",
+    "target": "duel",
+    "choice": "duel",
+    "confidence": 0.526671
+  },
+  {
+    "prompt": "Time your guard against a sparring partner.",
+    "target": "duel",
+    "choice": "duel",
+    "confidence": 0.961448
+  },
+  {
+    "prompt": "Sneak past patrols without being spotted.",
+    "target": "stealth",
+    "choice": "stealth",
+    "confidence": 0.990446
+  },
+  {
+    "prompt": "Stay out of the guards' sight.",
+    "target": "stealth",
+    "choice": "duel",
+    "confidence": 0.505544
+  },
+  {
+    "prompt": "Evade descending debris on a moving screen.",
+    "target": "scroll",
+    "choice": "scroll",
+    "confidence": 0.945538
+  },
+  {
+    "prompt": "Pilot through falling objects and gather energy.",
+    "target": "scroll",
+    "choice": "scroll",
+    "confidence": 0.999874
+  },
+  {
+    "prompt": "Take control of three marked positions.",
+    "target": "capture",
+    "choice": "capture",
+    "confidence": 0.931308
+  },
+  {
+    "prompt": "Claim objectives in a first person view.",
+    "target": "capture",
+    "choice": "capture",
+    "confidence": 0.668267
+  },
+  {
+    "prompt": "Drive through checkpoints around a circuit.",
+    "target": "race",
+    "choice": "race",
+    "confidence": 0.99971
+  },
+  {
+    "prompt": "Steer a fast car around bends.",
+    "target": "race",
+    "choice": "race",
+    "confidence": 0.981977
+  },
+  {
+    "prompt": "Fly a craft through hoops in the sky.",
+    "target": "flight",
+    "choice": "flight",
+    "confidence": 0.861391
+  },
+  {
+    "prompt": "Adjust altitude and dock a shuttle.",
+    "target": "flight",
+    "choice": "flight",
+    "confidence": 0.998159
+  },
+  {
+    "prompt": "Kick a ball into a net.",
+    "target": "sport",
+    "choice": "sport",
+    "confidence": 0.99415
+  },
+  {
+    "prompt": "Get the puck across their goal line.",
+    "target": "sport",
+    "choice": "push",
+    "confidence": 0.398901
+  },
+  {
+    "prompt": "Stay alive as the safe circle gets smaller.",
+    "target": "royale",
+    "choice": "royale",
+    "confidence": 0.91611
+  },
+  {
+    "prompt": "Be the last one in a closing ring.",
+    "target": "royale",
+    "choice": "royale",
+    "confidence": 0.888119
+  },
+  {
+    "prompt": "Gather relics in a persistent online universe.",
+    "target": "world",
+    "choice": "world",
+    "confidence": 0.988994
+  },
+  {
+    "prompt": "Meet other people across connected regions.",
+    "target": "world",
+    "choice": "factory",
+    "confidence": 0.705854
+  }
+]

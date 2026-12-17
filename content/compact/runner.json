@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "runner@1",
+  "title": "Midnight Runner",
+  "seed": 56358,
+  "view": "2d",
+  "theme": "alpine",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "distance": 65
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Quayside",
+      "tier": 0,
+      "talent": "second",
+      "seed": 56358,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Lantern street",
+      "tier": 1,
+      "talent": "first",
+      "seed": 64277,
+      "settings": {
+        "distance": 85
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "Sky parade",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 72196,
+      "settings": {
+        "distance": 105
+      }
+    }
+  ]
+}

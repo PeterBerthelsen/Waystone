@@ -1,0 +1,44 @@
+{
+  "format": 2,
+  "pack": "farm@1",
+  "title": "Rooftop Farming",
+  "seed": 89210,
+  "view": "2d",
+  "theme": "alpine",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "days": 15,
+    "target": 6
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Spring sowing",
+      "tier": 0,
+      "talent": "first",
+      "seed": 89210,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Rain garden",
+      "tier": 1,
+      "talent": "second",
+      "seed": 97129,
+      "settings": {
+        "target": 8
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "Harvest moon",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 5048,
+      "settings": {
+        "target": 10
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+name: Waystone
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --no-fund --no-audit
+      - run: npx playwright install --with-deps webkit
+      - run: npm run verify
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: test-results
+          path: |
+            dist/checks/*.png
+            dist/traces/results.json
+            dist/campaigns/results.json
+            dist/tour-proofs/results.json
+            dist/compact-proofs/results.json
+            dist/metrics/*.json
+            dist/asset-report.json

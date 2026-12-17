@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "loot@1",
+  "title": "Amber Run",
+  "seed": 42,
+  "view": "2d",
+  "theme": "ember",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "target": 7
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Trail of amber",
+      "tier": 0,
+      "talent": "first",
+      "seed": 42,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Sun fragments",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7961,
+      "settings": {
+        "target": 10
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "The old shrine",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15880,
+      "settings": {
+        "target": 13
+      }
+    }
+  ]
+}

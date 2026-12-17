@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Take the charm to the last checkpoint.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Teleport me backwards.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Return to where I saved.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Let me jump over a platform.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Boost me up to the next floor.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Get above that high shelf.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  }
+]

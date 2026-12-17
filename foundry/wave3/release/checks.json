@@ -1,0 +1,1556 @@
+[
+  {
+    "id": "match3",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 807,
+        "seed": 807,
+        "attempts": 1,
+        "won": true,
+        "actions": 24,
+        "ticks": 0,
+        "checksum": "8e167dac",
+        "content": "11bfa624",
+        "stars": 2
+      },
+      {
+        "level": 2,
+        "original": 8726,
+        "seed": 8726,
+        "attempts": 1,
+        "won": true,
+        "actions": 28,
+        "ticks": 0,
+        "checksum": "4d6eef26",
+        "content": "9aa0517d",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 16645,
+        "seed": 16645,
+        "attempts": 1,
+        "won": true,
+        "actions": 46,
+        "ticks": 0,
+        "checksum": "259ed8e5",
+        "content": "9462246f",
+        "stars": 2
+      }
+    ]
+  },
+  {
+    "id": "lines",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 1038,
+        "seed": 1038,
+        "attempts": 1,
+        "won": true,
+        "actions": 6,
+        "ticks": 0,
+        "checksum": "25773d1f",
+        "content": "b66e7192",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 8957,
+        "seed": 8957,
+        "attempts": 1,
+        "won": true,
+        "actions": 5,
+        "ticks": 0,
+        "checksum": "1f8ad649",
+        "content": "45285c7b",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 16876,
+        "seed": 16876,
+        "attempts": 1,
+        "won": true,
+        "actions": 6,
+        "ticks": 0,
+        "checksum": "c15daa2e",
+        "content": "0e476cdb",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "cards",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 1269,
+        "seed": 1269,
+        "attempts": 1,
+        "won": true,
+        "actions": 7,
+        "ticks": 0,
+        "checksum": "f50ee23d",
+        "content": "07c47392",
+        "stars": 2
+      },
+      {
+        "level": 2,
+        "original": 9188,
+        "seed": 9188,
+        "attempts": 1,
+        "won": true,
+        "actions": 9,
+        "ticks": 0,
+        "checksum": "7a567df4",
+        "content": "e022664f",
+        "stars": 2
+      },
+      {
+        "level": 3,
+        "original": 17107,
+        "seed": 17107,
+        "attempts": 1,
+        "won": true,
+        "actions": 9,
+        "ticks": 0,
+        "checksum": "43f58826",
+        "content": "f37c2f6f",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "quiz",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 1500,
+        "seed": 1500,
+        "attempts": 1,
+        "won": true,
+        "actions": 5,
+        "ticks": 0,
+        "checksum": "82bf37af",
+        "content": "323e5f64",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 9419,
+        "seed": 9419,
+        "attempts": 1,
+        "won": true,
+        "actions": 5,
+        "ticks": 0,
+        "checksum": "e2d4e602",
+        "content": "4f05f400",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 17338,
+        "seed": 17338,
+        "attempts": 1,
+        "won": true,
+        "actions": 5,
+        "ticks": 0,
+        "checksum": "665eb9da",
+        "content": "97362cb1",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "push",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 1731,
+        "seed": 1731,
+        "attempts": 1,
+        "won": true,
+        "actions": 19,
+        "ticks": 0,
+        "checksum": "da068ca4",
+        "content": "879c10c8",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 9650,
+        "seed": 9650,
+        "attempts": 1,
+        "won": true,
+        "actions": 30,
+        "ticks": 0,
+        "checksum": "cdc5d15b",
+        "content": "052f5364",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 17569,
+        "seed": 17569,
+        "attempts": 1,
+        "won": true,
+        "actions": 31,
+        "ticks": 0,
+        "checksum": "8a87e147",
+        "content": "eb1ce8d2",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "party",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 1962,
+        "seed": 1962,
+        "attempts": 1,
+        "won": true,
+        "actions": 5,
+        "ticks": 0,
+        "checksum": "4b4885d7",
+        "content": "e4e50a1d",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 9881,
+        "seed": 9881,
+        "attempts": 1,
+        "won": true,
+        "actions": 6,
+        "ticks": 0,
+        "checksum": "737c0bea",
+        "content": "46a29068",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 17800,
+        "seed": 17800,
+        "attempts": 1,
+        "won": true,
+        "actions": 7,
+        "ticks": 0,
+        "checksum": "a641a36a",
+        "content": "06955b68",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "story",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 2193,
+        "seed": 2193,
+        "attempts": 1,
+        "won": true,
+        "actions": 2,
+        "ticks": 0,
+        "checksum": "8e632e16",
+        "content": "93b3b49d",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 10112,
+        "seed": 10112,
+        "attempts": 1,
+        "won": true,
+        "actions": 2,
+        "ticks": 0,
+        "checksum": "a2dac6d1",
+        "content": "55c74c66",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 18031,
+        "seed": 18031,
+        "attempts": 1,
+        "won": true,
+        "actions": 2,
+        "ticks": 0,
+        "checksum": "59ee01c9",
+        "content": "cab5f6ca",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "escape",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 2424,
+        "seed": 2424,
+        "attempts": 1,
+        "won": true,
+        "actions": 4,
+        "ticks": 0,
+        "checksum": "04295fb7",
+        "content": "546fb2e2",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 10343,
+        "seed": 10343,
+        "attempts": 1,
+        "won": true,
+        "actions": 7,
+        "ticks": 0,
+        "checksum": "3c09dc66",
+        "content": "d212f0b2",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 18262,
+        "seed": 18262,
+        "attempts": 1,
+        "won": true,
+        "actions": 7,
+        "ticks": 0,
+        "checksum": "dbd32c17",
+        "content": "3b7764e8",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "rhythm",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 2655,
+        "seed": 2655,
+        "attempts": 1,
+        "won": true,
+        "actions": 36,
+        "ticks": 1463,
+        "checksum": "0d06b2ff",
+        "content": "cae4950b",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 10574,
+        "seed": 10574,
+        "attempts": 1,
+        "won": true,
+        "actions": 36,
+        "ticks": 1300,
+        "checksum": "a477458f",
+        "content": "28cf4542",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 18493,
+        "seed": 18493,
+        "attempts": 1,
+        "won": true,
+        "actions": 36,
+        "ticks": 1170,
+        "checksum": "9022aecc",
+        "content": "adbdfac1",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "tactics",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 2886,
+        "seed": 2886,
+        "attempts": 1,
+        "won": true,
+        "actions": 12,
+        "ticks": 0,
+        "checksum": "58cc4d32",
+        "content": "89089f07",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 10805,
+        "seed": 10805,
+        "attempts": 1,
+        "won": true,
+        "actions": 14,
+        "ticks": 0,
+        "checksum": "2f01dad1",
+        "content": "a9eb8516",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 18724,
+        "seed": 18724,
+        "attempts": 1,
+        "won": true,
+        "actions": 16,
+        "ticks": 0,
+        "checksum": "ef79733d",
+        "content": "c7610de4",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "rpg",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 3117,
+        "seed": 3117,
+        "attempts": 1,
+        "won": true,
+        "actions": 23,
+        "ticks": 0,
+        "checksum": "72c3a11b",
+        "content": "9bb5e908",
+        "stars": 2
+      },
+      {
+        "level": 2,
+        "original": 11036,
+        "seed": 11036,
+        "attempts": 1,
+        "won": true,
+        "actions": 32,
+        "ticks": 0,
+        "checksum": "05238106",
+        "content": "02493976",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 18955,
+        "seed": 18955,
+        "attempts": 1,
+        "won": true,
+        "actions": 26,
+        "ticks": 0,
+        "checksum": "c341d704",
+        "content": "167f2d2e",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "rogue",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 3348,
+        "seed": 3348,
+        "attempts": 1,
+        "won": true,
+        "actions": 14,
+        "ticks": 0,
+        "checksum": "8651edc5",
+        "content": "86581db6",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 11267,
+        "seed": 11267,
+        "attempts": 1,
+        "won": true,
+        "actions": 14,
+        "ticks": 0,
+        "checksum": "07d35da6",
+        "content": "c500e3d8",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 19186,
+        "seed": 19186,
+        "attempts": 1,
+        "won": true,
+        "actions": 14,
+        "ticks": 0,
+        "checksum": "861c718f",
+        "content": "46749021",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "survival",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 3579,
+        "seed": 3579,
+        "attempts": 1,
+        "won": true,
+        "actions": 19,
+        "ticks": 0,
+        "checksum": "072725b4",
+        "content": "583cd9d0",
+        "stars": 1
+      },
+      {
+        "level": 2,
+        "original": 11498,
+        "seed": 11498,
+        "attempts": 1,
+        "won": true,
+        "actions": 25,
+        "ticks": 0,
+        "checksum": "9fadd27d",
+        "content": "4992a5f4",
+        "stars": 1
+      },
+      {
+        "level": 3,
+        "original": 19417,
+        "seed": 19417,
+        "attempts": 1,
+        "won": true,
+        "actions": 31,
+        "ticks": 0,
+        "checksum": "3adb064c",
+        "content": "5483c61e",
+        "stars": 1
+      }
+    ]
+  },
+  {
+    "id": "builder",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 3810,
+        "seed": 3810,
+        "attempts": 1,
+        "won": true,
+        "actions": 25,
+        "ticks": 0,
+        "checksum": "9ae16a3b",
+        "content": "8fef4a87",
+        "stars": 2
+      },
+      {
+        "level": 2,
+        "original": 11729,
+        "seed": 11729,
+        "attempts": 1,
+        "won": true,
+        "actions": 36,
+        "ticks": 0,
+        "checksum": "f9743204",
+        "content": "c1b7746a",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 19648,
+        "seed": 19648,
+        "attempts": 1,
+        "won": true,
+        "actions": 39,
+        "ticks": 0,
+        "checksum": "aed61fec",
+        "content": "1588f9b8",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "factory",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 4041,
+        "seed": 4041,
+        "attempts": 1,
+        "won": true,
+        "actions": 16,
+        "ticks": 0,
+        "checksum": "17190949",
+        "content": "9f57b155",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 11960,
+        "seed": 11960,
+        "attempts": 1,
+        "won": true,
+        "actions": 17,
+        "ticks": 0,
+        "checksum": "d027cac0",
+        "content": "5b9ad8b2",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 19879,
+        "seed": 19879,
+        "attempts": 1,
+        "won": true,
+        "actions": 19,
+        "ticks": 0,
+        "checksum": "754ef0a0",
+        "content": "c0e9a349",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "farm",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 4272,
+        "seed": 4272,
+        "attempts": 1,
+        "won": true,
+        "actions": 21,
+        "ticks": 0,
+        "checksum": "7e16ce34",
+        "content": "9b6a549d",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 12191,
+        "seed": 12191,
+        "attempts": 1,
+        "won": true,
+        "actions": 28,
+        "ticks": 0,
+        "checksum": "11e2738d",
+        "content": "dd94cd24",
+        "stars": 2
+      },
+      {
+        "level": 3,
+        "original": 20110,
+        "seed": 20110,
+        "attempts": 1,
+        "won": true,
+        "actions": 35,
+        "ticks": 0,
+        "checksum": "e6bd2f3d",
+        "content": "01c41da9",
+        "stars": 2
+      }
+    ]
+  },
+  {
+    "id": "sandbox",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 4503,
+        "seed": 4503,
+        "attempts": 1,
+        "won": true,
+        "actions": 21,
+        "ticks": 0,
+        "checksum": "0992772b",
+        "content": "91ae0522",
+        "stars": 2
+      },
+      {
+        "level": 2,
+        "original": 12422,
+        "seed": 12422,
+        "attempts": 1,
+        "won": true,
+        "actions": 27,
+        "ticks": 0,
+        "checksum": "eaeb70c1",
+        "content": "901122b1",
+        "stars": 2
+      },
+      {
+        "level": 3,
+        "original": 20341,
+        "seed": 20341,
+        "attempts": 1,
+        "won": true,
+        "actions": 38,
+        "ticks": 0,
+        "checksum": "71121583",
+        "content": "36e8654e",
+        "stars": 2
+      }
+    ]
+  },
+  {
+    "id": "empire",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 4734,
+        "seed": 4734,
+        "attempts": 1,
+        "won": true,
+        "actions": 14,
+        "ticks": 0,
+        "checksum": "366b4b65",
+        "content": "339c19a5",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 12653,
+        "seed": 12653,
+        "attempts": 1,
+        "won": true,
+        "actions": 17,
+        "ticks": 0,
+        "checksum": "21887104",
+        "content": "ee8536af",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 20572,
+        "seed": 20572,
+        "attempts": 1,
+        "won": true,
+        "actions": 20,
+        "ticks": 0,
+        "checksum": "92ab87b7",
+        "content": "98f6f2be",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "defense",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 4965,
+        "seed": 4965,
+        "attempts": 1,
+        "won": true,
+        "actions": 6,
+        "ticks": 1791,
+        "checksum": "a06470aa",
+        "content": "727df915",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 12884,
+        "seed": 12884,
+        "attempts": 1,
+        "won": true,
+        "actions": 6,
+        "ticks": 2101,
+        "checksum": "8fd66188",
+        "content": "2fcfd05e",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 20803,
+        "seed": 20803,
+        "attempts": 1,
+        "won": true,
+        "actions": 6,
+        "ticks": 2398,
+        "checksum": "8145263a",
+        "content": "998c3b94",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "rts",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 5196,
+        "seed": 5196,
+        "attempts": 1,
+        "won": true,
+        "actions": 14,
+        "ticks": 2935,
+        "checksum": "3498f910",
+        "content": "edfbd533",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 13115,
+        "seed": 13115,
+        "attempts": 1,
+        "won": true,
+        "actions": 14,
+        "ticks": 2935,
+        "checksum": "5158f511",
+        "content": "4f0ed558",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 21034,
+        "seed": 21034,
+        "attempts": 1,
+        "won": true,
+        "actions": 14,
+        "ticks": 2935,
+        "checksum": "05ab4bea",
+        "content": "4dfb74e3",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "moba",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 5427,
+        "seed": 5427,
+        "attempts": 1,
+        "won": true,
+        "actions": 1,
+        "ticks": 1007,
+        "checksum": "aa9fe1a7",
+        "content": "dfd91311",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 13346,
+        "seed": 13346,
+        "attempts": 1,
+        "won": true,
+        "actions": 1,
+        "ticks": 1082,
+        "checksum": "98cf1bde",
+        "content": "b77451d0",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 21265,
+        "seed": 21265,
+        "attempts": 1,
+        "won": true,
+        "actions": 1,
+        "ticks": 1082,
+        "checksum": "254c5378",
+        "content": "d9b3b094",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "arena",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 5658,
+        "seed": 5658,
+        "attempts": 1,
+        "won": true,
+        "actions": 17,
+        "ticks": 341,
+        "checksum": "c71a2cf3",
+        "content": "d8ebcb17",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 13577,
+        "seed": 13577,
+        "attempts": 1,
+        "won": true,
+        "actions": 24,
+        "ticks": 515,
+        "checksum": "51aa082a",
+        "content": "8cfb5ffa",
+        "stars": 2
+      },
+      {
+        "level": 3,
+        "original": 21496,
+        "seed": 21496,
+        "attempts": 1,
+        "won": true,
+        "actions": 34,
+        "ticks": 543,
+        "checksum": "2f283ab5",
+        "content": "96e99752",
+        "stars": 2
+      }
+    ]
+  },
+  {
+    "id": "dungeon",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 5889,
+        "seed": 5889,
+        "attempts": 1,
+        "won": true,
+        "actions": 6,
+        "ticks": 267,
+        "checksum": "cf235768",
+        "content": "209d6f3f",
+        "stars": 2
+      },
+      {
+        "level": 2,
+        "original": 13808,
+        "seed": 13808,
+        "attempts": 1,
+        "won": true,
+        "actions": 6,
+        "ticks": 267,
+        "checksum": "5d06340b",
+        "content": "3dbaf244",
+        "stars": 2
+      },
+      {
+        "level": 3,
+        "original": 21727,
+        "seed": 21727,
+        "attempts": 1,
+        "won": true,
+        "actions": 7,
+        "ticks": 285,
+        "checksum": "b7a56f5f",
+        "content": "25cd476f",
+        "stars": 2
+      }
+    ]
+  },
+  {
+    "id": "expedition",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 6120,
+        "seed": 6120,
+        "attempts": 1,
+        "won": true,
+        "actions": 14,
+        "ticks": 302,
+        "checksum": "06de1dbf",
+        "content": "a9d326b6",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 14039,
+        "seed": 14039,
+        "attempts": 1,
+        "won": true,
+        "actions": 20,
+        "ticks": 346,
+        "checksum": "7f6a8e4e",
+        "content": "ea5b0322",
+        "stars": 2
+      },
+      {
+        "level": 3,
+        "original": 21958,
+        "seed": 21958,
+        "attempts": 1,
+        "won": true,
+        "actions": 26,
+        "ticks": 451,
+        "checksum": "ad7b8d55",
+        "content": "3e3f2745",
+        "stars": 2
+      }
+    ]
+  },
+  {
+    "id": "loot",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 6351,
+        "seed": 6351,
+        "attempts": 1,
+        "won": true,
+        "actions": 16,
+        "ticks": 392,
+        "checksum": "b73446d3",
+        "content": "7172c65b",
+        "stars": 1
+      },
+      {
+        "level": 2,
+        "original": 14270,
+        "seed": 14270,
+        "attempts": 1,
+        "won": true,
+        "actions": 16,
+        "ticks": 349,
+        "checksum": "cabe0449",
+        "content": "1d966441",
+        "stars": 1
+      },
+      {
+        "level": 3,
+        "original": 22189,
+        "seed": 22189,
+        "attempts": 1,
+        "won": true,
+        "actions": 24,
+        "ticks": 513,
+        "checksum": "c506af0b",
+        "content": "21c8d487",
+        "stars": 1
+      }
+    ]
+  },
+  {
+    "id": "duel",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 6582,
+        "seed": 6582,
+        "attempts": 1,
+        "won": true,
+        "actions": 33,
+        "ticks": 424,
+        "checksum": "5cf6aa7c",
+        "content": "e72e5912",
+        "stars": 2
+      },
+      {
+        "level": 2,
+        "original": 14501,
+        "seed": 14501,
+        "attempts": 1,
+        "won": true,
+        "actions": 41,
+        "ticks": 518,
+        "checksum": "492a142f",
+        "content": "737341ec",
+        "stars": 2
+      },
+      {
+        "level": 3,
+        "original": 22420,
+        "seed": 22420,
+        "attempts": 1,
+        "won": true,
+        "actions": 54,
+        "ticks": 659,
+        "checksum": "a06ae14c",
+        "content": "ddd04fae",
+        "stars": 2
+      }
+    ]
+  },
+  {
+    "id": "stealth",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 6813,
+        "seed": 6813,
+        "attempts": 1,
+        "won": true,
+        "actions": 4,
+        "ticks": 511,
+        "checksum": "fb898d93",
+        "content": "ea577aba",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 14732,
+        "seed": 14732,
+        "attempts": 1,
+        "won": true,
+        "actions": 4,
+        "ticks": 511,
+        "checksum": "02677f27",
+        "content": "0e06c83a",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 22651,
+        "seed": 22651,
+        "attempts": 1,
+        "won": true,
+        "actions": 4,
+        "ticks": 511,
+        "checksum": "27c97b80",
+        "content": "52940b42",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "platform",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 7044,
+        "seed": 7044,
+        "attempts": 1,
+        "won": true,
+        "actions": 23,
+        "ticks": 428,
+        "checksum": "7503092c",
+        "content": "2148bcb7",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 14963,
+        "seed": 14963,
+        "attempts": 1,
+        "won": true,
+        "actions": 23,
+        "ticks": 428,
+        "checksum": "341091bb",
+        "content": "b6f1bcf9",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 22882,
+        "seed": 22882,
+        "attempts": 1,
+        "won": true,
+        "actions": 23,
+        "ticks": 429,
+        "checksum": "08fb60f4",
+        "content": "96defb27",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "explore",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 7275,
+        "seed": 7275,
+        "attempts": 1,
+        "won": true,
+        "actions": 23,
+        "ticks": 418,
+        "checksum": "7f8f5d31",
+        "content": "2b884f41",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 15194,
+        "seed": 15194,
+        "attempts": 1,
+        "won": true,
+        "actions": 23,
+        "ticks": 422,
+        "checksum": "0c20a962",
+        "content": "d359072d",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 23113,
+        "seed": 23113,
+        "attempts": 1,
+        "won": true,
+        "actions": 23,
+        "ticks": 426,
+        "checksum": "25709054",
+        "content": "1ee31fe1",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "runner",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 7506,
+        "seed": 7506,
+        "attempts": 1,
+        "won": true,
+        "actions": 36,
+        "ticks": 1323,
+        "checksum": "cbfb203f",
+        "content": "c5053b45",
+        "stars": 2
+      },
+      {
+        "level": 2,
+        "original": 15425,
+        "seed": 15425,
+        "attempts": 1,
+        "won": true,
+        "actions": 42,
+        "ticks": 1646,
+        "checksum": "4315c174",
+        "content": "aa902918",
+        "stars": 2
+      },
+      {
+        "level": 3,
+        "original": 23344,
+        "seed": 23344,
+        "attempts": 1,
+        "won": true,
+        "actions": 52,
+        "ticks": 1991,
+        "checksum": "0ab11088",
+        "content": "2b600561",
+        "stars": 2
+      }
+    ]
+  },
+  {
+    "id": "scroll",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 7737,
+        "seed": 7737,
+        "attempts": 1,
+        "won": true,
+        "actions": 7,
+        "ticks": 191,
+        "checksum": "f024eef7",
+        "content": "c42d6dec",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 15656,
+        "seed": 15656,
+        "attempts": 1,
+        "won": true,
+        "actions": 13,
+        "ticks": 286,
+        "checksum": "d835b37b",
+        "content": "cb349a25",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 23575,
+        "seed": 23575,
+        "attempts": 1,
+        "won": true,
+        "actions": 21,
+        "ticks": 276,
+        "checksum": "7872c8e4",
+        "content": "3c0587fa",
+        "stars": 2
+      }
+    ]
+  },
+  {
+    "id": "capture",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 7968,
+        "seed": 7968,
+        "attempts": 1,
+        "won": true,
+        "actions": 6,
+        "ticks": 261,
+        "checksum": "278cb9cf",
+        "content": "a8cca239",
+        "stars": 2
+      },
+      {
+        "level": 2,
+        "original": 15887,
+        "seed": 15887,
+        "attempts": 1,
+        "won": true,
+        "actions": 9,
+        "ticks": 339,
+        "checksum": "532b151e",
+        "content": "778cd667",
+        "stars": 2
+      },
+      {
+        "level": 3,
+        "original": 23806,
+        "seed": 23806,
+        "attempts": 1,
+        "won": true,
+        "actions": 14,
+        "ticks": 589,
+        "checksum": "fb8c0fe9",
+        "content": "fb2eabe1",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "race",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 8199,
+        "seed": 8199,
+        "attempts": 1,
+        "won": true,
+        "actions": 18,
+        "ticks": 937,
+        "checksum": "9567ecbe",
+        "content": "ca4b5a73",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 16118,
+        "seed": 16118,
+        "attempts": 1,
+        "won": true,
+        "actions": 32,
+        "ticks": 1530,
+        "checksum": "f778e960",
+        "content": "ad54d98e",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 24037,
+        "seed": 24037,
+        "attempts": 1,
+        "won": true,
+        "actions": 40,
+        "ticks": 1929,
+        "checksum": "063d6b61",
+        "content": "b822da2b",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "flight",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 8430,
+        "seed": 8430,
+        "attempts": 1,
+        "won": true,
+        "actions": 13,
+        "ticks": 190,
+        "checksum": "ace40965",
+        "content": "9f606c9b",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 16349,
+        "seed": 16349,
+        "attempts": 1,
+        "won": true,
+        "actions": 21,
+        "ticks": 406,
+        "checksum": "9b894989",
+        "content": "1ffbdad8",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 24268,
+        "seed": 24268,
+        "attempts": 1,
+        "won": true,
+        "actions": 27,
+        "ticks": 794,
+        "checksum": "9767ded4",
+        "content": "a04ef69b",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "sport",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 8661,
+        "seed": 8661,
+        "attempts": 1,
+        "won": true,
+        "actions": 82,
+        "ticks": 306,
+        "checksum": "bd40e210",
+        "content": "1b713c83",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 16580,
+        "seed": 16580,
+        "attempts": 1,
+        "won": true,
+        "actions": 142,
+        "ticks": 415,
+        "checksum": "90cc7927",
+        "content": "9cc9dc78",
+        "stars": 3
+      },
+      {
+        "level": 3,
+        "original": 24499,
+        "seed": 24499,
+        "attempts": 1,
+        "won": true,
+        "actions": 213,
+        "ticks": 781,
+        "checksum": "26cc8c94",
+        "content": "2258fafd",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "royale",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 8892,
+        "seed": 8892,
+        "attempts": 1,
+        "won": true,
+        "actions": 2,
+        "ticks": 378,
+        "checksum": "c4b6b3ea",
+        "content": "bfe953ec",
+        "stars": 3
+      },
+      {
+        "level": 2,
+        "original": 16811,
+        "seed": 16811,
+        "attempts": 1,
+        "won": true,
+        "actions": 2,
+        "ticks": 378,
+        "checksum": "2b210aa5",
+        "content": "c1d2cce0",
+        "stars": 2
+      },
+      {
+        "level": 3,
+        "original": 24730,
+        "seed": 24730,
+        "attempts": 1,
+        "won": true,
+        "actions": 2,
+        "ticks": 378,
+        "checksum": "1e769816",
+        "content": "6cebdf8e",
+        "stars": 2
+      }
+    ]
+  },
+  {
+    "id": "world",
+    "attempts": [],
+    "reports": [
+      {
+        "level": 1,
+        "original": 9123,
+        "seed": 9123,
+        "attempts": 1,
+        "won": true,
+        "actions": 11,
+        "ticks": 258,
+        "checksum": "7da9a8d8",
+        "content": "c1d48ef5",
+        "stars": 1
+      },
+      {
+        "level": 2,
+        "original": 17042,
+        "seed": 17042,
+        "attempts": 1,
+        "won": true,
+        "actions": 24,
+        "ticks": 477,
+        "checksum": "4b9c0daf",
+        "content": "922423bf",
+        "stars": 1
+      },
+      {
+        "level": 3,
+        "original": 24961,
+        "seed": 24961,
+        "attempts": 1,
+        "won": true,
+        "actions": 30,
+        "ticks": 691,
+        "checksum": "45cac1ce",
+        "content": "9d6ebc08",
+        "stars": 1
+      }
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "title": "Tumbleroot Dash",
+  "hero": "panda",
+  "scarf": "gold",
+  "world": "autumn",
+  "mode": "sprint",
+  "difficulty": "normal",
+  "seed": 7381,
+  "course": [
+    "trail",
+    "left",
+    "hurdle",
+    "trail",
+    "right",
+    "gap",
+    "boost",
+    "trail"
+  ]
+}

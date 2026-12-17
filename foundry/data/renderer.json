@@ -1,0 +1,459 @@
+{
+ "instruction": "Select dimensional rendering mode.",
+ "options": {
+  "2d": "flat 2D",
+  "3d": "spatial 3D"
+ },
+ "rows": [
+  {
+   "text": "2d",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with 2d.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "I want 2d please.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, 2d.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use 2d",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "flat",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with flat.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "I want flat please.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, flat.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use flat",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "pixel art",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with pixel art.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "I want pixel art please.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, pixel art.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use pixel art",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "sprites",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with sprites.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "I want sprites please.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, sprites.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use sprites",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "two dimensional",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with two dimensional.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "I want two dimensional please.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, two dimensional.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use two dimensional",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "flat board",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with flat board.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "I want flat board please.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, flat board.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use flat board",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "hand drawn",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with hand drawn.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "I want hand drawn please.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, hand drawn.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use hand drawn",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "2-d",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with 2-d.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "I want 2-d please.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, 2-d.",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use 2-d",
+   "label": "2d",
+   "split": "train"
+  },
+  {
+   "text": "sprite art",
+   "label": "2d",
+   "split": "val"
+  },
+  {
+   "text": "2d view",
+   "label": "2d",
+   "split": "val"
+  },
+  {
+   "text": "Like a drawing on paper.",
+   "label": "2d",
+   "split": "test"
+  },
+  {
+   "text": "Use flat illustrations.",
+   "label": "2d",
+   "split": "test"
+  },
+  {
+   "text": "A retro pixel game.",
+   "label": "2d",
+   "split": "test"
+  },
+  {
+   "text": "3d",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with 3d.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "I want 3d please.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, 3d.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use 3d",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "3-d",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with 3-d.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "I want 3-d please.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, 3-d.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use 3-d",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "three dimensional",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with three dimensional.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "I want three dimensional please.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, three dimensional.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use three dimensional",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "low poly",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with low poly.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "I want low poly please.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, low poly.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use low poly",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "3D models",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with 3D models.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "I want 3D models please.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, 3D models.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use 3D models",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "polygonal",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with polygonal.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "I want polygonal please.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, polygonal.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use polygonal",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "volumetric",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with volumetric.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "I want volumetric please.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, volumetric.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use volumetric",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "spatial",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "Make a game with spatial.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "I want spatial please.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "Design a new adventure, spatial.",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "For my next game use spatial",
+   "label": "3d",
+   "split": "train"
+  },
+  {
+   "text": "3d graphics",
+   "label": "3d",
+   "split": "val"
+  },
+  {
+   "text": "low polygon",
+   "label": "3d",
+   "split": "val"
+  },
+  {
+   "text": "Show depth with solid models.",
+   "label": "3d",
+   "split": "test"
+  },
+  {
+   "text": "A world of sculpted miniatures.",
+   "label": "3d",
+   "split": "test"
+  },
+  {
+   "text": "Render in three dimensions.",
+   "label": "3d",
+   "split": "test"
+  }
+ ]
+}

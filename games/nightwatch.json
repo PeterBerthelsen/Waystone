@@ -1,0 +1,16 @@
+{
+  "ability": "ward",
+  "title": "Nightwatch",
+  "hero": "hare",
+  "scarf": "gold",
+  "world": "twilight",
+  "mode": "survive",
+  "difficulty": "easy",
+  "seed": 7731,
+  "course": [
+    "patrol",
+    "weave",
+    "patrol",
+    "boost"
+  ]
+}

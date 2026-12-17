@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Make watered fields ready right away.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Speed up my crops.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Let me harvest now.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Grow plants next to existing ones.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Sow adjacent ground.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Expand my garden automatically.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  }
+]

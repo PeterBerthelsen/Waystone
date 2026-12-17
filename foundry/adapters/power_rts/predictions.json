@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Skip the wait for reinforcements.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Make queued units ready now.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Finish what the base is producing.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Give every scout extra hearts.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Help all units survive longer.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Increase health of deployed friends.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  }
+]

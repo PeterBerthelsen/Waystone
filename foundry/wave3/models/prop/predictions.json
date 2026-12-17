@@ -1,0 +1,194 @@
+[
+  {
+    "text": "For the next scene use fir, medium, ornate, winter.",
+    "target": {
+      "mesh": "fir",
+      "height": 175,
+      "details": 5,
+      "palette": "winter"
+    },
+    "split": "test",
+    "base": "Sure! Here's an example of how you might structure your JSON for a modular outdoor asset based on the given parameters:\n\n```json\n{\n  \"name\": \"Fir Ornate Winter Outdoor Asset\",\n  \"type\": \"Mesh Family\",\n  \"height_cm\": 100,\n  \"detail_count\": 5,\n  \"palette\": [\n    {\n      \"color\": \"#FFD7",
+    "tuned": "{\"mesh\":\"fir\",\"height\":175,\"details\":5,\"palette\":\"winter\"}"
+  },
+  {
+    "text": "For the next scene use fir, high, trimmed, winter.",
+    "target": {
+      "mesh": "fir",
+      "height": 280,
+      "details": 3,
+      "palette": "winter"
+    },
+    "split": "test",
+    "base": "Sure! Here's an example of how you might structure your JSON for a modular outdoor asset based on the given parameters:\n\n```json\n{\n  \"name\": \"Fir High Trimmed Winter Outdoor Asset\",\n  \"category\": \"Outdoor Asset\",\n  \"description\": \"A modular outdoor asset designed to withstand harsh winter conditions.\",\n  \"height_cm\": 100,\n  \"detail_count\": ",
+    "tuned": "{\"mesh\":\"fir\",\"height\":280,\"details\":3,\"palette\":\"winter\"}"
+  },
+  {
+    "text": "For the next scene use maple, medium, ornate, winter.",
+    "target": {
+      "mesh": "maple",
+      "height": 175,
+      "details": 5,
+      "palette": "winter"
+    },
+    "split": "test",
+    "base": "Sure! Here's a modular outdoor asset design for your next scene using Maple, Medium, Ornate, Winter:\n\n### Modular Outdoor Asset Design: Maple Ornate Winter Scene\n\n#### **Asset Name:** Maple Ornate Winter Scene\n\n---\n\n**Description:**\nThis modular outdoor asset features a beautifully crafted maple tree with ornate details and a winter-themed setting.\n\n---\n\n**Materials:**\n- **Maple Wood:**",
+    "tuned": "{\"mesh\":\"maple\",\"height\":175,\"details\":5,\"palette\":\"winter\"}"
+  },
+  {
+    "text": "For the next scene use maple, medium, ornate, autumn.",
+    "target": {
+      "mesh": "maple",
+      "height": 175,
+      "details": 5,
+      "palette": "autumn"
+    },
+    "split": "test",
+    "base": "Sure! Here's a modular outdoor asset design for an ornately carved maple with a medium tone, suitable for an autumn setting:\n\n### Modular Outdoor Asset Design: Maple Ornately Carved Medium Autumn Scene\n\n#### **Materials:**\n- **Wood:** Maple (medium)\n- **Details:** Ornate carvings, intricate patterns, and natural textures.\n\n#### **Dimensions:**\n- **Height:** 1",
+    "tuned": "{\"mesh\":\"maple\",\"height\":175,\"details\":5,\"palette\":\"autumn\"}"
+  },
+  {
+    "text": "For the next scene use crystal, high, simple, dusk.",
+    "target": {
+      "mesh": "crystal",
+      "height": 280,
+      "details": 2,
+      "palette": "dusk"
+    },
+    "split": "test",
+    "base": "Sure! Here's how you can create a modular outdoor asset using the provided details:\n\n### Modular Outdoor Asset: Crystal High Dusk\n\n#### **Asset Name:** Crystal High Dusk\n\n#### **Description:**\nA modular outdoor asset that features a crystal structure with a high, simple design, and a dusk effect.\n\n#### **Dimensions:**\n- **Height (cm):** 100\n- **",
+    "tuned": "{\"mesh\":\"crystal\",\"height\":280,\"details\":2,\"palette\":\"dusk\"}"
+  },
+  {
+    "text": "For the next scene use crystal, low, simple, autumn.",
+    "target": {
+      "mesh": "crystal",
+      "height": 90,
+      "details": 2,
+      "palette": "autumn"
+    },
+    "split": "test",
+    "base": "Sure! Here's a modular outdoor asset based on your description:\n\n### Modular Outdoor Asset: Crystal Low Simple Autumn Scene\n\n#### Dimensions:\n- **Height**: 100 cm\n- **Width**: 200 cm\n- **Depth**: 50 cm\n\n#### Details:\n- **Material**: High-quality glass or acrylic for durability.\n- **Color Palette**:\n  - **Primary Color",
+    "tuned": "{\"mesh\":\"crystal\",\"height\":90,\"details\":2,\"palette\":\"autumn\"}"
+  },
+  {
+    "text": "For the next scene use mushroom, low, trimmed, autumn.",
+    "target": {
+      "mesh": "mushroom",
+      "height": 90,
+      "details": 3,
+      "palette": "autumn"
+    },
+    "split": "test",
+    "base": "Sure! Here's how you can create a modular outdoor asset for your \"Mushroom, Low, Trimmed, Autumn\" scene using the JSON Mesh family:\n\n### Modular Outdoor Asset: Mushroom, Low, Trimmed, Autumn\n\n#### 1. **Asset Name:** Mushroom, Low, Trimmed, Autumn\n#### 2. **Mesh Family:** Modular Outdoor Asset (JSON Mesh)\n#### 3",
+    "tuned": "{\"mesh\":\"mushroom\",\"height\":90,\"details\":3,\"palette\":\"autumn\"}"
+  },
+  {
+    "text": "For the next scene use mushroom, high, trimmed, autumn.",
+    "target": {
+      "mesh": "mushroom",
+      "height": 280,
+      "details": 3,
+      "palette": "autumn"
+    },
+    "split": "test",
+    "base": "Sure! Here's how you can create a modular outdoor asset for your \"Mushroom, High, Trimmed, Autumn\" scene using the JSON Mesh family:\n\n### Modular Outdoor Asset: Mushroom, High, Trimmed, Autumn\n\n#### 1. **Asset Name:** Mushroom, High, Trimmed, Autumn\n#### 2. **Mesh Family:** JSON Mesh\n#### 3. **Height (",
+    "tuned": "{\"mesh\":\"mushroom\",\"height\":280,\"details\":3,\"palette\":\"autumn\"}"
+  },
+  {
+    "text": "For the next scene use arch, medium, trimmed, autumn.",
+    "target": {
+      "mesh": "arch",
+      "height": 175,
+      "details": 3,
+      "palette": "autumn"
+    },
+    "split": "test",
+    "base": "Sure! Here's an example of how you might structure your JSON for a modular outdoor asset based on the given parameters:\n\n```json\n{\n  \"name\": \"Modular Outdoor Asset\",\n  \"type\": \"Mesh Family\",\n  \"height_cm\": 100,\n  \"detail_count\": 5,\n  \"palette\": [\n    {\n      \"color\": \"#FF6347\",\n",
+    "tuned": "{\"mesh\":\"arch\",\"height\":175,\"details\":3,\"palette\":\"autumn\"}"
+  },
+  {
+    "text": "For the next scene use arch, low, ornate, dusk.",
+    "target": {
+      "mesh": "arch",
+      "height": 90,
+      "details": 5,
+      "palette": "dusk"
+    },
+    "split": "test",
+    "base": "Sure! Here's how you can create an outdoor asset using the provided details:\n\n### Outdoor Asset: Modular Arch with Low Detail\n\n#### **Asset Name:** Modular Arch with Low Detail\n\n---\n\n**Description:**\nA modular outdoor asset featuring a high-quality, ornate arch that is designed to be used as part of a larger outdoor project or installation.\n\n---\n\n**Dimensions:**\n- **Height (cm):**",
+    "tuned": "{\"mesh\":\"arch\",\"height\":90,\"details\":5,\"palette\":\"dusk\"}"
+  },
+  {
+    "text": "For the next scene use cabin, low, ornate, spring.",
+    "target": {
+      "mesh": "cabin",
+      "height": 90,
+      "details": 5,
+      "palette": "spring"
+    },
+    "split": "test",
+    "base": "Certainly! Here's a modular outdoor asset design for a cabin with a low profile, ornate exterior, and a spring-like effect:\n\n### Modular Outdoor Asset Design: Cabin with Low Profile, Ornate Exterior, Spring Effect\n\n#### **Asset Name:** Cabin Ornate Spring Module\n\n---\n\n**Description:**\nThis modular outdoor asset is designed to create a rustic yet elegant cabin look with an ornate exterior and a",
+    "tuned": "{\"mesh\":\"cabin\",\"height\":90,\"details\":5,\"palette\":\"spring\"}"
+  },
+  {
+    "text": "For the next scene use cabin, high, trimmed, spring.",
+    "target": {
+      "mesh": "cabin",
+      "height": 280,
+      "details": 3,
+      "palette": "spring"
+    },
+    "split": "test",
+    "base": "Certainly! Below is an example of how you might structure a modular outdoor asset for a cabin with specific details such as height, trim, and seasonality.\n\n### Modular Outdoor Asset: Cabin\n\n#### Dimensions:\n- **Height**: 120 cm (4.6 feet)\n- **Width**: 80 cm (31 inches)\n- **Depth**: 50 cm (20 inches)\n\n",
+    "tuned": "{\"mesh\":\"cabin\",\"height\":280,\"details\":3,\"palette\":\"spring\"}"
+  },
+  {
+    "text": "For the next scene use lantern, low, simple, spring.",
+    "target": {
+      "mesh": "lantern",
+      "height": 90,
+      "details": 2,
+      "palette": "spring"
+    },
+    "split": "test",
+    "base": "Certainly! Below is an example of how you might structure a modular outdoor asset for a scene using a JSON mesh family with the specified details:\n\n```json\n{\n  \"meshFamily\": {\n    \"name\": \"SimpleLanternMesh\",\n    \"description\": \"A modular outdoor asset featuring a simple lantern.\",\n    \"heightInCm\": 10,\n    \"detailCount\": 4,\n",
+    "tuned": "{\"mesh\":\"lantern\",\"height\":90,\"details\":2,\"palette\":\"spring\"}"
+  },
+  {
+    "text": "For the next scene use lantern, high, ornate, autumn.",
+    "target": {
+      "mesh": "lantern",
+      "height": 280,
+      "details": 5,
+      "palette": "autumn"
+    },
+    "split": "test",
+    "base": "Certainly! Below is an example of how you might structure a modular outdoor asset for a scene where a lantern is used to create an ornate autumn ambiance.\n\n### Modular Outdoor Asset: Lantern with Ornate Autumn Details\n\n#### **Asset Name:** Lantern with Ornate Autumn Details\n\n---\n\n**Description:**\nA modular outdoor asset designed to enhance the aesthetic appeal of your outdoor space during the autumn season. The lantern features",
+    "tuned": "{\"mesh\":\"lantern\",\"height\":280,\"details\":5,\"palette\":\"autumn\"}"
+  },
+  {
+    "text": "For the next scene use rock, medium, simple, autumn.",
+    "target": {
+      "mesh": "rock",
+      "height": 175,
+      "details": 2,
+      "palette": "autumn"
+    },
+    "split": "test",
+    "base": "Sure! Here's a modular outdoor asset for your project:\n\n### Modular Outdoor Asset: Rock with Medium Detail Count and Simple Palette\n\n#### Dimensions:\n- **Height**: 100 cm\n- **Width**: 50 cm\n- **Depth**: 20 cm\n\n#### Details:\n- **Material**: Medium (e.g., stone)\n- **Color Palette**: Simple (e.g., white",
+    "tuned": "{\"mesh\":\"rock\",\"height\":175,\"details\":2,\"palette\":\"autumn\"}"
+  },
+  {
+    "text": "For the next scene use rock, high, trimmed, dusk.",
+    "target": {
+      "mesh": "rock",
+      "height": 280,
+      "details": 3,
+      "palette": "dusk"
+    },
+    "split": "test",
+    "base": "Certainly! Here's a modular outdoor asset based on your description:\n\n### Modular Outdoor Asset: High-Darkened Rock\n\n#### Details:\n- **Height**: 100 cm\n- **Detail Count**: 5\n- **Palette**: Dark Grey (60%), Black (20%)\n\n#### Description:\nThis modular outdoor asset is designed to be used as part of a larger project or set. It",
+    "tuned": "{\"mesh\":\"rock\",\"height\":280,\"details\":3,\"palette\":\"dusk\"}"
+  }
+]

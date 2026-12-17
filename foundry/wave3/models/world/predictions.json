@@ -1,0 +1,130 @@
+[
+  {
+    "text": "For the next scene use meadow, flat, stream, sparse, loop.",
+    "target": {
+      "climate": "meadow",
+      "relief": [
+        12,
+        3
+      ],
+      "river": 90,
+      "grove": 12,
+      "roads": "loop"
+    },
+    "split": "test",
+    "base": "Sure! Let's create a simple deterministic overland world with the following details:\n\n### World Details:\n- **Climate**: Average temperature in summer (30°C) and winter (-15°C).\n- **Height Amplitude**: 2 meters.\n- **Frequency**: Daily cycle.\n- **River Width**: 1 meter.\n- **Vegetation Density**: Sparse.\n- **Route Topology**: Loop",
+    "tuned": "{\"climate\":\"meadow\",\"relief\":[12,3],\"river\":90,\"grove\":12,\"roads\":\"loop\"}"
+  },
+  {
+    "text": "For the next scene use meadow, rolling, river, dense, loop.",
+    "target": {
+      "climate": "meadow",
+      "relief": [
+        62,
+        5
+      ],
+      "river": 210,
+      "grove": 56,
+      "roads": "loop"
+    },
+    "split": "test",
+    "base": "Sure! Let's create a simple deterministic overland world with the following details:\n\n### World Details:\n- **Climate**: A warm temperate climate with moderate rainfall.\n- **Height Amplitude**: 10 meters.\n- **Frequency**: Daily.\n- **River Width**: 50 meters.\n- **Vegetation Density**: High (20%).\n- **Route Topology**: Random path.\n\n",
+    "tuned": "{\"climate\":\"meadow\",\"relief\":[62,5],\"river\":210,\"grove\":56,\"roads\":\"loop\"}"
+  },
+  {
+    "text": "For the next scene use tundra, highlands, stream, dense, fork.",
+    "target": {
+      "climate": "tundra",
+      "relief": [
+        140,
+        8
+      ],
+      "river": 90,
+      "grove": 56,
+      "roads": "fork"
+    },
+    "split": "test",
+    "base": "Sure! Let's create a deterministic overland world with the given elements:\n\n### World Description:\n- **Climate:** High-altitude tundra with cold winters and hot summers.\n- **Height Amplitude:** 100 meters.\n- **Frequency:** Daily.\n- **River Width:** 50 meters.\n- **Vegetation Density:** Dense forest.\n- **Route Topology:** A straight path",
+    "tuned": "{\"climate\":\"tundra\",\"relief\":[140,8],\"river\":90,\"grove\":56,\"roads\":\"fork\"}"
+  },
+  {
+    "text": "For the next scene use tundra, rolling, river, wooded, cross.",
+    "target": {
+      "climate": "tundra",
+      "relief": [
+        62,
+        5
+      ],
+      "river": 210,
+      "grove": 30,
+      "roads": "cross"
+    },
+    "split": "test",
+    "base": "Sure! Let's create a simple deterministic overland world with the given elements: tundra, rolling terrain, river, woodland, and crossroads.\n\n### World Setup\n\n1. **Climate**: \n   - **Temperature Range**: 0°C to 35°C (272°F to 95°F)\n   - **Humidity**: 40% to 80%\n   -",
+    "tuned": "{\"climate\":\"tundra\",\"relief\":[62,5],\"river\":210,\"grove\":30,\"roads\":\"cross\"}"
+  },
+  {
+    "text": "For the next scene use autumn, flat, stream, wooded, cross.",
+    "target": {
+      "climate": "autumn",
+      "relief": [
+        12,
+        3
+      ],
+      "river": 90,
+      "grove": 30,
+      "roads": "cross"
+    },
+    "split": "test",
+    "base": "Sure! Let's create a deterministic overland world with the given elements: autumn, flat terrain, stream, wooded landscape, and crossroads.\n\n### World Setup\n\n1. **Climate**: Autumn season.\n2. **Height Amplitude**: 50 meters.\n3. **Frequency**: Daily.\n4. **River Width**: 100 meters.\n5. **Vegetation Density**: High (",
+    "tuned": "{\"climate\":\"autumn\",\"relief\":[12,3],\"river\":90,\"grove\":30,\"roads\":\"cross\"}"
+  },
+  {
+    "text": "For the next scene use autumn, rolling, stream, wooded, fork.",
+    "target": {
+      "climate": "autumn",
+      "relief": [
+        62,
+        5
+      ],
+      "river": 90,
+      "grove": 30,
+      "roads": "fork"
+    },
+    "split": "test",
+    "base": "Sure! Let's create a deterministic overland world with autumn, rolling terrain, a stream, wooded landscape, and a fork in the path.\n\n### World Setup\n\n1. **Climate**: \n   - **Temperature Range**: 5°C to 20°C\n   - **Humidity Level**: 40% to 60%\n   - **Precipitation**: 30 mm to",
+    "tuned": "{\"climate\":\"autumn\",\"relief\":[62,5],\"river\":90,\"grove\":30,\"roads\":\"fork\"}"
+  },
+  {
+    "text": "For the next scene use twilight, rolling, river, wooded, fork.",
+    "target": {
+      "climate": "twilight",
+      "relief": [
+        62,
+        5
+      ],
+      "river": 210,
+      "grove": 30,
+      "roads": "fork"
+    },
+    "split": "test",
+    "base": "Sure! Let's create a simple overland world with these elements:\n\n### World Description:\n- **Climate**: A warm, subtropical climate with mild winters and hot summers.\n- **Height Amplitude**: 10 meters.\n- **Frequency**: Daily.\n- **River Width**: 50 meters.\n- **Vegetation Density**: High (20%).\n- **Route Topology**: A",
+    "tuned": "{\"climate\":\"twilight\",\"relief\":[62,5],\"river\":210,\"grove\":30,\"roads\":\"fork\"}"
+  },
+  {
+    "text": "For the next scene use twilight, highlands, dry, dense, loop.",
+    "target": {
+      "climate": "twilight",
+      "relief": [
+        140,
+        8
+      ],
+      "river": 0,
+      "grove": 56,
+      "roads": "loop"
+    },
+    "split": "test",
+    "base": "Sure! Let's create a simple deterministic overland world with the given conditions:\n\n### World Description:\n- **Climate**: Highland (dry)\n- **Height Amplitude**: 10 meters\n- **Frequency**: Daily\n- **River Width**: 50 meters\n- **Vegetation Density**: Dense\n\n### Route Topology:\n- **Starting Point**: A point on the terrain where you",
+    "tuned": "{\"climate\":\"twilight\",\"relief\":[140,8],\"river\":0,\"grove\":56,\"roads\":\"loop\"}"
+  }
+]

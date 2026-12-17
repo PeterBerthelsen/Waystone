@@ -1,0 +1,49 @@
+{
+  "format": 2,
+  "pack": "empire@1",
+  "title": "Tidebound Compact",
+  "seed": 7318,
+  "view": "2d",
+  "theme": "lagoon",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "rounds": 15
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Home Waters",
+      "tier": 0,
+      "talent": "first",
+      "seed": 7318,
+      "settings": {},
+      "brief": "Salt wind off your harbor wall; the tide pulls supply ships close and rival flags still distant.",
+      "theme": "lagoon"
+    },
+    {
+      "id": "level-2",
+      "name": "The Archipelago",
+      "tier": 1,
+      "talent": "second",
+      "seed": 15237,
+      "settings": {
+        "rounds": 18
+      },
+      "brief": "Stepping stones of green islets, each one a bargaining chip between merchants who smell opportunity.",
+      "theme": "orchard"
+    },
+    {
+      "id": "level-3",
+      "name": "Open Ocean",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 23156,
+      "settings": {
+        "rounds": 21
+      },
+      "brief": "No shore in sight, only current lines and the cold promise of unclaimed horizons beyond every flag.",
+      "theme": "alpine"
+    }
+  ]
+}

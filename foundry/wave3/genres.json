@@ -1,0 +1,591 @@
+{
+  "table": [
+    {
+      "id": "match3",
+      "name": "Orchard Rush",
+      "alias": "match-three",
+      "moves": [
+        "Prism",
+        "Crosswind"
+      ],
+      "options": {
+        "colors": [
+          4,
+          6,
+          5
+        ],
+        "moves": [
+          8,
+          60,
+          24
+        ],
+        "target": [
+          100,
+          5000,
+          900
+        ]
+      }
+    },
+    {
+      "id": "lines",
+      "name": "Coral Lines",
+      "alias": "abstract board",
+      "moves": [
+        "Echo",
+        "Erode"
+      ],
+      "options": {
+        "line": [
+          3,
+          6,
+          4
+        ]
+      }
+    },
+    {
+      "id": "cards",
+      "name": "Crown & Current",
+      "alias": "card game",
+      "moves": [
+        "Coronation",
+        "Glimpse"
+      ],
+      "options": {
+        "rounds": [
+          3,
+          9,
+          6
+        ]
+      }
+    },
+    {
+      "id": "quiz",
+      "name": "Wild Wisdom",
+      "alias": "quiz",
+      "moves": [
+        "Narrow",
+        "Second chance"
+      ],
+      "options": {
+        "rounds": [
+          2,
+          10,
+          6
+        ]
+      }
+    },
+    {
+      "id": "push",
+      "name": "Lantern Freight",
+      "alias": "sokoban",
+      "moves": [
+        "Winch",
+        "Home"
+      ],
+      "options": {
+        "crates": [
+          1,
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "id": "party",
+      "name": "Secret Compass",
+      "alias": "party game",
+      "moves": [
+        "Compass",
+        "Mirror"
+      ],
+      "options": {
+        "rounds": [
+          2,
+          8,
+          4
+        ]
+      }
+    },
+    {
+      "id": "story",
+      "name": "The Last Ferry",
+      "alias": "visual novel",
+      "moves": [
+        "Rewind",
+        "Foresight"
+      ],
+      "options": {}
+    },
+    {
+      "id": "escape",
+      "name": "Observatory",
+      "alias": "escape room",
+      "moves": [
+        "Lens",
+        "Decoder"
+      ],
+      "options": {}
+    },
+    {
+      "id": "rhythm",
+      "name": "Neon Pulse",
+      "alias": "rhythm",
+      "moves": [
+        "Grace",
+        "Encore"
+      ],
+      "options": {
+        "bpm": [
+          60,
+          180,
+          96
+        ],
+        "beats": [
+          12,
+          96,
+          32
+        ],
+        "offset": [
+          -200,
+          200,
+          0
+        ]
+      }
+    }
+  ],
+  "frontier": [
+    {
+      "id": "tactics",
+      "name": "Tidebound",
+      "alias": "tactical rpg",
+      "moves": [
+        "March",
+        "Rally"
+      ],
+      "options": {
+        "hold": [
+          2,
+          8,
+          3
+        ]
+      }
+    },
+    {
+      "id": "rpg",
+      "name": "Willow League",
+      "alias": "creature",
+      "moves": [
+        "Chorus",
+        "Feast"
+      ],
+      "options": {
+        "spirits": [
+          2,
+          5,
+          3
+        ]
+      }
+    },
+    {
+      "id": "rogue",
+      "name": "Moon Vault",
+      "alias": "roguelike",
+      "moves": [
+        "Veil",
+        "Lantern"
+      ],
+      "options": {
+        "foes": [
+          1,
+          8,
+          3
+        ]
+      }
+    },
+    {
+      "id": "survival",
+      "name": "Pine & Flint",
+      "alias": "survival crafting",
+      "moves": [
+        "Granary",
+        "Bonfire"
+      ],
+      "options": {
+        "days": [
+          2,
+          7,
+          3
+        ]
+      }
+    },
+    {
+      "id": "builder",
+      "name": "Harbor Works",
+      "alias": "city builder",
+      "moves": [
+        "Festival",
+        "Grant"
+      ],
+      "options": {
+        "months": [
+          5,
+          24,
+          12
+        ]
+      }
+    },
+    {
+      "id": "factory",
+      "name": "Copper Valley",
+      "alias": "factory",
+      "moves": [
+        "Overdrive",
+        "Express"
+      ],
+      "options": {
+        "quota": [
+          3,
+          16,
+          6
+        ]
+      }
+    },
+    {
+      "id": "farm",
+      "name": "Honey Acre",
+      "alias": "farming",
+      "moves": [
+        "Sunburst",
+        "Bees"
+      ],
+      "options": {
+        "days": [
+          8,
+          32,
+          15
+        ],
+        "target": [
+          3,
+          12,
+          6
+        ]
+      }
+    },
+    {
+      "id": "sandbox",
+      "name": "Cloud Mason",
+      "alias": "voxel",
+      "moves": [
+        "Scaffold",
+        "Level"
+      ],
+      "options": {
+        "towers": [
+          3,
+          12,
+          6
+        ]
+      }
+    },
+    {
+      "id": "empire",
+      "name": "Island Council",
+      "alias": "4x",
+      "moves": [
+        "Treaty",
+        "Guild"
+      ],
+      "options": {
+        "rounds": [
+          6,
+          32,
+          15
+        ]
+      }
+    }
+  ],
+  "arcade": [
+    {
+      "id": "defense",
+      "name": "Beacon Keep",
+      "alias": "tower defense",
+      "moves": [
+        "Frost",
+        "Surge"
+      ],
+      "options": {
+        "waves": [
+          2,
+          8,
+          4
+        ]
+      }
+    },
+    {
+      "id": "rts",
+      "name": "Frontier Guild",
+      "alias": "real-time strategy",
+      "moves": [
+        "Rush",
+        "Fortify"
+      ],
+      "options": {
+        "income": [
+          1,
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "id": "moba",
+      "name": "Three Crossings",
+      "alias": "moba",
+      "moves": [
+        "Recall",
+        "Rally"
+      ],
+      "options": {
+        "waves": [
+          2,
+          10,
+          5
+        ]
+      }
+    },
+    {
+      "id": "arena",
+      "name": "Wisp Hollow",
+      "alias": "score attack",
+      "moves": [
+        "Magnet",
+        "Nova"
+      ],
+      "options": {
+        "target": [
+          5,
+          35,
+          12
+        ]
+      }
+    },
+    {
+      "id": "dungeon",
+      "name": "Twin Locks",
+      "alias": "action adventure",
+      "moves": [
+        "Link",
+        "Ward"
+      ],
+      "options": {}
+    },
+    {
+      "id": "expedition",
+      "name": "Crystal Caverns",
+      "alias": "co-op cave",
+      "moves": [
+        "Camp",
+        "Tether"
+      ],
+      "options": {
+        "target": [
+          3,
+          20,
+          8
+        ]
+      }
+    },
+    {
+      "id": "loot",
+      "name": "Amber Run",
+      "alias": "action rpg",
+      "moves": [
+        "Forge",
+        "Alchemist"
+      ],
+      "options": {
+        "target": [
+          3,
+          14,
+          7
+        ]
+      }
+    },
+    {
+      "id": "duel",
+      "name": "Petal Clash",
+      "alias": "fighting",
+      "moves": [
+        "Feint",
+        "Resolve"
+      ],
+      "options": {
+        "health": [
+          3,
+          12,
+          6
+        ]
+      }
+    },
+    {
+      "id": "stealth",
+      "name": "Quiet Steps",
+      "alias": "stealth",
+      "moves": [
+        "Decoy",
+        "Cloak"
+      ],
+      "options": {
+        "guards": [
+          2,
+          6,
+          3
+        ]
+      }
+    }
+  ],
+  "journey": [
+    {
+      "id": "platform",
+      "name": "Leapwood",
+      "alias": "platformer",
+      "moves": [
+        "Spring",
+        "Float"
+      ],
+      "options": {
+        "stars": [
+          2,
+          6,
+          4
+        ]
+      }
+    },
+    {
+      "id": "explore",
+      "name": "Echo Garden",
+      "alias": "metroidvania",
+      "moves": [
+        "Recall",
+        "Vault"
+      ],
+      "options": {}
+    },
+    {
+      "id": "runner",
+      "name": "Lantern Run",
+      "alias": "endless runner",
+      "moves": [
+        "Phase",
+        "Stride"
+      ],
+      "options": {
+        "distance": [
+          30,
+          180,
+          65
+        ]
+      }
+    },
+    {
+      "id": "scroll",
+      "name": "Aurora Drift",
+      "alias": "scrolling arcade",
+      "moves": [
+        "Reverse",
+        "Tractor"
+      ],
+      "options": {
+        "target": [
+          3,
+          20,
+          8
+        ]
+      }
+    },
+    {
+      "id": "capture",
+      "name": "Prism Relay",
+      "alias": "first person",
+      "moves": [
+        "Blink",
+        "Haste"
+      ],
+      "options": {}
+    },
+    {
+      "id": "race",
+      "name": "Sunset Circuit",
+      "alias": "kart",
+      "moves": [
+        "Slingshot",
+        "Apex"
+      ],
+      "options": {
+        "laps": [
+          1,
+          6,
+          2
+        ]
+      }
+    },
+    {
+      "id": "flight",
+      "name": "Sky Post",
+      "alias": "flight",
+      "moves": [
+        "Trim",
+        "Autopilot"
+      ],
+      "options": {
+        "gates": [
+          3,
+          12,
+          6
+        ]
+      }
+    },
+    {
+      "id": "sport",
+      "name": "Tidal Cup",
+      "alias": "soccer",
+      "moves": [
+        "Interception",
+        "Breakaway"
+      ],
+      "options": {
+        "goals": [
+          1,
+          7,
+          3
+        ]
+      }
+    },
+    {
+      "id": "royale",
+      "name": "Last Light",
+      "alias": "battle royale",
+      "moves": [
+        "Refuge",
+        "Ring out"
+      ],
+      "options": {}
+    },
+    {
+      "id": "world",
+      "name": "Port Meridian",
+      "alias": "persistent world",
+      "moves": [
+        "Survey",
+        "Caravan"
+      ],
+      "options": {
+        "target": [
+          4,
+          30,
+          10
+        ]
+      }
+    }
+  ]
+}

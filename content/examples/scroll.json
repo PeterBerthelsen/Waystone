@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "scroll@1",
+  "title": "Aurora Drift",
+  "seed": 42,
+  "view": "2d",
+  "theme": "lagoon",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "target": 8
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Meteor belt",
+      "tier": 0,
+      "talent": "first",
+      "seed": 42,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Drift field",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7961,
+      "settings": {
+        "target": 12
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "Aurora storm",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15880,
+      "settings": {
+        "target": 16
+      }
+    }
+  ]
+}

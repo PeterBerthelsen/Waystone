@@ -1,0 +1,100 @@
+{
+  "format": 2,
+  "pack": "story@1",
+  "title": "The Postmaster of Lost Things",
+  "seed": 42,
+  "view": "2d",
+  "theme": "orchard",
+  "profile": "solo",
+  "players": 1,
+  "settings": {},
+  "story": [
+    {
+      "text": "You find a tarnished brass key in a letter meant for a stranger. The lock it opens is unknown. A postmaster watches from the fog.",
+      "choices": [
+        [
+          "Follow the postmaster into the fog",
+          1
+        ],
+        [
+          "Try the key on the nearest locked door",
+          2
+        ]
+      ]
+    },
+    {
+      "text": "The postmaster leads you through streets of forgotten letters. He says memories weigh more than paper. He offers you his satchel.",
+      "choices": [
+        [
+          "Accept the satchel and carry his route",
+          3
+        ],
+        [
+          "Ask the postmaster what he lost himself",
+          4
+        ]
+      ]
+    },
+    {
+      "text": "The key fits a door in a ruined library. Inside, shelves hold unlived moments pressed like flowers between pages.",
+      "choices": [
+        [
+          "Read the pages and speak a memory aloud",
+          5
+        ],
+        [
+          "Close the door and pocket the key",
+          6
+        ]
+      ]
+    },
+    {
+      "text": "You become the new postmaster. The fog parts. Every lost letter finds its reader. The key now lives in your pocket, warm.",
+      "choices": []
+    },
+    {
+      "text": "He smiles. 'I lost the address of my own door.' The fog clears. You hand him the key. He walks home.",
+      "choices": []
+    },
+    {
+      "text": "The memory echoes. A stranger in the library looks up and remembers who they are. The shelves bloom with light.",
+      "choices": []
+    },
+    {
+      "text": "You keep the key. Some nights it hums against your thigh, patient as a letter unopened. The door waits.",
+      "choices": []
+    }
+  ],
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "First Crossing",
+      "tier": 0,
+      "talent": "first",
+      "seed": 42,
+      "settings": {},
+      "brief": "Salt wind carries the smell of sealed envelopes as the ferryman rows you past fog-wrapped islands where forgotten letters drift beneath the surface.",
+      "theme": "lagoon"
+    },
+    {
+      "id": "level-2",
+      "name": "Road Less Taken",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7961,
+      "settings": {},
+      "brief": "A branch splits where apple blossoms fall on cobblestones and a postmaster pauses, holding two sealed memories that glow with different warmth.",
+      "theme": "orchard"
+    },
+    {
+      "id": "level-3",
+      "name": "A Different Fate",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15880,
+      "settings": {},
+      "brief": "Snow dusts the ridge path where the postmaster once stood twice, and now you choose which version of the letter reaches its destination.",
+      "theme": "alpine"
+    }
+  ]
+}

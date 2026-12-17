@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Blink — Warp to the nearest open point.",
+  "second": "Haste — Sprint between points for six seconds."
+ },
+ "rows": [
+  {
+   "text": "blink",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want blink.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to blink",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my capture game use blink.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is blink",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need blink please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for blink.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "warp to the nearest open point.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want warp to the nearest open point..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to warp to the nearest open point.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my capture game use warp to the nearest open point..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is warp to the nearest open point.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need warp to the nearest open point. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for warp to the nearest open point..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "warp",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want warp.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to warp",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my capture game use warp.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is warp",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need warp please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for warp.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "teleport",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want teleport.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to teleport",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my capture game use teleport.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is teleport",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need teleport please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for teleport.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "nearest point",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want nearest point.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to nearest point",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my capture game use nearest point.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is nearest point",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need nearest point please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for nearest point.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "instant travel",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Jump straight to an open marker.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Move instantly to the closest objective.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Skip the journey to a point.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "haste",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want haste.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to haste",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my capture game use haste.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is haste",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need haste please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for haste.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "sprint between points for six seconds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want sprint between points for six seconds..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to sprint between points for six seconds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my capture game use sprint between points for six seconds..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is sprint between points for six seconds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need sprint between points for six seconds. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for sprint between points for six seconds..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "run faster",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want run faster.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to run faster",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my capture game use run faster.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is run faster",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need run faster please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for run faster.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "sprint",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want sprint.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to sprint",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my capture game use sprint.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is sprint",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need sprint please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for sprint.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "speed",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want speed.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to speed",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my capture game use speed.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is speed",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need speed please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for speed.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "dash between zones",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Increase my running pace.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Give me six seconds of fast movement.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Let me race across the map.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

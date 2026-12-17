@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Granary — Trade two wood for five food.",
+  "second": "Bonfire — Burn one wood for four hearts."
+ },
+ "rows": [
+  {
+   "text": "granary",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want granary.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to granary",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my survival game use granary.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is granary",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need granary please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for granary.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "trade two wood for five food.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want trade two wood for five food..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to trade two wood for five food.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my survival game use trade two wood for five food..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is trade two wood for five food.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need trade two wood for five food. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for trade two wood for five food..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "food",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want food.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to food",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my survival game use food.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is food",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need food please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for food.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "supplies",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want supplies.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to supplies",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my survival game use supplies.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is supplies",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need supplies please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for supplies.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "wood for rations",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want wood for rations.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to wood for rations",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my survival game use wood for rations.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is wood for rations",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need wood for rations please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for wood for rations.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "fight hunger",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Get more to eat.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Turn logs into meals.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Stock the pantry.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "bonfire",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want bonfire.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to bonfire",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my survival game use bonfire.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is bonfire",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need bonfire please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for bonfire.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "burn one wood for four hearts.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want burn one wood for four hearts..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to burn one wood for four hearts.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my survival game use burn one wood for four hearts..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is burn one wood for four hearts.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need burn one wood for four hearts. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for burn one wood for four hearts..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "hearts",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want hearts.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to hearts",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my survival game use hearts.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is hearts",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need hearts please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for hearts.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "heal",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want heal.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to heal",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my survival game use heal.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is heal",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need heal please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for heal.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "burn wood",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want burn wood.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to burn wood",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my survival game use burn wood.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is burn wood",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need burn wood please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for burn wood.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "restore health",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Light a fire to recover.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Trade timber for extra life.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Mend my injuries.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+  "cast": {
+    "count": 6,
+    "exact": 6,
+    "repairs": [],
+    "held_out": {
+      "base": {
+        "n": 12,
+        "parsed": 0,
+        "valid": 0,
+        "exact": 0,
+        "fields": 0,
+        "possible": 48
+      },
+      "tuned": {
+        "n": 12,
+        "parsed": 12,
+        "valid": 10,
+        "exact": 10,
+        "fields": 40,
+        "possible": 48
+      }
+    }
+  },
+  "gait": {
+    "count": 5,
+    "exact": 5,
+    "repairs": [],
+    "held_out": {
+      "base": {
+        "n": 10,
+        "parsed": 0,
+        "valid": 0,
+        "exact": 0,
+        "fields": 0,
+        "possible": 40
+      },
+      "tuned": {
+        "n": 10,
+        "parsed": 10,
+        "valid": 10,
+        "exact": 10,
+        "fields": 40,
+        "possible": 40
+      }
+    }
+  },
+  "prop": {
+    "count": 8,
+    "exact": 8,
+    "repairs": [],
+    "held_out": {
+      "base": {
+        "n": 16,
+        "parsed": 0,
+        "valid": 0,
+        "exact": 0,
+        "fields": 0,
+        "possible": 64
+      },
+      "tuned": {
+        "n": 16,
+        "parsed": 16,
+        "valid": 16,
+        "exact": 16,
+        "fields": 64,
+        "possible": 64
+      }
+    }
+  },
+  "world": {
+    "count": 4,
+    "exact": 4,
+    "repairs": [],
+    "held_out": {
+      "base": {
+        "n": 8,
+        "parsed": 0,
+        "valid": 0,
+        "exact": 0,
+        "fields": 0,
+        "possible": 40
+      },
+      "tuned": {
+        "n": 8,
+        "parsed": 8,
+        "valid": 8,
+        "exact": 8,
+        "fields": 40,
+        "possible": 40
+      }
+    }
+  },
+  "table": {
+    "count": 9,
+    "exact": 9,
+    "repairs": [],
+    "held_out": {
+      "base": {
+        "n": 18,
+        "parsed": 0,
+        "valid": 0,
+        "exact": 0,
+        "fields": 0,
+        "possible": 108
+      },
+      "tuned": {
+        "n": 18,
+        "parsed": 18,
+        "valid": 18,
+        "exact": 18,
+        "fields": 108,
+        "possible": 108
+      }
+    }
+  },
+  "frontier": {
+    "count": 9,
+    "exact": 8,
+    "repairs": [],
+    "held_out": {
+      "base": {
+        "n": 18,
+        "parsed": 0,
+        "valid": 0,
+        "exact": 0,
+        "fields": 0,
+        "possible": 108
+      },
+      "tuned": {
+        "n": 18,
+        "parsed": 18,
+        "valid": 18,
+        "exact": 18,
+        "fields": 108,
+        "possible": 108
+      }
+    }
+  },
+  "arcade": {
+    "count": 9,
+    "exact": 8,
+    "repairs": [],
+    "held_out": {
+      "base": {
+        "n": 18,
+        "parsed": 0,
+        "valid": 0,
+        "exact": 0,
+        "fields": 0,
+        "possible": 108
+      },
+      "tuned": {
+        "n": 18,
+        "parsed": 18,
+        "valid": 18,
+        "exact": 18,
+        "fields": 108,
+        "possible": 108
+      }
+    }
+  },
+  "journey": {
+    "count": 10,
+    "exact": 10,
+    "repairs": [],
+    "held_out": {
+      "base": {
+        "n": 20,
+        "parsed": 0,
+        "valid": 0,
+        "exact": 0,
+        "fields": 0,
+        "possible": 120
+      },
+      "tuned": {
+        "n": 20,
+        "parsed": 20,
+        "valid": 20,
+        "exact": 19,
+        "fields": 119,
+        "possible": 120
+      }
+    }
+  }
+}

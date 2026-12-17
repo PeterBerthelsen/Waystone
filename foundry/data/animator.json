@@ -1,0 +1,1239 @@
+{
+ "instruction": "Pick the requested main character action.",
+ "options": {
+  "Idle": "idle",
+  "Walk": "walk",
+  "Run": "run",
+  "Jump": "jump",
+  "React": "startle",
+  "Wave": "wave hand",
+  "Bow": "bow"
+ },
+ "rows": [
+  {
+   "text": "idle",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to idle.",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to idle",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda idle.",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare idle now.",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "wait",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to wait.",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to wait",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda wait.",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare wait now.",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "stand still",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to stand still.",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to stand still",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda stand still.",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare stand still now.",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "resting",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to resting.",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to resting",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda resting.",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare resting now.",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "breathe quietly",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to breathe quietly.",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to breathe quietly",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda breathe quietly.",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare breathe quietly now.",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "do nothing",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to do nothing.",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to do nothing",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda do nothing.",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare do nothing now.",
+   "label": "Idle",
+   "split": "train"
+  },
+  {
+   "text": "pausing at a gate",
+   "label": "Idle",
+   "split": "val"
+  },
+  {
+   "text": "staying put",
+   "label": "Idle",
+   "split": "val"
+  },
+  {
+   "text": "Let her catch her breath.",
+   "label": "Idle",
+   "split": "test"
+  },
+  {
+   "text": "He just stands there on the dock.",
+   "label": "Idle",
+   "split": "test"
+  },
+  {
+   "text": "Loop a little breathing while stationary.",
+   "label": "Idle",
+   "split": "test"
+  },
+  {
+   "text": "walk",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to walk.",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to walk",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda walk.",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare walk now.",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "strolling",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to strolling.",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to strolling",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda strolling.",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare strolling now.",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "ambles",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to ambles.",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to ambles",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda ambles.",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare ambles now.",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "hike on foot",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to hike on foot.",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to hike on foot",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda hike on foot.",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare hike on foot now.",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "take slow steps",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to take slow steps.",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to take slow steps",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda take slow steps.",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare take slow steps now.",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "walking",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to walking.",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to walking",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda walking.",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare walking now.",
+   "label": "Walk",
+   "split": "train"
+  },
+  {
+   "text": "march along the path",
+   "label": "Walk",
+   "split": "val"
+  },
+  {
+   "text": "go for a stroll",
+   "label": "Walk",
+   "split": "val"
+  },
+  {
+   "text": "Have my bear saunter across the garden.",
+   "label": "Walk",
+   "split": "test"
+  },
+  {
+   "text": "One foot after the other at a leisurely pace.",
+   "label": "Walk",
+   "split": "test"
+  },
+  {
+   "text": "She wanders down the trail.",
+   "label": "Walk",
+   "split": "test"
+  },
+  {
+   "text": "run",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to run.",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to run",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda run.",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare run now.",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "sprint",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to sprint.",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to sprint",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda sprint.",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare sprint now.",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "dash",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to dash.",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to dash",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda dash.",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare dash now.",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "running",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to running.",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to running",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda running.",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare running now.",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "race ahead",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to race ahead.",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to race ahead",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda race ahead.",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare race ahead now.",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "bolt away",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to bolt away.",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to bolt away",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda bolt away.",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare bolt away now.",
+   "label": "Run",
+   "split": "train"
+  },
+  {
+   "text": "make a fast getaway",
+   "label": "Run",
+   "split": "val"
+  },
+  {
+   "text": "jog uphill",
+   "label": "Run",
+   "split": "val"
+  },
+  {
+   "text": "My courier should hurry to the finish.",
+   "label": "Run",
+   "split": "test"
+  },
+  {
+   "text": "He takes off at top speed.",
+   "label": "Run",
+   "split": "test"
+  },
+  {
+   "text": "Gallop around the lake.",
+   "label": "Run",
+   "split": "test"
+  },
+  {
+   "text": "jump",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to jump.",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to jump",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda jump.",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare jump now.",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "hop",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to hop.",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to hop",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda hop.",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare hop now.",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "leap",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to leap.",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to leap",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda leap.",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare leap now.",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "jumping",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to jumping.",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to jumping",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda jumping.",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare jumping now.",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "bounce up",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to bounce up.",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to bounce up",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda bounce up.",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare bounce up now.",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "vault",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to vault.",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to vault",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda vault.",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare vault now.",
+   "label": "Jump",
+   "split": "train"
+  },
+  {
+   "text": "spring into the air",
+   "label": "Jump",
+   "split": "val"
+  },
+  {
+   "text": "skip over a gap",
+   "label": "Jump",
+   "split": "val"
+  },
+  {
+   "text": "Send my rabbit soaring over a puddle.",
+   "label": "Jump",
+   "split": "test"
+  },
+  {
+   "text": "Clear that fence in one bound.",
+   "label": "Jump",
+   "split": "test"
+  },
+  {
+   "text": "Lift off and land again.",
+   "label": "Jump",
+   "split": "test"
+  },
+  {
+   "text": "react",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to react.",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to react",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda react.",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare react now.",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "flinch",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to flinch.",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to flinch",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda flinch.",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare flinch now.",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "startled",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to startled.",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to startled",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda startled.",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare startled now.",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "look shocked",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to look shocked.",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to look shocked",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda look shocked.",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare look shocked now.",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "surprise",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to surprise.",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to surprise",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda surprise.",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare surprise now.",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "recoil",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to recoil.",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to recoil",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda recoil.",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare recoil now.",
+   "label": "React",
+   "split": "train"
+  },
+  {
+   "text": "gasp in surprise",
+   "label": "React",
+   "split": "val"
+  },
+  {
+   "text": "respond to a bump",
+   "label": "React",
+   "split": "val"
+  },
+  {
+   "text": "The little fox jerks back in fright.",
+   "label": "React",
+   "split": "test"
+  },
+  {
+   "text": "Give the bear a sudden double take.",
+   "label": "React",
+   "split": "test"
+  },
+  {
+   "text": "She gets a scare when the door opens.",
+   "label": "React",
+   "split": "test"
+  },
+  {
+   "text": "wave",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to wave.",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to wave",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda wave.",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare wave now.",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "greet",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to greet.",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to greet",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda greet.",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare greet now.",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "wave goodbye",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to wave goodbye.",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to wave goodbye",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda wave goodbye.",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare wave goodbye now.",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "waving",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to waving.",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to waving",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda waving.",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare waving now.",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "raise a paw in greeting",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to raise a paw in greeting.",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to raise a paw in greeting",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda raise a paw in greeting.",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare raise a paw in greeting now.",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "say hello",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to say hello.",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to say hello",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda say hello.",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare say hello now.",
+   "label": "Wave",
+   "split": "train"
+  },
+  {
+   "text": "greet the visitors",
+   "label": "Wave",
+   "split": "val"
+  },
+  {
+   "text": "bid farewell",
+   "label": "Wave",
+   "split": "val"
+  },
+  {
+   "text": "My runner signals hello to her friends.",
+   "label": "Wave",
+   "split": "test"
+  },
+  {
+   "text": "He lifts a hand to welcome us.",
+   "label": "Wave",
+   "split": "test"
+  },
+  {
+   "text": "Have the hare wave at the audience.",
+   "label": "Wave",
+   "split": "test"
+  },
+  {
+   "text": "bow",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to bow.",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to bow",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda bow.",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare bow now.",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "curtsy",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to curtsy.",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to curtsy",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda curtsy.",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare curtsy now.",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "take a bow",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to take a bow.",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to take a bow",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda take a bow.",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare take a bow now.",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "bend forward",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to bend forward.",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to bend forward",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda bend forward.",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare bend forward now.",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "bowing",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to bowing.",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to bowing",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda bowing.",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare bowing now.",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "show respect",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "Animate the fox to show respect.",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "I want a character to show respect",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "In the game have a panda show respect.",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "Make the hare show respect now.",
+   "label": "Bow",
+   "split": "train"
+  },
+  {
+   "text": "dip the head in thanks",
+   "label": "Bow",
+   "split": "val"
+  },
+  {
+   "text": "a formal salute with a bow",
+   "label": "Bow",
+   "split": "val"
+  },
+  {
+   "text": "He bends at the waist after the show.",
+   "label": "Bow",
+   "split": "test"
+  },
+  {
+   "text": "Thank the crowd with a deep nod.",
+   "label": "Bow",
+   "split": "test"
+  },
+  {
+   "text": "My fox should bow before the queen.",
+   "label": "Bow",
+   "split": "test"
+  }
+ ]
+}

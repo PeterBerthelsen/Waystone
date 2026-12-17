@@ -1,0 +1,2521 @@
+[
+  {
+    "id": "match3",
+    "zone": 0,
+    "genre": "Gem swap",
+    "design": {
+      "format": 2,
+      "pack": "match3@1",
+      "title": "Orchard Rush",
+      "seed": 807,
+      "view": "2d",
+      "theme": "orchard",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "colors": 5,
+        "moves": 24,
+        "target": 800
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "First harvest",
+          "tier": 0,
+          "talent": "first",
+          "seed": 807,
+          "settings": {},
+          "brief": "Bonus · Chain 3 cascades   +2 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Glass orchard",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 8726,
+          "settings": {
+            "target": 950,
+            "moves": 28
+          },
+          "brief": "Bonus · Chain 3 cascades   +2 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Festival lights",
+          "tier": 1,
+          "talent": "second",
+          "seed": 16645,
+          "settings": {
+            "target": 1100,
+            "moves": 32
+          },
+          "brief": "Bonus · Chain 3 cascades   +2 crystals"
+        }
+      ]
+    },
+    "description": "Prism",
+    "guide": "Tap two neighboring gems. A row of four earns a shuffle. Cascades multiply the score without spending more moves.",
+    "summary": "Swap adjacent gems to match three or more. Reach the target before running out of moves.",
+    "spec": {
+      "pack": "match3",
+      "tier": 0,
+      "talent": "first",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "target": 800
+      }
+    },
+    "goals": [
+      "Chain 3 cascades",
+      "Chain 3 cascades",
+      "Chain 3 cascades"
+    ]
+  },
+  {
+    "id": "lines",
+    "zone": 0,
+    "genre": "Line game",
+    "design": {
+      "format": 2,
+      "pack": "lines@1",
+      "title": "Coral Lines",
+      "seed": 1038,
+      "view": "2d",
+      "theme": "orchard",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "line": 4
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Sandbar",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 1038,
+          "settings": {},
+          "brief": "Bonus · 6 actions or fewer   +2 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Pearl beds",
+          "tier": 1,
+          "talent": "draft",
+          "seed": 8957,
+          "settings": {
+            "line": 5
+          },
+          "brief": "Bonus · 7 actions or fewer   +2 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Coral crown",
+          "tier": 2,
+          "talent": "first",
+          "seed": 16876,
+          "settings": {
+            "line": 6
+          },
+          "brief": "Bonus · 8 actions or fewer   +2 crystals"
+        }
+      ]
+    },
+    "description": "Echo or Erode",
+    "guide": "Place one stone per turn. Diagonals count. Build two possible lines so the rival cannot block both.",
+    "summary": "Place a stone to connect an unbroken line before your opponent.",
+    "spec": {
+      "pack": "lines",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "line": 4
+      }
+    },
+    "goals": [
+      "6 actions or fewer",
+      "7 actions or fewer",
+      "8 actions or fewer"
+    ]
+  },
+  {
+    "id": "cards",
+    "zone": 0,
+    "genre": "Card game",
+    "design": {
+      "format": 2,
+      "pack": "cards@1",
+      "title": "Crown & Current",
+      "seed": 1269,
+      "view": "2d",
+      "theme": "orchard",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "rounds": 7
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Low tide",
+          "tier": 1,
+          "talent": "second",
+          "seed": 1269,
+          "settings": {},
+          "brief": "Bonus · Win by 2+   +3 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Trade winds",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 9188,
+          "settings": {
+            "rounds": 8
+          },
+          "brief": "Bonus · Win by 2+   +3 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Crown regatta",
+          "tier": 2,
+          "talent": "first",
+          "seed": 17107,
+          "settings": {
+            "rounds": 9
+          },
+          "brief": "Bonus · Win by 2+   +3 crystals"
+        }
+      ]
+    },
+    "description": "Glimpse",
+    "guide": "The crown suit beats every other suit. Save a high card for a late trick. The crown rotates between tricks on later stages.",
+    "summary": "Choose a card. Highest rank claims the trick. The crown suit beats other suits.",
+    "spec": {
+      "pack": "cards",
+      "tier": 2,
+      "talent": "second",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "rounds": 7
+      }
+    },
+    "goals": [
+      "Win by 2+",
+      "Win by 2+",
+      "Win by 2+"
+    ]
+  },
+  {
+    "id": "quiz",
+    "zone": 0,
+    "genre": "Trivia",
+    "design": {
+      "format": 2,
+      "pack": "quiz@1",
+      "title": "Wild Wisdom",
+      "seed": 1500,
+      "view": "2d",
+      "theme": "orchard",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "rounds": 5
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Warm up",
+          "tier": 0,
+          "talent": "first",
+          "seed": 1500,
+          "settings": {},
+          "brief": "Bonus · No retries   +3 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Second thoughts",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 9419,
+          "settings": {},
+          "brief": "Bonus · No retries   +3 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Perfect round",
+          "tier": 1,
+          "talent": "second",
+          "seed": 17338,
+          "settings": {},
+          "brief": "Bonus · No retries   +3 crystals"
+        }
+      ]
+    },
+    "description": "Narrow",
+    "guide": "Read all four answers. You need half right in the first round, then two thirds, then a perfect score.",
+    "summary": "Choose the right answer. Take turns and build a lead.",
+    "spec": {
+      "pack": "quiz",
+      "tier": 0,
+      "talent": "first",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "rounds": 5
+      }
+    },
+    "goals": [
+      "No retries",
+      "No retries",
+      "No retries"
+    ]
+  },
+  {
+    "id": "push",
+    "zone": 0,
+    "genre": "Box puzzle",
+    "design": {
+      "format": 2,
+      "pack": "push@1",
+      "title": "Lantern Freight",
+      "seed": 1731,
+      "view": "2d",
+      "theme": "orchard",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "crates": 2
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "At the quay",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 1731,
+          "settings": {},
+          "brief": "Bonus · 30 actions or fewer   +2 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Twin cranes",
+          "tier": 1,
+          "talent": "draft",
+          "seed": 9650,
+          "settings": {
+            "crates": 3
+          },
+          "brief": "Bonus · 45 actions or fewer   +2 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Last shipment",
+          "tier": 2,
+          "talent": "first",
+          "seed": 17569,
+          "settings": {
+            "crates": 3
+          },
+          "brief": "Bonus · 45 actions or fewer   +2 crystals"
+        }
+      ]
+    },
+    "description": "Winch or Home",
+    "guide": "Move next to a crate and push it toward a gold ring. Undo a move if a corner traps you.",
+    "summary": "Tap a neighboring tile to push each crate onto a gold dock. Undo a mistake with the back arrow.",
+    "spec": {
+      "pack": "push",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "crates": 2
+      }
+    },
+    "goals": [
+      "30 actions or fewer",
+      "45 actions or fewer",
+      "45 actions or fewer"
+    ]
+  },
+  {
+    "id": "party",
+    "zone": 0,
+    "genre": "Secret votes",
+    "design": {
+      "format": 2,
+      "pack": "party@1",
+      "title": "Secret Compass",
+      "seed": 1962,
+      "view": "2d",
+      "theme": "orchard",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "rounds": 5
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Compass rose",
+          "tier": 1,
+          "talent": "second",
+          "seed": 1962,
+          "settings": {},
+          "brief": "Bonus · Miss at most once   +2 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "After sunset",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 9881,
+          "settings": {
+            "rounds": 6
+          },
+          "brief": "Bonus · Miss at most once   +2 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Beyond the pole",
+          "tier": 2,
+          "talent": "first",
+          "seed": 17800,
+          "settings": {
+            "rounds": 7
+          },
+          "brief": "Bonus · Miss at most once   +2 crystals"
+        }
+      ]
+    },
+    "description": "Mirror",
+    "guide": "Read the clue, then choose a direction. Later rounds use indirect clues. Votes stay sealed until everyone answers.",
+    "summary": "Decode the compass clue. Each player gets one sealed vote per round.",
+    "spec": {
+      "pack": "party",
+      "tier": 2,
+      "talent": "second",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "rounds": 5
+      }
+    },
+    "goals": [
+      "Miss at most once",
+      "Miss at most once",
+      "Miss at most once"
+    ]
+  },
+  {
+    "id": "story",
+    "zone": 0,
+    "genre": "Branching story",
+    "design": {
+      "format": 2,
+      "pack": "story@1",
+      "title": "The Last Ferry",
+      "seed": 2193,
+      "view": "2d",
+      "theme": "orchard",
+      "profile": "solo",
+      "players": 1,
+      "settings": {},
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "First crossing",
+          "tier": 0,
+          "talent": "first",
+          "seed": 2193,
+          "settings": {},
+          "brief": "Bonus · Find the marked path   +3 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Road less taken",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 10112,
+          "settings": {},
+          "brief": "Bonus · Find the marked path   +3 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "A different fate",
+          "tier": 1,
+          "talent": "second",
+          "seed": 18031,
+          "settings": {},
+          "brief": "Bonus · Find the marked path   +3 crystals"
+        }
+      ]
+    },
+    "description": "Rewind",
+    "guide": "Reach an ending, then take a different branch. The paths menu remembers which endings you have discovered.",
+    "summary": "Choose a path through the isles. Your decisions change the ending.",
+    "spec": {
+      "pack": "story",
+      "tier": 0,
+      "talent": "first",
+      "medal": 0,
+      "reward": 3,
+      "settings": {}
+    },
+    "goals": [
+      "Find the marked path",
+      "Find the marked path",
+      "Find the marked path"
+    ]
+  },
+  {
+    "id": "escape",
+    "zone": 0,
+    "genre": "Escape room",
+    "design": {
+      "format": 2,
+      "pack": "escape@1",
+      "title": "Observatory",
+      "seed": 2424,
+      "view": "2d",
+      "theme": "orchard",
+      "profile": "solo",
+      "players": 1,
+      "settings": {},
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Star chart",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 2424,
+          "settings": {},
+          "brief": "Bonus · 5 actions or fewer   +3 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "The eclipse",
+          "tier": 1,
+          "talent": "draft",
+          "seed": 10343,
+          "settings": {},
+          "brief": "Bonus · 8 actions or fewer   +3 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Hidden meridian",
+          "tier": 2,
+          "talent": "first",
+          "seed": 18262,
+          "settings": {},
+          "brief": "Bonus · 8 actions or fewer   +3 crystals"
+        }
+      ]
+    },
+    "description": "Lens or Decoder",
+    "guide": "Inspect the blue cabinets. Collect three artifacts and visit the gold door. Later locks require a sequence from your journal.",
+    "summary": "Investigate the room. Combine clues to unlock the observatory.",
+    "spec": {
+      "pack": "escape",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 3,
+      "settings": {}
+    },
+    "goals": [
+      "5 actions or fewer",
+      "8 actions or fewer",
+      "8 actions or fewer"
+    ]
+  },
+  {
+    "id": "rhythm",
+    "zone": 0,
+    "genre": "Rhythm",
+    "design": {
+      "format": 2,
+      "pack": "rhythm@1",
+      "title": "Neon Pulse",
+      "seed": 2655,
+      "view": "2d",
+      "theme": "orchard",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "bpm": 96,
+        "beats": 36,
+        "offset": 0
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Sound check",
+          "tier": 1,
+          "talent": "second",
+          "seed": 2655,
+          "settings": {},
+          "brief": "Bonus · Half-chart combo   +2 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Night session",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 10574,
+          "settings": {
+            "bpm": 108
+          },
+          "brief": "Bonus · Half-chart combo   +2 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Encore",
+          "tier": 2,
+          "talent": "first",
+          "seed": 18493,
+          "settings": {
+            "bpm": 120
+          },
+          "brief": "Bonus · Half-chart combo   +2 crystals"
+        }
+      ]
+    },
+    "description": "Encore",
+    "guide": "Use 1–4 or tap the lanes as each gem touches the line. An early wrong press breaks the streak. Adjust timing in Design.",
+    "summary": "Tap a lane as its note crosses the gold line. Use 1–4 or touch.",
+    "spec": {
+      "pack": "rhythm",
+      "tier": 2,
+      "talent": "second",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "beats": 36
+      }
+    },
+    "goals": [
+      "Half-chart combo",
+      "Half-chart combo",
+      "Half-chart combo"
+    ]
+  },
+  {
+    "id": "tactics",
+    "zone": 1,
+    "genre": "Tactics",
+    "design": {
+      "format": 2,
+      "pack": "tactics@1",
+      "title": "Tidebound",
+      "seed": 2886,
+      "view": "2d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "hold": 4
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "First watch",
+          "tier": 1,
+          "talent": "second",
+          "seed": 2886,
+          "settings": {},
+          "brief": "Bonus · 18 actions or fewer   +3 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Hold the ford",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 10805,
+          "settings": {
+            "hold": 5
+          },
+          "brief": "Bonus · 20 actions or fewer   +3 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "High citadel",
+          "tier": 2,
+          "talent": "first",
+          "seed": 18724,
+          "settings": {
+            "hold": 6
+          },
+          "brief": "Bonus · 22 actions or fewer   +3 crystals"
+        }
+      ]
+    },
+    "description": "Rally",
+    "guide": "Select your scout and move it up to two cells. Wardens move one. Occupy the gold beacon or outlast the rival squad.",
+    "summary": "Select a scout, then move or challenge a nearby rival. Hold the beacon for three turns.",
+    "spec": {
+      "pack": "tactics",
+      "tier": 2,
+      "talent": "second",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "hold": 4
+      }
+    },
+    "goals": [
+      "18 actions or fewer",
+      "20 actions or fewer",
+      "22 actions or fewer"
+    ]
+  },
+  {
+    "id": "rpg",
+    "zone": 1,
+    "genre": "Creature RPG",
+    "design": {
+      "format": 2,
+      "pack": "rpg@1",
+      "title": "Willow League",
+      "seed": 3117,
+      "view": "3d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "spirits": 4
+      },
+      "avatar": "fox",
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "The first pact",
+          "tier": 1,
+          "talent": "first",
+          "seed": 3117,
+          "settings": {},
+          "brief": "Bonus · Train to level 3   +3 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Lantern woods",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 11036,
+          "settings": {
+            "spirits": 5
+          },
+          "brief": "Bonus · Train to level 3   +3 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Keeper summit",
+          "tier": 2,
+          "talent": "second",
+          "seed": 18955,
+          "settings": {
+            "spirits": 5
+          },
+          "brief": "Bonus · Train to level 3   +3 crystals"
+        }
+      ]
+    },
+    "description": "Chorus",
+    "guide": "Collect every spirit and the key. Use a snack to train your leader and swap to a stronger companion before meeting the keeper.",
+    "summary": "Recruit the spirits, train your team and defeat the keeper at the far gate.",
+    "spec": {
+      "pack": "rpg",
+      "tier": 2,
+      "talent": "first",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "spirits": 4
+      }
+    },
+    "goals": [
+      "Train to level 3",
+      "Train to level 3",
+      "Train to level 3"
+    ]
+  },
+  {
+    "id": "rogue",
+    "zone": 1,
+    "genre": "Roguelike",
+    "design": {
+      "format": 2,
+      "pack": "rogue@1",
+      "title": "Moon Vault",
+      "seed": 3348,
+      "view": "3d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "foes": 2
+      },
+      "avatar": "fox",
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Outer court",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 3348,
+          "settings": {},
+          "brief": "Bonus · 24 actions or fewer   +2 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Silent galleries",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 11267,
+          "settings": {
+            "foes": 3
+          },
+          "brief": "Bonus · 24 actions or fewer   +2 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "The vault",
+          "tier": 1,
+          "talent": "first",
+          "seed": 19186,
+          "settings": {
+            "foes": 4
+          },
+          "brief": "Bonus · 24 actions or fewer   +2 crystals"
+        }
+      ]
+    },
+    "description": "Veil or Lantern",
+    "guide": "Find a key and reach the far corner. Step onto a foe to clear it. An adjacent foe costs a heart. Apples restore two hearts.",
+    "summary": "Explore the dark, find the key and reach the door. Enemies move when you do.",
+    "spec": {
+      "pack": "rogue",
+      "tier": 0,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "foes": 2
+      }
+    },
+    "goals": [
+      "24 actions or fewer",
+      "24 actions or fewer",
+      "24 actions or fewer"
+    ]
+  },
+  {
+    "id": "survival",
+    "zone": 1,
+    "genre": "Survival",
+    "design": {
+      "format": 2,
+      "pack": "survival@1",
+      "title": "Pine & Flint",
+      "seed": 3579,
+      "view": "3d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "days": 3
+      },
+      "avatar": "fox",
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Kindling",
+          "tier": 0,
+          "talent": "second",
+          "seed": 3579,
+          "settings": {},
+          "brief": "Bonus · Craft the basket   +2 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Rain season",
+          "tier": 1,
+          "talent": "draft",
+          "seed": 11498,
+          "settings": {
+            "days": 4
+          },
+          "brief": "Bonus · Craft the basket   +2 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Long winter",
+          "tier": 2,
+          "talent": "first",
+          "seed": 19417,
+          "settings": {
+            "days": 5
+          },
+          "brief": "Bonus · Craft the basket   +2 crystals"
+        }
+      ]
+    },
+    "description": "Bonfire",
+    "guide": "Each six actions bring nightfall. Gather three wood for shelter, then craft a basket to double the food from fruit.",
+    "summary": "Gather wood and fruit, craft a shelter and survive the nights.",
+    "spec": {
+      "pack": "survival",
+      "tier": 1,
+      "talent": "second",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "days": 3
+      }
+    },
+    "goals": [
+      "Craft the basket",
+      "Craft the basket",
+      "Craft the basket"
+    ]
+  },
+  {
+    "id": "builder",
+    "zone": 1,
+    "genre": "Town builder",
+    "design": {
+      "format": 2,
+      "pack": "builder@1",
+      "title": "Harbor Works",
+      "seed": 3810,
+      "view": "2d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "months": 13
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Dockside",
+          "tier": 1,
+          "talent": "first",
+          "seed": 3810,
+          "settings": {},
+          "brief": "Bonus · Employ 3 households   +3 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Market quarter",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 11729,
+          "settings": {
+            "months": 16
+          },
+          "brief": "Bonus · Employ 3 households   +3 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Winter accounts",
+          "tier": 2,
+          "talent": "second",
+          "seed": 19648,
+          "settings": {
+            "months": 19
+          },
+          "brief": "Bonus · Employ 3 households   +3 crystals"
+        }
+      ]
+    },
+    "description": "Festival",
+    "guide": "Place homes and shops beside roads. A matched pair generates four coins a month. Finish with at least 30 coins and positive income.",
+    "summary": "Connect houses and workshops to the main road. End each month with a balanced budget.",
+    "spec": {
+      "pack": "builder",
+      "tier": 2,
+      "talent": "first",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "months": 13
+      }
+    },
+    "goals": [
+      "Employ 3 households",
+      "Employ 3 households",
+      "Employ 3 households"
+    ]
+  },
+  {
+    "id": "factory",
+    "zone": 1,
+    "genre": "Automation",
+    "design": {
+      "format": 2,
+      "pack": "factory@1",
+      "title": "Copper Valley",
+      "seed": 4041,
+      "view": "2d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "quota": 5
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "First batch",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 4041,
+          "settings": {},
+          "brief": "Bonus · Leave no stock   +3 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Freight yard",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 11960,
+          "settings": {
+            "quota": 8
+          },
+          "brief": "Bonus · Leave no stock   +3 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Night shift",
+          "tier": 1,
+          "talent": "first",
+          "seed": 19879,
+          "settings": {
+            "quota": 11
+          },
+          "brief": "Bonus · Leave no stock   +3 crystals"
+        }
+      ]
+    },
+    "description": "Overdrive or Express",
+    "guide": "Connect the top-left mine to the bottom-right mill. Run a shift to ship ore. Disconnect a belt to stockpile ore for later.",
+    "summary": "Connect the mine on the left to the mill with belts. Sell finished goods to meet quota.",
+    "spec": {
+      "pack": "factory",
+      "tier": 0,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "quota": 5
+      }
+    },
+    "goals": [
+      "Leave no stock",
+      "Leave no stock",
+      "Leave no stock"
+    ]
+  },
+  {
+    "id": "farm",
+    "zone": 1,
+    "genre": "Farming",
+    "design": {
+      "format": 2,
+      "pack": "farm@1",
+      "title": "Honey Acre",
+      "seed": 4272,
+      "view": "2d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "days": 15,
+        "target": 6
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Spring sowing",
+          "tier": 0,
+          "talent": "second",
+          "seed": 4272,
+          "settings": {},
+          "brief": "Bonus · 21 actions or fewer   +2 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Rain garden",
+          "tier": 1,
+          "talent": "draft",
+          "seed": 12191,
+          "settings": {
+            "target": 8
+          },
+          "brief": "Bonus · 27 actions or fewer   +2 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Harvest moon",
+          "tier": 2,
+          "talent": "first",
+          "seed": 20110,
+          "settings": {
+            "target": 10
+          },
+          "brief": "Bonus · 33 actions or fewer   +2 crystals"
+        }
+      ]
+    },
+    "description": "Bees",
+    "guide": "Tap empty soil to plant and tap again to water. Water the next day too. Harvest the gold crop on day three.",
+    "summary": "Plant crops, water them each day and harvest before winter.",
+    "spec": {
+      "pack": "farm",
+      "tier": 1,
+      "talent": "second",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "target": 6
+      }
+    },
+    "goals": [
+      "21 actions or fewer",
+      "27 actions or fewer",
+      "33 actions or fewer"
+    ]
+  },
+  {
+    "id": "sandbox",
+    "zone": 1,
+    "genre": "Block building",
+    "design": {
+      "format": 2,
+      "pack": "sandbox@1",
+      "title": "Cloud Mason",
+      "seed": 4503,
+      "view": "2d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "towers": 7
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Foundations",
+          "tier": 1,
+          "talent": "first",
+          "seed": 4503,
+          "settings": {},
+          "brief": "Bonus · 16 actions or fewer   +2 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "The high street",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 12422,
+          "settings": {
+            "towers": 9
+          },
+          "brief": "Bonus · 20 actions or fewer   +2 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Cloud city",
+          "tier": 2,
+          "talent": "second",
+          "seed": 20341,
+          "settings": {
+            "towers": 11
+          },
+          "brief": "Bonus · 25 actions or fewer   +2 crystals"
+        }
+      ]
+    },
+    "description": "Scaffold",
+    "guide": "Match the number on each tower. Build adds one floor, Remove takes one away. A green tower has the right height.",
+    "summary": "Construct colored towers matching the numbered blueprints. Tap to build or remove a block.",
+    "spec": {
+      "pack": "sandbox",
+      "tier": 2,
+      "talent": "first",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "towers": 7
+      }
+    },
+    "goals": [
+      "16 actions or fewer",
+      "20 actions or fewer",
+      "25 actions or fewer"
+    ]
+  },
+  {
+    "id": "empire",
+    "zone": 1,
+    "genre": "Empire",
+    "design": {
+      "format": 2,
+      "pack": "empire@1",
+      "title": "Island Council",
+      "seed": 4734,
+      "view": "2d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "rounds": 14
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Home waters",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 4734,
+          "settings": {},
+          "brief": "Bonus · Research 3 upgrades   +3 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "The archipelago",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 12653,
+          "settings": {
+            "rounds": 17
+          },
+          "brief": "Bonus · Research 3 upgrades   +3 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Open ocean",
+          "tier": 1,
+          "talent": "first",
+          "seed": 20572,
+          "settings": {
+            "rounds": 20
+          },
+          "brief": "Bonus · Research 3 upgrades   +3 crystals"
+        }
+      ]
+    },
+    "description": "Treaty or Guild",
+    "guide": "Research increases your reach. Claim open land near your flags. Research is worth two points and each new tile earns one.",
+    "summary": "Expand from your capital, gather supplies and research navigation. Claim the largest territory.",
+    "spec": {
+      "pack": "empire",
+      "tier": 0,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "rounds": 14
+      }
+    },
+    "goals": [
+      "Research 3 upgrades",
+      "Research 3 upgrades",
+      "Research 3 upgrades"
+    ]
+  },
+  {
+    "id": "defense",
+    "zone": 2,
+    "genre": "Tower defense",
+    "design": {
+      "format": 2,
+      "pack": "defense@1",
+      "title": "Beacon Keep",
+      "seed": 4965,
+      "view": "3d",
+      "theme": "ember",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "waves": 5
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Bridge watch",
+          "tier": 1,
+          "talent": "draft",
+          "seed": 4965,
+          "settings": {},
+          "brief": "Bonus · Keep 6 hearts   +2 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Two bends",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 12884,
+          "settings": {
+            "waves": 6
+          },
+          "brief": "Bonus · Keep 6 hearts   +2 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Final convoy",
+          "tier": 2,
+          "talent": "first",
+          "seed": 20803,
+          "settings": {
+            "waves": 7
+          },
+          "brief": "Bonus · Keep 6 hearts   +2 crystals"
+        }
+      ]
+    },
+    "description": "Frost or Surge",
+    "guide": "Tap beside the path to build a tower for three coins. Spend two to upgrade its range. Protect the gate through every wave.",
+    "summary": "Place sentries beside the trail. Protect the gate through the final wave.",
+    "spec": {
+      "pack": "defense",
+      "tier": 2,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "waves": 5
+      }
+    },
+    "goals": [
+      "Keep 6 hearts",
+      "Keep 6 hearts",
+      "Keep 6 hearts"
+    ]
+  },
+  {
+    "id": "rts",
+    "zone": 2,
+    "genre": "Real-time strategy",
+    "design": {
+      "format": 2,
+      "pack": "rts@1",
+      "title": "Frontier Guild",
+      "seed": 5196,
+      "view": "3d",
+      "theme": "ember",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "income": 1
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Outpost",
+          "tier": 0,
+          "talent": "second",
+          "seed": 5196,
+          "settings": {},
+          "brief": "Bonus · Keep 10 base health   +2 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Supply lanes",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 13115,
+          "settings": {},
+          "brief": "Bonus · Keep 10 base health   +2 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Citadel",
+          "tier": 1,
+          "talent": "first",
+          "seed": 21034,
+          "settings": {},
+          "brief": "Bonus · Keep 10 base health   +2 crystals"
+        }
+      ]
+    },
+    "description": "Fortify",
+    "guide": "Queue scouts for two supplies. Click a rally point near the rival base. Invest three in a workshop to improve new scouts.",
+    "summary": "Choose a rally point. Gather income, train scouts and claim the opposing base.",
+    "spec": {
+      "pack": "rts",
+      "tier": 0,
+      "talent": "second",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "income": 1
+      }
+    },
+    "goals": [
+      "Keep 10 base health",
+      "Keep 10 base health",
+      "Keep 10 base health"
+    ]
+  },
+  {
+    "id": "moba",
+    "zone": 2,
+    "genre": "Lane arena",
+    "design": {
+      "format": 2,
+      "pack": "moba@1",
+      "title": "Three Crossings",
+      "seed": 5427,
+      "view": "3d",
+      "theme": "ember",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "waves": 5
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "First tide",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 5427,
+          "settings": {},
+          "brief": "Bonus · Under 90s   +3 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Countercurrent",
+          "tier": 1,
+          "talent": "draft",
+          "seed": 13346,
+          "settings": {
+            "waves": 6
+          },
+          "brief": "Bonus · Under 90s   +3 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Last crossing",
+          "tier": 2,
+          "talent": "first",
+          "seed": 21265,
+          "settings": {
+            "waves": 7
+          },
+          "brief": "Bonus · Under 90s   +3 crystals"
+        }
+      ]
+    },
+    "description": "Recall or Rally",
+    "guide": "Advance with your wave. Use Space to pulse nearby rivals. Escort your orbs across the lane until the opposing crystal falls.",
+    "summary": "Lead your wave down the lane. Capture the opposing crystal with your allies.",
+    "spec": {
+      "pack": "moba",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "waves": 5
+      }
+    },
+    "goals": [
+      "Under 90s",
+      "Under 90s",
+      "Under 90s"
+    ]
+  },
+  {
+    "id": "arena",
+    "zone": 2,
+    "genre": "Arcade arena",
+    "design": {
+      "format": 2,
+      "pack": "arena@1",
+      "title": "Wisp Hollow",
+      "seed": 5658,
+      "view": "3d",
+      "theme": "ember",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "target": 13
+      },
+      "avatar": "fox",
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Firefly meadow",
+          "tier": 1,
+          "talent": "draft",
+          "seed": 5658,
+          "settings": {},
+          "brief": "Bonus · Keep 4 hearts   +3 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Whirling lights",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 13577,
+          "settings": {
+            "target": 18
+          },
+          "brief": "Bonus · Keep 4 hearts   +3 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Moonfall",
+          "tier": 2,
+          "talent": "first",
+          "seed": 21496,
+          "settings": {
+            "target": 23
+          },
+          "brief": "Bonus · Keep 4 hearts   +3 crystals"
+        }
+      ]
+    },
+    "description": "Magnet or Nova",
+    "guide": "Gather stars before time runs out. Space repels nearby wisps. Collect several stars in quick succession for a streak bonus.",
+    "summary": "Dodge the drifting wisps and collect all the stars before time runs out.",
+    "spec": {
+      "pack": "arena",
+      "tier": 2,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "target": 13
+      }
+    },
+    "goals": [
+      "Keep 4 hearts",
+      "Keep 4 hearts",
+      "Keep 4 hearts"
+    ]
+  },
+  {
+    "id": "dungeon",
+    "zone": 2,
+    "genre": "Dungeon",
+    "design": {
+      "format": 2,
+      "pack": "dungeon@1",
+      "title": "Twin Locks",
+      "seed": 5889,
+      "view": "3d",
+      "theme": "ember",
+      "profile": "solo",
+      "players": 1,
+      "settings": {},
+      "avatar": "fox",
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Two seals",
+          "tier": 0,
+          "talent": "second",
+          "seed": 5889,
+          "settings": {},
+          "brief": "Bonus · Under 18s   +2 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "The flooded lock",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 13808,
+          "settings": {},
+          "brief": "Bonus · Under 18s   +2 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Sunken gateway",
+          "tier": 1,
+          "talent": "first",
+          "seed": 21727,
+          "settings": {},
+          "brief": "Bonus · Under 18s   +2 crystals"
+        }
+      ]
+    },
+    "description": "Ward",
+    "guide": "Light every switch by walking over it. The exit turns green when the last seal opens. Bring everyone to the gate.",
+    "summary": "Light both pressure plates, then cross the gate. Watch for moving wisps.",
+    "spec": {
+      "pack": "dungeon",
+      "tier": 0,
+      "talent": "second",
+      "medal": 0,
+      "reward": 2,
+      "settings": {}
+    },
+    "goals": [
+      "Under 18s",
+      "Under 18s",
+      "Under 18s"
+    ]
+  },
+  {
+    "id": "expedition",
+    "zone": 2,
+    "genre": "Cave expedition",
+    "design": {
+      "format": 2,
+      "pack": "expedition@1",
+      "title": "Crystal Caverns",
+      "seed": 6120,
+      "view": "3d",
+      "theme": "ember",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "target": 8
+      },
+      "avatar": "fox",
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Crystal descent",
+          "tier": 0,
+          "talent": "first",
+          "seed": 6120,
+          "settings": {},
+          "brief": "Bonus · Keep 5 hearts   +2 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Lost passage",
+          "tier": 1,
+          "talent": "draft",
+          "seed": 14039,
+          "settings": {
+            "target": 11
+          },
+          "brief": "Bonus · Keep 5 hearts   +2 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "The ascent",
+          "tier": 2,
+          "talent": "second",
+          "seed": 21958,
+          "settings": {
+            "target": 14
+          },
+          "brief": "Bonus · Keep 5 hearts   +2 crystals"
+        }
+      ]
+    },
+    "description": "Camp",
+    "guide": "Gather enough crystals together. Space near a fallen teammate revives them. Everyone must reach the green gate.",
+    "summary": "Recover the lost crystals, revive your friends and meet at the exit.",
+    "spec": {
+      "pack": "expedition",
+      "tier": 1,
+      "talent": "first",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "target": 8
+      }
+    },
+    "goals": [
+      "Keep 5 hearts",
+      "Keep 5 hearts",
+      "Keep 5 hearts"
+    ]
+  },
+  {
+    "id": "loot",
+    "zone": 2,
+    "genre": "Action RPG",
+    "design": {
+      "format": 2,
+      "pack": "loot@1",
+      "title": "Amber Run",
+      "seed": 6351,
+      "view": "3d",
+      "theme": "ember",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "target": 8
+      },
+      "avatar": "fox",
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Trail of amber",
+          "tier": 1,
+          "talent": "draft",
+          "seed": 6351,
+          "settings": {},
+          "brief": "Bonus · Choose a boon   +3 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Sun fragments",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 14270,
+          "settings": {
+            "target": 11
+          },
+          "brief": "Bonus · Choose a boon   +3 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "The old shrine",
+          "tier": 2,
+          "talent": "first",
+          "seed": 22189,
+          "settings": {
+            "target": 14
+          },
+          "brief": "Bonus · Choose a boon   +3 crystals"
+        }
+      ]
+    },
+    "description": "Forge or Alchemist",
+    "guide": "Every charm raises your level. Choose a permanent boon at level three. Recover enough charms and reach the shrine.",
+    "summary": "Collect charms and gain levels. Use a pulse to clear wisps and awaken the shrine.",
+    "spec": {
+      "pack": "loot",
+      "tier": 2,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "target": 8
+      }
+    },
+    "goals": [
+      "Choose a boon",
+      "Choose a boon",
+      "Choose a boon"
+    ]
+  },
+  {
+    "id": "duel",
+    "zone": 2,
+    "genre": "Duel",
+    "design": {
+      "format": 2,
+      "pack": "duel@1",
+      "title": "Petal Clash",
+      "seed": 6582,
+      "view": "3d",
+      "theme": "ember",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "health": 5
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Garden ring",
+          "tier": 0,
+          "talent": "second",
+          "seed": 6582,
+          "settings": {},
+          "brief": "Bonus · Keep 4 hearts   +3 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Petal flurry",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 14501,
+          "settings": {
+            "health": 6
+          },
+          "brief": "Bonus · Keep 5 hearts   +3 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Blossom final",
+          "tier": 1,
+          "talent": "first",
+          "seed": 22420,
+          "settings": {
+            "health": 7
+          },
+          "brief": "Bonus · Keep 6 hearts   +3 crystals"
+        }
+      ]
+    },
+    "description": "Resolve",
+    "guide": "Approach the rival and use Space to pulse. Hold Shift to guard briefly. Watch your stamina, then counter when the guard drops.",
+    "summary": "Face a rival in the ring. Time a pulse or guard to win the duel.",
+    "spec": {
+      "pack": "duel",
+      "tier": 0,
+      "talent": "second",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "health": 5
+      }
+    },
+    "goals": [
+      "Keep 4 hearts",
+      "Keep 5 hearts",
+      "Keep 6 hearts"
+    ]
+  },
+  {
+    "id": "stealth",
+    "zone": 2,
+    "genre": "Stealth",
+    "design": {
+      "format": 2,
+      "pack": "stealth@1",
+      "title": "Quiet Steps",
+      "seed": 6813,
+      "view": "3d",
+      "theme": "ember",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "guards": 3
+      },
+      "avatar": "fox",
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "The courtyard",
+          "tier": 0,
+          "talent": "first",
+          "seed": 6813,
+          "settings": {},
+          "brief": "Bonus · Under 12s   +2 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Echo hall",
+          "tier": 1,
+          "talent": "draft",
+          "seed": 14732,
+          "settings": {
+            "guards": 4
+          },
+          "brief": "Bonus · Under 12s   +2 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "The silent keep",
+          "tier": 2,
+          "talent": "second",
+          "seed": 22651,
+          "settings": {
+            "guards": 5
+          },
+          "brief": "Bonus · Under 12s   +2 crystals"
+        }
+      ]
+    },
+    "description": "Decoy",
+    "guide": "Collect the key and escape at the far right. Hold Shift to sneak. Space makes a sound that draws nearby guards to your last position.",
+    "summary": "Move outside the sentries’ vision cones. Find the key and escape.",
+    "spec": {
+      "pack": "stealth",
+      "tier": 1,
+      "talent": "first",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "guards": 3
+      }
+    },
+    "goals": [
+      "Under 12s",
+      "Under 12s",
+      "Under 12s"
+    ]
+  },
+  {
+    "id": "platform",
+    "zone": 3,
+    "genre": "Platformer",
+    "design": {
+      "format": 2,
+      "pack": "platform@1",
+      "title": "Leapwood",
+      "seed": 7044,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "stars": 3
+      },
+      "avatar": "fox",
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Orchard trail",
+          "tier": 0,
+          "talent": "first",
+          "seed": 7044,
+          "settings": {},
+          "brief": "Bonus · Under 15s   +3 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Swaying boughs",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 14963,
+          "settings": {
+            "stars": 4
+          },
+          "brief": "Bonus · Under 15s   +3 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "The canopy",
+          "tier": 1,
+          "talent": "second",
+          "seed": 22882,
+          "settings": {
+            "stars": 5
+          },
+          "brief": "Bonus · Under 15s   +3 crystals"
+        }
+      ]
+    },
+    "description": "Spring",
+    "guide": "Use arrows and Space or tap a ledge. Collect every star and reach the upper-left gate. The glowing flag marks your checkpoint.",
+    "summary": "Jump among the ledges, collect stars and reach the summit.",
+    "spec": {
+      "pack": "platform",
+      "tier": 0,
+      "talent": "first",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "stars": 3
+      }
+    },
+    "goals": [
+      "Under 15s",
+      "Under 15s",
+      "Under 15s"
+    ]
+  },
+  {
+    "id": "explore",
+    "zone": 3,
+    "genre": "Exploration",
+    "design": {
+      "format": 2,
+      "pack": "explore@1",
+      "title": "Echo Garden",
+      "seed": 7275,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {},
+      "avatar": "fox",
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "The wing shrine",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 7275,
+          "settings": {},
+          "brief": "Bonus · Under 22s   +3 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Hollow bridge",
+          "tier": 1,
+          "talent": "draft",
+          "seed": 15194,
+          "settings": {},
+          "brief": "Bonus · Under 22s   +3 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Upper sanctuary",
+          "tier": 2,
+          "talent": "first",
+          "seed": 23113,
+          "settings": {},
+          "brief": "Bonus · Under 22s   +3 crystals"
+        }
+      ]
+    },
+    "description": "Recall or Vault",
+    "guide": "Find the wing charm on the right. Use a second jump in midair to cross the missing ledge and reach the gate on the left.",
+    "summary": "Find the wing charm, then double-jump back through the upper gate.",
+    "spec": {
+      "pack": "explore",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 3,
+      "settings": {}
+    },
+    "goals": [
+      "Under 22s",
+      "Under 22s",
+      "Under 22s"
+    ]
+  },
+  {
+    "id": "runner",
+    "zone": 3,
+    "genre": "Endless runner",
+    "design": {
+      "format": 2,
+      "pack": "runner@1",
+      "title": "Lantern Run",
+      "seed": 7506,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "distance": 75
+      },
+      "avatar": "fox",
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Quayside",
+          "tier": 1,
+          "talent": "second",
+          "seed": 7506,
+          "settings": {},
+          "brief": "Bonus · Keep 5 hearts   +2 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Lantern street",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 15425,
+          "settings": {
+            "distance": 95
+          },
+          "brief": "Bonus · Keep 5 hearts   +2 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Sky parade",
+          "tier": 2,
+          "talent": "first",
+          "seed": 23344,
+          "settings": {
+            "distance": 115
+          },
+          "brief": "Bonus · Keep 5 hearts   +2 crystals"
+        }
+      ]
+    },
+    "description": "Stride",
+    "guide": "Press Space or tap to jump before each crate. Milestones record your splits. Race the translucent ghost of your best clear.",
+    "summary": "Jump on the beat and clear the barriers. Race your ghost to the finish.",
+    "spec": {
+      "pack": "runner",
+      "tier": 2,
+      "talent": "second",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "distance": 75
+      }
+    },
+    "goals": [
+      "Keep 5 hearts",
+      "Keep 5 hearts",
+      "Keep 5 hearts"
+    ]
+  },
+  {
+    "id": "scroll",
+    "zone": 3,
+    "genre": "Vertical arcade",
+    "design": {
+      "format": 2,
+      "pack": "scroll@1",
+      "title": "Aurora Drift",
+      "seed": 7737,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "target": 7
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Meteor belt",
+          "tier": 0,
+          "talent": "first",
+          "seed": 7737,
+          "settings": {},
+          "brief": "Bonus · Chain 4 stars   +2 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Drift field",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 15656,
+          "settings": {
+            "target": 11
+          },
+          "brief": "Bonus · Chain 4 stars   +2 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Aurora storm",
+          "tier": 1,
+          "talent": "second",
+          "seed": 23575,
+          "settings": {
+            "target": 15
+          },
+          "brief": "Bonus · Chain 4 stars   +2 crystals"
+        }
+      ]
+    },
+    "description": "Reverse",
+    "guide": "Collect energy and dodge falling debris. Space clears a small area. Keep moving as new hazards arrive.",
+    "summary": "Fly through falling debris. Gather energy and pulse to clear space.",
+    "spec": {
+      "pack": "scroll",
+      "tier": 0,
+      "talent": "first",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "target": 7
+      }
+    },
+    "goals": [
+      "Chain 4 stars",
+      "Chain 4 stars",
+      "Chain 4 stars"
+    ]
+  },
+  {
+    "id": "capture",
+    "zone": 3,
+    "genre": "Capture points",
+    "design": {
+      "format": 2,
+      "pack": "capture@1",
+      "title": "Prism Relay",
+      "seed": 7968,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {},
+      "avatar": "fox",
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Lowland relay",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 7968,
+          "settings": {},
+          "brief": "Bonus · Keep 5 hearts   +3 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "The ridge",
+          "tier": 1,
+          "talent": "draft",
+          "seed": 15887,
+          "settings": {},
+          "brief": "Bonus · Keep 5 hearts   +3 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Signal peak",
+          "tier": 2,
+          "talent": "first",
+          "seed": 23806,
+          "settings": {},
+          "brief": "Bonus · Keep 5 hearts   +3 crystals"
+        }
+      ]
+    },
+    "description": "Blink or Haste",
+    "guide": "Walk through every marked ring once. A secured point turns green. Use Space to push away wisps.",
+    "summary": "Move between the markers and secure the three control points.",
+    "spec": {
+      "pack": "capture",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 3,
+      "settings": {}
+    },
+    "goals": [
+      "Keep 5 hearts",
+      "Keep 5 hearts",
+      "Keep 5 hearts"
+    ]
+  },
+  {
+    "id": "race",
+    "zone": 3,
+    "genre": "Circuit racing",
+    "design": {
+      "format": 2,
+      "pack": "race@1",
+      "title": "Sunset Circuit",
+      "seed": 8199,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "laps": 3
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Sundown",
+          "tier": 1,
+          "talent": "second",
+          "seed": 8199,
+          "settings": {},
+          "brief": "Bonus · Under 36s   +3 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Hairpin loop",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 16118,
+          "settings": {
+            "laps": 4
+          },
+          "brief": "Bonus · Under 56s   +3 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Midnight cup",
+          "tier": 2,
+          "talent": "first",
+          "seed": 24037,
+          "settings": {
+            "laps": 5
+          },
+          "brief": "Bonus · Under 70s   +3 crystals"
+        }
+      ]
+    },
+    "description": "Apex",
+    "guide": "Pass numbered gates in order. Tap a gate for steering assist or accelerate with Up and steer with Left and Right. Shift brakes.",
+    "summary": "Steer around the track through numbered checkpoints. Complete every lap.",
+    "spec": {
+      "pack": "race",
+      "tier": 2,
+      "talent": "second",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "laps": 3
+      }
+    },
+    "goals": [
+      "Under 36s",
+      "Under 56s",
+      "Under 70s"
+    ]
+  },
+  {
+    "id": "flight",
+    "zone": 3,
+    "genre": "Flight",
+    "design": {
+      "format": 2,
+      "pack": "flight@1",
+      "title": "Sky Post",
+      "seed": 8430,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "gates": 5
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "First delivery",
+          "tier": 0,
+          "talent": "first",
+          "seed": 8430,
+          "settings": {},
+          "brief": "Bonus · Under 10s   +2 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Cloud mail",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 16349,
+          "settings": {
+            "gates": 7
+          },
+          "brief": "Bonus · Under 14s   +2 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Polar express",
+          "tier": 1,
+          "talent": "second",
+          "seed": 24268,
+          "settings": {
+            "gates": 9
+          },
+          "brief": "Bonus · Under 18s   +2 crystals"
+        }
+      ]
+    },
+    "description": "Trim",
+    "guide": "Follow the numbered gates. The second number is altitude. Space cycles heights 0, 1 and 2. Tap a gate to steer toward it.",
+    "summary": "Pilot the courier through numbered beacons. Adjust speed and altitude to dock.",
+    "spec": {
+      "pack": "flight",
+      "tier": 0,
+      "talent": "first",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "gates": 5
+      }
+    },
+    "goals": [
+      "Under 10s",
+      "Under 14s",
+      "Under 18s"
+    ]
+  },
+  {
+    "id": "sport",
+    "zone": 3,
+    "genre": "Football",
+    "design": {
+      "format": 2,
+      "pack": "sport@1",
+      "title": "Tidal Cup",
+      "seed": 8661,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "goals": 3
+      },
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Kickoff",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 8661,
+          "settings": {},
+          "brief": "Bonus · Clean sheet   +2 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Rivals",
+          "tier": 1,
+          "talent": "draft",
+          "seed": 16580,
+          "settings": {
+            "goals": 4
+          },
+          "brief": "Bonus · Clean sheet   +2 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Golden goal",
+          "tier": 2,
+          "talent": "first",
+          "seed": 24499,
+          "settings": {
+            "goals": 5
+          },
+          "brief": "Bonus · Clean sheet   +2 crystals"
+        }
+      ]
+    },
+    "description": "Interception or Breakaway",
+    "guide": "Move the ball into the right goal. Use Space near the ball for a stronger pass. A tie at full time starts sudden death.",
+    "summary": "Rush the ball into the opposing goal. First to the target wins.",
+    "spec": {
+      "pack": "sport",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "goals": 3
+      }
+    },
+    "goals": [
+      "Clean sheet",
+      "Clean sheet",
+      "Clean sheet"
+    ]
+  },
+  {
+    "id": "royale",
+    "zone": 3,
+    "genre": "Last survivor",
+    "design": {
+      "format": 2,
+      "pack": "royale@1",
+      "title": "Last Light",
+      "seed": 8892,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {},
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "The clearing",
+          "tier": 1,
+          "talent": "second",
+          "seed": 8892,
+          "settings": {},
+          "brief": "Bonus · Clear 3 rivals by pulse   +3 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Closing circle",
+          "tier": 2,
+          "talent": "draft",
+          "seed": 16811,
+          "settings": {},
+          "brief": "Bonus · Clear 3 rivals by pulse   +3 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Last light",
+          "tier": 2,
+          "talent": "first",
+          "seed": 24730,
+          "settings": {},
+          "brief": "Bonus · Clear 3 rivals by pulse   +3 crystals"
+        }
+      ]
+    },
+    "description": "Ring out",
+    "guide": "Stay inside the contracting ring. Pulse at close range. The last surviving runner wins.",
+    "summary": "Stay inside the shrinking ring and outlast the other runners.",
+    "spec": {
+      "pack": "royale",
+      "tier": 2,
+      "talent": "second",
+      "medal": 1,
+      "reward": 3,
+      "settings": {}
+    },
+    "goals": [
+      "Clear 3 rivals by pulse",
+      "Clear 3 rivals by pulse",
+      "Clear 3 rivals by pulse"
+    ]
+  },
+  {
+    "id": "world",
+    "zone": 3,
+    "genre": "Shared world",
+    "design": {
+      "format": 2,
+      "pack": "world@1",
+      "title": "Port Meridian",
+      "seed": 9123,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "target": 9
+      },
+      "avatar": "fox",
+      "stages": [
+        {
+          "id": "level-1",
+          "name": "Old port",
+          "tier": 0,
+          "talent": "first",
+          "seed": 9123,
+          "settings": {
+            "target": 9
+          },
+          "brief": "Bonus · Chart 4 islands   +3 crystals"
+        },
+        {
+          "id": "level-2",
+          "name": "Northern passage",
+          "tier": 0,
+          "talent": "draft",
+          "seed": 17042,
+          "settings": {
+            "target": 14
+          },
+          "brief": "Bonus · Chart 4 islands   +3 crystals"
+        },
+        {
+          "id": "level-3",
+          "name": "Home voyage",
+          "tier": 1,
+          "talent": "second",
+          "seed": 24961,
+          "settings": {
+            "target": 19
+          },
+          "brief": "Bonus · Chart 4 islands   +3 crystals"
+        }
+      ]
+    },
+    "description": "Survey",
+    "guide": "Pick up relics, choose a compass heading to sail between islands and bring the collection to the gate. Later stages require visits to more islands.",
+    "summary": "Explore linked zones. Gather lost relics together and bring them home.",
+    "spec": {
+      "pack": "world",
+      "tier": 0,
+      "talent": "first",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "target": 9
+      }
+    },
+    "goals": [
+      "Chart 4 islands",
+      "Chart 4 islands",
+      "Chart 4 islands"
+    ]
+  }
+]

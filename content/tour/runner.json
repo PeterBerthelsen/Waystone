@@ -1,0 +1,49 @@
+{
+  "format": 2,
+  "pack": "runner@1",
+  "title": "Midnight Express",
+  "seed": 777,
+  "view": "2d",
+  "theme": "ember",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "distance": 65
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Quayside",
+      "tier": 0,
+      "talent": "first",
+      "seed": 777,
+      "settings": {},
+      "brief": "Salt wind off black water as the train pulls into a cargo platform lit only by rust and moonlight.",
+      "theme": "lagoon"
+    },
+    {
+      "id": "level-2",
+      "name": "Lantern Street",
+      "tier": 1,
+      "talent": "second",
+      "seed": 8696,
+      "settings": {
+        "distance": 85
+      },
+      "brief": "Amber paper lanterns flicker overhead while the rails hum through a narrow market district still awake past midnight.",
+      "theme": "orchard"
+    },
+    {
+      "id": "level-3",
+      "name": "Sky Parade",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 16615,
+      "settings": {
+        "distance": 105
+      },
+      "brief": "The train climbs above the rooftops into thin cold air where signal fires burn against a violet sky.",
+      "theme": "ember"
+    }
+  ]
+}

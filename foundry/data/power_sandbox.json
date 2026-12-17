@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Scaffold — Raise every unfinished site by one floor.",
+  "second": "Level — Trim all overbuilt sites to target."
+ },
+ "rows": [
+  {
+   "text": "scaffold",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want scaffold.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to scaffold",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my sandbox game use scaffold.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is scaffold",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need scaffold please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for scaffold.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "raise every unfinished site by one floor.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want raise every unfinished site by one floor..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to raise every unfinished site by one floor.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my sandbox game use raise every unfinished site by one floor..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is raise every unfinished site by one floor.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need raise every unfinished site by one floor. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for raise every unfinished site by one floor..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "add floor",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want add floor.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to add floor",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my sandbox game use add floor.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is add floor",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need add floor please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for add floor.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "raise sites",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want raise sites.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to raise sites",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my sandbox game use raise sites.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is raise sites",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need raise sites please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for raise sites.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "build up",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want build up.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to build up",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my sandbox game use build up.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is build up",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need build up please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for build up.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "increase height",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Make unfinished towers taller.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Add one layer to short stacks.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Build all incomplete sites at once.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "level",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want level.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to level",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my sandbox game use level.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is level",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need level please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for level.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "trim all overbuilt sites to target.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want trim all overbuilt sites to target..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to trim all overbuilt sites to target.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my sandbox game use trim all overbuilt sites to target..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is trim all overbuilt sites to target.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need trim all overbuilt sites to target. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for trim all overbuilt sites to target..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "trim excess",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want trim excess.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to trim excess",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my sandbox game use trim excess.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is trim excess",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need trim excess please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for trim excess.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "cut down",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want cut down.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to cut down",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my sandbox game use cut down.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is cut down",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need cut down please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for cut down.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "lower towers",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want lower towers.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to lower towers",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my sandbox game use lower towers.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is lower towers",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need lower towers please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for lower towers.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "remove extras",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Fix blocks that are too tall.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Shorten the oversized stacks.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Shave off the extra floors.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

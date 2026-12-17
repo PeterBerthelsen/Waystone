@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Like a drawing on paper.",
+    "target": "2d",
+    "baseline": "2d",
+    "trained": "3d"
+  },
+  {
+    "text": "Use flat illustrations.",
+    "target": "2d",
+    "baseline": "2d",
+    "trained": "2d"
+  },
+  {
+    "text": "A retro pixel game.",
+    "target": "2d",
+    "baseline": "2d",
+    "trained": "2d"
+  },
+  {
+    "text": "Show depth with solid models.",
+    "target": "3d",
+    "baseline": "2d",
+    "trained": "3d"
+  },
+  {
+    "text": "A world of sculpted miniatures.",
+    "target": "3d",
+    "baseline": "2d",
+    "trained": "3d"
+  },
+  {
+    "text": "Render in three dimensions.",
+    "target": "3d",
+    "baseline": "3d",
+    "trained": "3d"
+  }
+]

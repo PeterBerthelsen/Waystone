@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "rpg@1",
+  "title": "Willow League",
+  "seed": 42,
+  "view": "2d",
+  "theme": "orchard",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "spirits": 3
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "The first pact",
+      "tier": 0,
+      "talent": "first",
+      "seed": 42,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Lantern woods",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7961,
+      "settings": {
+        "spirits": 4
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "Keeper summit",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15880,
+      "settings": {
+        "spirits": 5
+      }
+    }
+  ]
+}

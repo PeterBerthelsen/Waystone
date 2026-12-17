@@ -1,0 +1,29 @@
+{
+  "task": "architect",
+  "base": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "device": "mps",
+  "rank": 8,
+  "parameters": 46080,
+  "seed": 17,
+  "learning_rate": 0.004,
+  "epoch": 45,
+  "train": 150,
+  "validation": 10,
+  "baseline": {
+    "correct": 5,
+    "total": 15,
+    "accuracy": 0.3333,
+    "loss": 1.80417
+  },
+  "trained": {
+    "correct": 12,
+    "total": 15,
+    "accuracy": 0.8,
+    "loss": 0.54923
+  },
+  "cached_vs_reload": 15,
+  "seconds": 1.36,
+  "training_data_sha256": "f78a92ca73fc7eb246c4d63afe49a7a727c192cf064329d9aafa8de22e843363",
+  "weights_sha256": "5e170290aa1f03ead364937f8acec881c0bbbf48499a7a27577a366d199f0503"
+}

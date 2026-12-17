@@ -1,0 +1,1213 @@
+{
+ "instruction": "Select the emotional style of the movement. Default to neutral.",
+ "options": {
+  "neutral": "ordinary",
+  "tired": "heavy tired",
+  "joyful": "bouncy happy",
+  "nervous": "nervous",
+  "majestic": "regal proud",
+  "gentle": "gentle soft"
+ },
+ "rows": [
+  {
+   "text": "normal",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "Make it normal.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "A normal fox jumps.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "I want a normal walk cycle.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "Animate a normal wave.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "regular",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "Make it regular.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "A regular fox jumps.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "I want a regular walk cycle.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "Animate a regular wave.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "plain",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "Make it plain.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "A plain fox jumps.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "I want a plain walk cycle.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "Animate a plain wave.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "neutral",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "Make it neutral.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "A neutral fox jumps.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "I want a neutral walk cycle.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "Animate a neutral wave.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "standard",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "Make it standard.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "A standard fox jumps.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "I want a standard walk cycle.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "Animate a standard wave.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "default",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "Make it default.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "A default fox jumps.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "I want a default walk cycle.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "Animate a default wave.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "balanced",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "Make it balanced.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "A balanced fox jumps.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "I want a balanced walk cycle.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "Animate a balanced wave.",
+   "label": "neutral",
+   "split": "train"
+  },
+  {
+   "text": "just everyday motion",
+   "label": "neutral",
+   "split": "val"
+  },
+  {
+   "text": "usual animation",
+   "label": "neutral",
+   "split": "val"
+  },
+  {
+   "text": "Nothing special for the movement.",
+   "label": "neutral",
+   "split": "test"
+  },
+  {
+   "text": "Use the stock animation.",
+   "label": "neutral",
+   "split": "test"
+  },
+  {
+   "text": "A fox crosses the bridge.",
+   "label": "neutral",
+   "split": "test"
+  },
+  {
+   "text": "sleepy",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "Make it sleepy.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "A sleepy fox jumps.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "I want a sleepy walk cycle.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "Animate a sleepy wave.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "tired",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "Make it tired.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "A tired fox jumps.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "I want a tired walk cycle.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "Animate a tired wave.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "exhausted",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "Make it exhausted.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "A exhausted fox jumps.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "I want a exhausted walk cycle.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "Animate a exhausted wave.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "sluggish",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "Make it sluggish.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "A sluggish fox jumps.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "I want a sluggish walk cycle.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "Animate a sluggish wave.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "heavy",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "Make it heavy.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "A heavy fox jumps.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "I want a heavy walk cycle.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "Animate a heavy wave.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "weary",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "Make it weary.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "A weary fox jumps.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "I want a weary walk cycle.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "Animate a weary wave.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "slow and sagging",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "Make it slow and sagging.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "A slow and sagging fox jumps.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "I want a slow and sagging walk cycle.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "Animate a slow and sagging wave.",
+   "label": "tired",
+   "split": "train"
+  },
+  {
+   "text": "low energy",
+   "label": "tired",
+   "split": "val"
+  },
+  {
+   "text": "dragging their feet",
+   "label": "tired",
+   "split": "val"
+  },
+  {
+   "text": "The panda can barely stay awake.",
+   "label": "tired",
+   "split": "test"
+  },
+  {
+   "text": "Each step is a struggle.",
+   "label": "tired",
+   "split": "test"
+  },
+  {
+   "text": "Move as if carrying a huge sack.",
+   "label": "tired",
+   "split": "test"
+  },
+  {
+   "text": "happy",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "Make it happy.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "A happy fox jumps.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "I want a happy walk cycle.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "Animate a happy wave.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "joyful",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "Make it joyful.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "A joyful fox jumps.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "I want a joyful walk cycle.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "Animate a joyful wave.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "cheerful",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "Make it cheerful.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "A cheerful fox jumps.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "I want a cheerful walk cycle.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "Animate a cheerful wave.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "bouncy",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "Make it bouncy.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "A bouncy fox jumps.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "I want a bouncy walk cycle.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "Animate a bouncy wave.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "excited",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "Make it excited.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "A excited fox jumps.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "I want a excited walk cycle.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "Animate a excited wave.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "playful",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "Make it playful.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "A playful fox jumps.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "I want a playful walk cycle.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "Animate a playful wave.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "full of energy",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "Make it full of energy.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "A full of energy fox jumps.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "I want a full of energy walk cycle.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "Animate a full of energy wave.",
+   "label": "joyful",
+   "split": "train"
+  },
+  {
+   "text": "delighted",
+   "label": "joyful",
+   "split": "val"
+  },
+  {
+   "text": "elated",
+   "label": "joyful",
+   "split": "val"
+  },
+  {
+   "text": "Give her a spring in her step.",
+   "label": "joyful",
+   "split": "test"
+  },
+  {
+   "text": "He just won the festival prize!",
+   "label": "joyful",
+   "split": "test"
+  },
+  {
+   "text": "The jubilant bunny skips down the path.",
+   "label": "joyful",
+   "split": "test"
+  },
+  {
+   "text": "nervous",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "Make it nervous.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "A nervous fox jumps.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "I want a nervous walk cycle.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "Animate a nervous wave.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "twitchy",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "Make it twitchy.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "A twitchy fox jumps.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "I want a twitchy walk cycle.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "Animate a twitchy wave.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "timid",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "Make it timid.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "A timid fox jumps.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "I want a timid walk cycle.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "Animate a timid wave.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "afraid",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "Make it afraid.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "A afraid fox jumps.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "I want a afraid walk cycle.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "Animate a afraid wave.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "worried",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "Make it worried.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "A worried fox jumps.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "I want a worried walk cycle.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "Animate a worried wave.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "anxious",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "Make it anxious.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "A anxious fox jumps.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "I want a anxious walk cycle.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "Animate a anxious wave.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "scared",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "Make it scared.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "A scared fox jumps.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "I want a scared walk cycle.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "Animate a scared wave.",
+   "label": "nervous",
+   "split": "train"
+  },
+  {
+   "text": "shaky",
+   "label": "nervous",
+   "split": "val"
+  },
+  {
+   "text": "fearful",
+   "label": "nervous",
+   "split": "val"
+  },
+  {
+   "text": "My fox is on edge.",
+   "label": "nervous",
+   "split": "test"
+  },
+  {
+   "text": "He glances around in panic.",
+   "label": "nervous",
+   "split": "test"
+  },
+  {
+   "text": "A jittery little greeting.",
+   "label": "nervous",
+   "split": "test"
+  },
+  {
+   "text": "regal",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "Make it regal.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "A regal fox jumps.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "I want a regal walk cycle.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "Animate a regal wave.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "majestic",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "Make it majestic.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "A majestic fox jumps.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "I want a majestic walk cycle.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "Animate a majestic wave.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "royal",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "Make it royal.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "A royal fox jumps.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "I want a royal walk cycle.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "Animate a royal wave.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "noble",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "Make it noble.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "A noble fox jumps.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "I want a noble walk cycle.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "Animate a noble wave.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "proud",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "Make it proud.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "A proud fox jumps.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "I want a proud walk cycle.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "Animate a proud wave.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "dignified",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "Make it dignified.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "A dignified fox jumps.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "I want a dignified walk cycle.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "Animate a dignified wave.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "confident",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "Make it confident.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "A confident fox jumps.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "I want a confident walk cycle.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "Animate a confident wave.",
+   "label": "majestic",
+   "split": "train"
+  },
+  {
+   "text": "stately",
+   "label": "majestic",
+   "split": "val"
+  },
+  {
+   "text": "heroic",
+   "label": "majestic",
+   "split": "val"
+  },
+  {
+   "text": "She walks like a queen.",
+   "label": "majestic",
+   "split": "test"
+  },
+  {
+   "text": "A grand entrance for the king.",
+   "label": "majestic",
+   "split": "test"
+  },
+  {
+   "text": "Have him hold his head high.",
+   "label": "majestic",
+   "split": "test"
+  },
+  {
+   "text": "gentle",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "Make it gentle.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "A gentle fox jumps.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "I want a gentle walk cycle.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "Animate a gentle wave.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "calm",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "Make it calm.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "A calm fox jumps.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "I want a calm walk cycle.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "Animate a calm wave.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "graceful",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "Make it graceful.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "A graceful fox jumps.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "I want a graceful walk cycle.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "Animate a graceful wave.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "soft",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "Make it soft.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "A soft fox jumps.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "I want a soft walk cycle.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "Animate a soft wave.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "relaxed",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "Make it relaxed.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "A relaxed fox jumps.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "I want a relaxed walk cycle.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "Animate a relaxed wave.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "peaceful",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "Make it peaceful.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "A peaceful fox jumps.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "I want a peaceful walk cycle.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "Animate a peaceful wave.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "delicate",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "Make it delicate.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "A delicate fox jumps.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "I want a delicate walk cycle.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "Animate a delicate wave.",
+   "label": "gentle",
+   "split": "train"
+  },
+  {
+   "text": "soothing",
+   "label": "gentle",
+   "split": "val"
+  },
+  {
+   "text": "serene",
+   "label": "gentle",
+   "split": "val"
+  },
+  {
+   "text": "Move with the lightness of a feather.",
+   "label": "gentle",
+   "split": "test"
+  },
+  {
+   "text": "Let the motion feel tender.",
+   "label": "gentle",
+   "split": "test"
+  },
+  {
+   "text": "Her steps are quiet and smooth.",
+   "label": "gentle",
+   "split": "test"
+  }
+ ]
+}

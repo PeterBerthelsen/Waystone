@@ -1,0 +1,29 @@
+{
+  "task": "power_duel",
+  "base": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "device": "mps",
+  "rank": 8,
+  "parameters": 46080,
+  "seed": 17,
+  "learning_rate": 0.004,
+  "epoch": 9,
+  "train": 70,
+  "validation": 2,
+  "baseline": {
+    "correct": 2,
+    "total": 6,
+    "accuracy": 0.3333,
+    "loss": 0.93227
+  },
+  "trained": {
+    "correct": 5,
+    "total": 6,
+    "accuracy": 0.8333,
+    "loss": 1.04791
+  },
+  "cached_vs_reload": 6,
+  "seconds": 0.69,
+  "training_data_sha256": "4ed10cac8c57c299f412a5a186a9b2ab1a847eb1c37b1cf3959c6ee12daab6f5",
+  "weights_sha256": "d4b46646c3399d99d30e6e904b49140e5f865fbe57184526107009265b83e5b1"
+}

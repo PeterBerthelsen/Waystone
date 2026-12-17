@@ -1,0 +1,6 @@
+{
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "instruction": "Program a vault wisp. Emit JSON with sensing radius, idle turn sequence and alert turn sequence. Commands are wait, seek, flee, west, east, north or south.",
+  "epochs": 6,
+  "batch": 6
+}

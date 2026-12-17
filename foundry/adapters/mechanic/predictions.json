@@ -1,0 +1,74 @@
+[
+  {
+    "text": "Give me the top skill.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "draft"
+  },
+  {
+    "text": "I want the former ability.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Lock in option number one.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Select the latter skill.",
+    "target": "second",
+    "baseline": "rotate",
+    "trained": "second"
+  },
+  {
+    "text": "Give me option number two.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Equip the second move.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Don't decide my power for me.",
+    "target": "draft",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Let players choose their perk.",
+    "target": "draft",
+    "baseline": "first",
+    "trained": "draft"
+  },
+  {
+    "text": "Show both abilities before play.",
+    "target": "draft",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Swap the move after each chapter.",
+    "target": "rotate",
+    "baseline": "first",
+    "trained": "rotate"
+  },
+  {
+    "text": "Mix up the available talents.",
+    "target": "rotate",
+    "baseline": "first",
+    "trained": "rotate"
+  },
+  {
+    "text": "I want variety across stages.",
+    "target": "rotate",
+    "baseline": "first",
+    "trained": "rotate"
+  }
+]

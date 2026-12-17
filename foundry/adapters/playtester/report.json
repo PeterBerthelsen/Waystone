@@ -1,0 +1,29 @@
+{
+  "task": "playtester",
+  "base": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "device": "mps",
+  "rank": 8,
+  "parameters": 46080,
+  "seed": 17,
+  "learning_rate": 0.004,
+  "epoch": 22,
+  "train": 175,
+  "validation": 10,
+  "baseline": {
+    "correct": 4,
+    "total": 15,
+    "accuracy": 0.2667,
+    "loss": 1.72928
+  },
+  "trained": {
+    "correct": 10,
+    "total": 15,
+    "accuracy": 0.6667,
+    "loss": 0.74711
+  },
+  "cached_vs_reload": 15,
+  "seconds": 1.69,
+  "training_data_sha256": "db4a97472a57364de6362ea50499e8fb489904f7d83745dc57c6bff363d57a44",
+  "weights_sha256": "65b115e6854883b0af990e7a32c049a0f5caea7316e7dcc6e72e00408893ac5b"
+}

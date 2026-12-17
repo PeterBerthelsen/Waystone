@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Recall — Return home and restore four base health.",
+  "second": "Rally — Reinforce nearby allies and reset your pulse."
+ },
+ "rows": [
+  {
+   "text": "recall",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want recall.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to recall",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my moba game use recall.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is recall",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need recall please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for recall.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "return home and restore four base health.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want return home and restore four base health..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to return home and restore four base health.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my moba game use return home and restore four base health..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is return home and restore four base health.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need return home and restore four base health. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for return home and restore four base health..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "return home",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want return home.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to return home",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my moba game use return home.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is return home",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need return home please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for return home.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "heal base",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want heal base.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to heal base",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my moba game use heal base.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is heal base",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need heal base please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for heal base.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "teleport back",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want teleport back.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to teleport back",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my moba game use teleport back.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is teleport back",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need teleport back please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for teleport back.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "repair base",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Get back to spawn.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Restore my team's headquarters.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Warp home immediately.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "rally",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want rally.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to rally",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my moba game use rally.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is rally",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need rally please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for rally.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "reinforce nearby allies and reset your pulse.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want reinforce nearby allies and reset your pulse..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to reinforce nearby allies and reset your pulse.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my moba game use reinforce nearby allies and reset your pulse..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is reinforce nearby allies and reset your pulse.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need reinforce nearby allies and reset your pulse. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for reinforce nearby allies and reset your pulse..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "nearby allies",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want nearby allies.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to nearby allies",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my moba game use nearby allies.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is nearby allies",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need nearby allies please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for nearby allies.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "reset pulse",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want reset pulse.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to reset pulse",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my moba game use reset pulse.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is reset pulse",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need reset pulse please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for reset pulse.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "strengthen team",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want strengthen team.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to strengthen team",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my moba game use strengthen team.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is strengthen team",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need strengthen team please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for strengthen team.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "local reinforcements",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Support the friends next to me.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Recharge my ability.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Buff the group around me.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

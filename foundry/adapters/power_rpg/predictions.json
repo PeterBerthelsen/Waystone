@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Improve every companion.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Teach the whole party at once.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Strengthen all my pets.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Spend rations to recover.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Convert leftovers into health.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Use fruit for healing.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  }
+]

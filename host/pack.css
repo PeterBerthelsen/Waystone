@@ -1,0 +1,573 @@
+@import '../engine/player.css';
+#surface {
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  touch-action: none;
+  outline: none;
+}
+.v2 .shade {
+  background: linear-gradient(0deg, #050817fa, #0a0e2280 21%, transparent 49%);
+  pointer-events: none;
+}
+.v2 #banner {
+  bottom: 4%;
+}
+.v2 #banner h1 {
+  font-size: clamp(30px, min(6.3cqw, 6.5vh), 65px);
+}
+.v2 #objective {
+  max-width: 55ch;
+  font-size: clamp(13px, 1.8cqw, 17px);
+  margin: 7px 0 15px;
+}
+.v2 #status,
+.scorebar,
+.notice:not(:empty) {
+  color: #fff;
+  background: #050e21c9;
+  border: 1px solid #ffffff25;
+  padding: 7px 12px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 650;
+  white-space: pre-wrap;
+  backdrop-filter: blur(10px);
+}
+.v2 .overlay {
+  z-index: 2;
+  pointer-events: none;
+}
+.v2 .overlay button {
+  pointer-events: auto;
+  font-size: 18px;
+}
+.scorebar,
+.notice {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 97%;
+  text-align: center;
+  pointer-events: none;
+  z-index: 3;
+}
+.scorebar {
+  top: 60px;
+  color: #ffe6ab;
+}
+.notice {
+  bottom: 13%;
+  pointer-events: none;
+}
+.promptCard {
+  position: absolute;
+  bottom: 1.9%;
+  left: 3%;
+  width: 94%;
+  text-align: center;
+  pointer-events: none;
+}
+.promptCard.question {
+  bottom: 8%;
+  left: 10%;
+  width: 80%;
+  border-radius: 16px;
+  box-shadow: 0 18px 60px #0006;
+  padding: 25px 20px;
+  background: #091126e8;
+  border: 1px solid #ffffff38;
+  backdrop-filter: blur(14px);
+}
+.question #text {
+  font-size: clamp(17px, 3cqw, 29px);
+  font-weight: 730;
+  max-width: 50ch;
+  margin: auto auto 20px;
+}
+#actions,
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+#actions button,
+.seatList,
+.lobby button:not(.primary),
+.lobby input {
+  background: #172437fa;
+  color: white;
+  border: 1px solid #ffffff3d;
+  border-radius: 9px;
+  padding: 8px 14px;
+  pointer-events: auto;
+}
+#actions button:hover:enabled,
+#actions button.active,
+.lobby button:hover:enabled {
+  color: #151422;
+  background: var(--gold);
+}
+#actions button {
+  min-width: 56px;
+}
+.question button {
+  min-height: 49px;
+  font-size: 16px;
+  flex: 1;
+  min-width: fit-content;
+}
+.lobby .row {
+  justify-content: start;
+  margin: 9px 0;
+}
+.lobby input {
+  max-width: 132px;
+  text-transform: uppercase;
+}
+.seatList {
+  margin: 10px 0;
+  width: fit-content;
+}
+.movePad {
+  display: none;
+}
+.packLegend {
+  text-align: center;
+  white-space: pre-wrap;
+  line-height: 1.5;
+}
+dialog.way-dialog {
+  width: min(480px, 94vw);
+  border: 1px solid #454751;
+  background: #1c1d23;
+  border-radius: 16px;
+  padding: 0;
+  color: #eeeff9;
+  max-height: 90dvh;
+  box-shadow: 0 18px 90px #0008;
+}
+.way-dialog::backdrop {
+  background: #060914b5;
+  backdrop-filter: blur(4px);
+}
+.way-dialog header {
+  height: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #17191f;
+  padding: 13px 16px;
+  border-bottom: 1px solid #ffffff20;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.way-dialog header strong {
+  font-size: 19px;
+}
+.way-dialog .inside {
+  padding: 15px 20px;
+}
+.way-dialog .row {
+  justify-content: start;
+  margin: 10px 0;
+}
+.way-dialog label {
+  display: block;
+  margin: 9px 0;
+}
+.way-dialog input:not([type='checkbox']),
+.way-dialog select,
+.way-dialog textarea {
+  width: 100%;
+  border: 1px solid #474955;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-top: 5px;
+  background: #121419;
+}
+.way-dialog input {
+  accent-color: var(--gold);
+}
+.way-dialog button:not(.primary) {
+  background: #30323c;
+}
+.way-dialog button:hover:enabled:not(.primary) {
+  background: #494955;
+}
+.way-dialog [role='status'] {
+  color: #ffca74;
+  margin: 0 20px 14px;
+}
+#rankings {
+  white-space: pre-line;
+  margin-top: 14px;
+}
+@media (pointer: coarse) {
+  .movePad {
+    display: flex;
+    align-items: end;
+    position: absolute;
+    left: 12px;
+    bottom: 46px;
+    right: 12px;
+    gap: 9px;
+    touch-action: none;
+    pointer-events: none;
+  }
+  .movePad > * {
+    border: 1px solid #ffffffaa;
+    border-radius: 50%;
+    width: 57px;
+    height: 57px;
+    background: #0f183db0;
+    pointer-events: auto;
+    touch-action: none;
+  }
+  .movePad #stick {
+    width: 90px;
+    height: 90px;
+    display: grid;
+    place-items: center;
+    margin-right: auto;
+  }
+}
+@container (max-width:550px) {
+  .v2 #status {
+    font-size: 11px;
+    max-width: 53%;
+  }
+  .v2 .overlay {
+    top: 8px;
+    left: 9px;
+    right: 9px;
+  }
+  .scorebar {
+    top: 50px;
+    font-size: 11px;
+  }
+  .promptCard.question {
+    left: 3%;
+    width: 94%;
+    padding: 15px 10px;
+  }
+  .question button {
+    font-size: 13px;
+  }
+  .v2 #objective {
+    margin-bottom: 11px;
+  }
+  .lobby button,
+  .lobby input {
+    font-size: 12px;
+    padding: 6px 9px;
+  }
+  .v2 #banner {
+    left: 4%;
+    right: 4%;
+  }
+  #actions button {
+    min-width: 40px;
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+}
+
+#keymap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px 12px;
+}
+.way-dialog summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding-block: 8px;
+}
+
+.v2.titleView .shade {
+  background: linear-gradient(
+    0deg,
+    #05091aff 1%,
+    #080e22e6 19%,
+    #080d21b0 35%,
+    transparent 71%
+  );
+}
+#chapter {
+  margin: 0 0 12px;
+  max-width: min(580px, 96%);
+  font-size: 14px;
+  line-height: 1.45;
+}
+.levelRow,
+#levelList {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+#levelList {
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 9px 0;
+}
+#stageName {
+  font-size: 13px;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+}
+#stageCount {
+  color: #ffd580;
+  font-weight: 700;
+  white-space: nowrap;
+}
+#levelList button {
+  background: #0c142fdd;
+  color: white;
+  min-width: 30px;
+  min-height: 29px;
+  padding: 4px 10px;
+  border-radius: 7px;
+  border: 1px solid #ffffff50;
+}
+#levelList button.earned {
+  color: #72edc8;
+  border-color: #72edc8;
+}
+#levelList button[aria-current='step'] {
+  color: #241803;
+  background: var(--gold);
+  border-color: var(--gold);
+}
+#levelList button:disabled {
+  opacity: 0.57;
+}
+#mission {
+  font-size: 15px;
+  color: #ecf4ff;
+  font-weight: 600;
+}
+#retry {
+  background: #18253c;
+  padding: 0 17px;
+  min-height: 44px;
+  margin-left: 8px;
+}
+.v2 button:focus-visible,
+.way-dialog :focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+#burst {
+  pointer-events: none;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 5;
+}
+#burst i {
+  position: absolute;
+  animation: celebrate 0.66s ease-out both;
+  width: 9px;
+  height: 5px;
+  border-radius: 1px;
+}
+@keyframes celebrate {
+  0% {
+    opacity: 0;
+    transform: scale(0.2);
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--dx), var(--dy)) rotate(225deg);
+  }
+}
+.v2 #banner {
+  max-height: calc(100% - 65px);
+  overflow: auto;
+  padding: 3px;
+}
+.v2 #guide {
+  font-weight: bold;
+}
+.v2 #banner #mission:empty {
+  display: none;
+}
+.v2 .promptCard.question {
+  max-height: calc(100% - 160px);
+  overflow: auto;
+  pointer-events: auto;
+}
+.v2 #actions button {
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+@container (max-width:560px) {
+  #chapter {
+    margin-bottom: 6px;
+  }
+  #mission {
+    font-size: 13px;
+  }
+  #stageName {
+    font-size: 11px;
+  }
+  #controls {
+    gap: 3px;
+  }
+  .v2 #controls button {
+    width: 30px;
+  }
+  .v2 #status {
+    max-width: 44%;
+    overflow: hidden;
+    max-height: 44px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #burst {
+    display: none;
+  }
+}
+
+#talentIntro,
+#medals {
+  font-size: 13px;
+  line-height: 1.35;
+  margin-top: 6px;
+  font-weight: 600;
+  text-wrap: pretty;
+}
+#medals {
+  color: #ffda91;
+}
+#talentIntro {
+  color: #c0edee;
+}
+#talents {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+}
+#talents:not(:empty) {
+  margin-top: 6px;
+}
+#talents button {
+  pointer-events: auto;
+  color: #ffda91;
+  border: 1px solid #ffce8944;
+  background: #192238ef;
+  padding: 7px 13px;
+  border-radius: 18px;
+  font-weight: 720;
+  font-size: 13px;
+  min-height: 34px;
+}
+#talents button:hover {
+  background: #ffe3a8;
+  color: #211936;
+}
+.v2.largeText
+  :is(
+    #talentIntro,
+    #medals,
+    #actions button,
+    #talents button,
+    .notice,
+    .scorebar,
+    #objective
+  ) {
+  font-size: 18px;
+}
+#chart:not([hidden]) {
+  position: absolute;
+  right: 3%;
+  top: 17%;
+  display: grid;
+  grid-template: repeat(3, 1fr) / repeat(3, 1fr);
+  gap: 2px;
+  padding: 4px;
+  background: #080d20ad;
+  border-radius: 8px;
+  pointer-events: none;
+}
+#chart span {
+  display: grid;
+  place-items: center;
+  width: clamp(13px, 3.2cqw, 22px);
+  aspect-ratio: 1;
+  color: #0f2230;
+  font-size: 12px;
+  border-radius: 3px;
+}
+.passing #surface {
+  visibility: hidden;
+}
+.srBoard {
+  position: absolute;
+  clip-path: inset(100%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+@media (pointer: coarse) {
+  .v2.touchGame .movePad {
+    bottom: 100px;
+  }
+}
+@container (max-width:540px) {
+  #talentIntro,
+  #medals {
+    font-size: 12px;
+  }
+  #talents button {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+}
+
+.splitView::after {
+  position: absolute;
+  content: '';
+  background: #15172c;
+  inset: 0 auto 0 50%;
+  width: 3px;
+  pointer-events: none;
+}
+@container (aspect-ratio < 1) {
+  .splitView::after {
+    inset: 50% 0 auto;
+    width: auto;
+    height: 3px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .v2:not(.noMotion) .question #actions button {
+    animation: deal 0.19s ease-out both;
+  }
+  .question #actions button:nth-child(2) {
+    animation-delay: 0.03s;
+  }
+  .question #actions button:nth-child(3) {
+    animation-delay: 0.06s;
+  }
+  .question #actions button:nth-child(4) {
+    animation-delay: 0.09s;
+  }
+  @keyframes deal {
+    from {
+      opacity: 0.35;
+      transform: translateY(6px);
+    }
+  }
+}

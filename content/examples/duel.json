@@ -1,0 +1,13 @@
+{
+  "format": 2,
+  "pack": "duel@1",
+  "title": "Petal Clash",
+  "seed": 42,
+  "view": "2d",
+  "theme": "ember",
+  "profile": "couch",
+  "players": 2,
+  "settings": {
+    "health": 6
+  }
+}

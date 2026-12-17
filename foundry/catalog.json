@@ -1,0 +1,1054 @@
+{
+  "match3": {
+    "aliases": [
+      "match-three",
+      "match 3",
+      "match-3",
+      "match three",
+      "jewel",
+      "gem swap",
+      "tile puzzle"
+    ],
+    "description": "Swap adjacent gems to match three or more. Reach the target before running out of moves.",
+    "name": "Orchard Rush",
+    "options": {
+      "colors": [
+        4,
+        6,
+        5
+      ],
+      "moves": [
+        8,
+        60,
+        24
+      ],
+      "target": [
+        100,
+        5000,
+        900
+      ]
+    },
+    "family": "table",
+    "moves": [
+      [
+        "Prism",
+        "Select a gem then clear its entire colour."
+      ],
+      [
+        "Crosswind",
+        "Select a gem then sweep its row and column."
+      ]
+    ]
+  },
+  "lines": {
+    "aliases": [
+      "abstract board",
+      "board game",
+      "tabletop",
+      "connect four",
+      "four in a row",
+      "connect 4",
+      "tic tac toe",
+      "line game"
+    ],
+    "description": "Place a stone to connect an unbroken line before your opponent.",
+    "name": "Coral Lines",
+    "options": {
+      "line": [
+        3,
+        6,
+        4
+      ]
+    },
+    "family": "table",
+    "moves": [
+      [
+        "Echo",
+        "Keep the turn after your next stone."
+      ],
+      [
+        "Erode",
+        "Lift the last rival stone."
+      ]
+    ]
+  },
+  "cards": {
+    "aliases": [
+      "card game",
+      "hidden hands",
+      "deckbuild",
+      "deck build",
+      "drafting",
+      "trick taking",
+      "playing cards"
+    ],
+    "description": "Choose a card. Highest rank claims the trick. The crown suit beats other suits.",
+    "name": "Crown & Current",
+    "options": {
+      "rounds": [
+        3,
+        9,
+        6
+      ]
+    },
+    "family": "table",
+    "moves": [
+      [
+        "Coronation",
+        "Give the crown to the suit of your next play."
+      ],
+      [
+        "Glimpse",
+        "See the next rival card before you play."
+      ]
+    ]
+  },
+  "quiz": {
+    "aliases": [
+      "quiz",
+      "trivia",
+      "learning game",
+      "question bank",
+      "word game"
+    ],
+    "description": "Choose the right answer. Take turns and build a lead.",
+    "name": "Wild Wisdom",
+    "options": {
+      "rounds": [
+        2,
+        10,
+        6
+      ]
+    },
+    "family": "table",
+    "moves": [
+      [
+        "Narrow",
+        "Remove two wrong answers."
+      ],
+      [
+        "Second chance",
+        "Retry the next wrong answer."
+      ]
+    ]
+  },
+  "push": {
+    "aliases": [
+      "sokoban",
+      "push puzzle",
+      "logic puzzle",
+      "spatial puzzle",
+      "crate puzzle"
+    ],
+    "description": "Tap a neighboring tile to push each crate onto a gold dock. Undo a mistake with the back arrow.",
+    "name": "Lantern Freight",
+    "options": {
+      "crates": [
+        1,
+        3,
+        2
+      ]
+    },
+    "family": "table",
+    "moves": [
+      [
+        "Winch",
+        "Face a crate from below to pull it back one tile."
+      ],
+      [
+        "Home",
+        "Return to the bottom left without moving crates."
+      ]
+    ]
+  },
+  "party": {
+    "aliases": [
+      "party game",
+      "social deduction",
+      "secret roles",
+      "voting game"
+    ],
+    "description": "Decode the compass clue. Each player gets one sealed vote per round.",
+    "name": "Secret Compass",
+    "options": {
+      "rounds": [
+        2,
+        8,
+        4
+      ]
+    },
+    "family": "table",
+    "moves": [
+      [
+        "Compass",
+        "Learn whether the answer lies on the vertical axis."
+      ],
+      [
+        "Mirror",
+        "Reveal the opposite direction."
+      ]
+    ]
+  },
+  "story": {
+    "aliases": [
+      "visual novel",
+      "interactive fiction",
+      "branching story",
+      "dialogue game"
+    ],
+    "description": "Choose a path through the isles. Your decisions change the ending.",
+    "name": "The Last Ferry",
+    "options": {},
+    "family": "table",
+    "moves": [
+      [
+        "Rewind",
+        "Go back one choice."
+      ],
+      [
+        "Foresight",
+        "Read a glimpse of each next scene."
+      ]
+    ]
+  },
+  "escape": {
+    "aliases": [
+      "escape room",
+      "point and click",
+      "hidden object",
+      "adventure puzzle"
+    ],
+    "description": "Investigate the room. Combine clues to unlock the observatory.",
+    "name": "Observatory",
+    "options": {},
+    "family": "table",
+    "moves": [
+      [
+        "Lens",
+        "Reveal the coordinates of a missing clue."
+      ],
+      [
+        "Decoder",
+        "Fill the next lock symbol after finding all clues."
+      ]
+    ]
+  },
+  "rhythm": {
+    "aliases": [
+      "rhythm",
+      "music game",
+      "beat map",
+      "beatmap"
+    ],
+    "description": "Tap a lane as its note crosses the gold line. Use 1–4 or touch.",
+    "name": "Neon Pulse",
+    "options": {
+      "bpm": [
+        60,
+        180,
+        96
+      ],
+      "beats": [
+        12,
+        96,
+        32
+      ],
+      "offset": [
+        -200,
+        200,
+        0
+      ]
+    },
+    "family": "table",
+    "moves": [
+      [
+        "Grace",
+        "Widen timing for the next eight beats."
+      ],
+      [
+        "Encore",
+        "Double points for eight beats."
+      ]
+    ]
+  },
+  "tactics": {
+    "aliases": [
+      "tactical rpg",
+      "tactics",
+      "grid strategy",
+      "turn based strategy",
+      "turn-based strategy"
+    ],
+    "description": "Select a scout, then move or challenge a nearby rival. Hold the beacon for three turns.",
+    "name": "Tidebound",
+    "options": {
+      "hold": [
+        2,
+        8,
+        3
+      ]
+    },
+    "family": "grid",
+    "moves": [
+      [
+        "March",
+        "Give your selected unit one extra tile of reach."
+      ],
+      [
+        "Rally",
+        "Restore two health to your selected unit."
+      ]
+    ]
+  },
+  "rpg": {
+    "aliases": [
+      "creature",
+      "turn based rpg",
+      "turn-based rpg",
+      "monster collection",
+      "monster taming",
+      "companion rpg"
+    ],
+    "description": "Recruit the spirits, train your team and defeat the keeper at the far gate.",
+    "name": "Willow League",
+    "options": {
+      "spirits": [
+        2,
+        5,
+        3
+      ]
+    },
+    "family": "grid",
+    "moves": [
+      [
+        "Chorus",
+        "Train all collected spirits together."
+      ],
+      [
+        "Feast",
+        "Turn spare food into hearts."
+      ]
+    ]
+  },
+  "rogue": {
+    "aliases": [
+      "roguelike",
+      "roguelite",
+      "rogue-like",
+      "rogue-lite",
+      "procedural dungeon"
+    ],
+    "description": "Explore the dark, find the key and reach the door. Enemies move when you do.",
+    "name": "Moon Vault",
+    "options": {
+      "foes": [
+        1,
+        8,
+        3
+      ]
+    },
+    "family": "grid",
+    "moves": [
+      [
+        "Veil",
+        "Freeze nearby creatures for six steps."
+      ],
+      [
+        "Lantern",
+        "Clear all creatures within two tiles."
+      ]
+    ]
+  },
+  "survival": {
+    "aliases": [
+      "survival crafting",
+      "survival and crafting",
+      "survive the night",
+      "crafting game"
+    ],
+    "description": "Gather wood and fruit, craft a shelter and survive the nights.",
+    "name": "Pine & Flint",
+    "options": {
+      "days": [
+        2,
+        7,
+        3
+      ]
+    },
+    "family": "grid",
+    "moves": [
+      [
+        "Granary",
+        "Trade two wood for five food."
+      ],
+      [
+        "Bonfire",
+        "Burn one wood for four hearts."
+      ]
+    ]
+  },
+  "builder": {
+    "aliases": [
+      "city builder",
+      "city-builder",
+      "city building",
+      "city-building",
+      "tycoon",
+      "town simulator",
+      "management game"
+    ],
+    "description": "Connect houses and workshops to the main road. End each month with a balanced budget.",
+    "name": "Harbor Works",
+    "options": {
+      "months": [
+        5,
+        24,
+        12
+      ]
+    },
+    "family": "grid",
+    "moves": [
+      [
+        "Festival",
+        "Gain three coins for each pair of homes and shops."
+      ],
+      [
+        "Grant",
+        "Build the next two structures for free."
+      ]
+    ]
+  },
+  "factory": {
+    "aliases": [
+      "factory",
+      "automation",
+      "production chain",
+      "conveyor"
+    ],
+    "description": "Connect the mine on the left to the mill with belts. Sell finished goods to meet quota.",
+    "name": "Copper Valley",
+    "options": {
+      "quota": [
+        3,
+        16,
+        6
+      ]
+    },
+    "family": "grid",
+    "moves": [
+      [
+        "Overdrive",
+        "Double mine output for three cycles."
+      ],
+      [
+        "Express",
+        "Move up to eight stored crates on the next connected cycle."
+      ]
+    ]
+  },
+  "farm": {
+    "aliases": [
+      "farming",
+      "farm sim",
+      "cozy",
+      "life sim",
+      "farm game"
+    ],
+    "description": "Plant crops, water them each day and harvest before winter.",
+    "name": "Honey Acre",
+    "options": {
+      "days": [
+        8,
+        32,
+        15
+      ],
+      "target": [
+        3,
+        12,
+        6
+      ]
+    },
+    "family": "grid",
+    "moves": [
+      [
+        "Sunburst",
+        "Ripen all watered crops now."
+      ],
+      [
+        "Bees",
+        "Plant empty neighbours around growing crops."
+      ]
+    ]
+  },
+  "sandbox": {
+    "aliases": [
+      "voxel",
+      "sandbox",
+      "building game",
+      "block world"
+    ],
+    "description": "Construct colored towers matching the numbered blueprints. Tap to build or remove a block.",
+    "name": "Cloud Mason",
+    "options": {
+      "towers": [
+        3,
+        12,
+        6
+      ]
+    },
+    "family": "grid",
+    "moves": [
+      [
+        "Scaffold",
+        "Raise every unfinished site by one floor."
+      ],
+      [
+        "Level",
+        "Trim all overbuilt sites to target."
+      ]
+    ]
+  },
+  "empire": {
+    "aliases": [
+      "4x",
+      "grand strategy",
+      "civilization",
+      "empire builder"
+    ],
+    "description": "Expand from your capital, gather supplies and research navigation. Claim the largest territory.",
+    "name": "Island Council",
+    "options": {
+      "rounds": [
+        6,
+        32,
+        15
+      ]
+    },
+    "family": "grid",
+    "moves": [
+      [
+        "Treaty",
+        "Trade four coins for a turn without rival expansion."
+      ],
+      [
+        "Guild",
+        "Collect two coins per technology."
+      ]
+    ]
+  },
+  "defense": {
+    "aliases": [
+      "tower defense",
+      "tower defence",
+      "wave defense"
+    ],
+    "description": "Place sentries beside the trail. Protect the gate through the final wave.",
+    "name": "Beacon Keep",
+    "options": {
+      "waves": [
+        2,
+        8,
+        4
+      ]
+    },
+    "family": "action",
+    "moves": [
+      [
+        "Frost",
+        "Slow the lane for six seconds."
+      ],
+      [
+        "Surge",
+        "Triple tower speed for five seconds."
+      ]
+    ]
+  },
+  "rts": {
+    "aliases": [
+      "real-time strategy",
+      "real time strategy",
+      "rts game",
+      "rts"
+    ],
+    "description": "Choose a rally point. Gather income, train scouts and claim the opposing base.",
+    "name": "Frontier Guild",
+    "options": {
+      "income": [
+        1,
+        4,
+        2
+      ]
+    },
+    "family": "action",
+    "moves": [
+      [
+        "Rush",
+        "Complete the active production queue."
+      ],
+      [
+        "Fortify",
+        "Reinforce all deployed allies by three health."
+      ]
+    ]
+  },
+  "moba": {
+    "aliases": [
+      "moba",
+      "battle arena",
+      "team objective"
+    ],
+    "description": "Lead your wave down the lane. Capture the opposing crystal with your allies.",
+    "name": "Three Crossings",
+    "options": {
+      "waves": [
+        2,
+        10,
+        5
+      ]
+    },
+    "family": "action",
+    "moves": [
+      [
+        "Recall",
+        "Return home and restore four base health."
+      ],
+      [
+        "Rally",
+        "Reinforce nearby allies and reset your pulse."
+      ]
+    ]
+  },
+  "platform": {
+    "aliases": [
+      "platformer",
+      "platform game",
+      "precision traversal",
+      "side scroller",
+      "side-scroller"
+    ],
+    "description": "Jump among the ledges, collect stars and reach the summit.",
+    "name": "Leapwood",
+    "options": {
+      "stars": [
+        2,
+        6,
+        4
+      ]
+    },
+    "family": "platform",
+    "moves": [
+      [
+        "Spring",
+        "Launch straight up even while airborne."
+      ],
+      [
+        "Float",
+        "Slow your fall for five seconds."
+      ]
+    ]
+  },
+  "explore": {
+    "aliases": [
+      "metroidvania",
+      "backtracking",
+      "exploration platformer"
+    ],
+    "description": "Find the wing charm, then double-jump back through the upper gate.",
+    "name": "Echo Garden",
+    "options": {},
+    "family": "platform",
+    "moves": [
+      [
+        "Recall",
+        "Warp back to the checkpoint with your wing."
+      ],
+      [
+        "Vault",
+        "Launch high enough to skip a ledge."
+      ]
+    ]
+  },
+  "runner": {
+    "aliases": [
+      "endless runner",
+      "side scrolling runner",
+      "ghost race",
+      "2d runner",
+      "2d sprint"
+    ],
+    "description": "Jump on the beat and clear the barriers. Race your ghost to the finish.",
+    "name": "Lantern Run",
+    "options": {
+      "distance": [
+        30,
+        180,
+        65
+      ]
+    },
+    "family": "platform",
+    "moves": [
+      [
+        "Phase",
+        "Pass through crates for five seconds."
+      ],
+      [
+        "Stride",
+        "Leap forward six metres."
+      ]
+    ]
+  },
+  "arena": {
+    "aliases": [
+      "score attack",
+      "2d arena",
+      "arcade arena",
+      "snake game"
+    ],
+    "description": "Dodge the drifting wisps and collect all the stars before time runs out.",
+    "name": "Wisp Hollow",
+    "options": {
+      "target": [
+        5,
+        35,
+        12
+      ]
+    },
+    "family": "action",
+    "moves": [
+      [
+        "Magnet",
+        "Attract nearby stars for five seconds."
+      ],
+      [
+        "Nova",
+        "Push every wisp to the far side of the field."
+      ]
+    ]
+  },
+  "dungeon": {
+    "aliases": [
+      "action adventure",
+      "action-adventure",
+      "dungeon crawler",
+      "switch puzzle"
+    ],
+    "description": "Light both pressure plates, then cross the gate. Watch for moving wisps.",
+    "name": "Twin Locks",
+    "options": {},
+    "family": "action",
+    "moves": [
+      [
+        "Link",
+        "Activate the nearest unlit ring from a distance."
+      ],
+      [
+        "Ward",
+        "Ignore wisps for six seconds."
+      ]
+    ]
+  },
+  "expedition": {
+    "aliases": [
+      "co-op cave",
+      "coop cave",
+      "cooperative cave",
+      "expedition",
+      "cave exploration",
+      "co-op rpg",
+      "online co-op",
+      "cooperative dungeon"
+    ],
+    "description": "Recover the lost crystals, revive your friends and meet at the exit.",
+    "name": "Crystal Caverns",
+    "options": {
+      "target": [
+        3,
+        20,
+        8
+      ]
+    },
+    "family": "action",
+    "moves": [
+      [
+        "Camp",
+        "Restore four hearts and gain a short shield."
+      ],
+      [
+        "Tether",
+        "Pull every visible crystal to you."
+      ]
+    ]
+  },
+  "loot": {
+    "aliases": [
+      "action rpg",
+      "action-rpg",
+      "loot game",
+      "arpg"
+    ],
+    "description": "Collect charms and gain levels. Use a pulse to clear wisps and awaken the shrine.",
+    "name": "Amber Run",
+    "options": {
+      "target": [
+        3,
+        14,
+        7
+      ]
+    },
+    "family": "action",
+    "moves": [
+      [
+        "Forge",
+        "Unlock your boon choice immediately."
+      ],
+      [
+        "Alchemist",
+        "Trade two hearts for a five-second sprint."
+      ]
+    ]
+  },
+  "duel": {
+    "aliases": [
+      "fighting",
+      "brawler",
+      "brawling",
+      "duel game"
+    ],
+    "description": "Face a rival in the ring. Time a pulse or guard to win the duel.",
+    "name": "Petal Clash",
+    "options": {
+      "health": [
+        3,
+        12,
+        6
+      ]
+    },
+    "family": "action",
+    "moves": [
+      [
+        "Feint",
+        "Swap places and stun the rival for one second."
+      ],
+      [
+        "Resolve",
+        "Refill guard and shield for three seconds."
+      ]
+    ]
+  },
+  "stealth": {
+    "aliases": [
+      "stealth",
+      "horror",
+      "hide and seek"
+    ],
+    "description": "Move outside the sentries’ vision cones. Find the key and escape.",
+    "name": "Quiet Steps",
+    "options": {
+      "guards": [
+        2,
+        6,
+        3
+      ]
+    },
+    "family": "action",
+    "moves": [
+      [
+        "Decoy",
+        "Lure the patrol to the opposite corner."
+      ],
+      [
+        "Cloak",
+        "Walk undetected for five seconds."
+      ]
+    ]
+  },
+  "scroll": {
+    "aliases": [
+      "scrolling arcade",
+      "top-down action",
+      "arcade shooter",
+      "shoot em up",
+      "shmup"
+    ],
+    "description": "Fly through falling debris. Gather energy and pulse to clear space.",
+    "name": "Aurora Drift",
+    "options": {
+      "target": [
+        3,
+        20,
+        8
+      ]
+    },
+    "family": "action",
+    "moves": [
+      [
+        "Reverse",
+        "Send all drifters back to the top."
+      ],
+      [
+        "Tractor",
+        "Pull in nearby stars for six seconds."
+      ]
+    ]
+  },
+  "capture": {
+    "aliases": [
+      "first person",
+      "first-person",
+      "third person",
+      "third-person",
+      "fps game",
+      "capture points"
+    ],
+    "description": "Move between the markers and secure the three control points.",
+    "name": "Prism Relay",
+    "options": {},
+    "family": "action",
+    "moves": [
+      [
+        "Blink",
+        "Warp to the nearest open point."
+      ],
+      [
+        "Haste",
+        "Sprint between points for six seconds."
+      ]
+    ]
+  },
+  "race": {
+    "aliases": [
+      "kart",
+      "car race",
+      "car racing",
+      "racing game",
+      "vehicle race",
+      "motorsport"
+    ],
+    "description": "Steer around the track through numbered checkpoints. Complete every lap.",
+    "name": "Sunset Circuit",
+    "options": {
+      "laps": [
+        1,
+        6,
+        2
+      ]
+    },
+    "family": "action",
+    "moves": [
+      [
+        "Slingshot",
+        "Boost for two seconds."
+      ],
+      [
+        "Apex",
+        "Aim at the next gate and brake into the turn."
+      ]
+    ]
+  },
+  "flight": {
+    "aliases": [
+      "flight",
+      "space simulator",
+      "vehicle sim",
+      "airplane",
+      "spaceship"
+    ],
+    "description": "Pilot the courier through numbered beacons. Adjust speed and altitude to dock.",
+    "name": "Sky Post",
+    "options": {
+      "gates": [
+        3,
+        12,
+        6
+      ]
+    },
+    "family": "action",
+    "moves": [
+      [
+        "Trim",
+        "Match the altitude of the next ring."
+      ],
+      [
+        "Autopilot",
+        "Steer to the next ring at its altitude."
+      ]
+    ]
+  },
+  "sport": {
+    "aliases": [
+      "soccer",
+      "football",
+      "sports",
+      "hockey",
+      "ball game"
+    ],
+    "description": "Rush the ball into the opposing goal. First to the target wins.",
+    "name": "Tidal Cup",
+    "options": {
+      "goals": [
+        1,
+        7,
+        3
+      ]
+    },
+    "family": "action",
+    "moves": [
+      [
+        "Interception",
+        "Move to the ball and stop it."
+      ],
+      [
+        "Breakaway",
+        "Dash forward with a fresh kick."
+      ]
+    ]
+  },
+  "royale": {
+    "aliases": [
+      "battle royale",
+      "shrinking arena"
+    ],
+    "description": "Stay inside the shrinking ring and outlast the other runners.",
+    "name": "Last Light",
+    "options": {},
+    "family": "action",
+    "moves": [
+      [
+        "Refuge",
+        "Blink to the centre and shield briefly."
+      ],
+      [
+        "Ring out",
+        "Push nearby rivals outside the safe circle."
+      ]
+    ]
+  },
+  "world": {
+    "aliases": [
+      "persistent world",
+      "social world",
+      "mmo",
+      "shared world"
+    ],
+    "description": "Explore linked zones. Gather lost relics together and bring them home.",
+    "name": "Port Meridian",
+    "options": {
+      "target": [
+        4,
+        30,
+        10
+      ]
+    },
+    "family": "action",
+    "moves": [
+      [
+        "Survey",
+        "Chart a neighbouring region with fresh relics."
+      ],
+      [
+        "Caravan",
+        "Draw every local relic to your position."
+      ]
+    ]
+  }
+}

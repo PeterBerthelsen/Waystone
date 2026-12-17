@@ -1,0 +1,446 @@
+[
+  {
+    "text": "Swap fruit into rows of three.",
+    "target": "match3",
+    "baseline": "match3",
+    "trained": "push"
+  },
+  {
+    "text": "Make combos by trading adjacent candies.",
+    "target": "match3",
+    "baseline": "expedition",
+    "trained": "push"
+  },
+  {
+    "text": "Win by connecting four pieces.",
+    "target": "lines",
+    "baseline": "match3",
+    "trained": "match3"
+  },
+  {
+    "text": "Try to complete a diagonal before your opponent.",
+    "target": "lines",
+    "baseline": "tactics",
+    "trained": "explore"
+  },
+  {
+    "text": "The highest numbered card takes the pot.",
+    "target": "cards",
+    "baseline": "quiz",
+    "trained": "cards"
+  },
+  {
+    "text": "Trump your opponent with a royal suit.",
+    "target": "cards",
+    "baseline": "tactics",
+    "trained": "race"
+  },
+  {
+    "text": "Test my history knowledge.",
+    "target": "quiz",
+    "baseline": "tactics",
+    "trained": "quiz"
+  },
+  {
+    "text": "Pick the correct fact from four possibilities.",
+    "target": "quiz",
+    "baseline": "match3",
+    "trained": "party"
+  },
+  {
+    "text": "Shove boxes onto warehouse targets.",
+    "target": "push",
+    "baseline": "tactics",
+    "trained": "scroll"
+  },
+  {
+    "text": "Move cargo onto the marked docks.",
+    "target": "push",
+    "baseline": "quiz",
+    "trained": "moba"
+  },
+  {
+    "text": "A group votes after hearing clues.",
+    "target": "party",
+    "baseline": "story",
+    "trained": "world"
+  },
+  {
+    "text": "Guess a direction in secret with friends.",
+    "target": "party",
+    "baseline": "story",
+    "trained": "escape"
+  },
+  {
+    "text": "The choices I make change the narrative.",
+    "target": "story",
+    "baseline": "tactics",
+    "trained": "story"
+  },
+  {
+    "text": "Give me a book with branching paths.",
+    "target": "story",
+    "baseline": "tactics",
+    "trained": "story"
+  },
+  {
+    "text": "Search cabinets for clues and open the door.",
+    "target": "escape",
+    "baseline": "story",
+    "trained": "explore"
+  },
+  {
+    "text": "Get me out of a locked observatory.",
+    "target": "escape",
+    "baseline": "tactics",
+    "trained": "escape"
+  },
+  {
+    "text": "Press keys in time to a song.",
+    "target": "rhythm",
+    "baseline": "cards",
+    "trained": "rhythm"
+  },
+  {
+    "text": "Hit the notes as they fall.",
+    "target": "rhythm",
+    "baseline": "cards",
+    "trained": "rhythm"
+  },
+  {
+    "text": "Move units on squares one turn at a time.",
+    "target": "tactics",
+    "baseline": "quiz",
+    "trained": "world"
+  },
+  {
+    "text": "Hold a beacon with a squad for several turns.",
+    "target": "tactics",
+    "baseline": "tactics",
+    "trained": "world"
+  },
+  {
+    "text": "Raise a team of magical pets.",
+    "target": "rpg",
+    "baseline": "tactics",
+    "trained": "empire"
+  },
+  {
+    "text": "Train spirits to beat the gatekeeper.",
+    "target": "rpg",
+    "baseline": "tactics",
+    "trained": "rpg"
+  },
+  {
+    "text": "The monsters move only after I take a step.",
+    "target": "rogue",
+    "baseline": "tactics",
+    "trained": "factory"
+  },
+  {
+    "text": "A different dungeon and key on every run.",
+    "target": "rogue",
+    "baseline": "tactics",
+    "trained": "explore"
+  },
+  {
+    "text": "Collect logs and berries before nightfall.",
+    "target": "survival",
+    "baseline": "story",
+    "trained": "factory"
+  },
+  {
+    "text": "Stay fed and build a hut.",
+    "target": "survival",
+    "baseline": "tactics",
+    "trained": "world"
+  },
+  {
+    "text": "Make roads and homes on a budget.",
+    "target": "builder",
+    "baseline": "race",
+    "trained": "builder"
+  },
+  {
+    "text": "Keep a small city's finances afloat.",
+    "target": "builder",
+    "baseline": "tactics",
+    "trained": "builder"
+  },
+  {
+    "text": "Automate the movement of ore to a mill.",
+    "target": "factory",
+    "baseline": "quiz",
+    "trained": "factory"
+  },
+  {
+    "text": "Meet quotas using belts and machinery.",
+    "target": "factory",
+    "baseline": "quiz",
+    "trained": "factory"
+  },
+  {
+    "text": "Water seedlings until harvest.",
+    "target": "farm",
+    "baseline": "quiz",
+    "trained": "sandbox"
+  },
+  {
+    "text": "Tend a field of pumpkins every day.",
+    "target": "farm",
+    "baseline": "tactics",
+    "trained": "world"
+  },
+  {
+    "text": "Match a tower blueprint with cubes.",
+    "target": "sandbox",
+    "baseline": "match3",
+    "trained": "factory"
+  },
+  {
+    "text": "Let me place and remove coloured bricks.",
+    "target": "sandbox",
+    "baseline": "quiz",
+    "trained": "push"
+  },
+  {
+    "text": "Research technology while conquering territory.",
+    "target": "empire",
+    "baseline": "tactics",
+    "trained": "world"
+  },
+  {
+    "text": "Grow my nation across a continent.",
+    "target": "empire",
+    "baseline": "tactics",
+    "trained": "world"
+  },
+  {
+    "text": "Hold off successive groups at my gate.",
+    "target": "defense",
+    "baseline": "tactics",
+    "trained": "duel"
+  },
+  {
+    "text": "Protect a route with sentry towers.",
+    "target": "defense",
+    "baseline": "quiz",
+    "trained": "moba"
+  },
+  {
+    "text": "Build up resources and rush a rival base.",
+    "target": "rts",
+    "baseline": "quiz",
+    "trained": "moba"
+  },
+  {
+    "text": "Command scouts without waiting for turns.",
+    "target": "rts",
+    "baseline": "story",
+    "trained": "world"
+  },
+  {
+    "text": "Lead a minion wave to a crystal.",
+    "target": "moba",
+    "baseline": "story",
+    "trained": "loot"
+  },
+  {
+    "text": "March down a lane with allied units.",
+    "target": "moba",
+    "baseline": "quiz",
+    "trained": "moba"
+  },
+  {
+    "text": "Hop from rock to rock to the summit.",
+    "target": "platform",
+    "baseline": "tactics",
+    "trained": "flight"
+  },
+  {
+    "text": "Collect stars on floating platforms.",
+    "target": "platform",
+    "baseline": "tactics",
+    "trained": "world"
+  },
+  {
+    "text": "Get new abilities to revisit earlier areas.",
+    "target": "explore",
+    "baseline": "story",
+    "trained": "loot"
+  },
+  {
+    "text": "Find wings and return to an unreachable ledge.",
+    "target": "explore",
+    "baseline": "tactics",
+    "trained": "explore"
+  },
+  {
+    "text": "Leap over obstacles on an endless track.",
+    "target": "runner",
+    "baseline": "tactics",
+    "trained": "runner"
+  },
+  {
+    "text": "Compete against a recording of my run.",
+    "target": "runner",
+    "baseline": "tactics",
+    "trained": "duel"
+  },
+  {
+    "text": "Stay clear of floating orbs while grabbing stars.",
+    "target": "arena",
+    "baseline": "tactics",
+    "trained": "platform"
+  },
+  {
+    "text": "Chase a high score in a single arena.",
+    "target": "arena",
+    "baseline": "tactics",
+    "trained": "flight"
+  },
+  {
+    "text": "Press floor plates to unlock a gate.",
+    "target": "dungeon",
+    "baseline": "lines",
+    "trained": "push"
+  },
+  {
+    "text": "Light two rings in a dungeon.",
+    "target": "dungeon",
+    "baseline": "tactics",
+    "trained": "dungeon"
+  },
+  {
+    "text": "Bring friends out of a cavern with crystals.",
+    "target": "expedition",
+    "baseline": "arena",
+    "trained": "expedition"
+  },
+  {
+    "text": "Help downed teammates as we flee underground.",
+    "target": "expedition",
+    "baseline": "tactics",
+    "trained": "world"
+  },
+  {
+    "text": "Pick up rare items and get stronger.",
+    "target": "loot",
+    "baseline": "story",
+    "trained": "rpg"
+  },
+  {
+    "text": "Unlock boons while collecting treasure.",
+    "target": "loot",
+    "baseline": "tactics",
+    "trained": "world"
+  },
+  {
+    "text": "Face a single opponent in the ring.",
+    "target": "duel",
+    "baseline": "tactics",
+    "trained": "duel"
+  },
+  {
+    "text": "Time your guard against a sparring partner.",
+    "target": "duel",
+    "baseline": "expedition",
+    "trained": "loot"
+  },
+  {
+    "text": "Sneak past patrols without being spotted.",
+    "target": "stealth",
+    "baseline": "tactics",
+    "trained": "world"
+  },
+  {
+    "text": "Stay out of the guards' sight.",
+    "target": "stealth",
+    "baseline": "tactics",
+    "trained": "factory"
+  },
+  {
+    "text": "Evade descending debris on a moving screen.",
+    "target": "scroll",
+    "baseline": "tactics",
+    "trained": "runner"
+  },
+  {
+    "text": "Pilot through falling objects and gather energy.",
+    "target": "scroll",
+    "baseline": "tactics",
+    "trained": "world"
+  },
+  {
+    "text": "Take control of three marked positions.",
+    "target": "capture",
+    "baseline": "story",
+    "trained": "world"
+  },
+  {
+    "text": "Claim objectives in a first person view.",
+    "target": "capture",
+    "baseline": "loot",
+    "trained": "rhythm"
+  },
+  {
+    "text": "Drive through checkpoints around a circuit.",
+    "target": "race",
+    "baseline": "tactics",
+    "trained": "world"
+  },
+  {
+    "text": "Steer a fast car around bends.",
+    "target": "race",
+    "baseline": "tactics",
+    "trained": "flight"
+  },
+  {
+    "text": "Fly a craft through hoops in the sky.",
+    "target": "flight",
+    "baseline": "tactics",
+    "trained": "survival"
+  },
+  {
+    "text": "Adjust altitude and dock a shuttle.",
+    "target": "flight",
+    "baseline": "race",
+    "trained": "platform"
+  },
+  {
+    "text": "Kick a ball into a net.",
+    "target": "sport",
+    "baseline": "tactics",
+    "trained": "scroll"
+  },
+  {
+    "text": "Get the puck across their goal line.",
+    "target": "sport",
+    "baseline": "tactics",
+    "trained": "scroll"
+  },
+  {
+    "text": "Stay alive as the safe circle gets smaller.",
+    "target": "royale",
+    "baseline": "tactics",
+    "trained": "world"
+  },
+  {
+    "text": "Be the last one in a closing ring.",
+    "target": "royale",
+    "baseline": "tactics",
+    "trained": "race"
+  },
+  {
+    "text": "Gather relics in a persistent online universe.",
+    "target": "world",
+    "baseline": "loot",
+    "trained": "expedition"
+  },
+  {
+    "text": "Meet other people across connected regions.",
+    "target": "world",
+    "baseline": "quiz",
+    "trained": "world"
+  }
+]

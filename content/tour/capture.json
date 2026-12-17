@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "capture@1",
+  "title": "Salt Mirror Relay",
+  "seed": 7731,
+  "view": "3d",
+  "theme": "lagoon",
+  "profile": "solo",
+  "players": 1,
+  "settings": {},
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Salt Mirror Relay",
+      "tier": 0,
+      "talent": "first",
+      "seed": 7731,
+      "settings": {},
+      "brief": "Cracked white crust stretches to a shimmering horizon where brine pools catch the last copper light of dusk.",
+      "theme": "lagoon"
+    },
+    {
+      "id": "level-2",
+      "name": "The Ridge",
+      "tier": 1,
+      "talent": "second",
+      "seed": 15650,
+      "settings": {},
+      "brief": "Wind-scoured stones rise above the flats, their edges rimed with mineral bloom that glows faintly underfoot.",
+      "theme": "ember"
+    },
+    {
+      "id": "level-3",
+      "name": "Signal Peak",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 23569,
+      "settings": {},
+      "brief": "Thin air bites at your lungs atop the highest salt spire, where three beacons wait against a violet sky.",
+      "theme": "alpine"
+    }
+  ]
+}

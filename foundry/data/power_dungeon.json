@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Link — Activate the nearest unlit ring from a distance.",
+  "second": "Ward — Ignore wisps for six seconds."
+ },
+ "rows": [
+  {
+   "text": "link",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want link.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to link",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my dungeon game use link.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is link",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need link please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for link.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "activate the nearest unlit ring from a distance.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want activate the nearest unlit ring from a distance..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to activate the nearest unlit ring from a distance.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my dungeon game use activate the nearest unlit ring from a distance..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is activate the nearest unlit ring from a distance.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need activate the nearest unlit ring from a distance. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for activate the nearest unlit ring from a distance..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "activate ring",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want activate ring.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to activate ring",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my dungeon game use activate ring.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is activate ring",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need activate ring please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for activate ring.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "remote switch",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want remote switch.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to remote switch",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my dungeon game use remote switch.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is remote switch",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need remote switch please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for remote switch.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "trigger plate",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want trigger plate.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to trigger plate",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my dungeon game use trigger plate.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is trigger plate",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need trigger plate please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for trigger plate.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "light a ring",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Turn on the closest pad.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Press a button from far away.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Light up a switch without touching it.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "ward",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want ward.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to ward",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my dungeon game use ward.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is ward",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need ward please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for ward.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "ignore wisps for six seconds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want ignore wisps for six seconds..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to ignore wisps for six seconds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my dungeon game use ignore wisps for six seconds..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is ignore wisps for six seconds.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need ignore wisps for six seconds. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for ignore wisps for six seconds..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "ignore wisps",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want ignore wisps.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to ignore wisps",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my dungeon game use ignore wisps.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is ignore wisps",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need ignore wisps please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for ignore wisps.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "protection",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want protection.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to protection",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my dungeon game use protection.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is protection",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need protection please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for protection.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "invincible",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want invincible.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to invincible",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my dungeon game use invincible.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is invincible",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need invincible please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for invincible.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "safe passage",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Walk through hazards unharmed.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Stop spirits hurting me.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Shield me for a moment.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

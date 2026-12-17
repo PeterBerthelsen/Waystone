@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Phase — Pass through crates for five seconds.",
+  "second": "Stride — Leap forward six metres."
+ },
+ "rows": [
+  {
+   "text": "phase",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want phase.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to phase",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my runner game use phase.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is phase",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need phase please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for phase.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "pass through crates for five seconds.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want pass through crates for five seconds..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to pass through crates for five seconds.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my runner game use pass through crates for five seconds..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is pass through crates for five seconds.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need pass through crates for five seconds. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for pass through crates for five seconds..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "ghost through crates",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want ghost through crates.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to ghost through crates",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my runner game use ghost through crates.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is ghost through crates",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need ghost through crates please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for ghost through crates.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "ignore boxes",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want ignore boxes.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to ignore boxes",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my runner game use ignore boxes.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is ignore boxes",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need ignore boxes please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for ignore boxes.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "phase through",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want phase through.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to phase through",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my runner game use phase through.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is phase through",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need phase through please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for phase through.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "pass barriers",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Run right through obstacles.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Make crates intangible.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Let boxes pass through me.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "stride",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want stride.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to stride",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my runner game use stride.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is stride",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need stride please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for stride.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "leap forward six metres.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want leap forward six metres..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to leap forward six metres.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my runner game use leap forward six metres..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is leap forward six metres.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need leap forward six metres. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for leap forward six metres..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "leap forward",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want leap forward.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to leap forward",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my runner game use leap forward.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is leap forward",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need leap forward please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for leap forward.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "dash ahead",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want dash ahead.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to dash ahead",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my runner game use dash ahead.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is dash ahead",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need dash ahead please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for dash ahead.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "extra distance",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want extra distance.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to extra distance",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my runner game use extra distance.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is extra distance",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need extra distance please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for extra distance.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "surge ahead",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Move me six metres instantly.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Take a giant step.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Let me cover ground quickly.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

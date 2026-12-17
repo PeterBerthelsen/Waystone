@@ -1,0 +1,390 @@
+[
+  {
+    "name": "qwen05",
+    "totalMs": 136.31,
+    "startupMs": 71.26,
+    "cliTotalMs": 3164,
+    "medianMs": 1.314,
+    "rows": [
+      {
+        "id": "match3",
+        "ms": 17.372,
+        "cliMs": 78
+      },
+      {
+        "id": "lines",
+        "ms": 1.41,
+        "cliMs": 76
+      },
+      {
+        "id": "cards",
+        "ms": 1.053,
+        "cliMs": 92
+      },
+      {
+        "id": "quiz",
+        "ms": 1.106,
+        "cliMs": 83
+      },
+      {
+        "id": "push",
+        "ms": 1.249,
+        "cliMs": 101
+      },
+      {
+        "id": "party",
+        "ms": 1.87,
+        "cliMs": 102
+      },
+      {
+        "id": "story",
+        "ms": 1.08,
+        "cliMs": 113
+      },
+      {
+        "id": "escape",
+        "ms": 1.027,
+        "cliMs": 144
+      },
+      {
+        "id": "rhythm",
+        "ms": 1.095,
+        "cliMs": 123
+      },
+      {
+        "id": "tactics",
+        "ms": 0.826,
+        "cliMs": 84
+      },
+      {
+        "id": "rpg",
+        "ms": 0.915,
+        "cliMs": 81
+      },
+      {
+        "id": "rogue",
+        "ms": 0.841,
+        "cliMs": 77
+      },
+      {
+        "id": "survival",
+        "ms": 0.818,
+        "cliMs": 96
+      },
+      {
+        "id": "builder",
+        "ms": 0.91,
+        "cliMs": 87
+      },
+      {
+        "id": "factory",
+        "ms": 0.87,
+        "cliMs": 83
+      },
+      {
+        "id": "farm",
+        "ms": 0.739,
+        "cliMs": 74
+      },
+      {
+        "id": "sandbox",
+        "ms": 0.764,
+        "cliMs": 85
+      },
+      {
+        "id": "empire",
+        "ms": 0.745,
+        "cliMs": 75
+      },
+      {
+        "id": "defense",
+        "ms": 1.107,
+        "cliMs": 94
+      },
+      {
+        "id": "rts",
+        "ms": 1.314,
+        "cliMs": 88
+      },
+      {
+        "id": "moba",
+        "ms": 1.41,
+        "cliMs": 75
+      },
+      {
+        "id": "platform",
+        "ms": 1.714,
+        "cliMs": 75
+      },
+      {
+        "id": "explore",
+        "ms": 1.854,
+        "cliMs": 77
+      },
+      {
+        "id": "runner",
+        "ms": 1.677,
+        "cliMs": 77
+      },
+      {
+        "id": "arena",
+        "ms": 1.504,
+        "cliMs": 77
+      },
+      {
+        "id": "dungeon",
+        "ms": 1.589,
+        "cliMs": 78
+      },
+      {
+        "id": "expedition",
+        "ms": 1.534,
+        "cliMs": 75
+      },
+      {
+        "id": "loot",
+        "ms": 1.65,
+        "cliMs": 82
+      },
+      {
+        "id": "duel",
+        "ms": 1.369,
+        "cliMs": 81
+      },
+      {
+        "id": "stealth",
+        "ms": 1.718,
+        "cliMs": 80
+      },
+      {
+        "id": "scroll",
+        "ms": 1.154,
+        "cliMs": 87
+      },
+      {
+        "id": "capture",
+        "ms": 1.831,
+        "cliMs": 80
+      },
+      {
+        "id": "race",
+        "ms": 1.676,
+        "cliMs": 76
+      },
+      {
+        "id": "flight",
+        "ms": 2.88,
+        "cliMs": 91
+      },
+      {
+        "id": "sport",
+        "ms": 1.454,
+        "cliMs": 73
+      },
+      {
+        "id": "royale",
+        "ms": 1.132,
+        "cliMs": 71
+      },
+      {
+        "id": "world",
+        "ms": 1.571,
+        "cliMs": 73
+      }
+    ]
+  },
+  {
+    "name": "qwen4",
+    "totalMs": 113.47,
+    "startupMs": 66.58,
+    "cliTotalMs": 2954,
+    "medianMs": 0.935,
+    "rows": [
+      {
+        "id": "match3",
+        "ms": 11.732,
+        "cliMs": 80
+      },
+      {
+        "id": "lines",
+        "ms": 1.491,
+        "cliMs": 93
+      },
+      {
+        "id": "cards",
+        "ms": 1.057,
+        "cliMs": 83
+      },
+      {
+        "id": "quiz",
+        "ms": 1.222,
+        "cliMs": 82
+      },
+      {
+        "id": "push",
+        "ms": 0.968,
+        "cliMs": 85
+      },
+      {
+        "id": "party",
+        "ms": 0.965,
+        "cliMs": 85
+      },
+      {
+        "id": "story",
+        "ms": 1.057,
+        "cliMs": 79
+      },
+      {
+        "id": "escape",
+        "ms": 0.864,
+        "cliMs": 83
+      },
+      {
+        "id": "rhythm",
+        "ms": 1.329,
+        "cliMs": 80
+      },
+      {
+        "id": "tactics",
+        "ms": 0.871,
+        "cliMs": 77
+      },
+      {
+        "id": "rpg",
+        "ms": 0.919,
+        "cliMs": 85
+      },
+      {
+        "id": "rogue",
+        "ms": 0.87,
+        "cliMs": 74
+      },
+      {
+        "id": "survival",
+        "ms": 0.932,
+        "cliMs": 81
+      },
+      {
+        "id": "builder",
+        "ms": 0.918,
+        "cliMs": 82
+      },
+      {
+        "id": "factory",
+        "ms": 1.062,
+        "cliMs": 81
+      },
+      {
+        "id": "farm",
+        "ms": 0.84,
+        "cliMs": 83
+      },
+      {
+        "id": "sandbox",
+        "ms": 0.819,
+        "cliMs": 81
+      },
+      {
+        "id": "empire",
+        "ms": 0.476,
+        "cliMs": 80
+      },
+      {
+        "id": "defense",
+        "ms": 0.829,
+        "cliMs": 90
+      },
+      {
+        "id": "rts",
+        "ms": 0.797,
+        "cliMs": 72
+      },
+      {
+        "id": "moba",
+        "ms": 0.83,
+        "cliMs": 72
+      },
+      {
+        "id": "platform",
+        "ms": 1.058,
+        "cliMs": 73
+      },
+      {
+        "id": "explore",
+        "ms": 0.941,
+        "cliMs": 73
+      },
+      {
+        "id": "runner",
+        "ms": 1.039,
+        "cliMs": 74
+      },
+      {
+        "id": "arena",
+        "ms": 0.999,
+        "cliMs": 72
+      },
+      {
+        "id": "dungeon",
+        "ms": 0.918,
+        "cliMs": 88
+      },
+      {
+        "id": "expedition",
+        "ms": 0.935,
+        "cliMs": 79
+      },
+      {
+        "id": "loot",
+        "ms": 0.925,
+        "cliMs": 72
+      },
+      {
+        "id": "duel",
+        "ms": 0.8,
+        "cliMs": 75
+      },
+      {
+        "id": "stealth",
+        "ms": 1.209,
+        "cliMs": 73
+      },
+      {
+        "id": "scroll",
+        "ms": 0.714,
+        "cliMs": 73
+      },
+      {
+        "id": "capture",
+        "ms": 1.033,
+        "cliMs": 72
+      },
+      {
+        "id": "race",
+        "ms": 1.127,
+        "cliMs": 71
+      },
+      {
+        "id": "flight",
+        "ms": 1.152,
+        "cliMs": 127
+      },
+      {
+        "id": "sport",
+        "ms": 0.918,
+        "cliMs": 79
+      },
+      {
+        "id": "royale",
+        "ms": 0.704,
+        "cliMs": 72
+      },
+      {
+        "id": "world",
+        "ms": 1.529,
+        "cliMs": 73
+      }
+    ]
+  }
+]

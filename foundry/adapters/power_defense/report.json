@@ -1,0 +1,29 @@
+{
+  "task": "power_defense",
+  "base": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "device": "mps",
+  "rank": 8,
+  "parameters": 46080,
+  "seed": 17,
+  "learning_rate": 0.004,
+  "epoch": 48,
+  "train": 70,
+  "validation": 2,
+  "baseline": {
+    "correct": 4,
+    "total": 6,
+    "accuracy": 0.6667,
+    "loss": 0.39298
+  },
+  "trained": {
+    "correct": 6,
+    "total": 6,
+    "accuracy": 1.0,
+    "loss": 0.17386
+  },
+  "cached_vs_reload": 6,
+  "seconds": 0.67,
+  "training_data_sha256": "6b8fed2442a79f7e31a16dd111eebeedaa1dfceceaf3a28e4171a5d3f5da5d9f",
+  "weights_sha256": "f6f5627cf4d2562763585327648c0c884606f04fcbceedb91f4f8dbffacca4a1"
+}

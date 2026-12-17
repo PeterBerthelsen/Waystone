@@ -1,0 +1,83 @@
+<style>
+:host{--ink:#f4f6fd;--dim:#a9b4c4;--line:#343f4f;--mint:#66eac2;--rose:#ffa187;display:block;background:#101620;color:var(--ink);font:500 14px/1.4 DM,system-ui,sans-serif;font-variant-numeric:tabular-nums;color-scheme:dark}
+*{box-sizing:border-box} [hidden]{display:none!important}
+main{max-width:1216px;margin:auto;padding:24px 34px 30px}
+header,.line,.controls,.group,.tabs,.keys,.tools{display:flex;align-items:center;gap:10px}
+header{padding-bottom:18px;border-bottom:1px solid var(--line)}
+h1{font-size:24px;letter-spacing:-.9px;margin:0;font-weight:760}header span{color:var(--dim);font-size:13px;border-left:1px solid var(--line);padding-left:14px;margin-left:5px}
+header svg{width:31px;fill:var(--mint)}
+.space{flex:1}button,select,textarea{font:inherit;color:var(--ink);background:#1c2532;border:1px solid #384456;border-radius:8px;padding:9px 13px;cursor:pointer;font-size:13px;font-weight:650}
+button:not([aria-pressed="true"]):hover:enabled,select:hover{background:#2a3849;border-color:#607189}
+button:disabled{opacity:.48;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+#feedback[aria-pressed="true"]{background:#ffc0ac;color:#241812}button.primary{color:#09281e;background:var(--mint);border:0}
+button.primary:hover:enabled{background:#8dffda}
+.line{margin:19px 0 14px;flex-wrap:wrap}
+.tabs,.group{gap:3px;background:#1a2330;border-radius:10px;padding:3px;flex-wrap:wrap}
+.tabs button,.group button{background:none;border:0;color:#b4bfd0;padding:7px 15px}
+.tabs [aria-pressed=true],.group [aria-pressed=true]{background:#36465b;color:white;box-shadow:0 1px 5px #080b1288}
+.tabs [aria-pressed=true]{background:#dce8f6;color:#142137}
+p{margin:0}
+#brief{font-size:15px;color:#d1dbe9;margin:0 0 17px}
+.stage{position:relative;border-radius:15px 15px 0 0;overflow:hidden;border:1px solid var(--line);background:#273549}
+.stage canvas{display:block;width:100%;height:clamp(295px,43vh,490px);touch-action:pan-y;cursor:grab}
+.stage canvas:active{cursor:grabbing}
+.stage::after{content:'';position:absolute;left:50%;top:0;bottom:0;background:#11172288;width:2px;pointer-events:none}
+.side{position:absolute;top:0;bottom:0;left:0;width:50%;padding:17px 20px;display:flex;align-items:start;flex-direction:column;justify-content:space-between;pointer-events:none}
+.side.b{left:50%}
+.side b{display:flex;align-items:center;gap:8px;font-size:15px;letter-spacing:-.25px;text-shadow:0 2px 4px #0007}
+.side b:before,.keys i{content:'';border-radius:50%;width:9px;height:9px;background:var(--rose)}
+.b b:before,.keys .right{background:var(--mint)}
+.side span{background:#111b29d9;color:#dce4ec;border:1px solid #ffffff1a;font-size:12px;font-weight:600;padding:6px 10px;border-radius:7px}
+.transport{border:1px solid var(--line);border-top:none;border-radius:0 0 15px 15px;padding:13px 18px 10px;background:#18202d}
+.controls{gap:13px}
+#toggle{min-width:75px}#counter{color:var(--dim);font-variant-numeric:tabular-nums;font-size:13px}
+input[type=range]{margin:0;accent-color:var(--mint);cursor:pointer;min-width:0}
+#time{width:100%;height:23px}
+#rate{padding:7px 9px}#resetTime{font-size:18px;line-height:17px;padding:8px 10px}
+#timeline{display:block;width:100%;height:60px}
+.keys{gap:8px;color:var(--dim);font-size:12px;margin-top:15px}
+.keys strong{color:#e2e9f3;font-size:13px;margin-right:4px}
+.keys i{width:14px;height:3px;border-radius:3px}
+#hint{color:var(--dim);font-size:13px;margin:13px 0;max-width:86ch}
+details{margin-top:14px;background:#161e2a;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+summary{font-weight:700;cursor:pointer}
+.tools{flex-wrap:wrap;margin-top:14px}
+.tools label{display:grid;gap:6px;font-weight:600;font-size:12px;color:var(--dim);flex:1;min-width:117px}
+.tools label input{width:100%}.tools output{color:white}
+#prompt{flex:1;min-width:180px;background:#101620;padding:10px;font-weight:450;resize:vertical;cursor:text}
+#note{color:var(--mint);font-size:13px}
+#extras{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+@media(max-width:850px){main{padding:14px}.stage canvas{height:310px}.tabs{width:100%;justify-content:space-between}.tabs button,.group button{padding:7px 10px}header span{display:none}.line{margin:12px 0;gap:6px}}
+@media(max-width:600px){main{padding:10px}header{padding-bottom:11px}h1{font-size:20px}select,button{padding:8px;font-size:12px}.stage canvas{height:262px}.tabs{justify-content:center}.tabs button,.group button{padding:6px 8px}.controls{gap:6px;flex-wrap:wrap}#brief{font-size:13px}.side{padding:10px 7px}.side b{font-size:12px;gap:5px}.side span{font-size:10px;padding:4px 6px}.controls .group{order:4}.transport{padding:10px}.keys{flex-wrap:wrap}.keys strong{width:100%}.keys .space{display:none}#counter{font-size:11px}.stage canvas{height:clamp(202px,59vw,258px)}#toggle{min-width:61px}}
+#angles{margin-top:0;flex:1;min-width:min(100%,310px)}
+#angles label{min-width:82px}
+#angles input{width:100%}
+#angles output{display:inline}
+#note:empty{display:none}
+</style>
+<main>
+<header><svg viewBox="0 0 36 34" aria-hidden="true"><path d="M0 25 13 3h8L8 25zM11 25 23 5l12 20h-8l-4-7-4 7zM9 28h18l-9 6z"/></svg><h1>Motion lab</h1><span>Waystone &nbsp; / &nbsp; Qwen4 study</span><div class="space"></div><select id="actor" aria-label="Character"><option value="fox">Fox</option><option value="hare">Hare</option><option value="panda">Panda</option></select><button id="close" aria-label="Close">✕</button></header>
+<div class="line"><div class="tabs" role="group" aria-label="Action"></div><div class="space"></div><button id="feedback" aria-pressed="false" title="Give Qwen one retry with measured foot heights">Show retry</button><select id="trial" aria-label="Recorded trial"><option value="0">Trial 1</option><option value="1">Trial 2</option></select><button id="save">Save JSON</button></div>
+<p id="brief"></p>
+<div class="stage"><canvas id="actors" aria-label="Synchronized 3D comparison. Drag horizontally to orbit."></canvas>
+<div class="side"><b id="rawLabel">Qwen keyframes</b><span id="left"></span></div>
+<div class="side b"><b id="guided">Waystone assist</b><span id="right"></span></div>
+</div>
+<div class="transport">
+<div class="controls"><button class="primary" id="toggle">Play</button><button id="resetTime" aria-label="First frame" title="First frame">↺</button><span id="counter"></span><div class="space"></div>
+<div class="group" aria-label="Camera"><button data-angle="0">Front</button><button data-angle="-.64">Three-quarter</button><button data-angle="1.57">Side</button></div>
+<select aria-label="Speed" id="rate"><option value=".25">0.25×</option><option value=".5" selected>0.5×</option><option value="1">1×</option><option value="1.5">1.5×</option></select>
+</div>
+<div class="keys"><strong>Lowest foot · cm</strong><i></i><span id="rawY"></span><i class="right"></i><span id="guideY"></span><div class="space"></div><span>Dashed line marks the floor</span></div>
+<canvas id="timeline" aria-label="Height of the lower foot above or below the floor"></canvas>
+<input aria-label="Scrub synchronized clips" type="range" id="time" min="0" max="1000" value="0">
+</div>
+<p id="hint"></p>
+<details id="editor"><summary>Adjust assisted motion</summary>
+<div id="sliders" class="tools"></div>
+<div class="tools" id="beatTools"><select id="beats" aria-label="Select accent"></select><button id="addBeat">Add at playhead</button><button id="removeBeat">Remove</button><div class="tools" id="angles"></div></div>
+<div id="live" class="tools"><textarea rows="2" id="prompt" aria-label="Motion prompt" maxlength="1800"></textarea><button id="create" class="primary">Direct with Qwen</button><button id="compare">Compare both</button></div>
+<div class="tools"><div id="extras"><button id="restore">Restore trial</button><button id="importMotion">Load JSON</button><input type="file" hidden accept=".json" id="readMotion"><button id="glb">Bake GLB</button><button id="apply" class="primary">Apply to game</button></div><span id="note" role="status"></span></div>
+</details>
+</main>

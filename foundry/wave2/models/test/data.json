@@ -1,0 +1,3798 @@
+[
+  {
+    "text": "Implement this brief for the next scene, wall collision, direct clear, replay.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "wall collision, direct clear, tamper test",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wall collision, direct clear, tamper test.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use wall collision, direct clear, tamper test.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need wall collision, direct clear, tamper test for this game.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "wall collision, direct clear, repeat run",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wall collision, direct clear, repeat run.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use wall collision, direct clear, repeat run.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need wall collision, direct clear, repeat run for this game.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "wall collision, direct clear, all replay checks",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wall collision, direct clear, all replay checks.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use wall collision, direct clear, all replay checks.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need wall collision, direct clear, all replay checks for this game.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "wall collision, snack first, replay",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wall collision, snack first, replay.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use wall collision, snack first, replay.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need wall collision, snack first, replay for this game.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "wall collision, snack first, tamper test",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wall collision, snack first, tamper test.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use wall collision, snack first, tamper test.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need wall collision, snack first, tamper test for this game.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "wall collision, snack first, repeat run",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wall collision, snack first, repeat run.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use wall collision, snack first, repeat run.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need wall collision, snack first, repeat run for this game.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, wall collision, snack first, all replay checks.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "wall collision, return home, replay",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wall collision, return home, replay.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use wall collision, return home, replay.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need wall collision, return home, replay for this game.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "wall collision, return home, tamper test",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wall collision, return home, tamper test.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use wall collision, return home, tamper test.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need wall collision, return home, tamper test for this game.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with wall collision, return home, repeat run.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "val"
+  },
+  {
+    "text": "wall collision, return home, all replay checks",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wall collision, return home, all replay checks.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use wall collision, return home, all replay checks.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need wall collision, return home, all replay checks for this game.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "wall collision, locked door first, replay",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wall collision, locked door first, replay.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use wall collision, locked door first, replay.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need wall collision, locked door first, replay for this game.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, wall collision, locked door first, tamper test.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "wall collision, locked door first, repeat run",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wall collision, locked door first, repeat run.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use wall collision, locked door first, repeat run.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need wall collision, locked door first, repeat run for this game.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "wall collision, locked door first, all replay checks",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, wall collision, locked door first, all replay checks.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use wall collision, locked door first, all replay checks.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need wall collision, locked door first, all replay checks for this game.",
+    "target": {
+      "probe": [
+        "wall"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "invalid click, direct clear, replay",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, invalid click, direct clear, replay.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use invalid click, direct clear, replay.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need invalid click, direct clear, replay for this game.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with invalid click, direct clear, tamper test.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "val"
+  },
+  {
+    "text": "invalid click, direct clear, repeat run",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, invalid click, direct clear, repeat run.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use invalid click, direct clear, repeat run.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need invalid click, direct clear, repeat run for this game.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "invalid click, direct clear, all replay checks",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, invalid click, direct clear, all replay checks.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use invalid click, direct clear, all replay checks.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need invalid click, direct clear, all replay checks for this game.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, invalid click, snack first, replay.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "invalid click, snack first, tamper test",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, invalid click, snack first, tamper test.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use invalid click, snack first, tamper test.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need invalid click, snack first, tamper test for this game.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "invalid click, snack first, repeat run",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, invalid click, snack first, repeat run.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use invalid click, snack first, repeat run.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need invalid click, snack first, repeat run for this game.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "invalid click, snack first, all replay checks",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, invalid click, snack first, all replay checks.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use invalid click, snack first, all replay checks.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need invalid click, snack first, all replay checks for this game.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "invalid click, return home, replay",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, invalid click, return home, replay.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use invalid click, return home, replay.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need invalid click, return home, replay for this game.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "invalid click, return home, tamper test",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, invalid click, return home, tamper test.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use invalid click, return home, tamper test.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need invalid click, return home, tamper test for this game.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "invalid click, return home, repeat run",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, invalid click, return home, repeat run.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use invalid click, return home, repeat run.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need invalid click, return home, repeat run for this game.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, invalid click, return home, all replay checks.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "invalid click, locked door first, replay",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, invalid click, locked door first, replay.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use invalid click, locked door first, replay.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need invalid click, locked door first, replay for this game.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "invalid click, locked door first, tamper test",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, invalid click, locked door first, tamper test.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use invalid click, locked door first, tamper test.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need invalid click, locked door first, tamper test for this game.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with invalid click, locked door first, repeat run.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "val"
+  },
+  {
+    "text": "invalid click, locked door first, all replay checks",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, invalid click, locked door first, all replay checks.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use invalid click, locked door first, all replay checks.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need invalid click, locked door first, all replay checks for this game.",
+    "target": {
+      "probe": [
+        "range"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "jump rejection, direct clear, replay",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, jump rejection, direct clear, replay.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use jump rejection, direct clear, replay.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need jump rejection, direct clear, replay for this game.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "jump rejection, direct clear, tamper test",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, jump rejection, direct clear, tamper test.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use jump rejection, direct clear, tamper test.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need jump rejection, direct clear, tamper test for this game.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, jump rejection, direct clear, repeat run.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "jump rejection, direct clear, all replay checks",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, jump rejection, direct clear, all replay checks.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use jump rejection, direct clear, all replay checks.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need jump rejection, direct clear, all replay checks for this game.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "jump rejection, snack first, replay",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, jump rejection, snack first, replay.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use jump rejection, snack first, replay.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need jump rejection, snack first, replay for this game.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with jump rejection, snack first, tamper test.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "val"
+  },
+  {
+    "text": "jump rejection, snack first, repeat run",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, jump rejection, snack first, repeat run.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use jump rejection, snack first, repeat run.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need jump rejection, snack first, repeat run for this game.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "jump rejection, snack first, all replay checks",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, jump rejection, snack first, all replay checks.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use jump rejection, snack first, all replay checks.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need jump rejection, snack first, all replay checks for this game.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, jump rejection, return home, replay.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "jump rejection, return home, tamper test",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, jump rejection, return home, tamper test.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use jump rejection, return home, tamper test.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need jump rejection, return home, tamper test for this game.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "jump rejection, return home, repeat run",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, jump rejection, return home, repeat run.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use jump rejection, return home, repeat run.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need jump rejection, return home, repeat run for this game.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "jump rejection, return home, all replay checks",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, jump rejection, return home, all replay checks.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use jump rejection, return home, all replay checks.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need jump rejection, return home, all replay checks for this game.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "jump rejection, locked door first, replay",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, jump rejection, locked door first, replay.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use jump rejection, locked door first, replay.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need jump rejection, locked door first, replay for this game.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "jump rejection, locked door first, tamper test",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, jump rejection, locked door first, tamper test.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use jump rejection, locked door first, tamper test.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need jump rejection, locked door first, tamper test for this game.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "jump rejection, locked door first, repeat run",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, jump rejection, locked door first, repeat run.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use jump rejection, locked door first, repeat run.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need jump rejection, locked door first, repeat run for this game.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, jump rejection, locked door first, all replay checks.",
+    "target": {
+      "probe": [
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "full input audit, direct clear, replay",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, full input audit, direct clear, replay.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use full input audit, direct clear, replay.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need full input audit, direct clear, replay for this game.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "full input audit, direct clear, tamper test",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, full input audit, direct clear, tamper test.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use full input audit, direct clear, tamper test.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need full input audit, direct clear, tamper test for this game.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "full input audit, direct clear, repeat run",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, full input audit, direct clear, repeat run.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use full input audit, direct clear, repeat run.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need full input audit, direct clear, repeat run for this game.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with full input audit, direct clear, all replay checks.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "val"
+  },
+  {
+    "text": "full input audit, snack first, replay",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, full input audit, snack first, replay.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use full input audit, snack first, replay.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need full input audit, snack first, replay for this game.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "full input audit, snack first, tamper test",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, full input audit, snack first, tamper test.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use full input audit, snack first, tamper test.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need full input audit, snack first, tamper test for this game.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, full input audit, snack first, repeat run.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "full input audit, snack first, all replay checks",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, full input audit, snack first, all replay checks.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use full input audit, snack first, all replay checks.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need full input audit, snack first, all replay checks for this game.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "fruit",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "full input audit, return home, replay",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, full input audit, return home, replay.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use full input audit, return home, replay.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need full input audit, return home, replay for this game.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Build a new variant with full input audit, return home, tamper test.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "val"
+  },
+  {
+    "text": "full input audit, return home, repeat run",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, full input audit, return home, repeat run.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use full input audit, return home, repeat run.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need full input audit, return home, repeat run for this game.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "full input audit, return home, all replay checks",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, full input audit, return home, all replay checks.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use full input audit, return home, all replay checks.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need full input audit, return home, all replay checks for this game.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "key",
+        "start",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Implement this brief for the next scene, full input audit, locked door first, replay.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore"
+      ]
+    },
+    "split": "test"
+  },
+  {
+    "text": "full input audit, locked door first, tamper test",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, full input audit, locked door first, tamper test.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use full input audit, locked door first, tamper test.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need full input audit, locked door first, tamper test for this game.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "full input audit, locked door first, repeat run",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, full input audit, locked door first, repeat run.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use full input audit, locked door first, repeat run.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need full input audit, locked door first, repeat run for this game.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "full input audit, locked door first, all replay checks",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "Please create this version, full input audit, locked door first, all replay checks.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "For the moon temple use full input audit, locked door first, all replay checks.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  },
+  {
+    "text": "I need full input audit, locked door first, all replay checks for this game.",
+    "target": {
+      "probe": [
+        "wall",
+        "range",
+        "skip"
+      ],
+      "route": [
+        "locked",
+        "key",
+        "gate"
+      ],
+      "checks": [
+        "restore",
+        "corrupt",
+        "repeat"
+      ]
+    },
+    "split": "train"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Hide two incorrect responses.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Only leave a pair of options.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Cut the selection in half.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Let me guess twice.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "A wrong answer should give me another shot.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Forgive one bad pick.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  }
+]

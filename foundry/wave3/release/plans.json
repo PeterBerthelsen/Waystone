@@ -1,0 +1,568 @@
+{
+  "cast": [
+    {
+      "species": "fox",
+      "body": [
+        38,
+        29
+      ],
+      "gear": "scarf",
+      "jacket": "teal"
+    },
+    {
+      "species": "rabbit",
+      "body": [
+        46,
+        22
+      ],
+      "gear": "pack",
+      "jacket": "violet"
+    },
+    {
+      "species": "bear",
+      "body": [
+        38,
+        29
+      ],
+      "gear": "cape",
+      "jacket": "coral"
+    },
+    {
+      "species": "mouse",
+      "body": [
+        30,
+        20
+      ],
+      "gear": "scarf",
+      "jacket": "gold"
+    },
+    {
+      "species": "raccoon",
+      "body": [
+        38,
+        29
+      ],
+      "gear": "pack",
+      "jacket": "teal"
+    },
+    {
+      "species": "lynx",
+      "body": [
+        46,
+        22
+      ],
+      "gear": "cape",
+      "jacket": "gold"
+    }
+  ],
+  "gait": [
+    {
+      "cycle": [
+        "walk",
+        42,
+        7
+      ],
+      "frames": 32,
+      "swing": 28,
+      "lean": 8
+    },
+    {
+      "cycle": [
+        "run",
+        78,
+        19
+      ],
+      "frames": 16,
+      "swing": 46,
+      "lean": 18
+    },
+    {
+      "cycle": [
+        "sneak",
+        32,
+        5
+      ],
+      "frames": 40,
+      "swing": 12,
+      "lean": 8
+    },
+    {
+      "cycle": [
+        "hop",
+        50,
+        22
+      ],
+      "frames": 24,
+      "swing": 28,
+      "lean": 8
+    },
+    {
+      "cycle": [
+        "march",
+        48,
+        18
+      ],
+      "frames": 32,
+      "swing": 46,
+      "lean": 0
+    }
+  ],
+  "prop": [
+    {
+      "mesh": "fir",
+      "height": 280,
+      "details": 5,
+      "palette": "spring"
+    },
+    {
+      "mesh": "maple",
+      "height": 280,
+      "details": 3,
+      "palette": "autumn"
+    },
+    {
+      "mesh": "crystal",
+      "height": 175,
+      "details": 5,
+      "palette": "dusk"
+    },
+    {
+      "mesh": "mushroom",
+      "height": 90,
+      "details": 3,
+      "palette": "autumn"
+    },
+    {
+      "mesh": "arch",
+      "height": 280,
+      "details": 5,
+      "palette": "winter"
+    },
+    {
+      "mesh": "cabin",
+      "height": 280,
+      "details": 5,
+      "palette": "autumn"
+    },
+    {
+      "mesh": "lantern",
+      "height": 175,
+      "details": 3,
+      "palette": "spring"
+    },
+    {
+      "mesh": "rock",
+      "height": 90,
+      "details": 3,
+      "palette": "winter"
+    }
+  ],
+  "world": [
+    {
+      "climate": "meadow",
+      "relief": [
+        62,
+        5
+      ],
+      "river": 90,
+      "grove": 30,
+      "roads": "loop"
+    },
+    {
+      "climate": "tundra",
+      "relief": [
+        140,
+        8
+      ],
+      "river": 210,
+      "grove": 12,
+      "roads": "fork"
+    },
+    {
+      "climate": "autumn",
+      "relief": [
+        62,
+        5
+      ],
+      "river": 0,
+      "grove": 56,
+      "roads": "cross"
+    },
+    {
+      "climate": "twilight",
+      "relief": [
+        140,
+        8
+      ],
+      "river": 90,
+      "grove": 30,
+      "roads": "loop"
+    }
+  ],
+  "table": [
+    {
+      "pack": "match3",
+      "tier": 0,
+      "talent": "first",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "target": 800
+      }
+    },
+    {
+      "pack": "lines",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "line": 4
+      }
+    },
+    {
+      "pack": "cards",
+      "tier": 2,
+      "talent": "second",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "rounds": 7
+      }
+    },
+    {
+      "pack": "quiz",
+      "tier": 0,
+      "talent": "first",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "rounds": 5
+      }
+    },
+    {
+      "pack": "push",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "crates": 2
+      }
+    },
+    {
+      "pack": "party",
+      "tier": 2,
+      "talent": "second",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "rounds": 5
+      }
+    },
+    {
+      "pack": "story",
+      "tier": 0,
+      "talent": "first",
+      "medal": 0,
+      "reward": 3,
+      "settings": {}
+    },
+    {
+      "pack": "escape",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 3,
+      "settings": {}
+    },
+    {
+      "pack": "rhythm",
+      "tier": 2,
+      "talent": "second",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "beats": 36
+      }
+    }
+  ],
+  "frontier": [
+    {
+      "pack": "tactics",
+      "tier": 2,
+      "talent": "second",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "hold": 4
+      }
+    },
+    {
+      "pack": "rpg",
+      "tier": 2,
+      "talent": "first",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "spirits": 4
+      }
+    },
+    {
+      "pack": "rogue",
+      "tier": 0,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "foes": 2
+      }
+    },
+    {
+      "pack": "survival",
+      "tier": 1,
+      "talent": "second",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "days": 3
+      }
+    },
+    {
+      "pack": "builder",
+      "tier": 2,
+      "talent": "first",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "months": 13
+      }
+    },
+    {
+      "pack": "factory",
+      "tier": 0,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "quota": 5
+      }
+    },
+    {
+      "pack": "farm",
+      "tier": 1,
+      "talent": "second",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "target": 6
+      }
+    },
+    {
+      "pack": "sandbox",
+      "tier": 2,
+      "talent": "first",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "towers": 7
+      }
+    },
+    {
+      "pack": "empire",
+      "tier": 0,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "rounds": 14
+      }
+    }
+  ],
+  "arcade": [
+    {
+      "pack": "defense",
+      "tier": 2,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "waves": 5
+      }
+    },
+    {
+      "pack": "rts",
+      "tier": 0,
+      "talent": "second",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "income": 1
+      }
+    },
+    {
+      "pack": "moba",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "waves": 5
+      }
+    },
+    {
+      "pack": "arena",
+      "tier": 2,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "target": 13
+      }
+    },
+    {
+      "pack": "dungeon",
+      "tier": 0,
+      "talent": "second",
+      "medal": 0,
+      "reward": 2,
+      "settings": {}
+    },
+    {
+      "pack": "expedition",
+      "tier": 1,
+      "talent": "first",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "target": 8
+      }
+    },
+    {
+      "pack": "loot",
+      "tier": 2,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "target": 8
+      }
+    },
+    {
+      "pack": "duel",
+      "tier": 0,
+      "talent": "second",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "health": 5
+      }
+    },
+    {
+      "pack": "stealth",
+      "tier": 1,
+      "talent": "first",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "guards": 3
+      }
+    }
+  ],
+  "journey": [
+    {
+      "pack": "platform",
+      "tier": 0,
+      "talent": "first",
+      "medal": 1,
+      "reward": 3,
+      "settings": {
+        "stars": 3
+      }
+    },
+    {
+      "pack": "explore",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 3,
+      "settings": {}
+    },
+    {
+      "pack": "runner",
+      "tier": 2,
+      "talent": "second",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "distance": 75
+      }
+    },
+    {
+      "pack": "scroll",
+      "tier": 0,
+      "talent": "first",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "target": 7
+      }
+    },
+    {
+      "pack": "capture",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 1,
+      "reward": 3,
+      "settings": {}
+    },
+    {
+      "pack": "race",
+      "tier": 2,
+      "talent": "second",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "laps": 3
+      }
+    },
+    {
+      "pack": "flight",
+      "tier": 0,
+      "talent": "first",
+      "medal": 1,
+      "reward": 2,
+      "settings": {
+        "gates": 5
+      }
+    },
+    {
+      "pack": "sport",
+      "tier": 1,
+      "talent": "draft",
+      "medal": 0,
+      "reward": 2,
+      "settings": {
+        "goals": 3
+      }
+    },
+    {
+      "pack": "royale",
+      "tier": 2,
+      "talent": "second",
+      "medal": 1,
+      "reward": 3,
+      "settings": {}
+    },
+    {
+      "pack": "world",
+      "tier": 0,
+      "talent": "first",
+      "medal": 0,
+      "reward": 3,
+      "settings": {
+        "target": 9
+      }
+    }
+  ]
+}

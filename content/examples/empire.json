@@ -1,0 +1,13 @@
+{
+  "format": 2,
+  "pack": "empire@1",
+  "title": "Island Council",
+  "seed": 42,
+  "view": "2d",
+  "theme": "lagoon",
+  "profile": "local",
+  "players": 2,
+  "settings": {
+    "rounds": 15
+  }
+}

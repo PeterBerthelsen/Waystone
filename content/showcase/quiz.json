@@ -1,0 +1,45 @@
+{
+  "format": 2,
+  "pack": "quiz@1",
+  "title": "Planet Lore",
+  "seed": 42,
+  "view": "2d",
+  "theme": "lagoon",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "rounds": 3
+  },
+  "questions": [
+    {
+      "prompt": "Which planet is closest to the Sun?",
+      "answers": [
+        "Venus",
+        "Mercury",
+        "Mars",
+        "Earth"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "What is the largest planet in our solar system?",
+      "answers": [
+        "Saturn",
+        "Neptune",
+        "Jupiter",
+        "Uranus"
+      ],
+      "correct": 2
+    },
+    {
+      "prompt": "Which planet is known as the Red Planet?",
+      "answers": [
+        "Mars",
+        "Jupiter",
+        "Venus",
+        "Saturn"
+      ],
+      "correct": 0
+    }
+  ]
+}

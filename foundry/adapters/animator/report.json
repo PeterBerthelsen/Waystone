@@ -1,0 +1,29 @@
+{
+  "task": "animator",
+  "base": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "device": "mps",
+  "rank": 8,
+  "parameters": 46080,
+  "seed": 17,
+  "learning_rate": 0.004,
+  "epoch": 20,
+  "train": 210,
+  "validation": 14,
+  "baseline": {
+    "correct": 4,
+    "total": 21,
+    "accuracy": 0.1905,
+    "loss": 2.26162
+  },
+  "trained": {
+    "correct": 11,
+    "total": 21,
+    "accuracy": 0.5238,
+    "loss": 1.19962
+  },
+  "cached_vs_reload": 21,
+  "seconds": 2.32,
+  "training_data_sha256": "4e434369615cb9793265d588b9f568e8d8b80a7f36481f3bfac860b7662a859d",
+  "weights_sha256": "bd4562848acbc1f52d407ae29728ee96be7e7086a3787127fe7c306e61cc5c69"
+}

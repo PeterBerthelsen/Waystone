@@ -1,0 +1,49 @@
+{
+  "format": 2,
+  "pack": "flight@1",
+  "title": "Summit Courier",
+  "seed": 17,
+  "view": "2d",
+  "theme": "alpine",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "gates": 6
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "First Delivery",
+      "tier": 0,
+      "talent": "first",
+      "seed": 17,
+      "settings": {},
+      "brief": "The valley station hums awake and pine-scented air rushes through the launch gate as your first parcel awaits the alpine run.",
+      "theme": "alpine"
+    },
+    {
+      "id": "level-2",
+      "name": "Cloud Mail",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7936,
+      "settings": {
+        "gates": 8
+      },
+      "brief": "Above the tree line, pale mist swallows the ridgeline and only the sound of wind against your wings confirms you are still climbing.",
+      "theme": "alpine"
+    },
+    {
+      "id": "level-3",
+      "name": "Polar Express",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15855,
+      "settings": {
+        "gates": 10
+      },
+      "brief": "The summit station glows under aurora light, ice crystals drifting past the cockpit as the final route threads through frozen beacons.",
+      "theme": "alpine"
+    }
+  ]
+}

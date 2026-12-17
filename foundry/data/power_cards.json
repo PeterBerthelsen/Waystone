@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Coronation — Give the crown to the suit of your next play.",
+  "second": "Glimpse — See the next rival card before you play."
+ },
+ "rows": [
+  {
+   "text": "coronation",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want coronation.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to coronation",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my cards game use coronation.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is coronation",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need coronation please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for coronation.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "give the crown to the suit of your next play.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want give the crown to the suit of your next play..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to give the crown to the suit of your next play.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my cards game use give the crown to the suit of your next play..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is give the crown to the suit of your next play.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need give the crown to the suit of your next play. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for give the crown to the suit of your next play..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "change trump",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want change trump.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to change trump",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my cards game use change trump.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is change trump",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need change trump please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for change trump.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "choose crown",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want choose crown.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to choose crown",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my cards game use choose crown.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is choose crown",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need choose crown please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for choose crown.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "change suit",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want change suit.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to change suit",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my cards game use change suit.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is change suit",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need change suit please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for change suit.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "make my suit trump",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Let my next play decide the winning suit.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Move the crown to my cards.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Change which suit beats the others.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "glimpse",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want glimpse.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to glimpse",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my cards game use glimpse.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is glimpse",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need glimpse please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for glimpse.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "see the next rival card before you play.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want see the next rival card before you play..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to see the next rival card before you play.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my cards game use see the next rival card before you play..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is see the next rival card before you play.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need see the next rival card before you play. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for see the next rival card before you play..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "peek",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want peek.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to peek",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my cards game use peek.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is peek",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need peek please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for peek.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "reveal their card",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want reveal their card.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to reveal their card",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my cards game use reveal their card.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is reveal their card",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need reveal their card please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for reveal their card.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "see ahead",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want see ahead.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to see ahead",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my cards game use see ahead.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is see ahead",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need see ahead please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for see ahead.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "spy on opponent",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Show me what they will play.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Look at the other hand.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Know their next card.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

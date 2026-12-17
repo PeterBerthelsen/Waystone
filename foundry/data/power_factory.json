@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Overdrive — Double mine output for three cycles.",
+  "second": "Express — Move up to eight stored crates on the next connected cycle."
+ },
+ "rows": [
+  {
+   "text": "overdrive",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want overdrive.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to overdrive",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my factory game use overdrive.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is overdrive",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need overdrive please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for overdrive.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "double mine output for three cycles.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want double mine output for three cycles..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to double mine output for three cycles.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my factory game use double mine output for three cycles..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is double mine output for three cycles.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need double mine output for three cycles. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for double mine output for three cycles..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "increase output",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want increase output.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to increase output",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my factory game use increase output.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is increase output",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need increase output please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for increase output.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "double production",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want double production.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to double production",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my factory game use double production.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is double production",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need double production please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for double production.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "faster mine",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want faster mine.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to faster mine",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my factory game use faster mine.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is faster mine",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need faster mine please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for faster mine.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "more ore",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Produce twice as much material.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Boost the mine for three cycles.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Extract resources faster.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "express",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want express.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to express",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my factory game use express.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is express",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need express please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for express.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "move up to eight stored crates on the next connected cycle.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want move up to eight stored crates on the next connected cycle..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to move up to eight stored crates on the next connected cycle.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my factory game use move up to eight stored crates on the next connected cycle..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is move up to eight stored crates on the next connected cycle.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need move up to eight stored crates on the next connected cycle. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for move up to eight stored crates on the next connected cycle..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "ship stock",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want ship stock.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to ship stock",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my factory game use ship stock.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is ship stock",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need ship stock please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for ship stock.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "move crates",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want move crates.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to move crates",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my factory game use move crates.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is move crates",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need move crates please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for move crates.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "clear backlog",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want clear backlog.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to clear backlog",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my factory game use clear backlog.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is clear backlog",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need clear backlog please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for clear backlog.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "deliver boxes",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Transport a batch of stored goods.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Empty the warehouse.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Push more containers down the belt.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

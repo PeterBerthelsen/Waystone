@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Let me move twice in a row.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Give me two placements.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Skip their turn.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Delete their last move.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Make an enemy token disappear.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Take away their newest piece.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  }
+]

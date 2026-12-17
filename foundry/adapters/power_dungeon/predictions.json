@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Turn on the closest pad.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Press a button from far away.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Light up a switch without touching it.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Walk through hazards unharmed.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Stop spirits hurting me.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Shield me for a moment.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  }
+]

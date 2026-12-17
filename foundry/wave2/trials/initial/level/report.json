@@ -1,0 +1,18 @@
+{
+  "base": {
+    "n": 10,
+    "parsed": 0,
+    "valid": 0,
+    "exact": 0,
+    "fields": 0,
+    "possible": 30
+  },
+  "tuned": {
+    "n": 10,
+    "parsed": 10,
+    "valid": 10,
+    "exact": 2,
+    "fields": 22,
+    "possible": 30
+  }
+}

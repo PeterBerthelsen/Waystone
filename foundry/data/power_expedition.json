@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Camp — Restore four hearts and gain a short shield.",
+  "second": "Tether — Pull every visible crystal to you."
+ },
+ "rows": [
+  {
+   "text": "camp",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want camp.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to camp",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my expedition game use camp.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is camp",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need camp please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for camp.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "restore four hearts and gain a short shield.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want restore four hearts and gain a short shield..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to restore four hearts and gain a short shield.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my expedition game use restore four hearts and gain a short shield..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is restore four hearts and gain a short shield.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need restore four hearts and gain a short shield. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for restore four hearts and gain a short shield..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "heal",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want heal.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to heal",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my expedition game use heal.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is heal",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need heal please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for heal.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "shield",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want shield.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to shield",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my expedition game use shield.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is shield",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need shield please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for shield.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "hearts",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want hearts.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to hearts",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my expedition game use hearts.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is hearts",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need hearts please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for hearts.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "recover life",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Protect me while I recover.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Restore lost health.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Give me temporary protection.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "tether",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want tether.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to tether",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my expedition game use tether.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is tether",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need tether please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for tether.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "pull every visible crystal to you.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want pull every visible crystal to you..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to pull every visible crystal to you.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my expedition game use pull every visible crystal to you..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is pull every visible crystal to you.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need pull every visible crystal to you. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for pull every visible crystal to you..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "pull crystals",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want pull crystals.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to pull crystals",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my expedition game use pull crystals.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is pull crystals",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need pull crystals please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for pull crystals.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "magnet",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want magnet.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to magnet",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my expedition game use magnet.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is magnet",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need magnet please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for magnet.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "grab treasure",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want grab treasure.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to grab treasure",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my expedition game use grab treasure.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is grab treasure",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need grab treasure please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for grab treasure.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "attract gems",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Bring the visible crystals to me.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Collect gems from across the cave.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Draw in loot.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

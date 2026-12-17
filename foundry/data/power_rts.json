@@ -1,0 +1,399 @@
+{
+ "instruction": "Choose which ability best matches this request.",
+ "options": {
+  "first": "Rush — Complete the active production queue.",
+  "second": "Fortify — Reinforce all deployed allies by three health."
+ },
+ "rows": [
+  {
+   "text": "rush",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want rush.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to rush",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my rts game use rush.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is rush",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need rush please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for rush.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "complete the active production queue.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want complete the active production queue..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to complete the active production queue.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my rts game use complete the active production queue..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is complete the active production queue.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need complete the active production queue. please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for complete the active production queue..",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "finish queue",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want finish queue.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to finish queue",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my rts game use finish queue.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is finish queue",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need finish queue please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for finish queue.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "instant training",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want instant training.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to instant training",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my rts game use instant training.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is instant training",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need instant training please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for instant training.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "complete production",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I want complete production.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to complete production",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "For my rts game use complete production.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is complete production",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "I need complete production please.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for complete production.",
+   "label": "first",
+   "split": "train"
+  },
+  {
+   "text": "rush build",
+   "label": "first",
+   "split": "val"
+  },
+  {
+   "text": "Skip the wait for reinforcements.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Make queued units ready now.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "Finish what the base is producing.",
+   "label": "first",
+   "split": "test"
+  },
+  {
+   "text": "fortify",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want fortify.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to fortify",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my rts game use fortify.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is fortify",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need fortify please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for fortify.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "reinforce all deployed allies by three health.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want reinforce all deployed allies by three health..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to reinforce all deployed allies by three health.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my rts game use reinforce all deployed allies by three health..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is reinforce all deployed allies by three health.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need reinforce all deployed allies by three health. please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for reinforce all deployed allies by three health..",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "heal allies",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want heal allies.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to heal allies",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my rts game use heal allies.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is heal allies",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need heal allies please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for heal allies.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "boost health",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want boost health.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to boost health",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my rts game use boost health.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is boost health",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need boost health please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for boost health.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "reinforce units",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I want reinforce units.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Give me the power to reinforce units",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "For my rts game use reinforce units.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "My favourite ability is reinforce units",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "I need reinforce units please.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "Pick a perk for reinforce units.",
+   "label": "second",
+   "split": "train"
+  },
+  {
+   "text": "strengthen troops",
+   "label": "second",
+   "split": "val"
+  },
+  {
+   "text": "Give every scout extra hearts.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Help all units survive longer.",
+   "label": "second",
+   "split": "test"
+  },
+  {
+   "text": "Increase health of deployed friends.",
+   "label": "second",
+   "split": "test"
+  }
+ ]
+}

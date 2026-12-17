@@ -1,0 +1,49 @@
+{
+  "format": 2,
+  "pack": "platform@1",
+  "title": "Tinkle Ascent",
+  "seed": 7319,
+  "view": "2d",
+  "theme": "alpine",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "stars": 4
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Roots of the First Chime",
+      "tier": 0,
+      "talent": "first",
+      "seed": 7319,
+      "settings": {},
+      "brief": "Sun-warmed orchard grass crunches underfoot as bronze tubes rise overhead, humming a low note only the wind can finish.",
+      "theme": "orchard"
+    },
+    {
+      "id": "level-2",
+      "name": "Between the Swaying Boughs",
+      "tier": 1,
+      "talent": "second",
+      "seed": 15238,
+      "settings": {
+        "stars": 5
+      },
+      "brief": "Pollen drifts through shafts of amber light where fruit-laden branches brace the chime rods, each impact ringing a different pitch.",
+      "theme": "orchard"
+    },
+    {
+      "id": "level-3",
+      "name": "The Canopy Crown",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 23157,
+      "settings": {
+        "stars": 6
+      },
+      "brief": "Above the last bough the air thins and turns silver; the tallest tube waits, straining to sing its single clear note.",
+      "theme": "alpine"
+    }
+  ]
+}

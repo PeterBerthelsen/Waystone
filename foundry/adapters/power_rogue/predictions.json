@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Make them unable to move.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Stall nearby monsters for a while.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Paralyze the creatures.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Make the monsters disappear.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Get rid of everything close to me.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Clear threats within two spaces.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  }
+]

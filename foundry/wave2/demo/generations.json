@@ -1,0 +1,200 @@
+{
+  "model": [
+    {
+      "prompt": "Make the owl round, with pointed ears, four feathers and teal enamel.",
+      "raw": "{\"body\":[37,30,38],\"crest\":18,\"feathers\":4,\"paint\":\"jade\"}",
+      "value": {
+        "body": [
+          37,
+          30,
+          38
+        ],
+        "crest": 18,
+        "feathers": 4,
+        "paint": "jade"
+      }
+    }
+  ],
+  "rig": [
+    {
+      "prompt": "A steady stretch while you look right.",
+      "raw": "{\"frames\":36,\"wing\":[0,35,65,35,0],\"head\":[0,-14,-34,-18,0]}",
+      "value": {
+        "frames": 36,
+        "wing": [
+          0,
+          35,
+          65,
+          35,
+          0
+        ],
+        "head": [
+          0,
+          -14,
+          -34,
+          -18,
+          0
+        ]
+      }
+    }
+  ],
+  "level": [
+    {
+      "prompt": "Place north pillars, south columns and pine trees.",
+      "raw": "{\"north\":[9,13,26,30],\"south\":[34,42,50,37,45,53],\"tile\":2}",
+      "value": {
+        "north": [
+          9,
+          13,
+          26,
+          30
+        ],
+        "south": [
+          34,
+          42,
+          50,
+          37,
+          45,
+          53
+        ],
+        "tile": 2
+      }
+    },
+    {
+      "prompt": "Try a north staircase, south bar and stone.",
+      "raw": "{\"north\":[9,10,19,20,29,30],\"south\":[41,42,43,44,45,46],\"tile\":4}",
+      "value": {
+        "north": [
+          9,
+          10,
+          19,
+          20,
+          29,
+          30
+        ],
+        "south": [
+          41,
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "tile": 4
+      }
+    },
+    {
+      "prompt": "Use north columns, south pillars and ruin walls.",
+      "raw": "{\"north\":[10,18,26,13,21,29],\"south\":[33,37,50,54],\"tile\":3}",
+      "value": {
+        "north": [
+          10,
+          18,
+          26,
+          13,
+          21,
+          29
+        ],
+        "south": [
+          33,
+          37,
+          50,
+          54
+        ],
+        "tile": 3
+      }
+    }
+  ],
+  "enemy": [
+    {
+      "prompt": "Make them watchful, pace sideways then hesitate.",
+      "raw": "{\"radius\":4,\"idle\":[\"east\",\"west\"],\"alert\":[\"wait\",\"seek\"]}",
+      "value": {
+        "radius": 4,
+        "idle": [
+          "east",
+          "west"
+        ],
+        "alert": [
+          "wait",
+          "seek"
+        ]
+      }
+    }
+  ],
+  "test": [
+    {
+      "prompt": "Full input audit, direct clear, all replay checks.",
+      "raw": "{\"probe\":[\"wall\",\"range\",\"skip\"],\"route\":[\"key\",\"gate\"],\"checks\":[\"restore\",\"corrupt\",\"repeat\"]}",
+      "value": {
+        "probe": [
+          "wall",
+          "range",
+          "skip"
+        ],
+        "route": [
+          "key",
+          "gate"
+        ],
+        "checks": [
+          "restore",
+          "corrupt",
+          "repeat"
+        ]
+      }
+    },
+    {
+      "prompt": "Wall collision, snack first, repeat run.",
+      "raw": "{\"probe\":[\"wall\"],\"route\":[\"fruit\",\"key\",\"gate\"],\"checks\":[\"restore\",\"repeat\"]}",
+      "value": {
+        "probe": [
+          "wall"
+        ],
+        "route": [
+          "fruit",
+          "key",
+          "gate"
+        ],
+        "checks": [
+          "restore",
+          "repeat"
+        ]
+      }
+    },
+    {
+      "prompt": "Jump rejection, return home, tamper test.",
+      "raw": "{\"probe\":[\"skip\"],\"route\":[\"key\",\"start\",\"gate\"],\"checks\":[\"restore\",\"corrupt\"]}",
+      "value": {
+        "probe": [
+          "skip"
+        ],
+        "route": [
+          "key",
+          "start",
+          "gate"
+        ],
+        "checks": [
+          "restore",
+          "corrupt"
+        ]
+      }
+    },
+    {
+      "prompt": "Invalid click, locked door first, replay.",
+      "raw": "{\"probe\":[\"range\"],\"route\":[\"locked\",\"key\",\"gate\"],\"checks\":[\"restore\"]}",
+      "value": {
+        "probe": [
+          "range"
+        ],
+        "route": [
+          "locked",
+          "key",
+          "gate"
+        ],
+        "checks": [
+          "restore"
+        ]
+      }
+    }
+  ]
+}

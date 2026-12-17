@@ -1,0 +1,43 @@
+{
+  "format": 2,
+  "pack": "scroll@1",
+  "title": "Sailing Through Lanterns",
+  "seed": 87277,
+  "view": "2d",
+  "theme": "ember",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "target": 8
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Meteor belt",
+      "tier": 0,
+      "talent": "second",
+      "seed": 87277,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Drift field",
+      "tier": 1,
+      "talent": "first",
+      "seed": 95196,
+      "settings": {
+        "target": 12
+      }
+    },
+    {
+      "id": "level-3",
+      "name": "Aurora storm",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 3115,
+      "settings": {
+        "target": 16
+      }
+    }
+  ]
+}

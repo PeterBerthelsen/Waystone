@@ -1,0 +1,37 @@
+{
+  "format": 2,
+  "pack": "explore@1",
+  "title": "Moth's Wings",
+  "seed": 4591,
+  "view": "3d",
+  "theme": "alpine",
+  "profile": "solo",
+  "players": 1,
+  "settings": {},
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "The wing shrine",
+      "tier": 0,
+      "talent": "first",
+      "seed": 4591,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Hollow bridge",
+      "tier": 1,
+      "talent": "second",
+      "seed": 12510,
+      "settings": {}
+    },
+    {
+      "id": "level-3",
+      "name": "Upper sanctuary",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 20429,
+      "settings": {}
+    }
+  ]
+}

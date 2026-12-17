@@ -1,0 +1,39 @@
+{
+  "format": 2,
+  "pack": "quiz@1",
+  "title": "Wild Wisdom",
+  "seed": 42,
+  "view": "2d",
+  "theme": "orchard",
+  "profile": "solo",
+  "players": 1,
+  "settings": {
+    "rounds": 6
+  },
+  "stages": [
+    {
+      "id": "level-1",
+      "name": "Warm up",
+      "tier": 0,
+      "talent": "first",
+      "seed": 42,
+      "settings": {}
+    },
+    {
+      "id": "level-2",
+      "name": "Second thoughts",
+      "tier": 1,
+      "talent": "second",
+      "seed": 7961,
+      "settings": {}
+    },
+    {
+      "id": "level-3",
+      "name": "Perfect round",
+      "tier": 2,
+      "talent": "draft",
+      "seed": 15880,
+      "settings": {}
+    }
+  ]
+}

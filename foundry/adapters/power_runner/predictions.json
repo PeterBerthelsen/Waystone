@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Run right through obstacles.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "second"
+  },
+  {
+    "text": "Make crates intangible.",
+    "target": "first",
+    "baseline": "second",
+    "trained": "first"
+  },
+  {
+    "text": "Let boxes pass through me.",
+    "target": "first",
+    "baseline": "first",
+    "trained": "first"
+  },
+  {
+    "text": "Move me six metres instantly.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Take a giant step.",
+    "target": "second",
+    "baseline": "second",
+    "trained": "second"
+  },
+  {
+    "text": "Let me cover ground quickly.",
+    "target": "second",
+    "baseline": "first",
+    "trained": "first"
+  }
+]
