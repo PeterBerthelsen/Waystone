@@ -6,12 +6,16 @@ import { loadActor } from './cast.js'
 import * as T from 'three'
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js'
 import { atlas, field } from './sprites.js'
-export function spatial(canvas, p) {
-  const renderer = new T.WebGLRenderer({ canvas, antialias: true })
+export function spatial(canvas, p, art = {}) {
+  const renderer = new T.WebGLRenderer({
+    canvas,
+    antialias: true,
+    alpha: !!art.scene,
+  })
   const scene = new T.Scene(),
     ortho = new T.OrthographicCamera(-6, 6, 6, -6, 0.1, 100),
     chase = new T.PerspectiveCamera(65, 1, 0.035, 100),
-    tile = atlas(p)
+    tile = atlas(p, art.pieces)
   let cam = ortho,
     split = false
   const dual = [chase, chase.clone()]
@@ -159,7 +163,7 @@ export function spatial(canvas, p) {
     }
     const b = new T.Sprite(textures.get(t))
     b.position.set(x, y, z)
-    b.scale.setScalar(0.95)
+    b.scale.setScalar(0.95 * (m.scale ?? 1))
     group.add(b)
   }
   let prop,
@@ -233,7 +237,17 @@ export function spatial(canvas, p) {
         ring,
       })
       split = false
-      return course.draw(renderer, s, actor, w, h, ready, prefs)
+      return course.draw(
+        renderer,
+        s,
+        actor,
+        w,
+        h,
+        ready,
+        prefs,
+        v.motionDt,
+        art.scene,
+      )
     }
     split = !!(
       !ready &&
@@ -246,6 +260,7 @@ export function spatial(canvas, p) {
       split ||
       (!ready && s.actors && ['follow', 'first person'].includes(prefs.camera))
     cam = angled ? chase : ortho
+    scene.background = art.scene && !angled ? null : backdrop
     environment.visible = !!angled
     const dim = Math.max(
       ready ? 7.15 : 5.85,
@@ -272,6 +287,21 @@ export function spatial(canvas, p) {
       cam.right = (dim * w) / h
       cam.top = dim * (ready ? 0.81 : 1.08)
       cam.bottom = cam.top - dim * 2
+      if (v.area) {
+        const a = v.area
+        const total = prefs.orbit ? 12.2 : 8.9
+        const pixels = Math.max(
+          1,
+          Math.min(
+            a.width / total,
+            a.height / (prefs.overhead ? total : total - 0.8),
+          ),
+        )
+        cam.left = -(a.x + a.width / 2) / pixels
+        cam.right = cam.left + w / pixels
+        cam.top = (a.y + a.height / 2) / pixels + (prefs.overhead ? 0 : 0.3)
+        cam.bottom = cam.top - h / pixels
+      }
       cam.position.set(
         prefs.orbit || 0,
         prefs.overhead ? 25 : 15,
@@ -320,8 +350,9 @@ export function spatial(canvas, p) {
             put(die, p[7], x + 0.08, y + 0.17, z, 0.18, 0.21, 0.18)
         }
       }
-      for (const [dx, dy, biome] of s.chart)
-        if (dx || dy) put(die, color[biome], dx * 9, -1, dy * 9, 8, 3, 8)
+      if (!v.area)
+        for (const [dx, dy, biome] of s.chart)
+          if (dx || dy) put(die, color[biome], dx * 9, -1, dy * 9, 8, 3, 8)
     }
     if (s.id === 'race') {
       for (let i = 0; i < s.pads.length; i++) {
@@ -355,20 +386,33 @@ export function spatial(canvas, p) {
       put(ring, p[7], 0, 0.034, 0, 3, 3, 0.11).rotation.x = -Math.PI / 2
     }
 
+    const fog =
+      s.id === 'rogue' &&
+      new Set(
+        v.items.filter((m) => m.shape === 'mist').map((m) => m.x + 8 * m.y),
+      )
     board.forEach((b, i) => {
       b.visible = !s.region
       b.material = mat(
-        s.walls[i]
+        fog && fog.has(i)
           ? p[0]
-          : s.selected === i || cursor === i
-            ? p[3]
-            : s.flash?.includes(i)
-              ? p[2]
-              : ((i % 8) + (i >> 3)) % 2
-                ? p[1]
-                : '#25405b',
+          : s.walls[i]
+            ? p[0]
+            : s.selected === i || cursor === i
+              ? p[3]
+              : v.reach?.includes(i)
+                ? '#457a7f'
+                : (s.id === 'match3' ? v.highlight : s.flash)?.includes(i)
+                  ? p[2]
+                  : ((i % 8) + (i >> 3)) % 2
+                    ? p[1]
+                    : '#25405b',
       )
       b.scale.y = s.walls[i] === 1 ? 1.3 : 0.24
+      if (fog && fog.has(i)) {
+        b.scale.y = 0.24
+        return
+      }
       const x = b.position.x,
         z = b.position.z
       if (s.walls[i] === 2) {
@@ -439,6 +483,10 @@ export function spatial(canvas, p) {
         z = m.y - 3.5,
         c = p[m.color],
         shape = m.shape
+      if (art.pieces && shape.startsWith('gem')) {
+        badge(m, x, 0.23, z, prefs.contrast)
+        continue
+      }
       if (
         !split &&
         angled &&
@@ -598,7 +646,9 @@ export function spatial(canvas, p) {
           s.region?.height ? ground(x, z) + 0.015 : 0.045,
           z,
         )
-        actor.root.scale.setScalar(0.69)
+        actor.root.scale.setScalar(
+          s.id === 'rogue' && s.game.avatar === 'owl' ? 0.96 : 0.69,
+        )
         actor.root.rotation.y = m.angle != null ? Math.PI / 2 - m.angle : -0.4
         group.add(actor.root)
         if (s.region && !m.inv) actor.ground?.((x, z) => ground(x, z) + 0.015)
@@ -684,6 +734,7 @@ export function spatial(canvas, p) {
         )
         if (b.geometry === cube) b.scale.setScalar(0.6)
         if (shape === 'gem4') b.scale.setScalar(0.5)
+        if (m.scale != null) b.scale.multiplyScalar(m.scale)
         b.rotation.y = 0.7 + (prefs.motion ? 0 : s.tick / 60)
         b.rotation.x = 0.25
       }
@@ -715,6 +766,18 @@ export function spatial(canvas, p) {
   }
   return {
     draw,
+    memory: () => ({ ...renderer.info.memory }),
+    project(cell) {
+      const r = canvas.getBoundingClientRect()
+      if (onTrail) return course.project(r)
+      const pt = new T.Vector3((cell % 8) - 3.5, 0, (cell >> 3) - 3.5).project(
+        cam,
+      )
+      return {
+        x: r.left + ((pt.x + 1) * r.width) / 2,
+        y: r.top + ((1 - pt.y) * r.height) / 2,
+      }
+    },
     pick(a, b) {
       if (onTrail) return 1
       const r = canvas.getBoundingClientRect(),

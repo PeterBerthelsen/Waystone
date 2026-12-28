@@ -122,29 +122,56 @@ export function trail(theme, geometry) {
   )
   scene.add(shade)
   return {
-    draw(renderer, s, actor, w, h, ready, prefs) {
+    project(r) {
+      const token = new T.Vector3(0, 2.01, 0).project(camera)
+      return {
+        x: r.left + ((1 + token.x) * r.width) / 2,
+        y: r.top + ((1 - token.y) * r.height) / 2,
+      }
+    },
+    draw(renderer, s, actor, w, h, ready, prefs, motionDt, painted) {
       if (aspect !== w / h) {
         aspect = w / h
         sky(aspect)
         backdrop.needsUpdate = true
       }
+      const portrait = painted && ready
+      scene.background = portrait ? null : backdrop
       const a = s.actors[0],
         distance = a.dist
-      const dt = Math.max(0, Math.min(0.08, (s.tick - tick) / 60))
+      const dt =
+        ready || s.result
+          ? motionDt || 0
+          : Math.max(0, Math.min(0.08, (s.tick - tick) / 60))
       tick = s.tick
-      const extent = Math.max(2.66, (4.35 * h) / w),
+      // Ease out to the full course before the first jump. Projection and
+      // character pose change together, while the collision axis stays put.
+      const wide = w / h >= 1.25 && w >= 500
+      const zoom = !actor
+        ? 0
+        : ready
+          ? 1
+          : prefs.motion
+            ? 0
+            : Math.max(0, 1 - s.tick / 19) ** 2
+      const blend = (run, start) => run + (start - run) * zoom
+      const extent = blend(
+          Math.max(2.66, (4.35 * h) / w),
+          Math.max(1.72, (1.32 * h) / w),
+        ),
         half = (extent * w) / h
       camera.left = -half
       camera.right = half
       camera.top = extent
       camera.bottom = -extent
-      const focal = Math.min(2.9, half * 0.49)
-      camera.position.set(focal, 3.12, 12)
-      camera.lookAt(focal, 1.48, 0)
+      const focal = blend(Math.min(2.9, half * 0.49), wide ? half * 0.48 : 0)
+      const focus = blend(1.48, extent * (wide ? 0.55 : 0.21))
+      camera.position.set(focal, focus + 1.64, 12)
+      camera.lookAt(focal, focus, 0)
       camera.updateProjectionMatrix()
       for (const m of batches.values()) m.count = 0
       const travel = prefs.motion ? 0 : distance
-      for (let i = 0; i < 15; i++) {
+      for (let i = 0; !portrait && i < 15; i++) {
         const x = focal + wrap(i * 3.8 - travel * 0.12, 57),
           z = -13 + (i % 4)
         const height = 4.6 + ((i * 11 + s.game.seed) % 6) * 0.47
@@ -162,8 +189,8 @@ export function trail(theme, geometry) {
           i,
         )
       }
-      for (let i = 0; i < 24; i++) {
-        const x = focal + wrap(i * 1.69 - travel * 0.46, 40.56),
+      for (let i = 0; !portrait && i < 24; i++) {
+        const x = focal + wrap(i * 1.69 + 0.84 - travel * 0.46, 40.56),
           z = -3 - (i % 4)
         const size = 0.43 + ((i * 19 + s.game.seed) % 9) * 0.087
         add(die, rock, x, -1.08, z, 5, 3.7, 3)
@@ -188,9 +215,11 @@ export function trail(theme, geometry) {
             )
         }
       }
-      add(cube, bark, 0, -10.21, 0, 54, 20, 2.35)
-      add(cube, trailTop, 0, -0.12, 0, 54, 0.24, 2.42)
-      for (let i = 0; i < 28; i++) {
+      if (!portrait) {
+        add(cube, bark, 0, -10.21, 0, 54, 20, 2.35)
+        add(cube, trailTop, 0, -0.12, 0, 54, 0.24, 2.42)
+      }
+      for (let i = 0; !portrait && i < 28; i++) {
         const x = focal + wrap(i * 1.5 - distance, 42)
         add(bevel, rock, x, -0.64, 1.13, 1.46, 0.86, 0.36)
         add(bevel, trailTop, x, -0.19, 1.16, 1.51, 0.31, 0.44)
@@ -215,6 +244,7 @@ export function trail(theme, geometry) {
         }
       }
       for (const { d, high } of s.hurdles) {
+        if (portrait) break
         const x = d - distance
         if (x < focal - half - 1 || x > focal + half + 1) continue
         const ht = high ? 1.1 : 0.7
@@ -254,7 +284,7 @@ export function trail(theme, geometry) {
         }
       }
       const end = s.opt.distance - distance
-      if (end < half + focal + 1) {
+      if (!portrait && end < half + focal + 1) {
         add(cube, '#ffba4d', end, 1.59, -0.67, 0.14, 3.18, 0.14)
         for (let i = 0; i < 12; i++)
           add(
@@ -284,7 +314,7 @@ export function trail(theme, geometry) {
           externalLift: !a.ground,
         })
         actor.root.position.set(0, jump, 0)
-        actor.root.rotation.set(0, 1.24, 0)
+        actor.root.rotation.set(0, blend(1.24, 0.45), 0)
         actor.root.scale.setScalar(0.62)
         if (actor.root.parent !== scene) scene.add(actor.root)
       } else add(die, '#ffb22a', 0, jump + 0.42, 0, 1.1, 1.1, 1.1)

@@ -1,5 +1,9 @@
 import { neighbors } from './contract.js'
 export const clamp = (v, a, b) => Math.min(b, Math.max(a, v))
+// Browsers can disagree on the last bit of a trigonometric result. Keep
+// state at the same precision as the vehicle simulation.
+export const motionValue = (s, n) =>
+  s.motionV === 2 ? Math.round(n * 1e7) / 1e7 : n
 export const seq = (n) => Array.from({ length: n }, (_, i) => i)
 export function rnd(s, n) {
   s.r = (Math.imul(s.r, 1664525) + 1013904223) >>> 0

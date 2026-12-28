@@ -12,6 +12,31 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { createServer } from 'node:http'
 import { once } from 'node:events'
+import { selectedTool, toolChoice } from '../agent/selection.mjs'
+
+test('The tool picker accepts exact advertised names and no extra arguments', () => {
+  const tools = [
+    { name: 'waystone_build', description: 'Build a game.' },
+    { name: 'waystone_review', description: 'Test controls.' },
+  ]
+  const request = toolChoice(tools, 'Build a game')
+  assert.deepEqual(
+    request.response_format.json_schema.schema.properties.tool.enum,
+    tools.map((t) => t.name),
+  )
+  assert.equal(
+    selectedTool('{"tool":"waystone_review"}', tools),
+    'waystone_review',
+  )
+  for (const text of [
+    'waystone_build',
+    '{"tool":"waystone_build_export"}',
+    '{"tool":"waystone_build","args":"oops"}',
+    '{"tool":"waystone_play"}',
+    'null',
+  ])
+    assert.throws(() => selectedTool(text, tools))
+})
 const scratch = (t) => {
   const target = mkdtempSync(join(tmpdir(), 'waystone-agent-'))
   t.after(() => rmSync(target, { recursive: true, force: true }))
@@ -124,7 +149,14 @@ test('Bad model responses fall back to a checked game through stdin MCP', async 
     .split('\n')
     .map((s) => JSON.parse(s))
   assert.equal(data.length, calls.length)
-  assert.equal(data[1].result.tools.length, 11)
+  assert.equal(data[1].result.tools.length, 12)
+  const review = data[1].result.tools.find((t) => t.name === 'waystone_review')
+  assert.deepEqual(review.inputSchema.required, ['project'])
+  assert.deepEqual(review.inputSchema.properties.browser.enum, [
+    'chrome',
+    'chromium',
+    'webkit',
+  ])
   const reply = data[2].result.structuredContent
   assert(reply.ok, JSON.stringify(reply))
   assert.equal(reply.result.model, 'local recipes')
@@ -166,4 +198,146 @@ test('A fully pinned brief needs no model endpoint', (t) => {
   assert.equal(reply.result.model, 'explicit brief')
   assert.equal(reply.result.title, 'Flurry')
   assert(Object.values(reply.result.checks).every(Boolean))
+})
+
+test('Painted and compact exports share rules and replays. Review refuses stale HTML', (t) => {
+  const dir = scratch(t)
+  const brief =
+    'A 2D match-three game called "Bramble Basket" with four colors, orchard fruit, 250 points, seed 0 and first skill.'
+  const built = run(dir, 'build', brief, '--project', 'basket')
+  assert.equal(built.result.title, 'Bramble Basket')
+  assert.equal(built.result.art.motif, 'fruit')
+  assert.equal(built.result.firstPlay.goal, 'Score 250 in 24 moves.')
+  const json = (name) =>
+    JSON.parse(readFileSync(join(dir, 'basket', name + '.json')))
+  const proof = json('proof'),
+    game = json('game')
+  assert.equal(game.seed, 0)
+  assert.equal(proof.art.motif, 'fruit')
+  assert.deepEqual(proof.firstPlay, built.result.firstPlay)
+  const html = readFileSync(built.result.html, 'utf8')
+  assert(html.includes('data:image/webp;base64,'))
+  assert(Buffer.byteLength(html) < 2000000)
+  assert.equal(
+    run(dir, 'build', brief, '--project', 'basket').result.cached,
+    true,
+  )
+  const lean = run(dir, 'export', 'basket', '--art', 'compact')
+  assert.equal(lean.result.art.style, 'compact')
+  assert(lean.result.warnings.some((s) => s.includes('fruit')))
+  assert.deepEqual(json('game'), game)
+  assert.deepEqual(json('proof').replays, proof.replays)
+  assert(readFileSync(lean.result.html).length <= 250000)
+  assert.equal(run(dir, 'resume', 'basket').result.art.style, 'compact')
+  assert.equal(
+    run(dir, 'export', 'basket', '--art', '../malformed').error.code,
+    'ART',
+  )
+  assert.equal(
+    run(dir, 'review', 'basket', '--browser', 'edge').error.code,
+    'BROWSER',
+  )
+  writeFileSync(lean.result.html, 'broken')
+  const checked = run(dir, 'review', 'basket')
+  assert.equal(checked.error.code, 'REVIEW_STALE')
+  assert.equal(readFileSync(lean.result.html, 'utf8'), 'broken')
+  const exported = run(dir, 'export', 'basket', '--art', 'painted')
+  assert.equal(readFileSync(exported.result.html, 'utf8'), html)
+})
+
+test('The builder keeps explicit pins, rejects model paths and accepts only known art', async (t) => {
+  const dir = scratch(t)
+  const replies = [
+    {
+      title: 'Other title',
+      theme: 'ember',
+      talent: 'second',
+      motif: '../../other.webp',
+      seed: 5,
+      stages: [],
+      commands: [{ action: 3 }],
+      html: '<script>bad()</script>',
+    },
+    {
+      title: 'Ridgewalk',
+      scenery: 'towers',
+      layout: [1, 2],
+      url: 'file:///etc/hosts',
+      rooms: [{ seed: 0 }],
+    },
+  ]
+  let calls = 0
+  const srv = createServer((req, res) => {
+    res.writeHead(200, { 'content-type': 'application/json' })
+    res.end(
+      JSON.stringify(
+        req.url.endsWith('models')
+          ? { data: [{ id: 'fixture' }] }
+          : {
+              choices: [
+                { message: { content: JSON.stringify(replies[calls++]) } },
+              ],
+            },
+      ),
+    )
+  })
+  srv.listen(0, '127.0.0.1')
+  await once(srv, 'listening')
+  t.after(() => srv.close())
+  const child = spawn(process.execPath, ['waystone.mjs', 'mcp'], {
+    env: {
+      ...process.env,
+      WAYSTONE_API: 'http://127.0.0.1:' + srv.address().port + '/v1',
+      WAYSTONE_MODEL: 'fixture',
+      WAYSTONE_PROJECTS: dir,
+      WAYSTONE_LOW_MEMORY: '0',
+    },
+  })
+  let log = ''
+  child.stdout.on('data', (b) => (log += b.toString()))
+  const briefs = [
+    '2D orchard match-three called "Still Here", with fruit, 3 stages and seed 41',
+    'A 3D roguelike with three linked rooms, seed 10',
+  ]
+  child.stdin.end(
+    briefs
+      .map((brief, i) =>
+        JSON.stringify({
+          jsonrpc: '2.0',
+          id: i + 1,
+          method: 'tools/call',
+          params: {
+            name: 'waystone_build',
+            arguments: { brief, project: 'test-' + i, art: 'painted' },
+          },
+        }),
+      )
+      .join('\n') + '\n',
+  )
+  const [status] = await once(child, 'close')
+  assert.equal(status, 0)
+  const rows = log
+    .trim()
+    .split('\n')
+    .map((line) => JSON.parse(line).result.structuredContent)
+  assert(
+    rows.every((row) => row.ok),
+    log,
+  )
+  const [a, b] = rows.map((row) => row.result)
+  assert.equal(calls, 2)
+  assert.deepEqual(a.fields, { talent: 'second' })
+  assert.equal(a.art.motif, 'fruit')
+  assert.equal(a.stages, 3)
+  const saved = JSON.parse(readFileSync(join(dir, 'test-0', 'game.json')))
+  assert.equal(saved.seed, 41)
+  assert.equal(saved.theme, 'orchard')
+  assert.equal(saved.title, 'Still Here')
+  assert.deepEqual(b.fields, { title: 'Ridgewalk', scenery: 'towers' })
+  const rooms = JSON.parse(readFileSync(join(dir, 'test-1', 'game.json'))).rooms
+  assert.equal(rooms.length, 3)
+  assert.equal(rooms[0].seed, 10)
+  assert(rooms[0].layout.includes(3))
+  assert.equal(rooms[0].layout.length, 64)
+  assert(!JSON.stringify(rows).includes('file:///'))
 })

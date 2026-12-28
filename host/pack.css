@@ -1,4 +1,5 @@
 @import '../engine/player.css';
+@import './solo.css';
 #surface {
   display: block;
   width: 100%;
@@ -298,67 +299,6 @@ dialog.way-dialog {
     transparent 71%
   );
 }
-#chapter {
-  margin: 0 0 12px;
-  max-width: min(580px, 96%);
-  font-size: 14px;
-  line-height: 1.45;
-}
-.levelRow,
-#levelList {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-#levelList {
-  gap: 6px;
-  flex-wrap: wrap;
-  margin: 9px 0;
-}
-#stageName {
-  font-size: 13px;
-  font-weight: 800;
-  color: #fff;
-  letter-spacing: 0.045em;
-  text-transform: uppercase;
-}
-#stageCount {
-  color: #ffd580;
-  font-weight: 700;
-  white-space: nowrap;
-}
-#levelList button {
-  background: #0c142fdd;
-  color: white;
-  min-width: 30px;
-  min-height: 29px;
-  padding: 4px 10px;
-  border-radius: 7px;
-  border: 1px solid #ffffff50;
-}
-#levelList button.earned {
-  color: #72edc8;
-  border-color: #72edc8;
-}
-#levelList button[aria-current='step'] {
-  color: #241803;
-  background: var(--gold);
-  border-color: var(--gold);
-}
-#levelList button:disabled {
-  opacity: 0.57;
-}
-#mission {
-  font-size: 15px;
-  color: #ecf4ff;
-  font-weight: 600;
-}
-#retry {
-  background: #18253c;
-  padding: 0 17px;
-  min-height: 44px;
-  margin-left: 8px;
-}
 .v2 button:focus-visible,
 .way-dialog :focus-visible {
   outline: 3px solid #fff;
@@ -412,15 +352,6 @@ dialog.way-dialog {
   max-width: 100%;
 }
 @container (max-width:560px) {
-  #chapter {
-    margin-bottom: 6px;
-  }
-  #mission {
-    font-size: 13px;
-  }
-  #stageName {
-    font-size: 11px;
-  }
   #controls {
     gap: 3px;
   }
@@ -439,20 +370,6 @@ dialog.way-dialog {
   }
 }
 
-#talentIntro,
-#medals {
-  font-size: 13px;
-  line-height: 1.35;
-  margin-top: 6px;
-  font-weight: 600;
-  text-wrap: pretty;
-}
-#medals {
-  color: #ffda91;
-}
-#talentIntro {
-  color: #c0edee;
-}
 #talents {
   display: flex;
   flex-wrap: wrap;
@@ -479,7 +396,6 @@ dialog.way-dialog {
 }
 .v2.largeText
   :is(
-    #talentIntro,
     #medals,
     #actions button,
     #talents button,
@@ -526,10 +442,6 @@ dialog.way-dialog {
   }
 }
 @container (max-width:540px) {
-  #talentIntro,
-  #medals {
-    font-size: 12px;
-  }
   #talents button {
     font-size: 12px;
     padding: 6px 10px;

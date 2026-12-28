@@ -39,6 +39,14 @@ export function create(input, secretSeed) {
     result: '',
     winner: null,
   }
+  // Only new solo sessions with free movement or moving platforms need the
+  // portable arithmetic. Keep network state and other replay bytes intact.
+  if (
+    game.profile === 'solo' &&
+    ((engine(s) === action && !['race', 'flight', 'defense'].includes(id)) ||
+      (engine(s) === platform && id !== 'runner'))
+  )
+    s.motionV = 2
   engine(s).init(s)
   return s
 }
@@ -54,7 +62,8 @@ function input(c) {
     typeof c.b === 'boolean'
   )
 }
-export function command(s, seat, c, revision = s.seq) {
+// A local renderer may collect receipts. They never enter state or the replay.
+export function command(s, seat, c, revision = s.seq, receipts) {
   if (
     s.result ||
     !integer(seat, 0, s.game.players - 1) ||
@@ -80,11 +89,12 @@ export function command(s, seat, c, revision = s.seq) {
     if (
       cell === button ||
       !(button && c.action >= 11 && s.game.profile === 'solo'
-        ? spend(s, c.action - 11)
+        ? spend(s, c.action - 11, receipts)
         : engine(s).act(
             s,
             seat,
             cell ? { cell: c.cell } : { action: c.action },
+            receipts,
           ))
     )
       return false
@@ -167,23 +177,33 @@ export function project(s, seat) {
 }
 export function display(s, seat = 0) {
   const v = engine(s).display(s, seat)
-  if (s.tip) v.text = [v.text, s.tip].filter(Boolean).join(' · ')
+  // A text panel replaces the board. Keep a revealed square in view.
+  if (s.tip && s.id === 'escape') v.info = s.tip
+  else if (s.tip) v.text = [v.text, s.tip].filter(Boolean).join(' · ')
   return v
 }
-export function record(g) {
+export function record(g, replay) {
   const s = create(g),
     log = []
+  // Old files have no motion version. Use their original math throughout,
+  // including after resuming a save or seeking through a replay.
+  if (replay && replay.motionV !== s.motionV) {
+    if (replay.motionV !== undefined)
+      throw Error('Unsupported replay motion version')
+    delete s.motionV
+  }
   return {
     s,
     log,
-    send(k, c) {
-      if (!command(s, k, c)) return false
+    send(k, c, receipts) {
+      if (!command(s, k, c, s.seq, receipts)) return false
       log.push([s.tick, k, structuredClone(c)])
       return true
     },
     save() {
       return {
         v: 1,
+        ...(s.motionV && { motionV: s.motionV }),
         game: g,
         tick: s.tick,
         log: structuredClone(log),
@@ -201,7 +221,7 @@ export function restore(r) {
     !integer(r.tick, 0, 216000)
   )
     throw Error('Unsupported or corrupt replay')
-  const session = record(r.game)
+  const session = record(r.game, r)
   function advance(t) {
     if (!integer(t, session.s.tick, r.tick)) throw Error('Bad replay clock')
     let left = t - session.s.tick

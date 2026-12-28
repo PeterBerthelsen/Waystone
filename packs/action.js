@@ -1,6 +1,7 @@
 import { enterRegion, travel } from './world.js'
 import {
   clamp,
+  motionValue,
   seq,
   rnd,
   award,
@@ -20,13 +21,18 @@ const obj = (x, y, shape, color, label = '', extra = {}) => ({
 })
 const scatter = (s, shape = 'star', color = 3) =>
   obj(0.3 + rnd(s, 64) / 10, 0.3 + rnd(s, 64) / 10, shape, color)
-function move(p, x, y, speed) {
-  const d = Math.max(1, Math.hypot(x, y))
+function move(s, p, x, y, speed) {
+  // Keep the same operation order across engines. A last-bit difference in
+  // Math.hypot changes later steering and breaks exact touch replays.
+  const d = Math.max(
+    1,
+    s.motionV === 2 ? Math.sqrt(x * x + y * y) : Math.hypot(x, y),
+  )
   p.x = clamp(p.x + (x / d) * speed, 0, 7)
   p.y = clamp(p.y + (y / d) * speed, 0, 7)
 }
-function chase(p, target, v) {
-  move(p, target.x - p.x, target.y - p.y, v)
+function chase(s, p, target, v) {
+  move(s, p, target.x - p.x, target.y - p.y, v)
 }
 const bearing = (p, d) => ({
   x: p.x + Math.cos(p.angle) * d,
@@ -345,7 +351,7 @@ function armies(s) {
         m.cool = 30
         enemy.hp--
       }
-    } else chase(m, s.target[k], 0.025)
+    } else chase(s, m, s.target[k], 0.025)
     if (Math.abs(m.x - (k ? 0.2 : 6.8)) < 0.9 && Math.abs(m.y - 3.5) < 1) {
       m.hp = 0
       s.base[1 - k]--
@@ -441,7 +447,7 @@ function pulse(s, k) {
     const e = s.actors[1 - k]
     if (dist(e, p) < 1.55) {
       hurt(s, 1 - k)
-      move(e, e.x - p.x, e.y - p.y, 1.4)
+      move(s, e, e.x - p.x, e.y - p.y, 1.4)
     }
   }
   if (s.id === 'moba') {
@@ -458,7 +464,7 @@ function pulse(s, k) {
     }
     if (dist(rival, p) < 1.55) {
       rival.cool = Math.max(rival.cool, 32)
-      move(rival, rival.x - p.x || 1, rival.y - p.y, 0.65)
+      move(s, rival, rival.x - p.x || 1, rival.y - p.y, 0.65)
     }
     s.mobs.forEach((e) => {
       if (e.team !== k && dist(e, p) < 1.7) e.hp--
@@ -545,8 +551,8 @@ export function update(s) {
     if (id === 'stealth' && e.mode !== 'patrol') {
       if (t > e.until) e.mode = 'return'
       const target = e.mode === 'return' ? e.home : e.search
-      e.angle = Math.atan2(target.y - e.y, target.x - e.x)
-      chase(e, target, 0.035)
+      e.angle = motionValue(s, Math.atan2(target.y - e.y, target.x - e.x))
+      chase(s, e, target, 0.035)
       if (e.mode === 'return' && dist(e, target) < 0.15) e.mode = 'patrol'
       continue
     }
@@ -568,12 +574,13 @@ export function update(s) {
     for (const [j, b] of s.bots.entries()) {
       const stalk = s.tier && (Math.floor(t / 150) + j) % 5 === 0
       chase(
+        s,
         b,
         stalk
           ? actors[0]
           : {
-              x: 3.5 + Math.sin(t / 60 + j) * 2,
-              y: 3.5 + Math.cos(t / 70 + j) * 2,
+              x: motionValue(s, 3.5 + Math.sin(t / 60 + j) * 2),
+              y: motionValue(s, 3.5 + Math.cos(t / 70 + j) * 2),
             },
         0.025,
       )
@@ -620,9 +627,9 @@ export function update(s) {
             : 0.056
     if (input.x || input.y) {
       delete p.aim
-      move(p, input.x, input.y, speed)
-      p.angle = Math.atan2(input.y, input.x)
-    } else if (p.aim) chase(p, p.aim, speed)
+      move(s, p, input.x, input.y, speed)
+      p.angle = motionValue(s, Math.atan2(input.y, input.x))
+    } else if (p.aim) chase(s, p, p.aim, speed)
     if (input.a && !p.guard) pulse(s, k)
     for (const e of s.foes) {
       const cone =
@@ -636,7 +643,7 @@ export function update(s) {
       if (dist(p, e) < 0.5 || (cone && !input.b)) hurt(s, k)
     }
     if (t < p.magnet)
-      for (const star of s.drops) if (dist(p, star) < 3) chase(star, p, 0.11)
+      for (const star of s.drops) if (dist(p, star) < 3) chase(s, star, p, 0.11)
     for (let i = s.drops.length - 1; i >= 0; i--)
       if (dist(s.drops[i], p) < 0.65) {
         if (id === 'world')

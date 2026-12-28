@@ -1,6 +1,6 @@
 ---
 name: waystone
-description: Build, verify, repair and export offline games with the Waystone repository or its local MCP server. Use for a Waystone URL, game brief, or an existing Waystone project.
+description: Build, verify, phone-test, repair and export offline games with Waystone or its local MCP server. Use for a Waystone URL, game brief, or an existing Waystone project.
 ---
 
 # Waystone
@@ -12,4 +12,4 @@ Work in the checkout. Use the supplied repository URL if cloning is needed. Run 
 - [Use a small model](references/local.md) for server discovery, memory pressure or optional adapters.
 - [Use MCP](references/mcp.md) when a tool client is available.
 
-Check `ok`, `result.checks`, the stage count and warnings. Return the HTML path, what was verified and any unmet requirements. A replayed win demonstrates solvability. Quality still needs a player review.
+Check `ok`, `result.checks`, `result.art`, the stage count and warnings. Run `node waystone.mjs review SLUG` on the final file and inspect the opening, first action and payoff screenshots at 320 × 568. A replayed win covers the rules. Phone review checks the controls. Report the HTML path, `result.firstPlay.action`, what passed and any unmet requirements.

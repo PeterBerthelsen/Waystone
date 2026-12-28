@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "match3",
+    "brief": "Create a match3 game. Solo match-three in 2d with three stages, the orchard theme and first skill.",
+    "ms": 2261,
+    "wallMs": 2385,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Pick the Plum",
+    "theme": "orchard",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard",
+      "motif": "fruit"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1362838,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 30,
+    "resumeWallMs": 233
+  },
+  {
+    "id": "lines",
+    "brief": "Create a lines game. Solo abstract board in 2d with three stages, the alpine theme and first skill.",
+    "ms": 1451,
+    "wallMs": 1607,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Ridgepole",
+    "theme": "alpine",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "rime-peak"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 779160,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 26,
+    "resumeWallMs": 158
+  },
+  {
+    "id": "cards",
+    "brief": "Create a cards game. Solo card game in 2d with three stages, the ember theme and first skill.",
+    "ms": 1545,
+    "wallMs": 1701,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Kindling",
+    "theme": "ember",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "dragon-valley"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 899323,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 18,
+    "resumeWallMs": 143
+  },
+  {
+    "id": "quiz",
+    "brief": "Create a quiz game. Solo quiz in 2d with three stages, the lagoon theme and first skill.",
+    "ms": 1582,
+    "wallMs": 1685,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Coral Shell Toss",
+    "theme": "lagoon",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "harbor-valley"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 838327,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 21,
+    "resumeWallMs": 148
+  },
+  {
+    "id": "push",
+    "brief": "Create a push game. Solo sokoban in 2d with three stages, the orchard theme and first skill.",
+    "ms": 1667,
+    "wallMs": 1823,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Cider Press",
+    "theme": "orchard",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1111385,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 15,
+    "resumeWallMs": 104
+  },
+  {
+    "id": "party",
+    "brief": "Create a party game. Solo party game in 2d with three stages, the alpine theme and first skill.",
+    "ms": 1248,
+    "wallMs": 1329,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Avalanche Beacon",
+    "theme": "alpine",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "rime-peak"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 793020,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 19,
+    "resumeWallMs": 121
+  },
+  {
+    "id": "story",
+    "brief": "Create a story game. Solo visual novel in 2d with three stages, the ember theme and first skill.",
+    "ms": 1057,
+    "wallMs": 1154,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Strike the Flint",
+    "theme": "ember",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "dragon-valley"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 908716,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 16,
+    "resumeWallMs": 110
+  },
+  {
+    "id": "escape",
+    "brief": "Create a escape game. Solo escape room in 2d with three stages, the lagoon theme and first skill.",
+    "ms": 1054,
+    "wallMs": 1153,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Pearl Latch",
+    "theme": "lagoon",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "harbor-valley"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 819639,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 25,
+    "resumeWallMs": 121
+  },
+  {
+    "id": "rhythm",
+    "brief": "Create a rhythm game. Solo rhythm in 2d with three stages, the orchard theme and first skill.",
+    "ms": 903,
+    "wallMs": 1000,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Catch the Plum",
+    "theme": "orchard",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1040916,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 34,
+    "resumeWallMs": 190
+  },
+  {
+    "id": "tactics",
+    "brief": "Create a tactics game. Solo tactical rpg in 2d with three stages, the alpine theme and first skill.",
+    "ms": 891,
+    "wallMs": 1027,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Summit Beacon",
+    "theme": "alpine",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "rime-peak"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 769054,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 13,
+    "resumeWallMs": 111
+  },
+  {
+    "id": "rpg",
+    "brief": "Create a rpg game. Solo creature in 2d with three stages, the ember theme and first skill.",
+    "ms": 966,
+    "wallMs": 1042,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Strike the Cinder Warden",
+    "theme": "ember",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "dragon-valley"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1138659,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 15,
+    "resumeWallMs": 117
+  },
+  {
+    "id": "rogue",
+    "brief": "Create a rogue game. Solo roguelike in 2d with three stages, the lagoon theme and first skill.",
+    "ms": 847,
+    "wallMs": 933,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Coral Key",
+    "theme": "lagoon",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "harbor-valley"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 989808,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 19,
+    "resumeWallMs": 112
+  },
+  {
+    "id": "survival",
+    "brief": "Create a survival game. Solo survival crafting in 2d with three stages, the orchard theme and first skill.",
+    "ms": 994,
+    "wallMs": 1093,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Grafting Knife",
+    "theme": "orchard",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1154066,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 36,
+    "resumeWallMs": 115
+  },
+  {
+    "id": "builder",
+    "brief": "Create a builder game. Solo city builder in 2d with three stages, the alpine theme and first skill.",
+    "ms": 1027,
+    "wallMs": 1188,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Timberline",
+    "theme": "alpine",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "rime-peak"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 823374,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 26,
+    "resumeWallMs": 106
+  },
+  {
+    "id": "factory",
+    "brief": "Create a factory game. Solo factory in 2d with three stages, the ember theme and first skill.",
+    "ms": 1808,
+    "wallMs": 1938,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Belt Lay",
+    "theme": "ember",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "dragon-valley"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 889602,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 33,
+    "resumeWallMs": 123
+  },
+  {
+    "id": "farm",
+    "brief": "Create a farm game. Solo farming in 2d with three stages, the lagoon theme and first skill.",
+    "ms": 913,
+    "wallMs": 1045,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Pearl Sprout",
+    "theme": "lagoon",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "harbor-valley"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 805514,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 13,
+    "resumeWallMs": 102
+  },
+  {
+    "id": "sandbox",
+    "brief": "Create a sandbox game. Solo voxel in 2d with three stages, the orchard theme and first skill.",
+    "ms": 891,
+    "wallMs": 966,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Pick the Last Apple",
+    "theme": "orchard",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1095497,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 16,
+    "resumeWallMs": 116
+  },
+  {
+    "id": "empire",
+    "brief": "Create a empire game. Solo 4x in 2d with three stages, the alpine theme and first skill.",
+    "ms": 1166,
+    "wallMs": 1272,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Pinnace",
+    "theme": "alpine",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "rime-peak"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 771339,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 31,
+    "resumeWallMs": 172
+  },
+  {
+    "id": "defense",
+    "brief": "Create a defense game. Solo tower defense in 3d with three stages, the ember theme and first skill.",
+    "ms": 1037,
+    "wallMs": 1182,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Kindle Strike",
+    "theme": "ember",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "dragon-valley"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1638908,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 15,
+    "resumeWallMs": 116
+  },
+  {
+    "id": "rts",
+    "brief": "Create a rts game. Solo real-time strategy in 3d with three stages, the lagoon theme and first skill.",
+    "ms": 1113,
+    "wallMs": 1211,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Lagoon Rally",
+    "theme": "lagoon",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "harbor-valley"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1523954,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 14,
+    "resumeWallMs": 105
+  },
+  {
+    "id": "moba",
+    "brief": "Create a moba game. Solo moba in 3d with three stages, the orchard theme and first skill.",
+    "ms": 1225,
+    "wallMs": 1315,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Petal Volley",
+    "theme": "orchard",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1840209,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 18,
+    "resumeWallMs": 116
+  },
+  {
+    "id": "platform",
+    "brief": "Create a platform game. Solo platformer in 3d with three stages, the alpine theme and first skill.",
+    "ms": 1027,
+    "wallMs": 1116,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Ledge Leap",
+    "theme": "alpine",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "rime-peak"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2078957,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 29,
+    "resumeWallMs": 196
+  },
+  {
+    "id": "explore",
+    "brief": "Create a explore game. Solo metroidvania in 3d with three stages, the ember theme and first skill.",
+    "ms": 1125,
+    "wallMs": 1249,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Emberwing",
+    "theme": "ember",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "dragon-valley"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2279718,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 13,
+    "resumeWallMs": 92
+  },
+  {
+    "id": "runner",
+    "brief": "Create a runner game. Solo endless runner in 3d with three stages, the lagoon theme and first skill.",
+    "ms": 970,
+    "wallMs": 1150,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Coral Leap",
+    "theme": "lagoon",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "harbor-valley"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2017453,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 18,
+    "resumeWallMs": 116
+  },
+  {
+    "id": "arena",
+    "brief": "Create a arena game. Solo score attack in 3d with three stages, the orchard theme and first skill.",
+    "ms": 995,
+    "wallMs": 1091,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Cider Press",
+    "theme": "orchard",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2231819,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 20,
+    "resumeWallMs": 126
+  },
+  {
+    "id": "dungeon",
+    "brief": "Create a dungeon game. Solo action adventure in 3d with three stages, the alpine theme and first skill.",
+    "ms": 1724,
+    "wallMs": 1830,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Summit Switch",
+    "theme": "alpine",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "rime-peak"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2089721,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 18,
+    "resumeWallMs": 115
+  },
+  {
+    "id": "expedition",
+    "brief": "Create a expedition game. Solo cave exploration in 3d with three stages, the ember theme and first skill.",
+    "ms": 962,
+    "wallMs": 1063,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Strike the Ember Vein",
+    "theme": "ember",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "dragon-valley"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2210929,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 17,
+    "resumeWallMs": 131
+  },
+  {
+    "id": "loot",
+    "brief": "Create a loot game. Solo action rpg in 3d with three stages, the lagoon theme and first skill.",
+    "ms": 1200,
+    "wallMs": 1299,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Tideglass Skimmer",
+    "theme": "lagoon",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "harbor-valley"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2119123,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 15,
+    "resumeWallMs": 97
+  },
+  {
+    "id": "duel",
+    "brief": "Create a duel game. Solo fighting in 3d with three stages, the orchard theme and first skill.",
+    "ms": 875,
+    "wallMs": 965,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Cider Press",
+    "theme": "orchard",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1762542,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 12,
+    "resumeWallMs": 99
+  },
+  {
+    "id": "stealth",
+    "brief": "Create a stealth game. Solo stealth in 3d with three stages, the alpine theme and first skill.",
+    "ms": 991,
+    "wallMs": 1065,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Climb the Frozen Ledge",
+    "theme": "alpine",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "rime-peak"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2097163,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 18,
+    "resumeWallMs": 94
+  },
+  {
+    "id": "scroll",
+    "brief": "Create a scroll game. Solo scrolling arcade in 3d with three stages, the ember theme and first skill.",
+    "ms": 1017,
+    "wallMs": 1131,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Ember Drift",
+    "theme": "ember",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "dragon-valley"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1630529,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 23,
+    "resumeWallMs": 118
+  },
+  {
+    "id": "capture",
+    "brief": "Create a capture game. Solo first person in 3d with three stages, the lagoon theme and first skill.",
+    "ms": 980,
+    "wallMs": 1077,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Ring Dart",
+    "theme": "lagoon",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "harbor-valley"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2016971,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 22,
+    "resumeWallMs": 135
+  },
+  {
+    "id": "race",
+    "brief": "Create a race game. Solo kart in 3d with three stages, the orchard theme and first skill.",
+    "ms": 1000,
+    "wallMs": 1101,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Harvest Rush",
+    "theme": "orchard",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2004438,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 16,
+    "resumeWallMs": 120
+  },
+  {
+    "id": "flight",
+    "brief": "Create a flight game. Solo flight in 3d with three stages, the alpine theme and first skill.",
+    "ms": 1064,
+    "wallMs": 1149,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Ridge Soar",
+    "theme": "alpine",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "rime-peak"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2094161,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 11,
+    "resumeWallMs": 90
+  },
+  {
+    "id": "sport",
+    "brief": "Create a sport game. Solo soccer in 3d with three stages, the ember theme and first skill.",
+    "ms": 958,
+    "wallMs": 1034,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Ember Kick",
+    "theme": "ember",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "dragon-valley"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1600832,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 11,
+    "resumeWallMs": 85
+  },
+  {
+    "id": "royale",
+    "brief": "Create a royale game. Solo battle royale in 3d with three stages, the lagoon theme and first skill.",
+    "ms": 982,
+    "wallMs": 1058,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Drift Lagoon",
+    "theme": "lagoon",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "harbor-valley"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1507423,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 12,
+    "resumeWallMs": 85
+  },
+  {
+    "id": "world",
+    "brief": "Create a world game. Solo persistent world in 3d with three stages, the orchard theme and first skill.",
+    "ms": 847,
+    "wallMs": 928,
+    "model": "Qwen4-35B-A3B-oQ3e-mtp",
+    "attempts": 1,
+    "title": "Ladder Hook",
+    "theme": "orchard",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2379476,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 13,
+    "resumeWallMs": 92
+  }
+]

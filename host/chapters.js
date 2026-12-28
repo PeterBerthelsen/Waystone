@@ -4,6 +4,7 @@ import { atLevel, guide, openLevel, progress, won } from '../core/campaign.js'
 import { hash } from '../core/contract.js'
 import { packOf } from '../core/catalog.js'
 import { stored, store, dialog } from './ui.js'
+import { opening } from '../core/opening.js'
 
 export function chapters(base, studio) {
   const key = 'journey-' + hash(base),
@@ -62,36 +63,36 @@ export function chapters(base, studio) {
       end = phase === 'end',
       ready = phase === 'ready'
     container.hidden = !levels.length || (!end && !ready)
-    $('#retry').hidden = !(end && hasNext(s))
+    $('#retry').hidden =
+      !(end && hasNext(s)) && !(phase === 'pause' && base.profile === 'solo')
     if (container.hidden) return
-    const l = current(),
-      stars = record()?.stars || 0
+    const l = current()
     $('#stageName').textContent =
       index + 1 + ' / ' + levels.length + '   ·   ' + l.name
     $('#stageCount').textContent = total() + ' / ' + levels.length * 3 + ' ★'
-    $('#mission').textContent = l.brief || ''
-    $('#medals').textContent = medals(s)
-      .map(
-        ([label, met]) => (end && met && s.winner === 0 ? '★ ' : '☆ ') + label,
-      )
-      .join('   ·   ')
-    $('#talentIntro').textContent = end
-      ? ''
-      : kit(s.id, s.game.talent)
-          .map(([name, desc]) => name + ' · ' + desc)
-          .join('  /  ')
+    $('#mission').textContent = ''
+    $('#medals').replaceChildren()
+    $('#levelsButton').onclick = () => showLevels(choose)
     if (end) {
+      const earned =
+        s.winner === 0 ? 1 + medals(s).filter(([, met]) => met).length : 0
+      if (earned) {
+        for (let n = 0; n < 3; n++) {
+          const star = document.createElement('span')
+          star.textContent = n < earned ? '★' : '☆'
+          $('#medals').append(star)
+        }
+      }
       $('#mission').textContent =
         s.winner === 0
-          ? '★'.repeat(stars) +
-            '☆'.repeat(3 - stars) +
-            '   ·   ' +
+          ? earned +
+            ' / 3 stars · ' +
             (hasNext(s)
               ? 'Next up · ' + levels[index + 1].name
               : openLevel(base, book) < 0
                 ? 'Campaign complete'
                 : 'Level clear')
-          : 'Try again · ' + guide(pack.id)
+          : opening(s.game).action
       if (s.id === 'story' && s.winner === null)
         $('#mission').textContent =
           'This path leads to a different ending. Follow the suggested choices.'
@@ -101,34 +102,65 @@ export function chapters(base, studio) {
           ? 'Play again'
           : 'Retry level'
     }
-    const list = $('#levelList')
-    list.replaceChildren()
+  }
+  function showLevels(choose) {
+    const { el, q } = dialog('Choose a level', '<div id="levelList"></div>')
+    const list = q('#levelList')
     for (const [j, stage] of levels.entries()) {
       const b = document.createElement('button')
       const earned = won(base, book, j)
-      b.textContent = String(j + 1)
+      const status = document.createElement('span')
+      b.textContent = j + 1 + ' · ' + stage.name
       b.disabled = !studio && j > 0 && !won(base, book, j - 1)
-      b.setAttribute('aria-label', 'Level ' + (j + 1) + ' · ' + stage.name)
+      const stars = book[stage.id]?.stars || 0
+      status.textContent = b.disabled
+        ? 'Locked'
+        : earned
+          ? '★'.repeat(stars)
+          : 'Play'
+      b.append(status)
+      b.setAttribute(
+        'aria-label',
+        'Level ' +
+          (j + 1) +
+          ' · ' +
+          stage.name +
+          (b.disabled ? ', locked' : ', ' + stars + ' stars'),
+      )
       b.setAttribute('aria-current', j === index ? 'step' : 'false')
       b.title =
         stage.name + (earned ? ' · ' + '★'.repeat(book[stage.id].stars) : '')
       b.className = earned ? 'earned' : ''
-      b.onclick = () => choose(j)
+      b.onclick = () => {
+        el.close()
+        choose(j)
+      }
       list.append(b)
     }
   }
-  function help(s) {
+  function help(s, keyboard) {
     const { q } = dialog(
       'How to play',
       '<h3></h3><p id="task"></p><p id="tip"></p><div id="achievements"></div>',
     )
     q('h3').textContent = base.title
-    q('#task').textContent = pack.description
-    q('#tip').textContent = guide(pack.id)
+    const first = opening(s.game)
+    q('#task').textContent =
+      base.profile === 'solo'
+        ? first.action + ' ' + first.payoff
+        : pack.description
+    const words = (value) =>
+      s.id === 'match3' ? value.replaceAll('gem', 'piece') : value
+    q('#tip').textContent = words(current()?.brief || guide(pack.id))
+    if (keyboard) {
+      const p = document.createElement('p')
+      p.textContent = keyboard
+      q('#achievements').append(p)
+    }
     if (s.game.profile === 'solo') {
       for (const [name, desc] of kit(s.id, s.game.talent)) {
         const text = document.createElement('p')
-        text.textContent = name + ' · ' + desc
+        text.textContent = name + ' · ' + words(desc)
         q('#achievements').append(text)
       }
       const stars = document.createElement('p')
@@ -153,7 +185,7 @@ export function chapters(base, studio) {
               ? r.best + ' actions'
               : (r.best / 60).toFixed(2) + ' seconds') +
             (r.endings.length ? ' · ' + r.endings.length + ' endings' : '')
-          : l.brief || 'Unfinished')
+          : words(l.brief || 'Unfinished'))
       q('#achievements').append(p)
     }
   }

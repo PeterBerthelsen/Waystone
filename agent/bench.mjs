@@ -5,7 +5,9 @@ import { resolve } from 'node:path'
 import { packs } from '../core/catalog.js'
 import { restore } from '../core/runtime.js'
 const name = process.argv[2]
-if (!/^[a-z0-9-]+$/.test(name)) throw Error('Supply a new run slug')
+const openChoices = process.argv.includes('--choices')
+const recipes = process.argv.includes('--recipes')
+if (!name || !/^[a-z0-9-]+$/.test(name)) throw Error('Supply a new run slug')
 const dir = resolve(process.env.WAYSTONE_PROJECTS || 'projects', name)
 mkdirSync(dir, { recursive: true })
 if (
@@ -24,16 +26,20 @@ for (const [i, p] of packs.entries()) {
     (p.id === 'expedition' ? 'cave exploration' : p.aliases[0]) +
     ' in ' +
     view +
-    ' with three stages, the ' +
-    theme +
-    ' theme and first skill.'
+    (openChoices
+      ? ' with three stages.'
+      : ' with three stages, the ' + theme + ' theme and first skill.')
   const call = (...args) => {
     const start = performance.now()
-    const r = spawnSync(process.execPath, ['waystone.mjs', ...args], {
-      env: { ...process.env, WAYSTONE_PROJECTS: dir },
-      encoding: 'utf8',
-      timeout: 85000,
-    })
+    const r = spawnSync(
+      process.execPath,
+      ['waystone.mjs', ...args, ...(recipes ? ['--model', 'off'] : [])],
+      {
+        env: { ...process.env, WAYSTONE_PROJECTS: dir },
+        encoding: 'utf8',
+        timeout: 85000,
+      },
+    )
     if (r.error) return { ok: false, error: r.error.message }
     return {
       ...JSON.parse(r.stdout),
@@ -49,6 +55,12 @@ for (const [i, p] of packs.entries()) {
     const html = readFileSync(resolve(dir, p.id, 'index.html'), 'utf8')
     Object.assign(row, {
       model: first.result.model,
+      attempts: first.result.modelAttempts,
+      title: first.result.title,
+      theme: g.theme,
+      talent: g.stages[0].talent,
+      warnings: first.result.warnings,
+      art: first.result.art,
       accepted: Object.keys(first.result.fields),
       repairs: first.result.repairs.length,
       verified: proof.replays.filter((r) => restore(r).s.winner === 0).length,
@@ -56,8 +68,8 @@ for (const [i, p] of packs.entries()) {
         g.pack === p.id + '@1' &&
         g.view === view &&
         g.stages.length === 3 &&
-        g.stages.every((s) => s.talent === 'first') &&
-        g.theme === theme,
+        (openChoices ||
+          (g.stages.every((s) => s.talent === 'first') && g.theme === theme)),
       bytes: Buffer.byteLength(html),
       offline: !/<script[^>]+src=|<link[^>]+href=["']https?:/i.test(html),
       cache: resume.result?.cached,

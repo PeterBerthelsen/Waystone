@@ -1,0 +1,248 @@
+{
+  "base": "ca1a18299fcb09618b22075fa40cbb2ebf90d196",
+  "builds": {
+    "qwen-open": {
+      "model": "Qwen4-35B-A3B-oQ3e-mtp",
+      "built": 37,
+      "verified": 111,
+      "cached": 37,
+      "modelOnFirstReply": 37,
+      "repairs": 0,
+      "distinctTitles": 36,
+      "themes": {
+        "alpine": 8,
+        "lagoon": 13,
+        "ember": 10,
+        "orchard": 6
+      },
+      "powers": {
+        "first": 14,
+        "second": 14,
+        "draft": 9
+      }
+    },
+    "qwen-pinned": {
+      "model": "Qwen4-35B-A3B-oQ3e-mtp",
+      "built": 37,
+      "verified": 111,
+      "cached": 37,
+      "modelOnFirstReply": 37,
+      "repairs": 0,
+      "distinctTitles": 35,
+      "themes": {
+        "orchard": 10,
+        "alpine": 9,
+        "ember": 9,
+        "lagoon": 9
+      },
+      "powers": {
+        "first": 37
+      }
+    },
+    "tiny-open": {
+      "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+      "built": 37,
+      "verified": 111,
+      "cached": 37,
+      "modelOnFirstReply": 37,
+      "repairs": 0,
+      "distinctTitles": 34,
+      "themes": {
+        "lagoon": 10,
+        "orchard": 25,
+        "alpine": 2
+      },
+      "powers": {
+        "first": 19,
+        "draft": 6,
+        "second": 12
+      }
+    },
+    "tiny-pinned": {
+      "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+      "built": 37,
+      "verified": 111,
+      "cached": 37,
+      "modelOnFirstReply": 37,
+      "repairs": 0,
+      "distinctTitles": 32,
+      "themes": {
+        "orchard": 10,
+        "alpine": 9,
+        "ember": 9,
+        "lagoon": 9
+      },
+      "powers": {
+        "first": 37
+      }
+    },
+    "recipes": {
+      "model": "local recipes",
+      "built": 37,
+      "verified": 111,
+      "cached": 37,
+      "modelOnFirstReply": 0,
+      "repairs": 0,
+      "distinctTitles": 37,
+      "themes": {
+        "orchard": 10,
+        "alpine": 9,
+        "ember": 9,
+        "lagoon": 9
+      },
+      "powers": {
+        "first": 37
+      }
+    }
+  },
+  "tools": {
+    "qwen-single": {
+      "model": "Qwen4-35B-A3B-oQ3e-mtp",
+      "brief": "Make a 3D endless runner about a raccoon crossing snowy peaks. Give me three stages, 65 metres, and first skill.",
+      "selected": [
+        "waystone_build"
+      ],
+      "corrections": 0,
+      "title": "Crate Leap"
+    },
+    "qwen-steps": {
+      "model": "Qwen4-35B-A3B-oQ3e-mtp",
+      "brief": "Make a 3D endless runner about a raccoon crossing snowy peaks. Give me three stages, 65 metres, and first skill.",
+      "selected": [
+        "waystone_setup",
+        "waystone_build",
+        "waystone_verify",
+        "waystone_resume",
+        "waystone_review"
+      ],
+      "corrections": 0,
+      "title": "Crate Leap",
+      "phone": 3
+    },
+    "tiny-single": {
+      "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+      "brief": "Make a 3D endless runner about a raccoon crossing snowy peaks. Give me three stages, 65 metres, and first skill.",
+      "selected": [
+        "waystone_build"
+      ],
+      "corrections": 0,
+      "title": "Snowy Peak Runner 3D"
+    },
+    "tiny-steps": {
+      "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+      "brief": "Make a 3D endless runner about a raccoon crossing snowy peaks. Give me three stages, 65 metres, and first skill.",
+      "selected": [
+        "waystone_setup",
+        "waystone_build",
+        "waystone_verify",
+        "waystone_resume",
+        "waystone_review"
+      ],
+      "corrections": 0,
+      "title": "Snowy Peak Runner 3D",
+      "phone": 3
+    }
+  },
+  "browser": {
+    "chrome": {
+      "version": "159.0.8154.113",
+      "games": 37,
+      "passed": 111,
+      "samplerLayouts": 28
+    },
+    "webkit": {
+      "version": "27.2",
+      "games": 37,
+      "passed": 111,
+      "samplerLayouts": 28
+    }
+  },
+  "layout": {
+    "baseline": {
+      "tested": 15,
+      "playReached": 10,
+      "landscape": [
+        {
+          "id": "basket",
+          "top": 313.859375,
+          "height": 46,
+          "hit": null
+        },
+        {
+          "id": "snow",
+          "top": 313.859375,
+          "height": 46,
+          "hit": null
+        },
+        {
+          "id": "race",
+          "top": 296.859375,
+          "height": 46,
+          "hit": null
+        },
+        {
+          "id": "farm",
+          "top": 296.859375,
+          "height": 46,
+          "hit": null
+        },
+        {
+          "id": "escape",
+          "top": 314.40625,
+          "height": 46,
+          "hit": null
+        }
+      ]
+    },
+    "final": {
+      "tested": 15,
+      "playReached": 15,
+      "landscape": [
+        {
+          "id": "basket",
+          "top": 212.984375,
+          "height": 52,
+          "hit": "play"
+        },
+        {
+          "id": "snow",
+          "top": 212.984375,
+          "height": 52,
+          "hit": "play"
+        },
+        {
+          "id": "race",
+          "top": 231.296875,
+          "height": 52,
+          "hit": "play"
+        },
+        {
+          "id": "farm",
+          "top": 212.984375,
+          "height": 52,
+          "hit": "play"
+        },
+        {
+          "id": "escape",
+          "top": 221.765625,
+          "height": 52,
+          "hit": "play"
+        }
+      ]
+    }
+  },
+  "motion": {
+    "original": {
+      "cases": 1368,
+      "mismatches": 169
+    },
+    "vector": {
+      "cases": 1368,
+      "mismatches": 35
+    },
+    "portable": {
+      "cases": 1368,
+      "mismatches": 0
+    }
+  }
+}

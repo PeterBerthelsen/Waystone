@@ -1,5 +1,6 @@
 <div id="stage" class="v2">
   <canvas id="surface" tabindex="0" aria-label="Game surface"></canvas>
+  <div id="postcard" aria-hidden="true" hidden></div>
   <div class="shade"></div>
   <div class="overlay">
     <div id="status"></div>
@@ -19,6 +20,7 @@
   <div id="chart" aria-label="Nearby islands" hidden></div>
   <span id="cursorReadout" class="srBoard" role="status"></span>
   <div class="scorebar"></div>
+  <span id="reward" hidden aria-hidden="true"></span>
   <div class="promptCard">
     <div id="text" dir="auto" aria-live="polite"></div>
     <div id="actions"></div>
@@ -29,19 +31,20 @@
     <button id="padB">B</button><button id="padA">A</button>
   </div>
   <div id="banner">
+    <div id="keepsake" aria-hidden="true" hidden></div>
     <section id="chapter" hidden>
-      <div class="levelRow">
+      <button class="levelRow" id="levelsButton" aria-haspopup="dialog">
         <strong id="stageName"></strong><span id="stageCount"></span>
-      </div>
-      <div id="levelList" role="group" aria-label="Campaign levels"></div>
+      </button>
       <div id="mission" dir="auto"></div>
-      <div id="talentIntro"></div>
-      <div id="medals"></div>
+      <div id="medals" aria-hidden="true"></div>
     </section>
     <h1></h1>
     <p id="objective"></p>
-    <button class="primary" id="play"></button
-    ><button hidden id="retry">Replay level</button>
+    <div class="startRow">
+      <button class="primary" id="play"></button>
+      <button hidden id="retry">Replay level</button>
+    </div>
     <div class="lobby" hidden>
       <div class="row">
         <button id="make" class="primary">Create room</button

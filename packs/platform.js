@@ -1,4 +1,4 @@
-import { rnd, seq, award, finish, clamp } from '../core/math.js'
+import { rnd, seq, award, finish, clamp, motionValue } from '../core/math.js'
 export function init(s) {
   s.actors = seq(s.n).map((k) => ({
     x: 0.35 + k * 0.4,
@@ -60,7 +60,10 @@ export function update(s) {
   s.platforms.forEach((a, i) => {
     if (i === 3) {
       const prev = a.x
-      a.x = 3 + (0.38 + 0.11 * s.tier) * Math.sin(s.tick / (60 - s.tier * 8))
+      a.x = motionValue(
+        s,
+        3 + (0.38 + 0.11 * s.tier) * Math.sin(s.tick / (60 - s.tier * 8)),
+      )
       for (const p of s.actors)
         if (p.ground && p.surface === i) p.x = clamp(p.x + a.x - prev, 0, 7)
     }

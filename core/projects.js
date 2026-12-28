@@ -49,7 +49,7 @@ export function checkpoints(replay, interval = 60) {
   if (!Number.isInteger(interval) || interval < 1 || interval > 3600)
     throw Error('Invalid sample period')
   restore(replay)
-  const r = record(replay.game),
+  const r = record(replay.game, replay),
     samples = []
   function advance(t) {
     while (r.s.tick < t) {

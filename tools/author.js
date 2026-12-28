@@ -22,6 +22,19 @@ const numerals =
   'zero one two three four five six seven eight nine ten eleven twelve'.split(
     ' ',
   )
+export function settingAlias(field, id) {
+  return field === 'rounds'
+    ? id === 'cards'
+      ? 'rounds?|tricks?'
+      : id === 'quiz'
+        ? 'rounds?|questions?'
+        : 'rounds?'
+    : field === 'target'
+      ? 'target|points?'
+      : field === 'colors'
+        ? 'colou?rs?'
+        : field.replace(/s$/, 's?')
+}
 export function requestedSettings(id, prompt) {
   const text = normalize(prompt).replace(/\b[a-z]+\b/g, (w) =>
     numerals.includes(w) ? String(numerals.indexOf(w)) : w,
@@ -30,18 +43,7 @@ export function requestedSettings(id, prompt) {
   for (const [field, [min, max]] of Object.entries(
     packOf(template(id)).options,
   )) {
-    const alias =
-      field === 'rounds'
-        ? id === 'cards'
-          ? 'rounds?|tricks?'
-          : id === 'quiz'
-            ? 'rounds?|questions?'
-            : 'rounds?'
-        : field === 'target'
-          ? 'target|points?'
-          : field === 'colors'
-            ? 'colou?rs?'
-            : field.replace(/s$/, 's?')
+    const alias = settingAlias(field, id)
     const suffix = new RegExp('\\b(\\d+) (?:' + alias + ')\\b')
     const prefix = new RegExp(
       '\\b(?:' + alias + ') (?:of |to |is |at |to exactly )?(\\d+)\\b',
@@ -54,7 +56,11 @@ export function requestedSettings(id, prompt) {
   }
   return settings
 }
-export function route(prompt, prior) {
+export function route(
+  prompt,
+  prior,
+  { soloCampaign = false, crawl = false } = {},
+) {
   if (typeof prompt !== 'string' || !prompt.trim() || prompt.length > 1800)
     throw Error('Describe a game in 1–1800 characters.')
   const text = normalize(prompt)
@@ -99,12 +105,16 @@ export function route(prompt, prior) {
   if (
     !prior &&
     (!id || ['runner', 'arena', 'survival'].includes(id)) &&
+    !soloCampaign &&
     classic.test(text) &&
     !multi &&
     !/\b2d\b|craft|hunger|endless|campaign|levels?|stages?|chapters?/.test(text)
   )
     id = 'legacy'
-  if (!id && /\brace\b/.test(text)) id = 'legacy'
+  if (!id && soloCampaign && /\bharvest(?:ing)? (?:game|crops?)\b/.test(text))
+    id = 'farm'
+  if (!id && /\brace\b/.test(text)) id = soloCampaign ? 'race' : 'legacy'
+  if (crawl && (!id || id === 'dungeon')) id = 'rogue'
   if (!id)
     throw Error(
       'No matching pack. Include a genre from the game library, for example “match three”, “tactics” or “farm”.',
@@ -124,25 +134,26 @@ export function route(prompt, prior) {
     : text.includes('2d')
       ? '2d'
       : prior?.view || '2d'
-  const profile = text.includes('solo')
-    ? 'solo'
-    : /\bhub\b/.test(text)
-      ? 'hub'
-      : /hotseat|couch|one screen|local multiplayer|pass the|shared screen/.test(
-            text,
-          )
-        ? p.clock === 'turn'
-          ? 'local'
-          : 'couch'
-        : multi || count > 1
-          ? 'room'
-          : prior?.profile || 'solo'
+  const profile =
+    soloCampaign || text.includes('solo')
+      ? 'solo'
+      : /\bhub\b/.test(text)
+        ? 'hub'
+        : /hotseat|couch|one screen|local multiplayer|pass the|shared screen/.test(
+              text,
+            )
+          ? p.clock === 'turn'
+            ? 'local'
+            : 'couch'
+          : multi || count > 1
+            ? 'room'
+            : prior?.profile || 'solo'
   const players =
     profile === 'solo' ? 1 : count || Math.max(2, prior?.players || 2)
   validate(template(id, { view, profile, players }))
   if ((countLevels(prompt) || /\bcampaign\b/.test(text)) && profile !== 'solo')
     throw Error('Campaigns use solo play. Choose one level for a room.')
-  requestedSettings(id, prompt)
+  if (!soloCampaign) requestedSettings(id, prompt)
   return { id, view, profile, players }
 }
 export function designBrief(id) {

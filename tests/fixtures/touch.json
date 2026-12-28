@@ -1,0 +1,384 @@
+[
+  {
+    "game": {
+      "format": 2,
+      "pack": "moba@1",
+      "title": "Shatter the Crystal",
+      "seed": 92514,
+      "view": "3d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "waves": 5
+      },
+      "tier": 0,
+      "talent": "second"
+    },
+    "command": {
+      "cell": 36
+    }
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "duel@1",
+      "title": "Shattered Compass",
+      "seed": 10740,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "health": 6
+      },
+      "tier": 0,
+      "talent": "first"
+    },
+    "command": {
+      "cell": 36
+    }
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "arena@1",
+      "title": "Star Drift",
+      "seed": 93371,
+      "view": "3d",
+      "theme": "ember",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "target": 12
+      },
+      "avatar": "fox",
+      "tier": 0,
+      "talent": "draft"
+    },
+    "command": {
+      "cell": 36
+    }
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "capture@1",
+      "title": "Ring Rush",
+      "seed": 87213,
+      "view": "3d",
+      "theme": "orchard",
+      "profile": "solo",
+      "players": 1,
+      "settings": {},
+      "avatar": "fox",
+      "tier": 0,
+      "talent": "draft"
+    },
+    "command": {
+      "cell": 36
+    }
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "royale@1",
+      "title": "Shatter the Stormwall",
+      "seed": 84722,
+      "view": "3d",
+      "theme": "ember",
+      "profile": "solo",
+      "players": 1,
+      "settings": {},
+      "tier": 0,
+      "talent": "first"
+    },
+    "command": {
+      "cell": 36
+    }
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "dungeon@1",
+      "title": "The Lantern Switch",
+      "seed": 71445,
+      "view": "3d",
+      "theme": "orchard",
+      "profile": "solo",
+      "players": 1,
+      "settings": {},
+      "avatar": "fox",
+      "tier": 0,
+      "talent": "draft"
+    },
+    "command": {
+      "cell": 36
+    }
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "expedition@1",
+      "title": "The Crystal Vein",
+      "seed": 91342,
+      "view": "3d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "target": 8
+      },
+      "avatar": "fox",
+      "tier": 0,
+      "talent": "draft"
+    },
+    "command": {
+      "cell": 36
+    }
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "loot@1",
+      "title": "Shatter the Frozen Sigil",
+      "seed": 80994,
+      "view": "3d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "target": 7
+      },
+      "avatar": "fox",
+      "tier": 0,
+      "talent": "second"
+    },
+    "command": {
+      "cell": 36
+    }
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "scroll@1",
+      "title": "Shard Drift",
+      "seed": 96191,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "target": 8
+      },
+      "tier": 0,
+      "talent": "draft"
+    },
+    "command": {
+      "cell": 36
+    }
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "stealth@1",
+      "title": "The Iron Latch",
+      "seed": 78856,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "guards": 3
+      },
+      "avatar": "fox",
+      "tier": 0,
+      "talent": "second"
+    },
+    "command": {
+      "cell": 32
+    }
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "sport@1",
+      "title": "Triple Pitch",
+      "seed": 65843,
+      "view": "3d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "goals": 3
+      },
+      "tier": 0,
+      "talent": "draft"
+    },
+    "command": {
+      "cell": 36
+    }
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "world@1",
+      "title": "The Sunken Lantern",
+      "seed": 80196,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "target": 10
+      },
+      "avatar": "fox",
+      "tier": 0,
+      "talent": "first"
+    },
+    "command": {
+      "cell": 60
+    }
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "race@1",
+      "title": "Triple Circuit",
+      "seed": 64656,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "laps": 2
+      },
+      "tier": 0,
+      "talent": "first"
+    },
+    "command": {
+      "cell": 9
+    }
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "flight@1",
+      "title": "Chasing the Third Light",
+      "seed": 54340,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "gates": 6
+      },
+      "tier": 0,
+      "talent": "second"
+    },
+    "command": {
+      "cell": 10
+    }
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "runner@1",
+      "title": "Cinder Leap",
+      "seed": 94631,
+      "view": "3d",
+      "theme": "ember",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "distance": 65
+      },
+      "avatar": "fox",
+      "tier": 0,
+      "talent": "first"
+    },
+    "command": {
+      "cell": 1
+    }
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "platform@1",
+      "title": "Moss Ledge",
+      "seed": 79228,
+      "view": "3d",
+      "theme": "lagoon",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "stars": 4
+      },
+      "avatar": "fox",
+      "tier": 0,
+      "talent": "second"
+    },
+    "command": {
+      "cell": 59
+    }
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "explore@1",
+      "title": "The Split Branch",
+      "seed": 60441,
+      "view": "3d",
+      "theme": "orchard",
+      "profile": "solo",
+      "players": 1,
+      "settings": {},
+      "avatar": "fox",
+      "tier": 0,
+      "talent": "draft"
+    },
+    "command": {
+      "cell": 59
+    }
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "rts@1",
+      "title": "Signal Flare",
+      "seed": 66462,
+      "view": "3d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "income": 2
+      },
+      "tier": 0,
+      "talent": "second"
+    },
+    "command": {
+      "action": 1
+    }
+  },
+  {
+    "game": {
+      "format": 2,
+      "pack": "defense@1",
+      "title": "Stone Sentinel",
+      "seed": 93974,
+      "view": "3d",
+      "theme": "alpine",
+      "profile": "solo",
+      "players": 1,
+      "settings": {
+        "waves": 4
+      },
+      "tier": 0,
+      "talent": "first"
+    },
+    "command": {
+      "cell": 11
+    }
+  }
+]

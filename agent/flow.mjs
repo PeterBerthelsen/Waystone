@@ -1,3 +1,7 @@
+import { constraints } from './brief.mjs'
+import { artwork } from './art.mjs'
+import { linkedRooms } from './rooms.mjs'
+import { opening } from '../core/opening.js'
 import {
   existsSync,
   readFileSync,
@@ -6,234 +10,49 @@ import {
   renameSync,
 } from 'node:fs'
 import { join } from 'node:path'
-import { rank } from './router.mjs'
-import { template, propFor, idOf, themes } from '../core/catalog.js'
-import { kit } from '../core/talents.js'
-import { schema, validate } from '../core/contract.js'
-import { route, requestedSettings } from '../tools/author.js'
+import { template, propFor, idOf } from '../core/catalog.js'
+import { direct } from './direct.mjs'
+import { schema, validate, hash } from '../core/contract.js'
 import { campaign, atLevel, guide } from '../core/campaign.js'
-import { countLevels } from '../tools/director.js'
 import { compose } from '../tools/compose.js'
-import { hash } from '../core/contract.js'
 import { restore } from '../core/runtime.js'
 import { finishDesign } from '../tools/finish.js'
 import { bundle } from '../tools/bundle.js'
+import { bank, fable } from '../tools/fragments.js'
+import metadata from '../package.json' with { type: 'json' }
+
+const buildID = 'waystone-' + metadata.version
 const renderers = new Map()
-async function compileHTML(g) {
+async function compileHTML(g, media) {
   const options = [false, g.avatar, g.view, propFor(g)],
     key = JSON.stringify(options)
   if (!renderers.has(key)) {
     if (renderers.size >= 4) renderers.delete(renderers.keys().next().value)
     renderers.set(key, await bundle(...options))
   }
-  return renderers.get(key)(g)
+  return renderers.get(key)(g, media)
 }
-import { bank, fable } from '../tools/fragments.js'
-const generated = JSON.parse(
-  readFileSync(new URL('../foundry/wave3/release/games.json', import.meta.url)),
-)
-const titleOK = (x) =>
-  typeof x === 'string' && /^[^<>\x00-\x1f]{1,40}$/.test(x) && !!x.trim()
-const buildID = 'waystone-3.4'
-function constraints(prompt, low, fail) {
-  const text = prompt.toLowerCase()
-  let intent, inference
-  try {
-    intent = route(prompt + ' solo campaign')
-  } catch (error) {
-    if (!error.message.startsWith('No matching pack')) throw error
-    const candidates = rank(prompt)
-    if (
-      !candidates[0] ||
-      candidates[0].score < 0.8 ||
-      candidates[0].score - candidates[1].score < 0.14
-    )
-      fail(
-        'GENRE_UNCLEAR',
-        'No confident genre match. ' +
-          candidates
-            .slice(0, 3)
-            .map((x) => x.id)
-            .join(', '),
-        'Use list, then name the closest genre in your brief.',
-      )
-    inference = candidates.slice(0, 3)
-    intent = { id: candidates[0].id, profile: 'solo' }
-  }
-  const { id, profile } = intent
-  if (
-    profile !== 'solo' ||
-    /\b(multiplayer|co[ -]?op|online|(?:two|three|four|[2-9])[ -]?players?|[24]p|hotseat|couch)\b/.test(
-      text,
-    )
-  )
-    fail(
-      'MODE',
-      'The automatic offline builder handles solo games.',
-      'Use Studio for a network or multiplayer project.',
-    )
-  const pack = generated.find((x) => x.id === id)
-  if (!pack)
-    fail('PACK', 'Could not find a solo genre.', 'Choose a genre from list.')
-  const named = prompt.match(
-    /\b(?:named|called|title[d]?)\s*["“]([^"”]+)["”]/i,
-  )?.[1]
-  if (named && !titleOK(named))
-    fail(
-      'TITLE',
-      'Invalid title.',
-      'Use 1 to 40 characters without angle brackets.',
-    )
-  const character = text.match(
-    /\b(fox|hare|panda|deer|stag|bramble|owl|rabbit|raccoon|bear|lynx|mouse)\b/,
-  )?.[1]
-  const hero = ['deer', 'stag'].includes(character) ? 'bramble' : character
-  const can = !!schema(id).properties.avatar
-  if (hero && (!can || (hero === 'owl' && id !== 'rogue')))
-    fail(
-      'AVATAR',
-      id + ' cannot display that hero.',
-      'Try a 3D runner or use the owl in a roguelike.',
-    )
-  const view =
-    text.match(/\b([23]d)\b/)?.[1] ||
-    (hero ? '3d' : low ? '2d' : pack.design.view)
-  if (hero && view === '2d')
-    fail(
-      'VIEW',
-      'Character meshes need 3D.',
-      'Ask for 3D or omit the character.',
-    )
-  const theme =
-    text.match(/\b(alpine|ember|orchard|lagoon)\b/)?.[1] ||
-    (/snow|winter|icy|frost/.test(text)
-      ? 'alpine'
-      : /lava|volcan|fiery/.test(text)
-        ? 'ember'
-        : /ocean|beach|tropical/.test(text)
-          ? 'lagoon'
-          : /forest|garden|autumn/.test(text)
-            ? 'orchard'
-            : null)
-  const diff = /\b(easy|beginner|casual|gentle)\b/.test(text)
-    ? 0
-    : /\b(hard|tough|expert|brutal)\b/.test(text)
-      ? 2
-      : /\b(normal|standard)\b/.test(text)
-        ? 1
-        : null
-  const seed = text.match(/\bseed\s*(?:of|is|=)?\s*(\d+)/)?.[1]
-  const talent = /\bfirst (skill|power|talent)/.test(text)
-    ? 'first'
-    : /\bsecond (skill|power|talent)/.test(text)
-      ? 'second'
-      : /\bdraft\b/.test(text)
-        ? 'draft'
-        : null
-  if (seed != null && Number(seed) > 99999)
-    fail('SEED', 'Seed exceeds 99999.', 'Provide a seed from 0 through 99999.')
-  return {
-    id,
-    inference,
-    view,
-    hero,
-    theme,
-    diff,
-    seed: seed == null ? null : Number(seed),
-    named,
-    talent,
-    levels: countLevels(prompt) || 3,
-    settings: requestedSettings(
-      id,
-      prompt.replace(/(\d+)\s*(?:metres?|meters?|m)\b/gi, '$1 distance'),
-    ),
-    pack,
-  }
-}
-async function direct(model, prompt, pins) {
-  if (pins.theme && pins.talent && pins.named)
-    return { via: 'explicit brief', fields: {} }
-  if (!model) return { via: 'local recipes', fields: {} }
-  const titleOnly = pins.theme && pins.talent
-  const system = titleOnly
-    ? 'Return exactly one JSON object with one short original game title. Example {"title":"Golden Hollow"}. No other fields.'
-    : 'Return one JSON object only. You are naming a ' +
-      pins.id +
-      ' game. Invent a short original title and choose a palette and a power slot. Example {"title":"Night Orchard","theme":"orchard","talent":"second"}. Valid theme values are orchard, alpine, lagoon, ember. Talent values are first, second, draft. Powers ' +
-      JSON.stringify(kit(pins.id, 'draft'))
-  const warnings = []
-  for (let n = 0; n < 2; n++) {
-    try {
-      const res = await fetch(model.base + '/chat/completions', {
-        method: 'POST',
-        redirect: 'error',
-        headers: {
-          'Content-Type': 'application/json',
-          ...(process.env.WAYSTONE_API && process.env.WAYSTONE_KEY
-            ? { Authorization: 'Bearer ' + process.env.WAYSTONE_KEY }
-            : {}),
-        },
-        body: JSON.stringify({
-          model: model.id,
-          temperature: 0,
-          max_tokens: titleOnly || n ? 36 : 100,
-          messages: [
-            {
-              role: 'system',
-              content: n
-                ? 'Give a two-word game title as plain text only.'
-                : system,
-            },
-            { role: 'user', content: prompt },
-          ],
-          chat_template_kwargs: { enable_thinking: false },
-          ...(n ? {} : { response_format: { type: 'json_object' } }),
-        }),
-        signal: AbortSignal.timeout(n ? 16000 : 25000),
-      })
-      if (!res.ok) throw Error('HTTP ' + res.status)
-      const raw = (await res.json()).choices[0].message.content
-        .split('</think>')
-        .pop()
-      const v =
-        n && !raw.includes('{')
-          ? { title: raw.trim().replace(/^"|"$/g, '') }
-          : JSON.parse(raw.slice(raw.indexOf('{'), raw.lastIndexOf('}') + 1))
-      const fields = {}
-      if (titleOK(v.title)) fields.title = v.title.trim()
-      if (typeof v.theme === 'string' && Object.hasOwn(themes, v.theme))
-        fields.theme = v.theme
-      if (['first', 'second', 'draft'].includes(v.talent))
-        fields.talent = v.talent
-      if (!Object.keys(fields).length) throw Error('Unusable model fields')
-      return { via: model.id, fields, attempts: n + 1, warnings }
-    } catch (e) {
-      warnings.push(e.message)
-    }
-  }
-  return { via: 'local recipes', fields: {}, attempted: model.id, warnings }
-}
-function design(p, prompt, fields, sha) {
+function design(p, fields, seed) {
   const base = template(p.id, {
     view: p.view,
     theme: p.theme || fields.theme || p.pack.design.theme,
     title: p.named || fields.title || p.pack.design.title,
-    seed: p.seed ?? parseInt(sha(prompt).slice(0, 6), 16) % 100000,
+    seed,
   })
   Object.assign(base.settings, p.settings)
   if (p.view === '3d' && schema(p.id).properties.avatar)
     base.avatar = p.hero || 'fox'
   if (p.id === 'story')
-    base.story = fable(prompt, {
+    base.story = fable(p.prompt, {
       theme: base.theme,
       guide: 'sailor',
       relic: 'compass',
     })
   if (p.id === 'quiz') {
-    const questions = bank(prompt, base.settings.rounds)
+    const questions = bank(p.prompt, base.settings.rounds)
     if (questions) base.questions = questions
   }
-  const g = campaign(compose(base, prompt), p.levels)
+  const g = campaign(p.rooms ? base : compose(base, p.prompt), p.levels)
   if (p.id === 'runner' && base.theme === 'alpine') {
     const peaks = ['Spruce Pass', 'Cloud Bridge', 'Summit Run']
     for (const [i, s] of g.stages.entries())
@@ -249,7 +68,7 @@ function design(p, prompt, fields, sha) {
     s.brief = guide(p.id).slice(0, 155)
     for (const k of Object.keys(p.settings)) delete s.settings[k]
   }
-  return validate(g)
+  return p.rooms ? linkedRooms(g, p, fields.scenery) : validate(g)
 }
 function check(g, p, fail) {
   const checks = {
@@ -268,8 +87,9 @@ function check(g, p, fail) {
       checks[key] =
         g[key] === value &&
         (key !== 'theme' ||
-          g.stages.every((_, i) => atLevel(g, i).theme === value))
+          g.stages?.every((_, i) => atLevel(g, i).theme === value))
   if (p.diff != null) checks.difficulty = g.stages?.[0].tier === p.diff
+  if (p.rooms) checks.rooms = g.rooms?.length === p.rooms
   if (p.talent) checks.talent = g.stages?.every((s) => s.talent === p.talent)
   for (const [key, value] of Object.entries(p.settings))
     checks[key] = g.stages?.every(
@@ -312,34 +132,78 @@ export async function workflow(
     )
   const prompt = state?.brief || opt.brief
   const p = constraints(prompt, state?.low ?? low, fail)
-  const canCache =
+  const seed = p.seed ?? parseInt(sha(prompt).slice(0, 6), 16) % 100000
+  const style =
+    opt.art ?? state?.art ?? ((state?.low ?? low) ? 'compact' : 'painted')
+  if (!['compact', 'painted'].includes(style))
+    fail('ART', 'Unknown art option.', 'Use --art painted or --art compact.')
+  const sameBuild =
     state?.version === buildID &&
+    state.art === style &&
     state.step === 'complete' &&
-    ['resume', 'launch', 'play', 'build'].includes(op)
-  if (
-    canCache &&
-    Object.entries(state.hashes).length === 3 &&
+    Object.keys(state.hashes || {}).length === 3 &&
     ['index.html', 'game.json', 'proof.json'].every(
       (k) =>
         existsSync(file(k)) && sha(readFileSync(file(k))) === state.hashes[k],
     )
-  )
+  if (op === 'review') {
+    const stale = () =>
+      fail(
+        'REVIEW_STALE',
+        'The saved export is incomplete or differs from this engine.',
+        'Run node waystone.mjs export ' + slug + ' before reviewing it.',
+      )
+    if (!sameBuild) stale()
+    const game = validate(read(file('game.json')))
+    check(game, p, fail)
+    const proof = read(file('proof.json'))
+    if (
+      proof.replays?.length !== p.levels ||
+      !proof.replays.every(
+        (r, i) =>
+          hash(atLevel(game, i)) === hash(r.game) && restore(r).s.winner === 0,
+      )
+    )
+      stale()
+    const { media, summary } = artwork(
+      game,
+      style,
+      p.motif ||
+        state.direction.fields.motif ||
+        (game.theme === 'orchard' ? 'fruit' : 'gems'),
+    )
+    const html = await compileHTML(game, media)
+    if (
+      sha(html) !== state.hashes['index.html'] ||
+      JSON.stringify(proof.art) !== JSON.stringify(summary)
+    )
+      stale()
+    const { review } = await import('./browser/review.mjs')
+    return review({ dir, slug, html, proof, browser: opt.browser, sha, fail })
+  }
+  if (sameBuild && ['resume', 'launch', 'play', 'build'].includes(op))
     return { ...state.result, html: file('index.html'), cached: true }
   if (!state) {
     mkdirSync(dir, { recursive: true })
-    state = { version: buildID, step: 'planned', brief: prompt, low }
+    state = {
+      version: buildID,
+      step: 'planned',
+      brief: prompt,
+      low,
+      art: style,
+    }
     save('state.json', state)
   }
   if (!state.direction) {
     const model =
       p.theme && p.talent && p.named ? null : await findModel(opt.model)
-    state.direction = await direct(model, prompt, p)
+    state.direction = await direct(model, prompt, p, style, seed)
     state.step = 'directed'
     save('state.json', state)
   }
   let game = existsSync(file('game.json'))
     ? validate(read(file('game.json')))
-    : design(p, prompt, state.direction.fields, sha)
+    : design(p, state.direction.fields, seed)
   const checks = check(game, p, fail)
   save('game.json', game)
   state.step = 'designed'
@@ -348,7 +212,7 @@ export async function workflow(
   let routes = []
   let { game: final, reports } = finishDesign(
     game,
-    prompt,
+    p.prompt,
     !canRepair,
     (i, r) => (routes[i] = r),
   )
@@ -370,7 +234,12 @@ export async function workflow(
       })
     }
     const retried = []
-    const test = finishDesign(retry, prompt, false, (i, r) => (retried[i] = r))
+    const test = finishDesign(
+      retry,
+      p.prompt,
+      false,
+      (i, r) => (retried[i] = r),
+    )
     if (test.reports.every((r) => r.won)) {
       final = test.game
       reports = test.reports
@@ -397,6 +266,7 @@ export async function workflow(
     if (
       hash(atLevel(final, i)) !== hash(replay.game) ||
       end.winner !== 0 ||
+      (p.rooms && end.visits?.length !== p.rooms) ||
       !end.result ||
       replay.checksum !== reports[i].checksum
     )
@@ -407,15 +277,37 @@ export async function workflow(
       )
     return replay
   })
-  save('proof.json', { checks, reports, replays, changes })
+  const { summary: art, media } = artwork(
+    final,
+    style,
+    p.motif ||
+      state.direction.fields.motif ||
+      (final.theme === 'orchard' ? 'fruit' : 'gems'),
+  )
+  const firstPlay = opening(atLevel(final, 0))
+  const warnings = [...(state.direction.warnings || [])]
+  if (style === 'compact' && p.motif && p.motif !== 'gems')
+    warnings.push(
+      'Compact mode uses gems. Export with --art painted for ' + p.motif + '.',
+    )
+  save('proof.json', { checks, reports, replays, changes, firstPlay, art })
   const result = {
     project: slug,
     title: final.title,
     genre: p.id,
+    ...(final.rooms && { rooms: final.rooms.map((room) => room.name) }),
     ...(p.inference ? { genreInference: p.inference } : {}),
     model: state.direction.via,
+    ...(state.direction.attempted && {
+      attemptedModel: state.direction.attempted,
+    }),
+    ...(state.direction.attempts && {
+      modelAttempts: state.direction.attempts,
+    }),
     fields: state.direction.fields,
-    warnings: state.direction.warnings || [],
+    warnings,
+    firstPlay,
+    art,
     checks,
     stages: replays.length,
     repairs: changes,
@@ -434,7 +326,7 @@ export async function workflow(
     return result
   }
   save('game.json', final)
-  const html = await compileHTML(final)
+  const html = await compileHTML(final, media)
   if (/<script[^>]*\ssrc=|<link[^>]*href=["']https?:/i.test(html))
     fail(
       'EXTERNAL',
@@ -443,6 +335,7 @@ export async function workflow(
     )
   save('index.html', html)
   state.step = 'complete'
+  state.art = style
   state.version = buildID
   state.result = result
   state.hashes = Object.fromEntries(

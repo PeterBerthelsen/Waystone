@@ -1,5 +1,7 @@
 # Local agent acceptance · 15 December 2026
 
+For the 1.1 tests, see [First playable and phone review](FIRST-PLAY.md). This page preserves the earlier baseline.
+
 ## Single brief
 
 > Build me a 3D endless runner about a raccoon crossing snowy peaks with three stages and 65 metres.

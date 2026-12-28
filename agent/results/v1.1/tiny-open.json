@@ -1,0 +1,1077 @@
+[
+  {
+    "id": "match3",
+    "brief": "Create a match3 game. Solo match-three in 2d with three stages.",
+    "ms": 1855,
+    "wallMs": 1989,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Triple Match3",
+    "theme": "lagoon",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "harbor-valley",
+      "motif": "gems"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent",
+      "motif"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1092427,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 29,
+    "resumeWallMs": 162
+  },
+  {
+    "id": "lines",
+    "brief": "Create a lines game. Solo abstract board in 2d with three stages.",
+    "ms": 1086,
+    "wallMs": 1223,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Echo",
+    "theme": "orchard",
+    "talent": "draft",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1060407,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 28,
+    "resumeWallMs": 173
+  },
+  {
+    "id": "cards",
+    "brief": "Create a cards game. Solo card game in 2d with three stages.",
+    "ms": 1019,
+    "wallMs": 1131,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Lagoon",
+    "theme": "orchard",
+    "talent": "draft",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1048504,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 26,
+    "resumeWallMs": 144
+  },
+  {
+    "id": "quiz",
+    "brief": "Create a quiz game. Solo quiz in 2d with three stages.",
+    "ms": 856,
+    "wallMs": 954,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Narrow",
+    "theme": "lagoon",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "harbor-valley"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 838309,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 20,
+    "resumeWallMs": 121
+  },
+  {
+    "id": "push",
+    "brief": "Create a push game. Solo sokoban in 2d with three stages.",
+    "ms": 1042,
+    "wallMs": 1136,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Sokoban in 2D",
+    "theme": "lagoon",
+    "talent": "second",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "harbor-valley"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 873805,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 27,
+    "resumeWallMs": 146
+  },
+  {
+    "id": "party",
+    "brief": "Create a party game. Solo party game in 2d with three stages.",
+    "ms": 860,
+    "wallMs": 983,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Crossing the Bridge",
+    "theme": "lagoon",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "harbor-valley"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 836696,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 22,
+    "resumeWallMs": 152
+  },
+  {
+    "id": "story",
+    "brief": "Create a story game. Solo visual novel in 2d with three stages.",
+    "ms": 935,
+    "wallMs": 1049,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Reveal",
+    "theme": "orchard",
+    "talent": "draft",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1057860,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 21,
+    "resumeWallMs": 126
+  },
+  {
+    "id": "escape",
+    "brief": "Create a escape game. Solo escape room in 2d with three stages.",
+    "ms": 839,
+    "wallMs": 940,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Lunar Escape",
+    "theme": "orchard",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "last-lantern"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 982440,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 15,
+    "resumeWallMs": 122
+  },
+  {
+    "id": "rhythm",
+    "brief": "Create a rhythm game. Solo rhythm in 2d with three stages.",
+    "ms": 769,
+    "wallMs": 864,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Lagoon",
+    "theme": "lagoon",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "harbor-valley"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 803315,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 14,
+    "resumeWallMs": 104
+  },
+  {
+    "id": "tactics",
+    "brief": "Create a tactics game. Solo tactical rpg in 2d with three stages.",
+    "ms": 828,
+    "wallMs": 912,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Rally the Stars",
+    "theme": "orchard",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1050315,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 15,
+    "resumeWallMs": 101
+  },
+  {
+    "id": "rpg",
+    "brief": "Create a rpg game. Solo creature in 2d with three stages.",
+    "ms": 725,
+    "wallMs": 807,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Chorus",
+    "theme": "orchard",
+    "talent": "second",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1287813,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 15,
+    "resumeWallMs": 100
+  },
+  {
+    "id": "rogue",
+    "brief": "Create a rogue game. Solo roguelike in 2d with three stages.",
+    "ms": 778,
+    "wallMs": 866,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Labyrinth",
+    "theme": "orchard",
+    "talent": "second",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1227394,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 15,
+    "resumeWallMs": 115
+  },
+  {
+    "id": "survival",
+    "brief": "Create a survival game. Solo survival crafting in 2d with three stages.",
+    "ms": 712,
+    "wallMs": 796,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Crafting Lagoon",
+    "theme": "orchard",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1154069,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 17,
+    "resumeWallMs": 137
+  },
+  {
+    "id": "builder",
+    "brief": "Create a builder game. Solo city builder in 2d with three stages.",
+    "ms": 911,
+    "wallMs": 1019,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Festival",
+    "theme": "orchard",
+    "talent": "second",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1104629,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 14,
+    "resumeWallMs": 109
+  },
+  {
+    "id": "factory",
+    "brief": "Create a factory game. Solo factory in 2d with three stages.",
+    "ms": 783,
+    "wallMs": 869,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Overdrive",
+    "theme": "lagoon",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "harbor-valley"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 801205,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 26,
+    "resumeWallMs": 148
+  },
+  {
+    "id": "farm",
+    "brief": "Create a farm game. Solo farming in 2d with three stages.",
+    "ms": 723,
+    "wallMs": 815,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Sunburst",
+    "theme": "orchard",
+    "talent": "second",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "appleacre-valley"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 742735,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 15,
+    "resumeWallMs": 110
+  },
+  {
+    "id": "sandbox",
+    "brief": "Create a sandbox game. Solo voxel in 2d with three stages.",
+    "ms": 760,
+    "wallMs": 841,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Voxel Tower",
+    "theme": "alpine",
+    "talent": "second",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "rime-peak"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 814224,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 31,
+    "resumeWallMs": 159
+  },
+  {
+    "id": "empire",
+    "brief": "Create a empire game. Solo 4x in 2d with three stages.",
+    "ms": 908,
+    "wallMs": 1010,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Empire of the Lagoon",
+    "theme": "orchard",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1052623,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 28,
+    "resumeWallMs": 133
+  },
+  {
+    "id": "defense",
+    "brief": "Create a defense game. Solo tower defense in 3d with three stages.",
+    "ms": 1116,
+    "wallMs": 1223,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Frost",
+    "theme": "orchard",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1788078,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 21,
+    "resumeWallMs": 131
+  },
+  {
+    "id": "rts",
+    "brief": "Create a rts game. Solo real-time strategy in 3d with three stages.",
+    "ms": 902,
+    "wallMs": 1008,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Rush",
+    "theme": "orchard",
+    "talent": "second",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1761524,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 19,
+    "resumeWallMs": 142
+  },
+  {
+    "id": "moba",
+    "brief": "Create a moba game. Solo moba in 3d with three stages.",
+    "ms": 844,
+    "wallMs": 989,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Return to the Crystal",
+    "theme": "orchard",
+    "talent": "second",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1840225,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 16,
+    "resumeWallMs": 112
+  },
+  {
+    "id": "platform",
+    "brief": "Create a platform game. Solo platformer in 3d with three stages.",
+    "ms": 982,
+    "wallMs": 1105,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Spring",
+    "theme": "orchard",
+    "talent": "second",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2360208,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 20,
+    "resumeWallMs": 136
+  },
+  {
+    "id": "explore",
+    "brief": "Create a explore game. Solo metroidvania in 3d with three stages.",
+    "ms": 798,
+    "wallMs": 898,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Metroidvania 3D Solo",
+    "theme": "alpine",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "rime-peak"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2147669,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 23,
+    "resumeWallMs": 152
+  },
+  {
+    "id": "runner",
+    "brief": "Create a runner game. Solo endless runner in 3d with three stages.",
+    "ms": 785,
+    "wallMs": 937,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Endless Runner",
+    "theme": "lagoon",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "harbor-valley"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2017462,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 16,
+    "resumeWallMs": 107
+  },
+  {
+    "id": "arena",
+    "brief": "Create a arena game. Solo score attack in 3d with three stages.",
+    "ms": 686,
+    "wallMs": 764,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Starstorm",
+    "theme": "lagoon",
+    "talent": "draft",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "harbor-valley"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1994228,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 18,
+    "resumeWallMs": 105
+  },
+  {
+    "id": "dungeon",
+    "brief": "Create a dungeon game. Solo action adventure in 3d with three stages.",
+    "ms": 894,
+    "wallMs": 975,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Unlock the Lagoon",
+    "theme": "lagoon",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "harbor-valley"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2133402,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 15,
+    "resumeWallMs": 105
+  },
+  {
+    "id": "expedition",
+    "brief": "Create a expedition game. Solo cave exploration in 3d with three stages.",
+    "ms": 822,
+    "wallMs": 907,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Cave Exploration",
+    "theme": "orchard",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2360108,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 14,
+    "resumeWallMs": 101
+  },
+  {
+    "id": "loot",
+    "brief": "Create a loot game. Solo action rpg in 3d with three stages.",
+    "ms": 803,
+    "wallMs": 881,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Forge",
+    "theme": "orchard",
+    "talent": "second",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2356686,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 14,
+    "resumeWallMs": 97
+  },
+  {
+    "id": "duel",
+    "brief": "Create a duel game. Solo fighting in 3d with three stages.",
+    "ms": 886,
+    "wallMs": 965,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Lagoon Duel",
+    "theme": "orchard",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1762543,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 13,
+    "resumeWallMs": 111
+  },
+  {
+    "id": "stealth",
+    "brief": "Create a stealth game. Solo stealth in 3d with three stages.",
+    "ms": 780,
+    "wallMs": 861,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Labyrinth",
+    "theme": "orchard",
+    "talent": "second",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2378397,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 14,
+    "resumeWallMs": 111
+  },
+  {
+    "id": "scroll",
+    "brief": "Create a scroll game. Solo scrolling arcade in 3d with three stages.",
+    "ms": 809,
+    "wallMs": 888,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Reverse",
+    "theme": "orchard",
+    "talent": "draft",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1779709,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 16,
+    "resumeWallMs": 107
+  },
+  {
+    "id": "capture",
+    "brief": "Create a capture game. Solo first person in 3d with three stages.",
+    "ms": 806,
+    "wallMs": 917,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Blink",
+    "theme": "orchard",
+    "talent": "draft",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2254547,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 16,
+    "resumeWallMs": 112
+  },
+  {
+    "id": "race",
+    "brief": "Create a race game. Solo kart in 3d with three stages.",
+    "ms": 892,
+    "wallMs": 1019,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Solo Kart 3D",
+    "theme": "orchard",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2004438,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 29,
+    "resumeWallMs": 182
+  },
+  {
+    "id": "flight",
+    "brief": "Create a flight game. Solo flight in 3d with three stages.",
+    "ms": 1222,
+    "wallMs": 1370,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Lagoon",
+    "theme": "orchard",
+    "talent": "second",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2375414,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 26,
+    "resumeWallMs": 151
+  },
+  {
+    "id": "sport",
+    "brief": "Create a sport game. Solo soccer in 3d with three stages.",
+    "ms": 1170,
+    "wallMs": 1336,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "3D Solo Soccer",
+    "theme": "lagoon",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "harbor-valley"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1512441,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 19,
+    "resumeWallMs": 121
+  },
+  {
+    "id": "royale",
+    "brief": "Create a royale game. Solo battle royale in 3d with three stages.",
+    "ms": 1368,
+    "wallMs": 1492,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Refuge",
+    "theme": "orchard",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 1744994,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 16,
+    "resumeWallMs": 114
+  },
+  {
+    "id": "world",
+    "brief": "Create a world game. Solo persistent world in 3d with three stages.",
+    "ms": 1229,
+    "wallMs": 1355,
+    "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "attempts": 1,
+    "title": "Lunar Expedition",
+    "theme": "orchard",
+    "talent": "first",
+    "warnings": [],
+    "art": {
+      "style": "painted",
+      "scene": "wild-orchard"
+    },
+    "accepted": [
+      "title",
+      "theme",
+      "talent"
+    ],
+    "repairs": 0,
+    "verified": 3,
+    "pinned": true,
+    "bytes": 2379487,
+    "offline": true,
+    "cache": true,
+    "resumeMs": 33,
+    "resumeWallMs": 196
+  }
+]

@@ -1,0 +1,699 @@
+/* Level picker and result use the same stage record as the playable board. */
+.levelRow,
+.startRow,
+#levelList button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.startRow {
+  justify-content: flex-start;
+}
+#levelsButton,
+#retry {
+  min-height: 44px;
+  border: 1px solid #e1ebff63;
+  background: #16243bee;
+  color: #fff4dd;
+  border-radius: 14px;
+  font-weight: 750;
+}
+#levelsButton {
+  margin-bottom: 10px;
+}
+#levelsButton::after {
+  content: '›';
+  font-size: 22px;
+}
+#stageName {
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+#stageCount {
+  color: #ffdb7e;
+  white-space: nowrap;
+}
+#levelList {
+  display: grid;
+  gap: 7px;
+}
+#levelList button {
+  justify-content: space-between;
+  padding: 10px 14px;
+  min-height: 46px;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+#levelList span {
+  white-space: nowrap;
+}
+#levelList button.earned span {
+  color: #ffdc82;
+}
+#levelList [aria-current='step'] {
+  outline: 2px solid var(--gold);
+}
+#levelList button:disabled {
+  opacity: 0.69;
+}
+#medals span {
+  display: inline-block;
+  color: #ffcf4e;
+}
+#medals span:nth-child(2) {
+  font-size: 1.26em;
+}
+#reward {
+  position: absolute;
+  z-index: 4;
+  pointer-events: none;
+  translate: -50% -50%;
+  color: #fff6a4;
+  font:
+    900 24px/1.2 DM,
+    sans-serif;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 4px #48213a;
+  text-shadow: 0 4px #451d37;
+}
+[data-busy] :is(#actions, #talents) button {
+  cursor: wait;
+}
+#medals:not(:empty) {
+  font-size: 28px;
+  line-height: 1;
+  text-shadow: 0 3px #7f3f1f;
+}
+
+.solo #stage.v2 {
+  container-type: size;
+}
+.solo .v2[data-solo] + .legend {
+  display: none;
+}
+.v2[data-solo] {
+  --ink: #242442;
+  --lip: #642c46;
+  --edge: #4d2840;
+  --button: #ffb337;
+  --button-top: #ffe471;
+  --glass: #211938ec;
+  --side: 0px;
+  -webkit-tap-highlight-color: transparent;
+}
+.v2[data-solo][data-theme='alpine'] {
+  --ink: #14294b;
+  --edge: #233964;
+  --lip: #ae4830;
+  --glass: #102747ed;
+}
+.v2[data-solo][data-theme='lagoon'] {
+  --ink: #053446;
+  --edge: #073e51;
+  --lip: #b44d20;
+  --glass: #073549ef;
+}
+.v2[data-solo][data-theme='ember'] {
+  --ink: #3a1831;
+  --edge: #542132;
+  --lip: #a6312c;
+  --glass: #35172bec;
+}
+#postcard {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+#postcard img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+#postcard::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(#0002, #1720364d 60%, #160e32a8);
+}
+.titleView #postcard::after {
+  display: none;
+}
+.titleView.painted:not([data-pack='runner'][data-view='3d'][data-phase='ready'])
+  #surface {
+  opacity: 0;
+}
+.v2[data-solo].titleView .shade {
+  background: linear-gradient(
+    transparent 38%,
+    #0b18305c 57%,
+    #0a1329db 74%,
+    #0a1129f5
+  );
+}
+.v2[data-solo] #banner {
+  position: absolute;
+  inset: max(60px, env(safe-area-inset-top)) 4%
+    max(22px, env(safe-area-inset-bottom));
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  max-height: none;
+  text-align: center;
+  overflow: visible;
+  padding: 0;
+  pointer-events: none;
+}
+.v2[data-solo] button {
+  touch-action: manipulation;
+}
+.v2[data-solo] #banner button {
+  pointer-events: auto;
+}
+.v2[data-solo] #banner h1 {
+  order: -2;
+  font:
+    950 clamp(32px, min(11.5cqw, 7.8cqh), 80px)/1.04 DM,
+    sans-serif;
+  color: #fff6cc;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 0.115em var(--edge);
+  text-shadow:
+    0 0.07em var(--edge),
+    0 0.125em var(--edge),
+    0 0.18em 0.26em #06091d78;
+  letter-spacing: -0.03em;
+  margin: 0.26em 0;
+  max-width: min(100%, 19ch);
+  overflow-wrap: anywhere;
+}
+.v2.painted[data-solo] #banner h1 {
+  font-family: WaystoneTitle, DM, sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.005em;
+}
+.v2[data-solo] #banner h1.longTitle {
+  font-size: clamp(22px, min(7.5cqw, 5cqh), 57px);
+}
+.v2[data-solo] #keepsake {
+  order: -1;
+  position: relative;
+  flex: 1 1 0;
+  min-height: 0;
+  width: min(83%, 43cqh, 460px);
+  filter: drop-shadow(0 8px 4px #301b3266);
+}
+#keepsake img {
+  position: absolute;
+  width: 100%;
+  height: 92%;
+  left: 0;
+  top: 3%;
+  object-fit: contain;
+}
+#keepsake .sample {
+  top: 4%;
+  width: 30%;
+  height: 32%;
+  left: 35%;
+  transform: rotate(-15deg);
+}
+#keepsake .sample:first-child {
+  left: 6%;
+  top: 17%;
+  transform: rotate(-34deg);
+}
+#keepsake .sample:nth-child(3) {
+  left: 64%;
+  top: 13%;
+  transform: rotate(24deg);
+}
+#keepsake .sample ~ .emblem {
+  left: 14%;
+  top: 25%;
+  width: 72%;
+  height: 72%;
+}
+.v2[data-solo][data-pack='runner'][data-view='3d'] #keepsake {
+  width: min(21%, 95px);
+}
+.v2[data-solo][data-pack='runner'][data-view='3d'] #keepsake img {
+  height: min(9cqh, 28%);
+}
+.v2[data-solo]:not(.painted) #keepsake {
+  width: min(98%, 56cqh, 540px);
+}
+.v2[data-solo] #chapter {
+  margin-top: auto;
+  width: min(100%, 410px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.v2[data-solo] #levelsButton {
+  width: 100%;
+  justify-content: space-between;
+  gap: 9px;
+  border: 1.5px solid #fff6cd70;
+  border-radius: 16px;
+  background: var(--glass);
+  box-shadow:
+    inset 0 2px #ffffff15,
+    0 3px 1px #07061c70;
+  font-size: clamp(13px, 3.7cqw, 16px);
+  padding: 4px 15px;
+  margin: 0;
+}
+.v2[data-solo] #stageName {
+  flex: 1;
+}
+.v2[data-solo] #levelsButton::after {
+  color: #fff6d6;
+}
+.v2[data-solo] #mission {
+  font-weight: 750;
+  margin-top: 8px;
+}
+.v2[data-solo] #medals {
+  order: -1;
+  margin-bottom: 9px;
+}
+.v2[data-solo] #medals:empty {
+  display: none;
+}
+.v2[data-solo] #objective {
+  font-size: clamp(14px, min(4.1cqw, 2.6cqh), 19px);
+  font-weight: 700;
+  text-wrap: balance;
+  line-height: 1.35;
+  max-width: min(100%, 39ch);
+  overflow-wrap: anywhere;
+  margin: clamp(10px, 2cqh, 20px) 0 clamp(14px, 2.4cqh, 24px);
+  text-shadow: 0 1px 4px #060724;
+}
+.v2[data-solo] #chapter[hidden] ~ #objective {
+  margin-top: auto;
+}
+.v2[data-solo] .startRow {
+  justify-content: center;
+  width: min(100%, 390px);
+}
+.v2[data-solo] #play {
+  min-height: clamp(52px, 7.6cqh, 66px);
+  font:
+    950 clamp(20px, 5.7cqw, 26px)/1.1 DM,
+    sans-serif;
+  flex: 1;
+  max-width: 325px;
+  padding: 5px 14px;
+  border: 2px solid #fff3a0;
+  border-radius: 22px;
+  background: linear-gradient(var(--button-top), var(--button));
+  box-shadow:
+    inset 0 -3px #fa8c2f,
+    inset 0 2px #fff8c7,
+    0 4px var(--lip),
+    0 6px var(--edge),
+    0 8px 12px #12052687;
+  color: #45212c;
+  text-shadow: 0 1px 1px #fff4b9;
+}
+.v2[data-solo] #play::before {
+  content: '';
+  width: 0.68em;
+  height: 0.79em;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+  background: currentColor;
+}
+.v2[data-solo] #play:active {
+  box-shadow:
+    inset 0 3px #f58a32,
+    inset 0 -2px #ffb331,
+    0 2px var(--lip),
+    0 3px var(--edge);
+  padding-top: 8px;
+  padding-bottom: 2px;
+}
+.v2[data-solo] button:active {
+  filter: brightness(0.91);
+}
+.v2[data-solo] #controls {
+  gap: 5px;
+}
+.v2[data-solo] .overlay {
+  inset: max(8px, env(safe-area-inset-top)) 9px auto;
+}
+.v2[data-solo] #controls button,
+.v2[data-solo] #actions button,
+.v2[data-solo] #talents button {
+  background: var(--glass);
+  border: 1px solid #fff9d670;
+  border-radius: 15px;
+  min-height: 44px;
+  color: #fff5e2;
+  box-shadow:
+    inset 0 2px #ffffff17,
+    0 3px 1px #070a20a1;
+  font-weight: 750;
+}
+.v2[data-solo] #controls button {
+  width: 44px;
+  font-size: 20px;
+}
+.v2[data-solo] #status:empty {
+  display: none;
+}
+.v2[data-solo][data-pack='world'] #status {
+  visibility: hidden;
+}
+.v2[data-solo] #chart:not([hidden]) {
+  inset: max(7px, env(safe-area-inset-top)) auto auto 9px;
+  gap: 1px;
+}
+.v2[data-solo] #chart span {
+  width: 12px;
+  font-size: 10px;
+}
+.v2[data-solo] #status {
+  color: #ffefb7;
+  max-width: calc(100% - 195px);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  background: var(--glass);
+  border-radius: 12px;
+  padding: 7px 9px;
+  font-weight: 850;
+  font-size: clamp(13px, 3.6cqw, 16px);
+  overflow: hidden;
+}
+.v2[data-solo] .scorebar {
+  top: calc(max(8px, env(safe-area-inset-top)) + 53px);
+  border-radius: 12px;
+  background: var(--glass);
+  color: #fff4cf;
+  font-size: clamp(13px, 3.8cqw, 16px);
+  line-height: 1.22;
+  font-variant-numeric: tabular-nums;
+  font-weight: 760;
+  white-space: normal;
+  padding: 8px 10px;
+  max-width: 96%;
+  text-wrap: balance;
+}
+.v2[data-solo] .notice:not(:empty) {
+  bottom: 23%;
+  font-size: 14px;
+}
+.v2[data-solo]:is(
+    [data-pack='match3'],
+    [data-pack='rogue'],
+    [data-pack='escape']
+  ):has(.notice:not(:empty))
+  #status {
+  visibility: hidden;
+}
+.v2[data-solo]:is(
+    [data-pack='match3'],
+    [data-pack='rogue'],
+    [data-pack='escape']
+  )
+  .notice:not(:empty) {
+  inset: max(8px, env(safe-area-inset-top)) auto auto 7px;
+  max-width: calc(100% - 211px);
+  transform: none;
+  padding: 6px;
+  background: var(--glass);
+  font-weight: 800;
+  font-size: 12px;
+  line-height: 1.15;
+}
+.v2[data-solo] .promptCard:not(.question) {
+  bottom: max(14px, env(safe-area-inset-bottom));
+}
+.v2[data-solo] #talents button {
+  color: #ffd67c;
+}
+.v2[data-solo] #talents .spent {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 12px;
+  font-size: 13px;
+  font-weight: 750;
+  color: #fff1c6;
+  background: var(--glass);
+  border-radius: 18px;
+}
+.way-dialog header button {
+  min-width: 44px;
+  min-height: 44px;
+}
+.way-dialog .inside :is(button, select) {
+  min-height: 44px;
+}
+.way-dialog label:has(input[type='checkbox']) {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-block: 0;
+}
+.way-dialog input[type='checkbox'] {
+  width: 20px;
+  height: 20px;
+}
+.v2[data-solo] #actions button.active {
+  background: var(--button-top);
+  color: var(--ink);
+}
+.v2[data-solo] #actions button,
+.v2[data-solo] #talents button {
+  min-width: 44px;
+  padding: 5px 11px;
+  font-size: clamp(13px, 3.65cqw, 16px);
+}
+.v2[data-solo] .toolArt {
+  width: 27px;
+  height: 27px;
+  object-fit: contain;
+}
+.v2[data-solo] #talents:not(:empty) {
+  margin-top: 9px;
+}
+.v2[data-solo].largeText :is(#actions, #talents) button,
+.v2[data-solo].largeText .scorebar,
+.v2[data-solo].largeText #objective {
+  font-size: 18px;
+}
+.v2[data-solo].touchGame .movePad {
+  justify-content: end;
+  bottom: calc(16px + var(--pad-clearance, 55px));
+}
+.v2[data-solo] .movePad button {
+  background: var(--button);
+  border: 2px solid #fff3bf;
+  box-shadow:
+    inset 0 -4px #d97629,
+    0 3px var(--edge);
+  color: #2b132d;
+  width: 62px;
+  height: 62px;
+  padding: 0;
+  font-weight: 900;
+}
+.v2[data-solo][data-pack='runner'] #padA {
+  width: min(45%, 150px);
+  border-radius: 26px;
+  font-size: 20px;
+}
+.v2[data-solo][data-pack='runner'] .movePad {
+  justify-content: center;
+}
+
+@container (min-aspect-ratio: 5/4) and (min-width: 500px) {
+  .v2[data-solo] #banner {
+    inset: 5% 5% max(16px, 5%);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: minmax(44px, auto) minmax(0, 1fr) auto auto auto minmax(
+        0,
+        1fr
+      );
+    column-gap: 7%;
+    justify-items: center;
+  }
+  .v2[data-solo] #banner h1 {
+    grid-area: 1 / 1;
+    align-self: center;
+    font-size: min(7.8cqw, 11cqh);
+  }
+  .v2[data-solo] #banner h1.longTitle {
+    font-size: min(5cqw, 7cqh);
+  }
+  .v2[data-solo] #keepsake {
+    grid-area: 2 / 1 / 7;
+    height: 100%;
+    width: min(96%, 67cqh);
+  }
+  .v2[data-solo] #chapter {
+    grid-area: 3 / 2;
+    align-self: end;
+  }
+  .v2[data-solo] #objective {
+    grid-area: 4 / 2;
+    font-size: clamp(13px, 3.7cqh, 19px);
+  }
+  .v2[data-solo] .startRow {
+    grid-area: 5 / 2;
+  }
+  .v2[data-solo].titleView .shade {
+    background: linear-gradient(90deg, #08142a14 36%, #081533bb 59%, #080f2ae8);
+  }
+  .v2[data-solo] #play {
+    font-size: clamp(18px, 5cqh, 26px);
+  }
+  .v2[data-solo] .startRow:has(#retry:not([hidden])) #play {
+    padding-inline: 7px;
+    font-size: clamp(16px, 5cqh, 24px);
+  }
+  .v2[data-solo] .startRow:has(#retry:not([hidden])) #play::before {
+    display: none;
+  }
+  .v2[data-solo] #levelsButton {
+    font-size: clamp(13px, 3.8cqh, 16px);
+    padding: 4px 9px;
+  }
+  .v2[data-solo] #chapter,
+  .v2[data-solo] .startRow {
+    max-width: 420px;
+  }
+  .v2[data-solo] #mission {
+    font-size: clamp(12px, 3.8cqh, 16px);
+  }
+  .v2[data-solo] #medals {
+    font-size: min(30px, 8cqh);
+  }
+}
+@container (min-aspect-ratio: 5/4) and (min-width: 500px) and (max-height: 550px) {
+  .v2[data-solo][data-phase='play'] .scorebar {
+    --side: clamp(112px, (100cqw - 90cqh) / 2, 180px);
+    max-width: var(--side);
+    width: var(--side);
+    top: 7px;
+    left: 6px;
+    transform: none;
+    font-size: 13px;
+    padding: 8px;
+  }
+  .v2[data-solo][data-phase='play'] .overlay {
+    top: 6px;
+    right: 6px;
+  }
+  .v2[data-solo] #status {
+    display: none;
+  }
+  .v2[data-solo] #chart:not([hidden]) {
+    inset: 110px 24px auto auto;
+  }
+  .v2[data-solo]:is(
+      [data-pack='match3'],
+      [data-pack='rogue'],
+      [data-pack='escape']
+    )
+    .notice:not(:empty) {
+    inset: 110px 5px auto auto;
+    max-width: clamp(112px, (100cqw - 90cqh) / 2, 180px);
+  }
+  .v2[data-solo][data-phase='play'] #controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+  }
+  .v2[data-solo] .promptCard:not(.question) {
+    display: contents;
+  }
+  .v2[data-solo] .promptCard:not(.question) :is(#actions, #talents) {
+    position: absolute;
+    width: clamp(112px, (100cqw - 90cqh) / 2, 180px);
+    bottom: 10px;
+    gap: 5px;
+    max-height: calc(100cqh - 115px);
+    overflow: auto;
+    pointer-events: auto;
+    padding: 2px 0 4px;
+  }
+  .v2[data-solo] .promptCard:not(.question) #actions {
+    left: 6px;
+  }
+  .v2[data-solo] .promptCard:not(.question) #talents {
+    right: 6px;
+  }
+  .v2[data-solo] #actions button,
+  .v2[data-solo] #talents button {
+    font-size: 13px;
+    padding: 4px 8px;
+  }
+  .v2[data-solo] .promptCard.question {
+    left: 24%;
+    width: 52%;
+    bottom: 5%;
+    padding: 9px 10px;
+    max-height: 90%;
+  }
+  .v2[data-solo] .question #text {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  .v2[data-solo].touchGame .movePad {
+    left: 15px;
+    right: 10px;
+    bottom: 12px;
+    gap: 5px;
+  }
+  .v2[data-solo] .movePad button {
+    height: 52px;
+    width: 55px;
+    font-size: 13px;
+  }
+  .v2[data-solo][data-pack='runner'] #padA {
+    width: 95px;
+  }
+  .v2[data-solo][data-pack='runner'] .movePad {
+    justify-content: end;
+  }
+  .v2[data-solo].touchGame .promptCard:not(.question) #talents {
+    bottom: 70px;
+  }
+  .v2[data-solo].touchGame .promptCard:not(.question) #actions {
+    bottom: 106px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .v2[data-solo]:not(.noMotion) #banner h1 {
+    animation: settle 0.48s cubic-bezier(0.2, 0.8, 0.24, 1.25) both;
+  }
+  .v2[data-solo]:not(.noMotion) #keepsake {
+    animation: settle 0.42s 0.065s cubic-bezier(0.25, 0.84, 0.27, 1.18) both;
+  }
+  .v2[data-solo]:not(.noMotion) #medals span {
+    animation: stamp 0.32s 0.06s both;
+  }
+  .v2[data-solo]:not(.noMotion) #medals span:nth-child(2) {
+    animation-delay: 0.16s;
+  }
+  .v2[data-solo]:not(.noMotion) #medals span:nth-child(3) {
+    animation-delay: 0.26s;
+  }
+  @keyframes settle {
+    from {
+      opacity: 0.45;
+      transform: translateY(-12px) scale(0.89);
+    }
+  }
+  @keyframes stamp {
+    from {
+      opacity: 0;
+      transform: rotate(-16deg) scale(1.5);
+    }
+  }
+}

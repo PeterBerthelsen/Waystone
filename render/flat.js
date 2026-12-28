@@ -1,9 +1,9 @@
 import { walker } from './cutout.js'
 import { crest, terrain } from './scenery.js'
 import { atlas, field } from './sprites.js'
-export function flat(canvas, p) {
+export function flat(canvas, p, art = {}) {
   const ctx = canvas.getContext('2d'),
-    tile = atlas(p),
+    tile = atlas(p, art.pieces, art.icons),
     bg = document.createElement('canvas')
   let x, y, d, iso
   const box = (a, b, w, h, r, c) => {
@@ -34,7 +34,8 @@ export function flat(canvas, p) {
     ctx.imageSmoothingEnabled = prefs.quality !== 'pixel'
     canvas.style.imageRendering =
       prefs.quality === 'pixel' ? 'pixelated' : 'auto'
-    ctx.drawImage(bg, 0, 0)
+    if (art.scene) ctx.clearRect(0, 0, w, h)
+    else ctx.drawImage(bg, 0, 0)
     const isPanel = !!v.text
     iso = !!(prefs.iso && !s.actors && s.id !== 'rhythm' && !isPanel)
     const controls = (v.actions.length ? 48 : 0) + (v.power ? 44 : 0)
@@ -49,6 +50,22 @@ export function flat(canvas, p) {
     )
     x = Math.floor(w * 0.5 - 4 * d)
     y = Math.floor((ready ? h * 0.406 : (top + bottom) / 2) - 4 * d)
+    if (v.area) {
+      const a = v.area
+      d = Math.max(
+        1,
+        Math.floor(
+          (Math.min(
+            a.width * (iso ? 0.655 : 0.95),
+            a.height * (iso ? 1.06 : 0.95),
+          ) *
+            scale) /
+            8,
+        ),
+      )
+      x = Math.floor((a.x + a.width / 2) * scale - 4 * d)
+      y = Math.floor((a.y + a.height / 2) * scale - 4 * d)
+    }
     if (isPanel) {
       crest(
         ctx,
@@ -70,6 +87,10 @@ export function flat(canvas, p) {
       ctx.translate(-4, -4)
     }
     const platform = !!s.platforms
+    if (art.scene) {
+      box(-0.19, -0.13, 8.38, 8.42, 0.33, '#331a2eaf')
+      box(-0.16, -0.16, 8.32, 8.32, 0.3, '#ffe3a2')
+    }
     box(-0.13, -0.13, 8.26, 8.26, 0.27, '#060e20ba')
     box(-0.09, -0.09, 8.18, 8.18, 0.23, p[1])
     terrain(ctx, s, p, prefs.motion ? 0 : s.tick)
@@ -83,7 +104,12 @@ export function flat(canvas, p) {
       }
       ctx.globalAlpha = 1
     }
-    const highlight = Array.isArray(s.flash) ? s.flash : []
+    const highlight =
+      s.id === 'match3'
+        ? v.highlight || []
+        : Array.isArray(s.flash)
+          ? s.flash
+          : []
     for (let i = 0; i < 64; i++) {
       let a = i % 8,
         b = i >> 3
@@ -103,13 +129,17 @@ export function flat(canvas, p) {
           0.1,
           s.walls[i]
             ? '#050b16'
-            : s.selected === i
-              ? p[3] + 'ae'
-              : highlight.includes(i)
-                ? p[2] + '55'
-                : (a + b) % 2
-                  ? '#07142272'
-                  : '#09132c9a',
+            : v.reach?.includes(i)
+              ? '#457a7f'
+              : s.selected === i
+                ? p[3] + 'ae'
+                : highlight.includes(i)
+                  ? s.id === 'match3'
+                    ? '#ffba47'
+                    : p[2] + '55'
+                  : (a + b) % 2
+                    ? '#07142272'
+                    : '#09132c9a',
         )
       if (s.walls[i] > 1)
         ctx.drawImage(
@@ -136,8 +166,11 @@ export function flat(canvas, p) {
         s.selected !== i
       )
         box(a + 0.028, b + 0.028, 0.94, 0.94, 0.09, '#ffffff0b')
-      if (cursor === i) {
-        ctx.strokeStyle = 'white'
+      if (
+        cursor === i ||
+        (s.id === 'match3' && (s.selected === i || highlight.includes(i)))
+      ) {
+        ctx.strokeStyle = highlight.includes(i) ? '#fff3a7' : 'white'
         ctx.lineWidth = 0.052
         ctx.strokeRect(a + 0.045, b + 0.045, 0.91, 0.91)
       }
@@ -193,6 +226,7 @@ export function flat(canvas, p) {
       const { x, y, shape, color, label } = item
       ctx.save()
       ctx.translate(x + 0.5, y + 0.5)
+      if (item.scale != null) ctx.scale(item.scale, item.scale)
       if (iso) {
         ctx.rotate(-Math.PI / 4)
         ctx.scale(0.76, 1.1)
@@ -264,6 +298,17 @@ export function flat(canvas, p) {
   }
   return {
     draw,
+    project(cell) {
+      const r = canvas.getBoundingClientRect()
+      const u = (cell % 8) - 3.5,
+        v = (cell >> 3) - 3.5
+      const a = iso ? (u - v) * Math.SQRT1_2 : u
+      const b = iso ? (u + v) * Math.SQRT1_2 * 0.6 : v
+      return {
+        x: r.left + ((x + d * (4 + a)) * r.width) / canvas.width,
+        y: r.top + ((y + d * (4 + b)) * r.height) / canvas.height,
+      }
+    },
     pick(a, b) {
       const r = canvas.getBoundingClientRect()
       let u = (((a - r.left) * canvas.width) / r.width - x) / d,

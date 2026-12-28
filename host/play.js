@@ -16,6 +16,10 @@ import { atLevel as stateAt, objective } from '../core/campaign.js'
 import { predictor } from '../core/prediction.js'
 import { music } from './music.js'
 import { chapters } from './chapters.js'
+import { opening } from '../core/opening.js'
+import { cover, decorate, playArea, previewArea } from './cover.js'
+import { timeline, motionAt, showReward } from './match-motion.js'
+import { roomPositions, roomStep, roomView } from './room-step.js'
 import { api, roomClient, hubClient } from './session.js'
 
 export function play(input, root = document, studio = false, onClear) {
@@ -27,20 +31,36 @@ export function play(input, root = document, studio = false, onClear) {
     m = manifest(game)
   const $ = (sel) => root.querySelector(sel),
     cn = $('#surface')
+  const stage = $('#stage')
+  const standalone = !studio && base.profile === 'solo'
+  stage.toggleAttribute('data-solo', standalone)
+  let area
+  const invalidate = () => {
+    area = undefined
+    dirty = true
+  }
+  const art = cover($, pack, standalone && window.waystoneArt, invalidate)
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)')
   const prefs = stored('settings', {
     contrast: false,
-    motion: matchMedia('(prefers-reduced-motion: reduce)').matches,
+    motion: false,
     volume: 40,
     locale: 'en',
     key: 'KeyW',
   })
   prefs.music ??= 12
   prefs.quality ??= 'high'
+  let manualMotion = prefs.motion
+  prefs.motion = reduced.matches || manualMotion
   const online = ['room', 'hub'].includes(game.profile),
     isHub = game.profile === 'hub',
     fixed = pack.clock === 'fixed'
   const privateLocal = pack.secret && game.profile === 'local'
-  let viewer = (game.view === '2d' ? flat : spatial)(cn, themes[game.theme])
+  let viewer = (game.view === '2d' ? flat : spatial)(
+    cn,
+    themes[game.theme],
+    art,
+  )
   const ctl = new AbortController(),
     on = (obj, type, fn) =>
       obj.addEventListener(type, fn, { signal: ctl.signal })
@@ -56,7 +76,25 @@ export function play(input, root = document, studio = false, onClear) {
     noticeTimer,
     audio
   let audioStart = 0
-  let tween = null
+  let tween = null,
+    hint = [],
+    swipe,
+    committed = false
+  let inputs = 0,
+    lastInput
+  let tokenStart,
+    tokens = 0
+  const walking = standalone && pack.id === 'rogue'
+  let stride,
+    direction = Math.PI / 2
+  let saveNotice = ''
+  const taps = new Set()
+  const captured = new Map()
+  const capture = (el, e) => {
+    el.setPointerCapture(e.pointerId)
+    captured.set(e.pointerId, el)
+  }
+  on(stage, 'lostpointercapture', (e) => captured.delete(e.pointerId))
   let cursor = -1,
     seat = 0,
     room,
@@ -95,7 +133,11 @@ export function play(input, root = document, studio = false, onClear) {
     game = journey.select(i)
     if (prev !== game.theme) {
       viewer.dispose()
-      viewer = (game.view === '2d' ? flat : spatial)(cn, themes[game.theme])
+      viewer = (game.view === '2d' ? flat : spatial)(
+        cn,
+        themes[game.theme],
+        art,
+      )
     }
     slot = hash(game)
     cursor = -1
@@ -117,10 +159,10 @@ export function play(input, root = document, studio = false, onClear) {
       setTimeout(() => p.remove(), 1400)
     }
   }
-  const msg = (text) => {
+  const msg = (text, duration = 4200) => {
     $('.notice').textContent = text
     clearTimeout(noticeTimer)
-    noticeTimer = setTimeout(() => ($('.notice').textContent = ''), 4200)
+    noticeTimer = setTimeout(() => ($('.notice').textContent = ''), duration)
   }
   const translate = (en, es) => (prefs.locale === 'es' ? es : en)
   function tone(f, d = 0.12) {
@@ -145,6 +187,11 @@ export function play(input, root = document, studio = false, onClear) {
   function updateTitle() {
     const live = phase === 'play',
       pending = phase === 'room'
+    stage.dataset.phase = phase
+    stage.dataset.theme = game.theme
+    stage.dataset.view = game.view
+    stage.dataset.result = !s.result ? '' : s.winner === 0 ? 'win' : 'loss'
+    $('#reset').hidden = standalone && phase === 'ready'
     $('#banner').hidden = live
     $('.shade').hidden = live
     $('.movePad').hidden =
@@ -195,6 +242,29 @@ export function play(input, root = document, studio = false, onClear) {
       (live ? '' : game.view.toUpperCase() + ' · ') +
       (live ? game.title : pack.name) +
       (room ? ' · ' + room.code : '')
+    if (standalone) {
+      const { action, goal } = opening(game)
+      if (phase === 'ready' || phase === 'pause')
+        $('#objective').textContent = action + ' ' + goal
+      if (phase === 'end' && s.id !== 'story')
+        $('#objective').textContent =
+          s.id === 'runner'
+            ? s.scores[0] + ' m · ' + s.actors[0].badges.length + ' tokens'
+            : 'Score ' + s.scores.join(' / ')
+      $('#status').textContent = !live
+        ? ''
+        : base.stages
+          ? 'Level ' + (journey.index + 1) + ' / ' + base.stages.length
+          : game.title
+      $('h1').classList.toggle('longTitle', $('h1').textContent.length > 22)
+      if (phase === 'pause')
+        $('#play').textContent = translate('Resume', 'Continuar')
+      if (phase !== 'play') {
+        $('#reset').setAttribute('aria-label', 'Home')
+        $('#reset').title = 'Home'
+        $('#reset').textContent = '⌂'
+      }
+    }
     $('.scorebar').hidden = !live
     $('.promptCard').hidden = !live
     $('.packLegend').textContent =
@@ -212,6 +282,10 @@ export function play(input, root = document, studio = false, onClear) {
                 : 'WASD or arrows   ·   Space Action   ·   Shift Guard   ·   Esc Pause'
             : 'Select with tap or arrows   ·   Enter Confirm   ·   1–9 Choices'
     journey.paint($, s, phase, level)
+    if (phase === 'end' && saveNotice)
+      $('#mission').textContent += ' · ' + saveNotice
+    if (standalone && s.id === 'runner')
+      $('.packLegend').textContent = 'Space or tap to jump   ·   Esc to pause'
     if (phase === 'pass') {
       $('h1').textContent =
         translate('Pass to player ', 'Pasa al jugador ') + (s.turn + 1)
@@ -266,13 +340,32 @@ export function play(input, root = document, studio = false, onClear) {
     }
     $('#stage').classList.toggle('titleView', !live)
     $('#stage').classList.toggle('touchGame', fixed)
+    invalidate()
+  }
+  function settleVisuals() {
+    tween = null
+    stride = undefined
+    tokenStart = undefined
+    tokens = s.actors?.[0]?.badges?.length || 0
+    swipe = null
+    hint = []
+    stage.removeAttribute('data-busy')
+    showReward($, viewer, null)
+    $('#burst').replaceChildren()
+    clearTimeout(noticeTimer)
+    $('.notice').textContent = ''
     dirty = true
   }
   function set(p) {
-    tween = null
+    settleVisuals()
     phase = p
     if (p === 'play' && audio) audioStart = audio.currentTime - s.tick / 60
     keys.clear()
+    taps.clear()
+    for (const [id, el] of captured)
+      if (el.hasPointerCapture(id)) el.releasePointerCapture(id)
+    captured.clear()
+    $('#stick span').style.transform = ''
     Object.assign(stick, neutral())
     axes.fill('')
     last = performance.now()
@@ -280,6 +373,15 @@ export function play(input, root = document, studio = false, onClear) {
     updateTitle()
   }
   function reset() {
+    committed = false
+    saveNotice = ''
+    direction = Math.PI / 2
+    inputs = 0
+    lastInput = undefined
+    cursor = -1
+    lastNote = ''
+    lastTotal = 0
+    controls = ''
     predict?.clear()
     sentFinish = false
     positions = []
@@ -293,7 +395,7 @@ export function play(input, root = document, studio = false, onClear) {
     lastBeat = -1
     set('ready')
   }
-  function score() {
+  function score(motion) {
     const privateTurn = privateLocal && (phase !== 'play' || replay)
     const v = display(s, privateLocal ? s.turn : Math.max(0, seat))
     if (privateTurn) {
@@ -304,6 +406,7 @@ export function play(input, root = document, studio = false, onClear) {
       phase === 'play' && !s.spent && !replay
         ? choices(s.id, s.game.talent)
         : []
+    const spent = standalone && phase === 'play' && !replay && s.spent
     const chart = $('#chart')
     chart.hidden = phase !== 'play' || !s.chart || s.id !== 'world'
     if (!chart.hidden && chart.dataset.region !== String(s.zone)) {
@@ -320,7 +423,13 @@ export function play(input, root = document, studio = false, onClear) {
       }
     }
     const total = s.scores.reduce((a, b) => a + b, 0)
-    if (phase === 'play' && total > lastTotal && !replay) {
+    if (
+      phase === 'play' &&
+      total > lastTotal &&
+      !replay &&
+      s.id !== 'match3' &&
+      !walking
+    ) {
       if (total - lastTotal >= 3 || s.id === 'quiz') burst()
       if (fixed) tone(480 + (total % 6) * 55, 0.17)
     }
@@ -343,19 +452,27 @@ export function play(input, root = document, studio = false, onClear) {
       ].includes(s.id)
         ? '♥ ' + (s.hp[active] ?? '–')
         : '',
-      s.n > 1
-        ? s.scores
-            .map(
-              (x, i) =>
-                (pack.clock === 'turn' && s.turn === i ? '▶ ' : '') +
-                'P' +
-                (i + 1) +
-                ' ' +
-                x,
-            )
-            .join('   ')
-        : '◆ ' + s.scores[0],
-      v.info,
+      standalone && s.id === 'runner'
+        ? ''
+        : s.n > 1
+          ? s.scores
+              .map(
+                (x, i) =>
+                  (pack.clock === 'turn' && s.turn === i ? '▶ ' : '') +
+                  'P' +
+                  (i + 1) +
+                  ' ' +
+                  x,
+              )
+              .join('   ')
+          : '◆ ' + (motion?.score ?? s.scores[0]),
+      standalone && s.id === 'runner'
+        ? s.scores[0] +
+          '/' +
+          s.opt.distance +
+          '\u00a0m · ★\u00a0' +
+          s.actors[0].badges.length
+        : v.info,
       room && seat >= 0 ? 'You · P' + (seat + 1) : '',
       seat < 0 ? 'Watching' : '',
     ]
@@ -365,19 +482,31 @@ export function play(input, root = document, studio = false, onClear) {
     if (s.id === 'story') $('.scorebar').hidden = phase !== 'play' || !v.info
     if (s.note !== lastNote) {
       lastNote = s.note
-      if (s.note) msg(s.note)
+      if (
+        phase === 'play' &&
+        s.note &&
+        (s.id !== 'match3' || !motion) &&
+        !(
+          standalone &&
+          (s.note.startsWith('Sky tokens') ||
+            s.note === game.rooms?.[s.chamber]?.name)
+        )
+      )
+        msg(s.note, s.id === 'match3' ? 1050 : 3200)
     }
     const signature = JSON.stringify([
       v.text,
       v.actions,
       power,
+      spent,
       s.turn,
       s.omit,
       mine,
       s.mode,
       replay != null,
     ])
-    if (signature !== controls) {
+    if (signature !== controls && !motion) {
+      area = undefined
       controls = signature
       $('.promptCard').classList.toggle('question', !!v.text)
       $('#text').textContent = v.text || ''
@@ -386,28 +515,64 @@ export function play(input, root = document, studio = false, onClear) {
         const b = document.createElement('button')
         b.dir = 'auto'
         b.textContent = a
+        decorate(b, art, i)
         b.disabled = !mine || !!replay || !!s.omit?.includes(i)
         if (s.mode === i && ['builder', 'sandbox'].includes(s.id))
           b.className = 'active'
-        b.onclick = () =>
-          send({ action: s.id === 'cards' && a === 'Trade lowest' ? 9 : i })
+        const action = s.id === 'cards' && a === 'Trade lowest' ? 9 : i
+        b.dataset.action = action
+        b.onclick = () => send({ action })
         $('#actions').append(b)
       }
       $('#talents').replaceChildren()
+      if (spent) {
+        const label = document.createElement('span')
+        label.textContent = spent + ' used'
+        label.className = 'spent'
+        $('#talents').append(label)
+      }
       for (const i of power) {
         const b = document.createElement('button'),
-          [label, tip] = talents[s.id][i]
+          [label, description] = talents[s.id][i],
+          tip =
+            s.id === 'match3'
+              ? description.replaceAll('gem', 'piece')
+              : description
         b.textContent = (i ? 'E' : 'Q') + '  ·  ' + label
+        if (standalone && matchMedia('(pointer: coarse)').matches)
+          b.textContent = label
+        decorate(b, art, 2 + i)
         b.title = tip
         b.setAttribute('aria-label', label + '. ' + tip)
+        b.dataset.action = 11 + i
         b.onclick = () => send({ action: 11 + i })
         $('#talents').append(b)
       }
     }
     return v
   }
+  // Persist a win in the input that earned it. A hidden tab may never receive
+  // the next animation frame. Replays only display their recorded result.
+  function commitResult() {
+    if (online || replay || !s.result || committed) return
+    committed = true
+    journey.done(s, (text) => {
+      saveNotice = text
+    })
+    if (s.winner === 0 && base.profile === 'solo') onClear?.(s, journey.index)
+  }
+  function finishView(celebrate = true) {
+    commitResult()
+    set('end')
+    if (saveNotice && !base.stages) msg(saveNotice)
+    if (celebrate) {
+      if (s.winner === 0) burst()
+      tone(s.winner === 0 ? 660 : 260, 0.36)
+    }
+  }
   function send(c, k = game.profile === 'local' ? s.turn : Math.max(0, seat)) {
-    if (phase !== 'play' || replay || seat < 0) return
+    if (phase !== 'play' || replay || seat < 0 || tween || stride || s.result)
+      return
     if (!online && s.id === 'rhythm' && audio?.state === 'running') {
       const target = Math.floor((audio.currentTime - audioStart) * 60)
       if (target > s.tick) step(s, Math.min(36000, target - s.tick))
@@ -422,24 +587,62 @@ export function play(input, root = document, studio = false, onClear) {
       return
     }
     const before = s.scores[k]
-    const exchange =
-      !prefs.motion &&
-      s.id === 'match3' &&
-      c.cell !== undefined &&
-      s.selected >= 0
-        ? { old: s.board.slice(), a: s.selected, b: c.cell }
-        : null
-    if (!session.send(k, c)) {
+    const receipts = s.id === 'match3' ? [] : undefined
+    const origin = walking && roomPositions(s)
+    if (!session.send(k, c, receipts)) {
+      if (walking && c.cell !== undefined) {
+        cursor = -1
+        msg('Tap a lit square next to your hero', 1100)
+      }
       if (c.action >= 11 && game.talent && !s.spent)
-        msg(talents[s.id][c.action - 11][1])
+        msg(
+          s.id === 'match3'
+            ? 'Select a piece first'
+            : talents[s.id][c.action - 11][1],
+        )
       return
     }
-    if (exchange && s.selected < 0)
-      tween = {
-        ...exchange,
-        start: performance.now(),
-        matched: s.scores[k] > before,
+    if (!c.axis || c.axis.x || c.axis.y || c.axis.a || c.axis.b) {
+      inputs++
+      lastInput = session.log.at(-1)
+    }
+    commitResult()
+    if (origin) {
+      cursor = -1
+      clearTimeout(noticeTimer)
+      $('.notice').textContent = ''
+      if (origin.room !== s.chamber) direction = Math.PI / 2
+      if (!prefs.motion) {
+        stride = roomStep(origin, s, performance.now(), direction)
+        if (stride) {
+          direction = stride.angle
+          stage.setAttribute('data-busy', '')
+        }
       }
+    }
+    if (receipts) {
+      clearTimeout(noticeTimer)
+      $('.notice').textContent = ''
+      hint = []
+      const first = receipts[0]
+      if (first?.kind === 'hint') {
+        hint = first.cells
+        cursor = hint[1]
+        cn.focus({ preventScroll: true })
+        $('#cursorReadout').textContent =
+          'Hint selected. Confirm the highlighted neighbor.'
+      } else if (first) {
+        cursor = -1
+        lastNote = s.note
+        if (first.kind === 'swap' && !first.valid) msg('No move lost', 1050)
+        else if (prefs.motion || first.kind === 'mix') msg(s.note, 1100)
+        if (!prefs.motion) {
+          tween = timeline(receipts, before, performance.now())
+          stage.setAttribute('data-busy', '')
+          swipe = null
+        }
+      }
+    }
     if (privateLocal && s.turn !== k && !s.result) {
       $('#actions').replaceChildren()
       $('#text').textContent = ''
@@ -447,7 +650,7 @@ export function play(input, root = document, studio = false, onClear) {
       set('pass')
       $('#play').focus()
     }
-    if (c.action >= 11) {
+    if (c.action >= 11 && !receipts) {
       tone(880, 0.24)
       burst()
     }
@@ -538,7 +741,8 @@ export function play(input, root = document, studio = false, onClear) {
     cn.focus({ preventScroll: true })
   }
   function pause() {
-    if (phase === 'play' && !online) set('pause')
+    if (phase === 'play' && !online && s.result && !replay) finishView(false)
+    else if (phase === 'play' && !online) set('pause')
     else if (phase === 'pause') start()
   }
   on($('#play'), 'click', start)
@@ -548,7 +752,7 @@ export function play(input, root = document, studio = false, onClear) {
   })
   on($('#guide'), 'click', () => {
     if (!online && phase === 'play') pause()
-    journey.help(s)
+    journey.help(s, standalone && $('.packLegend').textContent)
   })
   on($('#reset'), 'click', () =>
     phase === 'play' && !online ? pause() : reset(),
@@ -574,7 +778,31 @@ export function play(input, root = document, studio = false, onClear) {
       if (online && fixed) send({ axis: neutral() }, seat)
     }
   })
+  on(document, 'visibilitychange', () => {
+    if (document.hidden && phase === 'play' && !online) pause()
+  })
+  on(reduced, 'change', () => {
+    prefs.motion = manualMotion || reduced.matches
+    const option = document.querySelector('.way-dialog #motion')
+    if (option) {
+      option.checked = prefs.motion
+      option.disabled = reduced.matches
+    }
+    if (prefs.motion) settleVisuals()
+    updateTitle()
+  })
   on(cn, 'pointerdown', (e) => {
+    if (
+      phase !== 'play' ||
+      e.button !== 0 ||
+      tween ||
+      stride ||
+      s.result ||
+      replay
+    )
+      return
+    if (s.id === 'match3' && !e.isPrimary) return
+    if (s.id === 'runner') return send({ cell: 1 })
     const cell = viewer.pick(e.clientX, e.clientY)
     if (cell >= 0 && s.id === 'rhythm') {
       send({ action: Math.floor((cell % 8) / 2) })
@@ -583,8 +811,30 @@ export function play(input, root = document, studio = false, onClear) {
     if (cell >= 0) {
       cursor = cell
       send({ cell })
+      if (s.id === 'match3' && s.selected === cell && !tween) {
+        capture(cn, e)
+        swipe = { id: e.pointerId, cell }
+      }
       dirty = true
     }
+  })
+  on(cn, 'lostpointercapture', (e) => {
+    if (swipe?.id === e.pointerId) swipe = null
+  })
+  on(cn, 'pointerup', (e) => {
+    if (swipe?.id !== e.pointerId) return
+    const from = swipe.cell
+    swipe = null
+    const to = viewer.pick(e.clientX, e.clientY)
+    if (to < 0 || from !== s.selected || to === from) return
+    const dx = (to % 8) - (from % 8),
+      dy = (to >> 3) - (from >> 3)
+    if (Math.abs(dx) !== Math.abs(dy))
+      send({
+        cell:
+          from +
+          (Math.abs(dx) > Math.abs(dy) ? Math.sign(dx) : Math.sign(dy) * 8),
+      })
   })
   const pressed = (...codes) => Number(codes.some((c) => keys.has(c)))
   function key(e) {
@@ -599,7 +849,7 @@ export function play(input, root = document, studio = false, onClear) {
       pause()
       return
     }
-    if (phase !== 'play') return
+    if (phase !== 'play' || tween || stride || s.result) return
     if (e.target.closest?.('button') && ['Enter', 'Space'].includes(e.code))
       return
     if (
@@ -613,6 +863,10 @@ export function play(input, root = document, studio = false, onClear) {
       ].includes(e.code)
     )
       e.preventDefault()
+    if (standalone && s.id === 'runner' && e.code === binding('Action')) {
+      if (!e.repeat) send({ cell: 1 })
+      return
+    }
     keys.add(e.code)
     if (e.repeat) return
     if (game.talent && ['KeyQ', 'KeyE'].includes(e.code))
@@ -654,9 +908,14 @@ export function play(input, root = document, studio = false, onClear) {
   on(window, 'keyup', (e) => keys.delete(e.code))
   for (const k of ['a', 'b']) {
     const btn = $('#pad' + k.toUpperCase())
+    if (s.id === 'runner') {
+      if (k === 'a') on(btn, 'click', () => send({ cell: 1 }))
+      continue
+    }
     on(btn, 'pointerdown', (e) => {
-      btn.setPointerCapture(e.pointerId)
+      capture(btn, e)
       stick[k] = true
+      taps.add(k)
     })
     on(btn, 'lostpointercapture', () => (stick[k] = false))
   }
@@ -673,7 +932,7 @@ export function play(input, root = document, studio = false, onClear) {
       'translate(' + stick.x * 32 + 'px,' + stick.y * 32 + 'px)'
   }
   on(joy, 'pointerdown', (e) => {
-    joy.setPointerCapture(e.pointerId)
+    capture(joy, e)
     drag(e)
   })
   on(joy, 'pointermove', drag)
@@ -721,12 +980,12 @@ export function play(input, root = document, studio = false, onClear) {
         y: val(1, y + (arrows ? pressed('ArrowDown') - pressed('ArrowUp') : 0)),
         a: !!(
           pressed(k ? 'Enter' : binding('Action')) ||
-          (!k && stick.a) ||
+          (!k && (stick.a || taps.has('a'))) ||
           pad?.buttons[0]?.pressed
         ),
         b: !!(
           pressed(k ? 'Slash' : binding('Guard')) ||
-          (!k && stick.b) ||
+          (!k && (stick.b || taps.has('b'))) ||
           pad?.buttons[1]?.pressed
         ),
       }
@@ -766,7 +1025,7 @@ export function play(input, root = document, studio = false, onClear) {
     const checked = restore(data.session)
     unlock()
     if (watch) {
-      session = record(game)
+      session = record(game, data.session)
       replay = data.session
       replayPos = 0
     } else {
@@ -774,6 +1033,9 @@ export function play(input, root = document, studio = false, onClear) {
       replay = null
     }
     s = session.s
+    committed = false
+    inputs = 0
+    lastInput = undefined
     set('play')
   }
   function options() {
@@ -799,6 +1061,16 @@ export function play(input, root = document, studio = false, onClear) {
         prefs.iso = q('#iso').checked
         save()
       }
+    }
+    if (standalone) {
+      q('#contrast').parentElement.hidden = !['match3', 'rhythm'].includes(s.id)
+      if (art.motif) q('#contrast').nextSibling.textContent = ' Numbered pieces'
+      const tableCamera =
+        game.view === '3d' && s.id !== 'runner' && !display(s).text
+      for (const id of ['#overhead', '#orbit'])
+        q(id).parentElement.hidden = !tableCamera
+      if (q('#iso')) q('#iso').parentElement.hidden = !!display(s).text
+      q('#keymap').closest('details').hidden = !fixed
     }
     q('#paceLabel').hidden = game.profile !== 'solo' || !fixed
     q('#pace').value = String(prefs.pace || 1)
@@ -845,6 +1117,12 @@ export function play(input, root = document, studio = false, onClear) {
       prefs.quality = e.target.value
       save()
     }
+    if (standalone)
+      q('#hideGhost').parentElement.hidden = ![
+        'runner',
+        'race',
+        'flight',
+      ].includes(s.id)
     q('#hideGhost').checked = !!prefs.hideGhost
     q('#hideGhost').onchange = (e) => {
       prefs.hideGhost = e.target.checked
@@ -874,8 +1152,10 @@ export function play(input, root = document, studio = false, onClear) {
     }
     for (const k of ['contrast', 'motion', 'overhead']) {
       q('#' + k).checked = prefs[k]
+      if (k === 'motion') q('#motion').disabled = reduced.matches
       q('#' + k).onchange = (e) => {
         prefs[k] = e.target.checked
+        if (k === 'motion') manualMotion = prefs.motion
         save()
       }
     }
@@ -934,7 +1214,7 @@ export function play(input, root = document, studio = false, onClear) {
     }
     function save() {
       try {
-        store('settings', prefs)
+        store('settings', { ...prefs, motion: manualMotion })
       } catch {
         note('Settings could not be saved on this device.')
       }
@@ -1058,17 +1338,25 @@ export function play(input, root = document, studio = false, onClear) {
     }
   }
   on($('#prefs'), 'click', options)
-  const observer = new ResizeObserver(() => (dirty = true))
-  observer.observe(cn)
+  const observer = new ResizeObserver(invalidate)
+  for (const sel of [
+    '#surface',
+    '.scorebar',
+    '.promptCard',
+    '.movePad',
+    '.overlay',
+    '#keepsake',
+  ])
+    observer.observe($(sel))
   function loop(time) {
-    const dt = Math.min(0.1, (time - last) / 1000)
+    const dt = Math.max(0, Math.min(0.1, (time - last) / 1000))
     last = time
     elapsed += dt
     sound?.pump(phase === 'play', game.settings.bpm || 92)
     if (phase === 'play') {
       if (replay) {
         acc += dt
-        while (acc >= 1 / 60 && replay) {
+        while (acc + 1e-9 >= 1 / 60 && replay) {
           acc -= 1 / 60
           while (
             replayPos < replay.log.length &&
@@ -1093,13 +1381,15 @@ export function play(input, root = document, studio = false, onClear) {
         }
       } else if (fixed || pack.clock === 'audio') {
         if (fixed) sample()
+        if (online && !ghost) taps.clear()
         if (ghost) {
           acc += dt
           const local = s.actors[seat]
-          while (acc >= 1 / 60 && !s.result) {
+          while (acc + 1e-9 >= 1 / 60 && !s.result) {
             acc -= 1 / 60
             for (const [i, a] of s.actors.entries()) if (i !== seat) a.dist = 0
             step(s)
+            taps.clear()
           }
           for (const pos of positions) {
             const a = s.actors[pos.seat]
@@ -1121,9 +1411,10 @@ export function play(input, root = document, studio = false, onClear) {
             if (target > s.tick) step(s, Math.min(36000, target - s.tick))
           } else {
             acc += dt * (game.profile === 'solo' && fixed ? prefs.pace || 1 : 1)
-            while (acc >= 1 / 60) {
+            while (acc + 1e-9 >= 1 / 60) {
               acc -= 1 / 60
               step(s)
+              taps.clear()
             }
           }
           if (s.id === 'rhythm') {
@@ -1136,14 +1427,28 @@ export function play(input, root = document, studio = false, onClear) {
         }
         dirty = true
       }
-      if (!online && s.result && phase === 'play') {
-        journey.done(s, msg)
-        if(s.winner===0 && base.profile==='solo') onClear?.(s,journey.index)
-        if (s.winner === 0) burst()
-        tone(s.winner === 0 ? 660 : 260, 0.36)
-        set('end')
-      }
+      if (!online && !replay && s.result && phase === 'play') commitResult()
     }
+    const motion = motionAt(tween, time)
+    if (stride && time >= stride.end) {
+      stride = undefined
+      stage.removeAttribute('data-busy')
+      dirty = true
+    }
+    if (tween && !motion) {
+      tween = null
+      stage.removeAttribute('data-busy')
+      dirty = true
+    }
+    if (
+      !motion &&
+      !stride &&
+      !online &&
+      !replay &&
+      s.result &&
+      phase === 'play'
+    )
+      finishView()
     const animateCast =
       !!game.avatar &&
       game.avatar !== 'bramble' &&
@@ -1151,7 +1456,7 @@ export function play(input, root = document, studio = false, onClear) {
       phase !== 'pause' &&
       phase !== 'room'
     if (dirty || animateCast) {
-      const v = score()
+      const v = score(motion)
       if (animateCast) v.motionDt = dt
       if (online && s.actors && fixed)
         for (const p of s.actors) {
@@ -1171,31 +1476,41 @@ export function play(input, root = document, studio = false, onClear) {
         if (point && index !== -1) v.items[index] = { ...me, ...point }
       }
       if (phase === 'play' && !replay) journey.overlay(v, s, prefs.hideGhost)
-      if (tween) {
-        const { old, a, b, start, matched } = tween,
-          f = Math.min(1, Math.max(0, (time - start) / 310))
-        if (f < 0.42 || !matched) {
-          const t = matched ? f / 0.42 : Math.sin(f * Math.PI)
-          v.items = old.map((value, i) => {
-            const dest = i === a ? b : i === b ? a : i
-            return {
-              x: (i % 8) + ((dest % 8) - (i % 8)) * t,
-              y: (i >> 3) + ((dest >> 3) - (i >> 3)) * t,
-              shape: 'gem' + value,
-              color: value + 2,
-            }
-          })
-        } else {
-          const fall = (1 - (f - 0.42) / 0.58) ** 2
-          v.items.forEach((m, i) => {
-            if (m.color !== old[i] + 2) m.y -= fall * 0.72
-          })
-        }
-        if (f >= 1) tween = null
-      }
+      if (motion) v.items = motion.items
+      if (walking) roomView(v, s, stride, time, direction)
+      if (s.id === 'match3') v.highlight = motion?.cells || hint
       v.power = phase === 'play' && game.talent && !s.spent
+      if (standalone && phase === 'play' && !v.text)
+        v.area = area ??= playArea($)
+      else if (standalone && !art.scene && phase !== 'play')
+        v.area = area ??= previewArea($)
       viewer.draw(s, v, phase === 'ready' || phase === 'room', prefs, cursor)
-      dirty = !!tween
+      if (s.id === 'match3') showReward($, viewer, motion)
+      if (
+        standalone &&
+        s.id === 'runner' &&
+        phase === 'play' &&
+        !prefs.motion &&
+        !replay
+      ) {
+        const count = s.actors[0].badges.length
+        if (count > tokens) tokenStart = time
+        tokens = count
+        if (tokenStart !== undefined) {
+          const t = Math.min(1, (time - tokenStart) / 490)
+          showReward($, viewer, {
+            token: true,
+            origin: 41,
+            flight: Math.min(1, 0.001 + t / 0.77),
+            pulse: t < 0.77 ? 0 : Math.sin((Math.PI * (t - 0.77)) / 0.23),
+          })
+          if (t === 1) {
+            tokenStart = undefined
+            showReward($, viewer, null)
+          }
+        }
+      }
+      dirty = !!(tween || stride)
     }
     frame = requestAnimationFrame(loop)
   }
@@ -1217,6 +1532,49 @@ export function play(input, root = document, studio = false, onClear) {
       audio?.close()
     },
     snapshot: () => s,
+    // Only the standalone solo review URL exposes this read-only snapshot.
+    // The reviewer still has to hit the rendered controls to make a move.
+    inspect(cell) {
+      if (!standalone) return
+      if (cell === 'trace') {
+        const { game: _, ...trace } = session.save()
+        return trace
+      }
+      const p = s.actors?.[0]
+      let target
+      if (Number.isInteger(cell) && cell >= 0 && cell < 64) {
+        const { x, y } = viewer.project(cell)
+        target = { x, y, hit: viewer.pick(Math.round(x), Math.round(y)) }
+      }
+      return {
+        phase,
+        level: journey.index,
+        tick: s.tick,
+        seq: s.seq,
+        inputs,
+        last: lastInput && structuredClone(lastInput),
+        score: s.scores[0],
+        selected: s.selected,
+        left: s.left,
+        result: s.result,
+        room: s.chamber,
+        hero: s.hero,
+        key: s.inventory?.key,
+        hearts: s.hp[0],
+        busy: !!(tween || stride),
+        reduced: !!prefs.motion,
+        target,
+        actor: p && {
+          x: p.x,
+          y: p.y,
+          ground: p.ground,
+          tokens: p.badges?.length,
+          gate: p.progress,
+          alt: p.alt,
+        },
+        memory: viewer.memory?.(),
+      }
+    },
     diagnostic() {
       return {
         version: 1,

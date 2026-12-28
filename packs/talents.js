@@ -12,9 +12,9 @@ const warp = (a, b) => {
   delete a.aim
 }
 const setters = {
-  match3(s, k) {
+  match3(s, k, actor, receipts) {
     if (s.selected < 0) return false
-    sweep(s, k)
+    sweep(s, k, receipts)
   },
   lines(s, k) {
     if (!k) s.echo = true
@@ -330,11 +330,11 @@ function launch(p) {
 function pull(s, p) {
   for (const u of s.drops) warp(u, p)
 }
-export function spend(s, k) {
+export function spend(s, k, receipts) {
   if (s.turn || s.spent || !choices(s.id, s.game.talent).includes(k))
     return false
   const before = s.note
-  if (setters[s.id](s, k, s.actors?.[0]) === false) return false
+  if (setters[s.id](s, k, s.actors?.[0], receipts) === false) return false
   s.spent = talents[s.id][k][0]
   if (before === s.note) s.note = s.spent + ' activated'
   s.spark = 30

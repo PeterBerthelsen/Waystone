@@ -26,6 +26,7 @@ const commands = [
   'play',
   'resume',
   'verify',
+  'review',
   'repair',
   'export',
   'launch',
@@ -301,6 +302,16 @@ async function action(op, opt = {}) {
       child(join(dir, file))
   }
   setup()
+  if (
+    op === 'review' &&
+    opt.browser &&
+    !['chrome', 'chromium', 'webkit'].includes(opt.browser)
+  )
+    fail(
+      'BROWSER',
+      'Unknown review browser.',
+      'Use --browser chrome, chromium or webkit.',
+    )
   const { workflow } = await import('./agent/flow.mjs')
   const result = await workflow(op, opt, {
     dir,
@@ -343,6 +354,7 @@ async function invoke(op, opt) {
       error: {
         code: e.code || 'BUILD',
         message: e.message,
+        ...(e.report && { report: e.report }),
         hint:
           e.hint ||
           'Run doctor, check your brief against list, and retry or resume.',
@@ -356,16 +368,20 @@ if (process.argv[2] === 'mcp') {
   const tools = commands.map((op) => ({
     name: 'waystone_' + op,
     description: {
-      play: 'Build, verify, export and open a game.',
-      build: 'Build, verify and export an offline game without opening it.',
-      resume: 'Continue a saved project.',
+      play: 'Create a new game and open it on this desktop.',
+      build: 'Build a new game from a brief and export an offline HTML file.',
+      resume: 'Resume work on a saved game after an interruption.',
       doctor: 'Discover local hardware and inference.',
       setup: 'Install locked dependencies.',
       list: 'List supported game genres.',
-      verify: 'Solve and replay each stage.',
-      repair: 'Try alternative seeds without changing explicit pins.',
-      export: 'Verify and re-export HTML.',
-      launch: 'Open a verified game.',
+      verify:
+        'Verify a saved game by solving every stage and checking its winning replay.',
+      review:
+        'Test the exported controls with phone taps. Save screenshots and a report at three screen sizes.',
+      repair: 'Repair an unsolved stage while preserving requested settings.',
+      export:
+        'Rebuild the HTML of an existing project after edits or a change of art.',
+      launch: 'Open an existing game on this desktop.',
       specialist: 'Fetch a checksum-pinned optional model.',
     }[op],
     inputSchema: {
@@ -380,7 +396,17 @@ if (process.argv[2] === 'mcp') {
                 ...(['build', 'play'].includes(op)
                   ? { brief: { type: 'string' } }
                   : {}),
-                model: { type: 'string' },
+                ...(['build', 'play', 'export'].includes(op)
+                  ? { art: { type: 'string', enum: ['painted', 'compact'] } }
+                  : {}),
+                ...(op === 'review'
+                  ? {
+                      browser: {
+                        type: 'string',
+                        enum: ['chrome', 'chromium', 'webkit'],
+                      },
+                    }
+                  : { model: { type: 'string' } }),
               },
       required:
         op === 'specialist'
@@ -418,7 +444,7 @@ if (process.argv[2] === 'mcp') {
           ? m.params.protocolVersion
           : '2025-11-25',
         capabilities: { tools: {} },
-        serverInfo: { name: 'waystone', version: '1.0.0' },
+        serverInfo: { name: 'waystone', version: read('package.json').version },
       }
     else if (m.method === 'ping') reply.result = {}
     else if (m.method === 'tools/list') reply.result = { tools }
@@ -432,7 +458,9 @@ if (process.argv[2] === 'mcp') {
         !Object.entries(args).every(
           ([k, v]) =>
             Object.hasOwn(tool.inputSchema.properties, k) &&
-            typeof v === 'string',
+            typeof v === 'string' &&
+            (!tool.inputSchema.properties[k].enum ||
+              tool.inputSchema.properties[k].enum.includes(v)),
         ) ||
         tool.inputSchema.required.some((k) => !args[k])
       )
@@ -453,9 +481,11 @@ if (process.argv[2] === 'mcp') {
   const opts = {}
   for (let i = 0; i < args.length; i++) {
     const k = args[i]
-    if (k === '--open' && op !== 'verify') opts.open = true
+    if (k === '--open' && !['verify', 'review'].includes(op)) opts.open = true
     else if (
-      ['--project', '--model', '--brief', '--name'].includes(k) &&
+      (['--project', '--model', '--brief', '--name'].includes(k) ||
+        (k === '--browser' && op === 'review') ||
+        (k === '--art' && ['build', 'play', 'export'].includes(op))) &&
       args[i + 1] &&
       !args[i + 1].startsWith('--')
     )

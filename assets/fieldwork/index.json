@@ -1,0 +1,434 @@
+[
+  {
+    "file": "bright/adventurer-gems/amethyst-nodule.webp",
+    "source": "bright-adventurer-gems-amethyst-nodule",
+    "bytes": 32524,
+    "sha256": "842996df3d7b191b8433eb59cdf760a9e9a3c3a892afe7c15a9ff0b1f2775b49"
+  },
+  {
+    "file": "bright/adventurer-gems/blue-heart.webp",
+    "source": "bright-adventurer-gems-blue-heart",
+    "bytes": 27382,
+    "sha256": "62ed03b3af0b4854de5cec6498213c34b4e52d4825d93abd9751542cbdb2eefd"
+  },
+  {
+    "file": "bright/adventurer-gems/citrine-cut.webp",
+    "source": "bright-adventurer-gems-citrine-cut",
+    "bytes": 23992,
+    "sha256": "27b4faceff442d12db251bdbd355e45f9b9cf32301c32c2e2d732cd410727829"
+  },
+  {
+    "file": "bright/adventurer-gems/emerald-drop.webp",
+    "source": "bright-adventurer-gems-emerald-drop",
+    "bytes": 25056,
+    "sha256": "6d582d7d30a6eba7dd983250026a2306fd6972feb73ea8b54b503842c9f8f72e"
+  },
+  {
+    "file": "bright/adventurer-gems/ivory-moon.webp",
+    "source": "bright-adventurer-gems-ivory-moon",
+    "bytes": 23334,
+    "sha256": "3011aebb398bdddbf6647172a8ff2278fa9a38b3c18b94569fd748ee5b6e1d17"
+  },
+  {
+    "file": "bright/adventurer-gems/rose-quartz.webp",
+    "source": "bright-adventurer-gems-rose-quartz",
+    "bytes": 29652,
+    "sha256": "7333bee510c68e964e9f3e096ec58c2a97216d846f263009798c63b910894f5b"
+  },
+  {
+    "file": "bright/appleacre-valley/appleacre-valley.webp",
+    "source": "bright-appleacre-valley",
+    "bytes": 322844,
+    "sha256": "92d151150cd6f427867d296546cba0cc14b2d52ad2808a96a917df28e0468f53"
+  },
+  {
+    "file": "bright/arcade/boomerang.webp",
+    "source": "bright-arcade-boomerang",
+    "bytes": 11190,
+    "sha256": "90a6a4bcc3ded2c438f672c45b13b97f23763f2a4954d82bbde118c8067386bc"
+  },
+  {
+    "file": "bright/armory/knight-shield.webp",
+    "source": "bright-armory-knight-shield",
+    "bytes": 32656,
+    "sha256": "3433965117a7108b26843b8411314a8cdcf3f496724ba19064227532594dcd04"
+  },
+  {
+    "file": "bright/astral/tucker-robot.webp",
+    "source": "bright-astral-tucker-robot",
+    "bytes": 50290,
+    "sha256": "2e6e711b443a0d9e68edfc6f04efc0d8dc3e66319ec1e09b688d6de9e3a6bb01"
+  },
+  {
+    "file": "bright/board-boosters/disco-wheel.webp",
+    "source": "bright-board-boosters-disco-wheel",
+    "bytes": 19694,
+    "sha256": "4641a9df3b16fd4f17fc83cbdbc53d8237c9466246f2873c183776d964407154"
+  },
+  {
+    "file": "bright/board-boosters/glove.webp",
+    "source": "bright-board-boosters-glove",
+    "bytes": 11210,
+    "sha256": "be585cbb8107def7fb7de6135d8b7b6350cae85f481322c31562497d9ccb96be"
+  },
+  {
+    "file": "bright/board-boosters/shuffle.webp",
+    "source": "bright-board-boosters-shuffle",
+    "bytes": 18752,
+    "sha256": "933cd1723a9bcd0d6053b2c06dcccc4391a125b1679dc87314d493d3b498f350"
+  },
+  {
+    "file": "bright/board-boosters/wand.webp",
+    "source": "bright-board-boosters-wand",
+    "bytes": 13784,
+    "sha256": "f8fd88ba9eef02c880acf741067de1784aa20d53265923c9a2a8adeb208e687d"
+  },
+  {
+    "file": "bright/camp-packs/ember-pack.webp",
+    "source": "bright-camp-packs-ember-pack",
+    "bytes": 40704,
+    "sha256": "6a8a71ac68d5f3f8358cbe18318f5c03528a8a39fc8ab621690e7b73c06ded06"
+  },
+  {
+    "file": "bright/camp-packs/nocturne-pack.webp",
+    "source": "bright-camp-packs-nocturne-pack",
+    "bytes": 41520,
+    "sha256": "de96360c25d7384f2a998716ba928a50e4bb46c40729149f671068e72b1ba0f6"
+  },
+  {
+    "file": "bright/camp-packs/root-pack.webp",
+    "source": "bright-camp-packs-root-pack",
+    "bytes": 39754,
+    "sha256": "874316a8f84182a5a599d00955e3772cb5e471897acb92816860eebd5d1658d2"
+  },
+  {
+    "file": "bright/camp-packs/storm-pack.webp",
+    "source": "bright-camp-packs-storm-pack",
+    "bytes": 46204,
+    "sha256": "42a9cf088125d7ca05c38bba116a08a47ac3bb95d4e34d7db8ca3fbe63534fc3"
+  },
+  {
+    "file": "bright/cliffside/harbor-house.webp",
+    "source": "bright-cliffside-harbor-house",
+    "bytes": 67562,
+    "sha256": "ac964ec9946c1ff54b495c667cd77c4218047b2667aaf5b4b6c8889a6cbd66ec"
+  },
+  {
+    "file": "bright/cliffside/lighthouse.webp",
+    "source": "bright-cliffside-lighthouse",
+    "bytes": 52550,
+    "sha256": "ede3548cde8cfcba1ad89c19f0709811fe09a6a763497624f8398c9c3e73b230"
+  },
+  {
+    "file": "bright/cliffside/watchtower.webp",
+    "source": "bright-cliffside-watchtower",
+    "bytes": 60744,
+    "sha256": "a7b6185c2fbefe47558c2eb7d450da3332d9cfd51bc8d8cf16baa6d0337b6063"
+  },
+  {
+    "file": "bright/clockwork-kit/pocket-dynamo.webp",
+    "source": "bright-clockwork-kit-pocket-dynamo",
+    "bytes": 18208,
+    "sha256": "a777c851a4231d45d1743813f117eaf3ba2834f53f148d8dfa056c416be56d44"
+  },
+  {
+    "file": "bright/clockwork-kit/steam-fist.webp",
+    "source": "bright-clockwork-kit-steam-fist",
+    "bytes": 33378,
+    "sha256": "f9d009f8f043ba4a6248e945e00f956703d06ce22aabd7be19cfdf77879d77f2"
+  },
+  {
+    "file": "bright/common-room/record-player.webp",
+    "source": "bright-common-room-record-player",
+    "bytes": 19786,
+    "sha256": "f983302b974a682bfadae443146e4b594be125146584575a6d9f6dc34835bbeb"
+  },
+  {
+    "file": "bright/delivery/compass.webp",
+    "source": "bright-delivery-compass",
+    "bytes": 44828,
+    "sha256": "abe5112f88acaf9680549fed3f21fec7fb1f0a79b833f612c97a0f5f8144d061"
+  },
+  {
+    "file": "bright/delivery/letter.webp",
+    "source": "bright-delivery-letter",
+    "bytes": 31614,
+    "sha256": "7650cd0d40b3c00f279222e3932171c38d55da0e69210f1112c6961ac266336e"
+  },
+  {
+    "file": "bright/delivery/recipe-book.webp",
+    "source": "bright-delivery-recipe-book",
+    "bytes": 46104,
+    "sha256": "7bca13928ea5b74b20a0f0ad14edeb8ab1881ad5bda1157ee9e499ef35336562"
+  },
+  {
+    "file": "bright/delivery/route-map.webp",
+    "source": "bright-delivery-route-map",
+    "bytes": 46982,
+    "sha256": "a98f336f7c90c3b2d1270c9a79eccecb3d16b0ef08cf2543bb99496f08da630a"
+  },
+  {
+    "file": "bright/delivery/wing-star.webp",
+    "source": "bright-delivery-wing-star",
+    "bytes": 32584,
+    "sha256": "243235df7603d52dfb0a02fd8a7599986551b4520e60a49a5e6066c42a2d93bd"
+  },
+  {
+    "file": "bright/dragon-valley/dragon-valley.webp",
+    "source": "bright-dragon-valley",
+    "bytes": 436224,
+    "sha256": "df4ae6d4dddf9a4d7c5160803e1d2257984785d4b532122cdca3e96d2679b973"
+  },
+  {
+    "file": "bright/farm-road/blue-cart.webp",
+    "source": "bright-farm-road-blue-cart",
+    "bytes": 72730,
+    "sha256": "9232239fc7a1d011faa04321f1d42a6de697a9db2f185819fd29b1ef3445c96b"
+  },
+  {
+    "file": "bright/games-night/card-hand.webp",
+    "source": "bright-games-night-card-hand",
+    "bytes": 25500,
+    "sha256": "39498161617808ade1e5181c857630a5e5c851152c78d5b1a82766170d89ce19"
+  },
+  {
+    "file": "bright/games-night/knight.webp",
+    "source": "bright-games-night-knight",
+    "bytes": 26862,
+    "sha256": "de2b069665c26f6719865e9efdda6dedb686ba145bfd481a5cac7003f41016bb"
+  },
+  {
+    "file": "bright/games-night/marbles.webp",
+    "source": "bright-games-night-marbles",
+    "bytes": 34490,
+    "sha256": "2bc8e14882df32448c74b28114ed04f7f0da89cfca5b2215a77f5a6dc45d4f48"
+  },
+  {
+    "file": "bright/garden-shed/watering-can.webp",
+    "source": "bright-garden-shed-watering-can",
+    "bytes": 21460,
+    "sha256": "e6a7077582d4f51a47ff04a60a019146ef784340c072bc404b5561ec9fd08aa4"
+  },
+  {
+    "file": "bright/harbor-valley/harbor-valley.webp",
+    "source": "bright-harbor-valley",
+    "bytes": 369924,
+    "sha256": "404f89af765b484ab68b7dba50544ae332be481fa6581d9cefbc42cb4ebcdafe"
+  },
+  {
+    "file": "bright/lap-of-honor/lap-of-honor.webp",
+    "source": "bright-lap-of-honor",
+    "bytes": 411242,
+    "sha256": "d445fbe19d33dbc70b462e45add3d8643f7bc6f3f2adb014ae5d1c1b24f73c64"
+  },
+  {
+    "file": "bright/last-lantern/last-lantern.webp",
+    "source": "bright-last-lantern",
+    "bytes": 492022,
+    "sha256": "6c4a97ff813ec6e76ee7167fd45bf76f98ef50fe6f9af94020c7ac4dce24fbe7"
+  },
+  {
+    "file": "bright/lost-causeway/broken-column.webp",
+    "source": "bright-lost-causeway-broken-column",
+    "bytes": 28618,
+    "sha256": "3d5ffbdb3ef2f54c56a1e663431b29acc82bd7e9c12f7d4c3784fa11e58af54b"
+  },
+  {
+    "file": "bright/lost-causeway/ruin-door.webp",
+    "source": "bright-lost-causeway-ruin-door",
+    "bytes": 75446,
+    "sha256": "62c0b29cb79fe9b7fd3c10335fded553a9df0083d55f8d7a78a99fbcf357afc8"
+  },
+  {
+    "file": "bright/orchard/grape-cluster.webp",
+    "source": "bright-orchard-grape-cluster",
+    "bytes": 33620,
+    "sha256": "a72b74548a1f23f8b305582e500fb93b0c01d0e7ee9efe453ce56b7af0a0bece"
+  },
+  {
+    "file": "bright/orchard/pear.webp",
+    "source": "bright-orchard-pear",
+    "bytes": 22180,
+    "sha256": "6095a9794f9bff397d420696ef1d3185262fefa648df2a8b74ba87dc169c32c7"
+  },
+  {
+    "file": "bright/orchard/pineapple.webp",
+    "source": "bright-orchard-pineapple",
+    "bytes": 38516,
+    "sha256": "380689b0315ace1475605b7665b3cdce50f73045cec2ed5391407e8f4ab45fd3"
+  },
+  {
+    "file": "bright/orchard/red-apple.webp",
+    "source": "bright-orchard-red-apple",
+    "bytes": 26586,
+    "sha256": "397e9aa467df401bd3c2ff1534cfefb1b7b20331c695e3936b50f70ccd837c8e"
+  },
+  {
+    "file": "bright/orchard/yellow-banana.webp",
+    "source": "bright-orchard-yellow-banana",
+    "bytes": 16034,
+    "sha256": "bdb3cb10321b4cabc3ff374e1be31bff579ba4aa448652ce2615565390d37ebb"
+  },
+  {
+    "file": "bright/patisserie/berry-slice.webp",
+    "source": "bright-patisserie-berry-slice",
+    "bytes": 55760,
+    "sha256": "28d1a371812eb618fdc244459c5a425e0cdb48930cd0897c63437895ef13380e"
+  },
+  {
+    "file": "bright/patisserie/blueberry-cupcake.webp",
+    "source": "bright-patisserie-blueberry-cupcake",
+    "bytes": 52478,
+    "sha256": "e049b250ac46ed63c3be1096cc9ae930ddc804c920a54cac8ec3af5b57e28705"
+  },
+  {
+    "file": "bright/patisserie/croissant.webp",
+    "source": "bright-patisserie-croissant",
+    "bytes": 47318,
+    "sha256": "841245d40874a19102b779a262810c1c49a2fafa5fe3ee0c350446b2e276d5e6"
+  },
+  {
+    "file": "bright/patisserie/ice-cream.webp",
+    "source": "bright-patisserie-ice-cream",
+    "bytes": 42798,
+    "sha256": "2f44cd841f12dd8c70c930939610ba0fbb7000a44dca05a6225f19e57c86d39c"
+  },
+  {
+    "file": "bright/patisserie/mint-macaron.webp",
+    "source": "bright-patisserie-mint-macaron",
+    "bytes": 44172,
+    "sha256": "cb4734fc390425f16567cc60c4091ce881c01f3240cbb266695ec0dddb5e3324"
+  },
+  {
+    "file": "bright/patisserie/pink-doughnut.webp",
+    "source": "bright-patisserie-pink-doughnut",
+    "bytes": 47332,
+    "sha256": "f9a67ee4a8106b9dc6275ea30b6de07cf8d785d9a0ca178a3abeb065ba2057d2"
+  },
+  {
+    "file": "bright/patisserie/pretzel.webp",
+    "source": "bright-patisserie-pretzel",
+    "bytes": 62000,
+    "sha256": "b3f312127718c4634c911f9e13c92bea7ed48112ad1f4ac2c2f4e2fe8a2531e9"
+  },
+  {
+    "file": "bright/pit-lane/formula.webp",
+    "source": "bright-pit-lane-formula",
+    "bytes": 47758,
+    "sha256": "d0a066844b20188c3c1ec44095c6c1135b607498ccfa8a941a597347ca6f1741"
+  },
+  {
+    "file": "bright/pocket-dragons/cloud-serpent.webp",
+    "source": "bright-pocket-dragons-cloud-serpent",
+    "bytes": 84134,
+    "sha256": "b6f780f68c08649dbfae8fd5f528fd0542f555436e5d5fc05e6f6dfb8fe51883"
+  },
+  {
+    "file": "bright/pocket-dragons/crystal-drake.webp",
+    "source": "bright-pocket-dragons-crystal-drake",
+    "bytes": 91630,
+    "sha256": "e5a20d371a27402a47e9b55acb30131e5d35a6671e59e8464e38cf41edf832c6"
+  },
+  {
+    "file": "bright/pocket-dragons/moss-dragon.webp",
+    "source": "bright-pocket-dragons-moss-dragon",
+    "bytes": 86822,
+    "sha256": "5d337de510ddc068814484ceaf7469dd9cd96029743183fe5d278e6439b92bbe"
+  },
+  {
+    "file": "bright/pocket-farm/basket.webp",
+    "source": "bright-pocket-farm-basket",
+    "bytes": 57840,
+    "sha256": "aa86010d4f508e0ea5701e5db07e947da15071499f4e9dc950be69534b33008a"
+  },
+  {
+    "file": "bright/pocket-farm/blueberry.webp",
+    "source": "bright-pocket-farm-blueberry",
+    "bytes": 41302,
+    "sha256": "6c004535209cd7418eabc2ced75734fa4787925c188e68813c2ab2b2425969b7"
+  },
+  {
+    "file": "bright/rime-peak/rime-peak.webp",
+    "source": "bright-rime-peak",
+    "bytes": 337170,
+    "sha256": "3df1c0b3511183636071478bbf9265fbeb7b9e3707f6f72275d1d6c949620185"
+  },
+  {
+    "file": "bright/sky-festival/glider.webp",
+    "source": "bright-sky-festival-glider",
+    "bytes": 51456,
+    "sha256": "29ea78c24587c6dce6dbb544d10451e211e173e5392db31d4741738bd4b7ba15"
+  },
+  {
+    "file": "bright/sports-club/archery-target.webp",
+    "source": "bright-sports-club-archery-target",
+    "bytes": 28334,
+    "sha256": "ef14b11c0bd46ebf3b1552fe3164e2e2127b8ca46dfa5bb8ef558ac487dbcb64"
+  },
+  {
+    "file": "bright/sports-club/netball.webp",
+    "source": "bright-sports-club-netball",
+    "bytes": 24012,
+    "sha256": "b03c35d081c73a6f9b776f7ab64892e794eac3e9f48dcbbaff7945ffffb45163"
+  },
+  {
+    "file": "bright/treasury/coin-pouch.webp",
+    "source": "bright-treasury-coin-pouch",
+    "bytes": 29968,
+    "sha256": "27cd02a0ca9e707eb184bbcc107d2522e780dbd9f32b9edbda51aa194b09bb96"
+  },
+  {
+    "file": "bright/treasury/crown.webp",
+    "source": "bright-treasury-crown",
+    "bytes": 28566,
+    "sha256": "af2ef8059b57961fb58fa35ac57bdc0c90e1422709f39fed0699af6fa9d1f86c"
+  },
+  {
+    "file": "bright/treasury/jewel-box.webp",
+    "source": "bright-treasury-jewel-box",
+    "bytes": 34336,
+    "sha256": "3cf6f7eabf1b8f2c64e664d9301a1ac4f80b27617db6bfbdbadc36c9493f5e34"
+  },
+  {
+    "file": "bright/treasury/tiara.webp",
+    "source": "bright-treasury-tiara",
+    "bytes": 20332,
+    "sha256": "a4f130b0bb85dc9d05a9361276a572027e633e06c1a9128838871c26f8a3a860"
+  },
+  {
+    "file": "bright/treasury/treasure-map.webp",
+    "source": "bright-treasury-treasure-map",
+    "bytes": 32044,
+    "sha256": "ae1ad6efac2defeb0068d09224f56589a22baeeb098b491f372b9ba4c083feda"
+  },
+  {
+    "file": "bright/wanderer/brass-key.webp",
+    "source": "bright-wanderer-brass-key",
+    "bytes": 16028,
+    "sha256": "aa8b884b9a4b11ff6469010e0f5644427ffa684c5318e73935eceaa1aa7adc56"
+  },
+  {
+    "file": "bright/whisper-pines/pine.webp",
+    "source": "bright-whisper-pines-pine",
+    "bytes": 38282,
+    "sha256": "1338af2c765d8be2f96ce90a9dc9c50bd193154cf4b466d61ddfcf8724d68d11"
+  },
+  {
+    "file": "bright/wild-orchard/wild-orchard.webp",
+    "source": "bright-wild-orchard",
+    "bytes": 548112,
+    "sha256": "536ab197615655febc00e27e591e2f1a91fe370ef84f4aa00d0111d3c60ed1c2"
+  },
+  {
+    "file": "type/comet-relay/comet-relay.woff2",
+    "source": "type-comet-relay",
+    "bytes": 32516,
+    "sha256": "e75dc0948483aee4900b49cabae6c492abfdba9222e6f7f57d03d8da300ee1c9"
+  },
+  {
+    "file": "type/mallow-post/mallow-post.woff2",
+    "source": "type-mallow-post",
+    "bytes": 36496,
+    "sha256": "299ef2dd58520b4fce2b3f5e2b3b38f3b5b71a7ba90642367834792793b85a97"
+  }
+]

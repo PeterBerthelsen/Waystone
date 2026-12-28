@@ -1,8 +1,12 @@
 // Paint the sprite atlas once per palette. No remote texture requests.
-export function atlas(palette) {
+export function atlas(palette, pieces, icons) {
   const cache = new Map()
   function tile(shape, c, label = '', contrast = false) {
-    const key = [shape, c, label, contrast].join(':')
+    const image =
+      icons?.[shape] ||
+      (pieces && shape.startsWith('gem') && pieces[Number(shape.at(-1))])
+    const painted = image?.complete && image.naturalWidth > 0
+    const key = [shape, c, label, contrast, painted].join(':')
     if (cache.has(key)) return cache.get(key)
     const el = document.createElement('canvas')
     el.width = el.height = 144
@@ -43,7 +47,16 @@ export function atlas(palette) {
     }
     const gradient = color('#ffffff', base),
       dark = '#071525'
-    if (shape === 'road' || shape === 'mist') {
+    if (painted) {
+      const scale = 91 / Math.max(image.naturalWidth, image.naturalHeight)
+      const w = scale * image.naturalWidth,
+        h = scale * image.naturalHeight
+      ctx.drawImage(image, 50 - w / 2, 49 - h / 2, w, h)
+      if (pieces && contrast) {
+        disk(50, 51, 24, '#111633ef')
+        text(Number(shape.at(-1)) + 1, 50, 52, 36, '#fff')
+      }
+    } else if (shape === 'road' || shape === 'mist') {
       rect(0, 0, 100, 100, 10, shape === 'mist' ? palette[0] : base + '88')
     } else if (shape === 'ring') {
       ctx.beginPath()

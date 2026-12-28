@@ -1,6 +1,6 @@
 {
   "name": "waystone-engine",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -47,6 +47,7 @@
     "campaign-test": "node tests/studio3.js",
     "workshop-test": "node tests/workshop.js",
     "depth-test": "node tests/playtest.js",
+    "phone-test": "node tests/phone.js",
     "verify": "npm test && npm run art && npm run release && npm run engines && npm run studio-test && npm run arcade-test && npm run bridge-test && npm run campaign-test && npm run depth-test && npm run workshop-test && npm run motion-test && npm run channel-test"
   },
   "dependencies": {

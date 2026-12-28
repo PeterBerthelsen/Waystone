@@ -1,3 +1,7 @@
 # MCP
 
-Start `node /absolute/path/to/waystone.mjs mcp` over stdio. Discover tools with tools/list. Send a literal brief and optional project slug to waystone_build. Use waystone_play only for a requested desktop launch. Pass the returned slug to waystone_verify, waystone_repair, waystone_resume, waystone_export or waystone_launch. Check both isError and structuredContent.ok. Use waystone_doctor and waystone_list for recovery.
+Start `node /absolute/path/to/waystone.mjs mcp` over stdio. Discover tools with `tools/list`. Send the literal brief and optional project slug to `waystone_build`. Use `waystone_play` only for a requested desktop launch.
+
+Call `waystone_review` with `{"project":"basket"}` using the returned slug. Optionally set `browser` to `chrome`, `chromium` or `webkit`. Check `isError`, `structuredContent.ok` and the report path. Keep the path with the export. Use `waystone_export` with `{"project":"basket","art":"compact"}` to change the artwork and rerun review.
+
+Use `waystone_verify` to solve again, `waystone_repair` after edits and `waystone_resume` after interruption. `waystone_doctor` and `waystone_list` help with recovery.

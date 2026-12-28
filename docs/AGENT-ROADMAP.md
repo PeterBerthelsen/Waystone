@@ -5,7 +5,8 @@ The target experience is one Git URL and one game brief given to an existing cod
 ## Working now
 
 - A public repository, [root instructions](../AGENTS.md), [reusable skill](../skills/waystone/SKILL.md), four short recipes, lean bootstrap and hardware diagnostics.
-- One [CLI and MCP workflow](AGENT.md) for model discovery, solo game creation, recovery, replay checks, repair, export and desktop launch. Projects retain design, proof, state and HTML. Studio is optional.
+- One [CLI and MCP workflow](AGENT.md) for model discovery, solo game creation, recovery, replay checks, repair, export, phone review and desktop launch. Projects retain design, proof, state and HTML. Studio is optional.
+- [First-play checks](FIRST-PLAY.md) for offline touch input, exact export bytes, replay of the observed session, interrupted play, reduced motion and retry. Painted and compact exports use the same design. The automatic builder can link up to eight rooms in a roguelike.
 - A compact trained router, 37 solo packs, campaigns, abilities, medals, built-in presentation and settings. Prebuilt characters avoid a Blender dependency. Low-memory mode favors 2D.
 - Eight optional [Wave 3](../foundry/wave3/README.md) adapters for structured authoring, a versioned hash registry and a tested local release mirror. The standard builder uses baked plans. Optional weights are distributed with the [v1 release](https://github.com/PeterBerthelsen/Waystone/releases/tag/v1.0.0).
 - [Acceptance measurements](ACCEPTANCE.md) for the single-brief path, model size comparisons, offline launches, retries and performance. See the [original roadmap](ROADMAP.md) for broader engine work.

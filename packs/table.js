@@ -110,7 +110,7 @@ function refill(s) {
   }
   throw Error('No valid puzzle seed')
 }
-function match(s, i) {
+function match(s, i, receipts) {
   if (s.selected === -1 || range(s.selected, i) !== 1) {
     s.selected = i
     return true
@@ -118,18 +118,20 @@ function match(s, i) {
   const a = s.board,
     j = s.selected
   s.selected = -1
+  const old = receipts && a.slice()
   swap(a, i, j)
   let group = matches(a)
+  receipts?.push({ kind: 'swap', old, a: j, b: i, valid: !!group.size })
   if (!group.size) {
     swap(a, i, j)
     s.note = 'Try another pair'
     return true
   }
   s.left--
-  settle(s, group)
+  settle(s, group, receipts)
   return true
 }
-export function sweep(s, k) {
+export function sweep(s, k, receipts) {
   const j = s.selected,
     a = s.board
   s.selected = -1
@@ -140,15 +142,18 @@ export function sweep(s, k) {
         k ? i % 8 === j % 8 || i >> 3 === j >> 3 : a[i] === a[j],
       ),
     ),
+    receipts,
   )
 }
-function settle(s, group) {
+function settle(s, group, receipts) {
   const a = s.board
   let chain = 0
   const before = s.scores[0]
   while (group.size && chain < 40) {
     if (group.size >= 4) s.shuffles = Math.min(3, s.shuffles + 1)
     s.flash = [...group]
+    const old = receipts && a.slice(),
+      score = s.scores[0]
     award(s, 0, 10 * group.size * ++chain)
     for (const index of group) a[index] = -1
     for (let x = 0; x < 8; x++) {
@@ -160,6 +165,15 @@ function settle(s, group) {
         }
       for (; end >= 0; end -= 8) a[end] = rnd(s, s.opt.colors)
     }
+    receipts?.push({
+      kind: 'clear',
+      old,
+      cells: s.flash.slice(),
+      board: a.slice(),
+      points: s.scores[0] - score,
+      score,
+      chain,
+    })
     group = matches(a)
   }
   s.longest = Math.max(s.longest || 0, chain)
@@ -170,6 +184,7 @@ function settle(s, group) {
     (chain > 1 ? ' · ' + chain + '× cascade' : '')
   if (group.size || !legal(a)) {
     refill(s)
+    receipts?.push({ kind: 'mix', old: a.slice(), board: s.board.slice() })
     s.note += ' · Reshuffled'
   }
   if (s.scores[0] >= s.opt.target) finish(s, 0)
@@ -364,7 +379,7 @@ export function init(s) {
     s.combo = 0
   }
 }
-export function act(s, seat, c) {
+export function act(s, seat, c, receipts) {
   const { id, opt: o } = s,
     i = c.cell ?? c.action
   if (seat !== s.turn || !Number.isInteger(i) || i < 0 || i >= 64) return false
@@ -378,17 +393,21 @@ export function act(s, seat, c) {
     if (c.action === 1) {
       if (!s.shuffles) return false
       s.shuffles--
+      const old = s.board
       refill(s)
+      receipts?.push({ kind: 'mix', old: old.slice(), board: s.board.slice() })
       s.selected = -1
       s.flash = []
       s.note = 'New board'
       return true
     }
     if (c.action === 0) {
-      s.selected = legal(s.board)[0]
+      const cells = legal(s.board)
+      s.selected = cells[0]
+      receipts?.push({ kind: 'hint', cells })
       return true
     }
-    return c.cell !== undefined && match(s, i)
+    return c.cell !== undefined && match(s, i, receipts)
   }
   if (id === 'lines') {
     if (c.cell === undefined) return false

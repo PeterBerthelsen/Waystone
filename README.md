@@ -1,12 +1,31 @@
-# Waystone
+# Waystone 1.1
 
-[Play the comparisons](https://peterberthelsen.github.io/Waystone/) · [Download v1.0.0](https://github.com/PeterBerthelsen/Waystone/releases/tag/v1.0.0) · [Build instructions](docs/AGENT.md)
+[Build a game](docs/AGENT.md) · [Phone checks and results](docs/FIRST-PLAY.md) · [Original v1.0 comparisons](https://peterberthelsen.github.io/Waystone/)
 
-Give your local coding agent this checkout or its Git URL and a game brief. It can install the runtime, use a local model, check every stage, and launch an offline HTML game. Studio is optional.
+Give a small local model a game brief. Waystone turns its choices into an offline HTML game, plays each stage to a win and can test the exported controls in a phone-sized browser. Studio is optional.
 
-> Use https://github.com/PeterBerthelsen/Waystone to make a three-stage 3D runner called “Snowbound” with a raccoon, icy mountains and a 65 metre course. Playtest each stage and open the finished game.
+> Use this Waystone checkout to build a 3D roguelike with an owl. Link three rooms through a pine grove, a quarry and a watchtower. Check the phone controls and open the game.
 
-## Same prompt, two games
+## A first playable in two commands
+
+Run these from this folder with Node 22.13+ and npm. Keep the checkout or unzip the complete source package first.
+
+```sh
+node waystone.mjs build 'A 2D match-three called "Bramble Basket" with orchard fruit, five colors, target 250, seed 41 and first skill' --project basket
+node waystone.mjs review basket
+```
+
+Open `projects/basket/index.html`. Press **Play** and swap the top two pieces in column three. The first match earns 110 points. The same seed, pieces and rules work across retries.
+
+The build installs three runtime dependencies if missing. Review uses installed Chrome or a Playwright browser and adds a small driver when needed. It checks the opening move, a pause or result, retry and reduced motion. Its report links each screenshot to a real input trace. You can play the file offline without a server.
+
+## What changed
+
+- The model sees a short list of open decisions and the first action. Waystone keeps explicit settings, checks the reply and supplies local defaults for missing fields.
+- Use painted covers in all 37 genres, fruit, gems or treats for match-three, and two to eight connected rooms for a roguelike. `--art compact` leaves the illustrations out. A change of art preserves the game and its replays.
+- Short phone screens get a landscape layout with controls beside the game. Hints, invalid swaps, chain reactions, collecting tokens, walking through doors and returning to a cleared room give immediate feedback.
+
+## Original v1.0 comparisons
 
 <!-- play -->
 [**Play all three comparisons**](https://peterberthelsen.github.io/Waystone/)<!-- end-play -->
@@ -16,18 +35,6 @@ Give your local coding agent this checkout or its Git URL and a game brief. It c
 
 Try a snow runner, a match-three puzzle and a kart race. Each pair shares one brief. See the exact prompts, model retries, race fixes and engine fallback, then download either game. In a local checkout open `compare/index.html`.
 
-## Build your first game
-
-With Git, Node 22.13+ and npm installed, run
-
-```sh
-git clone https://github.com/PeterBerthelsen/Waystone.git
-cd Waystone
-node waystone.mjs play 'A 3D endless runner called "Snowbound" with a raccoon, snowy peaks, 65 metres and three stages'
-```
-
-Use `build` instead of `play` on headless machines. The first build installs just the solo dependencies. Each successful run prints one JSON result with the HTML path. Open that file without a server. The game itself needs no model or internet connection.
-
 ## Agent quick start
 
 ```sh
@@ -35,11 +42,12 @@ node waystone.mjs doctor
 node waystone.mjs setup
 node waystone.mjs list
 node waystone.mjs build 'A gentle farming campaign with three levels' --project orchard
+node waystone.mjs review orchard
 node waystone.mjs resume orchard
 node waystone.mjs mcp
 ```
 
-Waystone checks loopback model servers on ports 8000, 11434, 1234 and 8080. Set WAYSTONE_API to a specific local OpenAI-compatible URL ending in /v1 and WAYSTONE_MODEL to its ID. Use `--model off` for built-in recipes. No account, cloud training, Python, model download or Blender installation is needed to build a game.
+Use `play` for a desktop launch. Each successful build prints one JSON result with the HTML path. Waystone checks loopback model servers on ports 8000, 11434, 1234 and 8080. Set `WAYSTONE_API` to a specific local OpenAI-compatible URL ending in `/v1` and `WAYSTONE_MODEL` to its ID. Use `--model off` for built-in recipes. No account, cloud training, Python, model download or Blender installation is needed to build a game.
 
 The automatic path covers 37 solo genres with installed mechanics. The checks cover explicit supported settings and a replayed win. They cannot judge whether a game is fun or fulfill arbitrary requests for new rules. For multiplayer and editing use [Studio](STUDIO.md).
 

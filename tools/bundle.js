@@ -69,12 +69,17 @@ export async function bundle(studio = false, onlyHero, view, prop, owlBytes) {
   ]
     .map((x) => read('node_modules/' + x + '/LICENSE'))
     .join('\n')
-  return (input) => {
+  return (input, media) => {
     const game = studio ? null : validate(input)
     const title = studio
       ? 'Waystone Studio'
       : game.title.replaceAll('&', '&amp;')
-    return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>${title}</title><style>${css}</style></head><body class="${studio ? 'editor' : 'solo'}">${body}<script>window.design=${JSON.stringify(game).replaceAll('<', '\\u003c')};${js.replace(/<\/script/gi, '<\\/script')}</script><!--${licenses.replaceAll('--', '- -')}--></body></html>`
+    const art = media
+      ? 'window.waystoneArt=' +
+        JSON.stringify(media).replaceAll('<', '\\u003c') +
+        ';'
+      : ''
+    return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>${title}</title><style>${css}</style></head><body class="${studio ? 'editor' : 'solo'}">${body}<script>${art}window.design=${JSON.stringify(game).replaceAll('<', '\\u003c')};${js.replace(/<\/script/gi, '<\\/script')}</script><!--${licenses.replaceAll('--', '- -')}--></body></html>`
   }
 }
 
